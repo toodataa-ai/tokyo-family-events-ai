@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-11-28-r1085",
+  "current_public_release": "release/2026-11-29-r1105",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -491,7 +491,16 @@
       "workflow_run_id": 46086933817,
       "public_version": "1.53",
       "note": "ユーザー承認の本番v1.53（PR #153）。Canva投稿ドラフトの並び替え改善と抽選／超過時抽選の表示。イベントデータは変更なし。data-production e2a1b2ed54bfee63647227a72222ffd2b9c80f55（983件）。"
+    },
+    {
+      "release_id": "release/2026-11-29-r1105",
+      "branch": "release/2026-11-29-r1105",
+      "commit_sha": "657a656c3995c685d8a5324cd1fcb7f264a142a8",
+      "deployed_at": "2026-11-29T02:03:23+00:00",
+      "workflow_run_id": 46213904634,
+      "public_version": "1.54",
+      "note": "ユーザー承認の本番v1.54（PR #154）。残課題ページの内容（11/29版）と、取得元の訪問状況・AI探索先2件（PR TIMES、メルカリお知らせ）の追加。イベントデータは変更なし。data-production 36092d93852d3f186c38e6782687f532803f2361（1,021件）。"
     }
   ],
-  "current_public_version": "1.53"
+  "current_public_version": "1.54"
 }

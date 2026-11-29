@@ -1,0 +1,2031 @@
+{
+  "schema_version": 3,
+  "updated_at": "2026-11-28",
+  "principle": "候補発見はAI横断探索と明示参照元探索を両方実行する。媒体は候補発見用、公式・主催者情報は掲載確定用。",
+  "discovery_strategy": {
+    "ai_cross_search": {
+      "enabled": true,
+      "per_ward_required": true,
+      "scope": "東京23区を1区ずつ独立探索",
+      "layers": [
+        "各区公式イベント・観光・子育て・文化・公園・図書館・児童館",
+        "東京都・都立施設・公的施設",
+        "主催者・会場・施設・商業施設・鉄道・交通・スポーツ・劇場・大学の公式",
+        "公式観光協会",
+        "子育て・地域イベント媒体",
+        "Web横断検索"
+      ],
+      "query_dimensions": [
+        "子ども/子供/親子",
+        "イベント",
+        "祭り/フェス",
+        "ワークショップ/体験",
+        "無料",
+        "スタンプラリー",
+        "鉄道/電車",
+        "動物",
+        "科学",
+        "防災/消防"
+      ],
+      "record_to": "ai_discovery_summary"
+    },
+    "explicit_sources": {
+      "enabled": true,
+      "required_each_run": true,
+      "use_search_urls_if_present": true,
+      "record_each_check": true,
+      "allow_future_additions": true,
+      "record_to": "explicit_source_checks",
+      "rule": "enabled=true の明示参照元を確認する。required=true は必須、required=false はbest effort。search_urlsがある場合はbase_urlだけの確認で代替しない。"
+    }
+  },
+  "protected_legacy_source_ids": [
+    "sumida",
+    "asakusa",
+    "ueno",
+    "akihabara",
+    "hibiya",
+    "ikebukuro",
+    "shinjuku",
+    "nakano",
+    "yoyogi",
+    "shibuya",
+    "roppongi",
+    "toyosu",
+    "odaiba",
+    "shinagawa",
+    "tachikawa",
+    "iterrace",
+    "nerimakanko",
+    "suginami_festival"
+  ],
+  "explicit_source_schema": {
+    "required_fields": [
+      "id",
+      "label",
+      "origin",
+      "enabled",
+      "required",
+      "purpose",
+      "scope",
+      "base_url",
+      "search_urls"
+    ],
+    "allowed_origins": [
+      "legacy",
+      "manual",
+      "official",
+      "partner",
+      "experimental"
+    ],
+    "allowed_purposes": [
+      "candidate_discovery",
+      "official_verification",
+      "both"
+    ],
+    "note": "新規参照元は explicit_sources に追記する。既存idは変更・削除せず、停止時は enabled=false と理由noteを残す。"
+  },
+  "explicit_sources": [
+    {
+      "id": "sumida",
+      "label": "墨田",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.sumidaevent.com/",
+      "search_urls": [
+        "https://www.sumidaevent.com/"
+      ]
+    },
+    {
+      "id": "asakusa",
+      "label": "浅草",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.asakusaevent.com/",
+      "search_urls": [
+        "https://www.asakusaevent.com/"
+      ]
+    },
+    {
+      "id": "ueno",
+      "label": "上野公園",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.uenopark.info/",
+      "search_urls": [
+        "https://www.uenopark.info/"
+      ]
+    },
+    {
+      "id": "akihabara",
+      "label": "秋葉原",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.akihabaraevent.com/",
+      "search_urls": [
+        "https://www.akihabaraevent.com/"
+      ]
+    },
+    {
+      "id": "hibiya",
+      "label": "日比谷公園",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.hibiyapark.info/",
+      "search_urls": [
+        "https://www.hibiyapark.info/"
+      ]
+    },
+    {
+      "id": "ikebukuro",
+      "label": "池袋",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.ikebukuropark.info/",
+      "search_urls": [
+        "https://www.ikebukuropark.info/"
+      ]
+    },
+    {
+      "id": "shinjuku",
+      "label": "新宿",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.shinjukuevent.com/",
+      "search_urls": [
+        "https://www.shinjukuevent.com/"
+      ]
+    },
+    {
+      "id": "nakano",
+      "label": "中野",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.nakanoevent.com/",
+      "search_urls": [
+        "https://www.nakanoevent.com/"
+      ]
+    },
+    {
+      "id": "yoyogi",
+      "label": "代々木公園",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.yoyogikoen.info/",
+      "search_urls": [
+        "https://www.yoyogikoen.info/"
+      ]
+    },
+    {
+      "id": "shibuya",
+      "label": "渋谷",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.miyashitapark.info/",
+      "search_urls": [
+        "https://www.miyashitapark.info/"
+      ]
+    },
+    {
+      "id": "roppongi",
+      "label": "六本木",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.roppongievents.com/",
+      "search_urls": [
+        "https://www.roppongievents.com/"
+      ]
+    },
+    {
+      "id": "toyosu",
+      "label": "豊洲",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.toyosuevent.com/",
+      "search_urls": [
+        "https://www.toyosuevent.com/"
+      ]
+    },
+    {
+      "id": "odaiba",
+      "label": "お台場",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.odaibapark.com/",
+      "search_urls": [
+        "https://www.odaibapark.com/"
+      ]
+    },
+    {
+      "id": "shinagawa",
+      "label": "品川",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.shinagawaevent.com/",
+      "search_urls": [
+        "https://www.shinagawaevent.com/"
+      ]
+    },
+    {
+      "id": "tachikawa",
+      "label": "立川",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.tachikawaevent.com/",
+      "search_urls": [
+        "https://www.tachikawaevent.com/"
+      ],
+      "note": "候補発見は可。ただし23区外なのでoutside_23wardsで除外対象"
+    },
+    {
+      "id": "iterrace",
+      "label": "アイテラス落合南長崎",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.iterrace.jp/",
+      "search_urls": [
+        "https://www.iterrace.jp/"
+      ]
+    },
+    {
+      "id": "nerimakanko",
+      "label": "とっておきの練馬",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.nerimakanko.jp/event/",
+      "search_urls": [
+        "https://www.nerimakanko.jp/event/",
+        "https://www.nerimakanko.jp/event/search.php?month={YYYY-MM}"
+      ],
+      "note": "対象6週間に含まれる各月を月別検索。ページネーションも追跡する。"
+    },
+    {
+      "id": "suginami_festival",
+      "label": "杉並区イベントカレンダー（お祭り）",
+      "origin": "legacy",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.city.suginami.tokyo.jp/event/index.html",
+      "search_urls": [
+        "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=2&year={YYYY}&month={MM}&event_category=5&siteid=1"
+      ],
+      "note": "レガシーsuginami.pyと同じevent_category=5（おまつり）の月別一覧を対象月ごとに確認する。"
+    },
+    {
+      "id": "nerima_district_festivals_2026",
+      "label": "練馬区公式 令和8年度地区祭開催日程",
+      "origin": "official_added",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/omatsuri/chikusai/20260616103208700.html",
+      "search_urls": [
+        "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/omatsuri/chikusai/20260616103208700.html"
+      ],
+      "note": "年間地区祭一覧を1行1参加単位に分解。ツール tools/official_schedule_discovery.py で取得日時・各行の日時と場所・候補漏れを監査。年度更新は新年度の公式URLを確認して切替。",
+      "annual_listing_url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/omatsuri/chikusai/index.html",
+      "annual_resolution_policy": "resolve_fiscal_year_link_from_official_listing_fail_closed",
+      "annual_listing_label": "練馬区公式 地区祭（年度別開催日程）"
+    },
+    {
+      "id": "nakano_official_tourism",
+      "label": "中野区観光協会・公式イベント",
+      "origin": "official",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.nakano-kanko.com/event/",
+      "search_urls": [
+        "https://www.nakano-kanko.com/event/"
+      ],
+      "event_row_audit_required": true,
+      "note": "公式観光協会のイベント一覧をページ送り含めて確認し、対象期間内の掲載イベントを候補台帳のdecisionと照合する。KOMAFES2026等の取りこぼし回帰対象。"
+    },
+    {
+      "id": "itabashi_official_festival",
+      "label": "板橋区公式・区民まつり",
+      "origin": "official",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/matsuri/index.html",
+      "search_urls": [
+        "https://www.city.itabashi.tokyo.jp/bunka/kanko/matsuri/index.html",
+        "https://www.city.itabashi.tokyo.jp/bunka/kanko/matsuri/1006858.html"
+      ],
+      "event_row_audit_required": true,
+      "note": "公式の区民まつり開催ページは長期前から公表。開催年度と対象日付を確認し、候補未収載をFAILとする。"
+    },
+    {
+      "id": "itabashi_tourism_festival",
+      "label": "板橋区観光協会・区民まつり特集",
+      "origin": "official",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://itabashi-kanko.jp/",
+      "search_urls": [
+        "https://itabashi-kanko.jp/pickup/detail?id=1799"
+      ],
+      "event_row_audit_required": true,
+      "note": "年度イベント特集を掲載候補確認に使う。将来は年度ごとの公式ページへ差し替え、旧設定は維持する。"
+    },
+    {
+      "id": "tamemap_nakano",
+      "label": "ためまっぷなかの（地域イベントカレンダー）",
+      "origin": "manual",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://pc.tamemap.net/1311401?lat=35.7089745&lng=139.6630981&level=5000&locale=ja",
+      "search_urls": [
+        "https://pc.tamemap.net/1311401/calendar/{YYYY-MM}?lat=35.7089745&lng=139.6630981&level=5000&locale=ja"
+      ],
+      "event_row_audit_required": true,
+      "note": "対象6週間の各月カレンダーを日付別に開き、対象休日の日毎のイベント・詳細ページを回収する（地図500m表示だけでは区内全域を網羅できないため表示範囲を全域にして照合）。家族・キッズ対象だけでなく地域祭り・工作・図書館・防災等も確認。ためまっぷの投稿内容を公式確定情報とみなさず、主催者（区・施設・投稿者等）の一次情報で別途検証。表示・取得失敗は候補0件と扱わずerrorを記録。"
+    },
+    {
+      "id": "itabashi_times_event",
+      "label": "いたばしTIMES（イベント情報）",
+      "origin": "manual",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://itabashi-times.com/category/event",
+      "search_urls": [
+        "https://itabashi-times.com/category/event",
+        "https://itabashi-times.com/category/event/page/2"
+      ],
+      "event_row_audit_required": true,
+      "note": "記事一覧のページ送り、当該月まとめ・週次まとめ記事、各イベント個別記事を別々に確認。まとめ記事は候補の索引として展開し、同一イベントの重複を除外。開催日が探索6週内なら過去公開記事も対象。媒体は候補発見用であり、公開は区・主催者・施設公式の日時・会場照合が必要。URLパターンが不成立ならリンクをたどって検索しerrorを記録する。 月次・週次まとめ記事は発行されていれば任意取得とし、未発行（404）を必須サイト故障として扱わない。",
+      "optional_search_urls": [
+        "https://itabashi-times.com/archives/event{YYYY}{MM}.html",
+        "https://itabashi-times.com/archives/event{YYYY}{MM}{DD}.html"
+      ]
+    },
+    {
+      "id": "suginami_calendar_all",
+      "label": "杉並区公式イベントカレンダー（全ジャンル・日別巡回）",
+      "origin": "official_added",
+      "enabled": true,
+      "required": true,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.city.suginami.tokyo.jp/event/index.html",
+      "search_urls": [
+        "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=2&year={YYYY}&month={MM}"
+      ],
+      "calendar_daily_unfiltered": true,
+      "event_row_audit_required": true,
+      "note": "従来のおまつり限定を保持したまま追加。月別一覧は最大5件程度で省略されるため、6週間内の42日の日別無条件一覧(type=3)を必ず全走査し、/s数字/event/数字.htmlの全候補をID別に監査する。掲載確定は別の公式詳細確認・採否監査後。"
+    },
+    {
+      "id": "nerima_forest_festa_2026",
+      "label": "練馬区公式 ねりまの森こどもフェスタ（日別行）",
+      "origin": "official",
+      "enabled": true,
+      "required": false,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.city.nerima.tokyo.jp/kurashi/shigoto/midori/shokai/nerimanomori.html",
+      "search_urls": [
+        "https://www.city.nerima.tokyo.jp/kurashi/shigoto/midori/shokai/nerimanomori.html"
+      ],
+      "note": "年度別の同一ページに複数日程・会場がある。テーブルの行を日付・体験名・会場で個別候補化。全行数と対象日程の候補IDを照合する。取得失敗は失敗・未処理として保持し、既存掲載を削除しない。次回以降の公開は独立公式確認を経て判定。",
+      "candidate_extraction": "official_multi_date_schedule_rows",
+      "effective_from": "2026-10-27"
+    },
+    {
+      "id": "shinjuku_sankaku_hiroba",
+      "label": "新宿住友ビル三角広場（会場公式）",
+      "origin": "official",
+      "enabled": true,
+      "required": false,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.sumitomo-sankakuhiroba.jp/event/",
+      "search_urls": [
+        "https://www.sumitomo-sankakuhiroba.jp/event/"
+      ],
+      "candidate_extraction": "official_venue_cards_external_organizer",
+      "effective_from": "2026-11-15",
+      "note": "汎用的な「詳しくはこちら」のリンク文言だけで判定せず、同じarticleの催事名・開催期間と外部主催者URLを結び付けて候補化。重複表示をまとめ、主催者の開催年・年齢・料金・個別枠を別途本文確認してから掲載。過去のあいぱく別会期や未確認候補を自動掲載しない。"
+    },
+    {
+      "id": "greensprings_tachikawa",
+      "label": "GREEN SPRINGS（立川・施設公式イベント）",
+      "origin": "official",
+      "enabled": true,
+      "required": false,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://greensprings.jp/event/",
+      "search_urls": [
+        "https://greensprings.jp/event/"
+      ],
+      "effective_from": "2026-11-22",
+      "note": "立川市の複合施設GREEN SPRINGSの公式イベント一覧（立川は多摩拡張の対象市）。一覧から個別ページ（/event/NNNN/）へ進み、開催日・場所・子ども家族向けの記載を本文で確認してから掲載する。毎週火曜のマルシェなど平日の定例、終了済み、期間未定の常設設置は掲載しない。参加費・申込の記載がないものは記載なしと表示し、家族向けの根拠がないもの（物販・夜の音楽イベントなど）は保留にする。"
+    },
+    {
+      "id": "futako_tamagawa_rise",
+      "label": "二子玉川ライズ（世田谷区・施設公式イベント）",
+      "origin": "official",
+      "enabled": true,
+      "required": false,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.rise.sc/eventnews/",
+      "search_urls": [
+        "https://www.rise.sc/eventnews/"
+      ],
+      "effective_from": "2026-11-22",
+      "note": "世田谷区の複合施設・二子玉川ライズの公式イベント＆ニュース一覧。一覧から個別ページ（?cd=番号）へ進み、開催日・場所・子ども家族向けの記載を本文で確認してから掲載する。ポイントなどのキャンペーン、平日開催のバスキング、大人向けの催し、申込が終了した抽選イベントは掲載しない。参加費の記載がないものは記載なしと表示する。"
+    },
+    {
+      "id": "chuosen_rr_suginami",
+      "label": "なみじゃない、杉並！中央線あるあるPROJECT（杉並のイベント）",
+      "origin": "official",
+      "enabled": true,
+      "required": false,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://www.chuosen-rr.com/event/",
+      "search_urls": [
+        "https://www.chuosen-rr.com/event/"
+      ],
+      "effective_from": "2026-11-23",
+      "note": "杉並区の商工会議所・商店会などによる地域サイト。高円寺・阿佐ヶ谷・荻窪・西荻窪の主要イベントを、日付つきで一覧にしている。一覧から個別ページ（/event/名前/）へ進み、開催日・場所・子ども家族向けの記載を確認する。主催者の個別サイトや杉並区の公式ページに詳細がある場合は、そちらで確認してから掲載する。終了済みと翌年以降のもの、大人向けのもの（飲み屋まつり等）は掲載しない。"
+    },
+    {
+      "id": "hachilabo_shibuya",
+      "label": "こども科学センター・ハチラボ（渋谷区文化総合センター大和田）",
+      "origin": "official",
+      "enabled": true,
+      "required": false,
+      "purpose": "candidate_discovery",
+      "scope": "tokyo_23_candidate",
+      "base_url": "https://shibu-cul.jp/hachilabo",
+      "search_urls": [
+        "https://shibu-cul.jp/hachilabo",
+        "https://shibu-cul.jp/hachilabo/tenji"
+      ],
+      "effective_from": "2026-11-23",
+      "note": "渋谷区の体験型科学館（入館無料）。トップの月別イベントカレンダー（11月・12月）と特別展ページを確認する。各ワークショップの日付・対象年齢・申込方法は月別の個別ページ（/event/…）にある。受付が終了した抽選、渋谷区在住・在学限定の講座、終了日のものは掲載しない。常設展・特別展は1件として掲載する。"
+    }
+  ],
+  "protected_source_ids": [
+    "sumida",
+    "asakusa",
+    "ueno",
+    "akihabara",
+    "hibiya",
+    "ikebukuro",
+    "shinjuku",
+    "nakano",
+    "yoyogi",
+    "shibuya",
+    "roppongi",
+    "toyosu",
+    "odaiba",
+    "shinagawa",
+    "tachikawa",
+    "iterrace",
+    "nerimakanko",
+    "suginami_festival",
+    "nerima_district_festivals_2026",
+    "nakano_official_tourism",
+    "itabashi_official_festival",
+    "itabashi_tourism_festival",
+    "tamemap_nakano",
+    "itabashi_times_event",
+    "suginami_calendar_all",
+    "nerima_forest_festa_2026",
+    "shinjuku_sankaku_hiroba",
+    "greensprings_tachikawa",
+    "futako_tamagawa_rise",
+    "chuosen_rr_suginami",
+    "hachilabo_shibuya"
+  ],
+  "ai_exploration_sites": {
+    "note": "【固定サイト（explicit_sources）との違い】固定サイトは「毎回必ず確認する登録済みの参照元」。このリストは、AIがイベント候補を探すときの「入口にするサイト」（毎回の確認は必須でない）。どちらにも載るサイトは作らない。掲載の根拠は、各イベントの公式ページで確認する。サイトの追加は本リストに追記する（既存idは変更・削除しない）。",
+    "sites": [
+      {
+        "id": "ai_city_musashino",
+        "label": "武蔵野市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.musashino.lg.jp/"
+      },
+      {
+        "id": "ai_city_mitaka",
+        "label": "三鷹市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.mitaka.lg.jp/"
+      },
+      {
+        "id": "ai_city_chofu",
+        "label": "調布市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.chofu.lg.jp/"
+      },
+      {
+        "id": "ai_city_fuchu",
+        "label": "府中市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.fuchu.tokyo.jp/"
+      },
+      {
+        "id": "ai_city_koganei",
+        "label": "小金井市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.koganei.lg.jp/"
+      },
+      {
+        "id": "ai_city_kodaira",
+        "label": "小平市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.kodaira.tokyo.jp/"
+      },
+      {
+        "id": "ai_city_kokubunji",
+        "label": "国分寺市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.kokubunji.tokyo.jp/"
+      },
+      {
+        "id": "ai_city_kunitachi",
+        "label": "国立市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.kunitachi.tokyo.jp/"
+      },
+      {
+        "id": "ai_city_tachikawa",
+        "label": "立川市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.tachikawa.lg.jp/"
+      },
+      {
+        "id": "ai_city_akishima",
+        "label": "昭島市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.akishima.lg.jp/"
+      },
+      {
+        "id": "ai_city_hino",
+        "label": "日野市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.hino.lg.jp/"
+      },
+      {
+        "id": "ai_city_nishitokyo",
+        "label": "西東京市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.nishitokyo.lg.jp/"
+      },
+      {
+        "id": "ai_city_higashikurume",
+        "label": "東久留米市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.higashikurume.lg.jp/"
+      },
+      {
+        "id": "ai_city_kiyose",
+        "label": "清瀬市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.kiyose.lg.jp/"
+      },
+      {
+        "id": "ai_city_higashimurayama",
+        "label": "東村山市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.higashimurayama.tokyo.jp/"
+      },
+      {
+        "id": "ai_city_komae",
+        "label": "狛江市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.komae.tokyo.jp/"
+      },
+      {
+        "id": "ai_city_tama",
+        "label": "多摩市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.tama.lg.jp/"
+      },
+      {
+        "id": "ai_city_inagi",
+        "label": "稲城市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.inagi.tokyo.jp/"
+      },
+      {
+        "id": "ai_city_machida",
+        "label": "町田市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.machida.tokyo.jp/"
+      },
+      {
+        "id": "ai_city_hachioji",
+        "label": "八王子市公式サイト（イベント・子育て・広報）",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.hachioji.tokyo.jp/"
+      },
+      {
+        "id": "ai_ward_chiyoda",
+        "label": "千代田区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.chiyoda.lg.jp/"
+      },
+      {
+        "id": "ai_ward_chuo",
+        "label": "中央区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.chuo.lg.jp/"
+      },
+      {
+        "id": "ai_ward_minato",
+        "label": "港区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.minato.tokyo.jp/"
+      },
+      {
+        "id": "ai_ward_shinjuku",
+        "label": "新宿区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.shinjuku.lg.jp/"
+      },
+      {
+        "id": "ai_ward_bunkyo",
+        "label": "文京区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.bunkyo.lg.jp/"
+      },
+      {
+        "id": "ai_ward_taito",
+        "label": "台東区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.taito.lg.jp/"
+      },
+      {
+        "id": "ai_ward_sumida",
+        "label": "墨田区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.sumida.lg.jp/"
+      },
+      {
+        "id": "ai_ward_koto",
+        "label": "江東区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.koto.lg.jp/"
+      },
+      {
+        "id": "ai_ward_shinagawa",
+        "label": "品川区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.shinagawa.tokyo.jp/"
+      },
+      {
+        "id": "ai_ward_meguro",
+        "label": "目黒区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.meguro.tokyo.jp/"
+      },
+      {
+        "id": "ai_ward_ota",
+        "label": "大田区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.ota.tokyo.jp/"
+      },
+      {
+        "id": "ai_ward_setagaya",
+        "label": "世田谷区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.setagaya.lg.jp/"
+      },
+      {
+        "id": "ai_ward_suginami",
+        "label": "杉並区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.suginami.tokyo.jp/"
+      },
+      {
+        "id": "ai_ward_toshima",
+        "label": "豊島区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.toshima.lg.jp/"
+      },
+      {
+        "id": "ai_ward_kita",
+        "label": "北区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.kita.tokyo.jp/"
+      },
+      {
+        "id": "ai_ward_arakawa",
+        "label": "荒川区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.arakawa.tokyo.jp/"
+      },
+      {
+        "id": "ai_ward_itabashi",
+        "label": "板橋区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.itabashi.tokyo.jp/"
+      },
+      {
+        "id": "ai_ward_nerima",
+        "label": "練馬区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.nerima.tokyo.jp/"
+      },
+      {
+        "id": "ai_ward_adachi",
+        "label": "足立区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.adachi.tokyo.jp/"
+      },
+      {
+        "id": "ai_ward_katsushika",
+        "label": "葛飾区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.katsushika.lg.jp/"
+      },
+      {
+        "id": "ai_ward_edogawa",
+        "label": "江戸川区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.edogawa.tokyo.jp/"
+      },
+      {
+        "id": "ai_ward_shibuya",
+        "label": "渋谷区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.shibuya.tokyo.jp/"
+      },
+      {
+        "id": "ai_ward_nakano",
+        "label": "中野区公式サイト（イベント・子育て・広報）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.city.tokyo-nakano.lg.jp/"
+      },
+      {
+        "id": "ai_ward_nakano_kanko",
+        "label": "中野区観光協会（イベント）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.nakano-kanko.com/event/"
+      },
+      {
+        "id": "ai_ward_nakano_event",
+        "label": "中野のイベント情報（nakanoevent）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://www.nakanoevent.com/"
+      },
+      {
+        "id": "ai_ward_shibuya_pgc",
+        "label": "渋谷区 プレイグラウンドシティ渋谷（子育て・遊び）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://playgroundcity-shibuya.jp/"
+      },
+      {
+        "id": "ai_showakinen",
+        "label": "国営昭和記念公園 イベント",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.showakinen-koen.jp/event/"
+      },
+      {
+        "id": "ai_tokyo_park",
+        "label": "東京都公園協会 公園イベント",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/event/"
+      },
+      {
+        "id": "ai_tpark_yoyogi",
+        "label": "代々木公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/yoyogi/"
+      },
+      {
+        "id": "ai_tpark_hibiya",
+        "label": "日比谷公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/hibiya/"
+      },
+      {
+        "id": "ai_tpark_hikarigaoka",
+        "label": "光が丘公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/hikarigaoka/"
+      },
+      {
+        "id": "ai_tpark_kasairinkai",
+        "label": "葛西臨海公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/kasairinkai/"
+      },
+      {
+        "id": "ai_tpark_shakujii",
+        "label": "石神井公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/shakujii/"
+      },
+      {
+        "id": "ai_tpark_kiba",
+        "label": "木場公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/kiba/"
+      },
+      {
+        "id": "ai_tpark_akatsuka",
+        "label": "赤塚公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/akatsuka/"
+      },
+      {
+        "id": "ai_tpark_wadabori",
+        "label": "和田堀公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/wadabori/"
+      },
+      {
+        "id": "ai_tpark_ukima",
+        "label": "浮間公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/ukima/"
+      },
+      {
+        "id": "ai_tpark_toneri",
+        "label": "舎人公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/toneri/"
+      },
+      {
+        "id": "ai_tpark_siba",
+        "label": "芝公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/siba/"
+      },
+      {
+        "id": "ai_tpark_shinozaki",
+        "label": "篠崎公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/shinozaki/"
+      },
+      {
+        "id": "ai_tpark_mizumoto",
+        "label": "水元公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/mizumoto/"
+      },
+      {
+        "id": "ai_tpark_soshigaya",
+        "label": "祖師谷公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/soshigaya/"
+      },
+      {
+        "id": "ai_tpark_toyama",
+        "label": "戸山公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/toyama/"
+      },
+      {
+        "id": "ai_tpark_takaido",
+        "label": "高井戸公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/takaido/"
+      },
+      {
+        "id": "ai_tpark_zenpukuji",
+        "label": "善福寺公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/zenpukuji/"
+      },
+      {
+        "id": "ai_tpark_shioiri",
+        "label": "汐入公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/shioiri/"
+      },
+      {
+        "id": "ai_tpark_rinshinomori",
+        "label": "林試の森公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/rinshinomori/"
+      },
+      {
+        "id": "ai_tpark_nerimajoshi",
+        "label": "練馬城址公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/nerimajoshi/"
+      },
+      {
+        "id": "ai_tpark_komazawa",
+        "label": "駒沢オリンピック公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/komazawa-olympic/"
+      },
+      {
+        "id": "ai_tpark_kinuta",
+        "label": "砧公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/kinuta/"
+      },
+      {
+        "id": "ai_tpark_johoku_chuo",
+        "label": "城北中央公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/johoku-chuo/"
+      },
+      {
+        "id": "ai_tpark_higashishirahige",
+        "label": "東白鬚公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/higashi-shirahige/"
+      },
+      {
+        "id": "ai_tpark_aoyama",
+        "label": "青山公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/aoyama/"
+      },
+      {
+        "id": "ai_park_kasai_official",
+        "label": "葛西臨海公園（公式）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://kasaikaihinpark.com/"
+      },
+      {
+        "id": "ai_park_seaside_south",
+        "label": "東京港 南部海上公園（お台場・城南島など）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://tokyo-south-seaside-parks.com/"
+      },
+      {
+        "id": "ai_park_uminomori",
+        "label": "海の森公園",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://uminomoripark.com/"
+      },
+      {
+        "id": "ai_park_tptc",
+        "label": "東京港埠頭（海上公園のイベント）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tptc.co.jp/"
+      },
+      {
+        "id": "ai_park_showakinen_top",
+        "label": "国営昭和記念公園（公式）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.showakinen-koen.jp/"
+      },
+      {
+        "id": "ai_tokyo_zoo",
+        "label": "東京動物園協会（多摩動物公園・井の頭自然文化園ほか）",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.tokyo-zoo.net/"
+      },
+      {
+        "id": "ai_park_yumenoshima",
+        "label": "夢の島熱帯植物館",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.yumenoshima-nettai.com/"
+      },
+      {
+        "id": "ai_fac_galaxcity",
+        "label": "ギャラクシティ（足立区）",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.galaxcity.jp/"
+      },
+      {
+        "id": "ai_fac_sumida_aquarium",
+        "label": "すみだ水族館",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.sumida-aquarium.com/"
+      },
+      {
+        "id": "ai_fac_mizunokagaku",
+        "label": "水の科学館",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.mizunokagaku.jp/"
+      },
+      {
+        "id": "ai_fac_tnm",
+        "label": "東京国立博物館",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.tnm.jp/"
+      },
+      {
+        "id": "ai_fac_miraikan",
+        "label": "日本科学未来館",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.miraikan.jst.go.jp/"
+      },
+      {
+        "id": "ai_fac_mot",
+        "label": "東京都現代美術館",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.mot-art-museum.jp/"
+      },
+      {
+        "id": "ai_fac_tobikan",
+        "label": "東京都美術館",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.tobikan.jp/"
+      },
+      {
+        "id": "ai_fac_edo_tokyo",
+        "label": "江戸東京博物館",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.edo-tokyo-museum.or.jp/"
+      },
+      {
+        "id": "ai_fac_teien",
+        "label": "東京都庭園美術館",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.teien-art-museum.ne.jp/"
+      },
+      {
+        "id": "ai_fac_fire_museum",
+        "label": "新宿消防博物館",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.shinjuku-fire-museum.jp/"
+      },
+      {
+        "id": "ai_fac_chihiro",
+        "label": "ちひろ美術館",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://chihiro.jp/"
+      },
+      {
+        "id": "ai_yomiuriland",
+        "label": "よみうりランド（稲城市）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.yomiuriland.com/event/"
+      },
+      {
+        "id": "ai_puroland",
+        "label": "サンリオピューロランド（多摩市）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.puroland.jp/"
+      },
+      {
+        "id": "ai_tokyo_dome_city",
+        "label": "東京ドームシティ（文京区）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.tokyo-dome.co.jp/event/"
+      },
+      {
+        "id": "ai_wb_studio_tour",
+        "label": "ワーナー ブラザース スタジオツアー東京（練馬区）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.wbstudiotour.jp/"
+      },
+      {
+        "id": "ai_fac_skytree",
+        "label": "東京スカイツリー",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.tokyo-skytree.jp/"
+      },
+      {
+        "id": "ai_fac_solamachi",
+        "label": "東京ソラマチ（イベント）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.tokyo-solamachi.jp/event/"
+      },
+      {
+        "id": "ai_fac_hanayashiki",
+        "label": "浅草花やしき",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.hanayashiki.net/"
+      },
+      {
+        "id": "ai_fac_joypolis",
+        "label": "東京ジョイポリス",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://tokyo-joypolis.com/"
+      },
+      {
+        "id": "ai_fac_sunshine",
+        "label": "サンシャインシティ",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://sunshinecity.jp/event/"
+      },
+      {
+        "id": "ai_fac_legoland",
+        "label": "レゴランド・ディスカバリー・センター東京",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.legoland.jp/"
+      },
+      {
+        "id": "ai_fac_tdl",
+        "label": "東京ディズニーランド（千葉県浦安市）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.tokyodisneyresort.jp/tdl/"
+      },
+      {
+        "id": "ai_tcvb",
+        "label": "東京観光財団（都内地域のイベント）",
+        "group": "東京都・観光財団",
+        "url": "https://www.tcvb.or.jp/"
+      },
+      {
+        "id": "ai_metro_kodomo_smile",
+        "label": "東京都こどもスマイルムーブメント",
+        "group": "東京都・観光財団",
+        "url": "https://kodomo-smile.metro.tokyo.lg.jp/"
+      },
+      {
+        "id": "ai_metro_metro",
+        "label": "東京都（報道発表・イベント）",
+        "group": "東京都・観光財団",
+        "url": "https://www.metro.tokyo.lg.jp/"
+      },
+      {
+        "id": "ai_city_urayasu",
+        "label": "浦安市（千葉県）公式サイト・イベントカレンダー",
+        "group": "市部の自治体公式サイト（多摩20市＋浦安市）",
+        "url": "https://www.city.urayasu.lg.jp/event_calendar.html"
+      },
+      {
+        "id": "ai_tpark_inokashira",
+        "label": "井の頭恩賜公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/inokashira/"
+      },
+      {
+        "id": "ai_tpark_ueno",
+        "label": "上野恩賜公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/ueno/"
+      },
+      {
+        "id": "ai_tpark_jindai",
+        "label": "神代植物公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/jindai/"
+      },
+      {
+        "id": "ai_tpark_koganei",
+        "label": "小金井公園（東京都公園協会の公園ページ）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/park/koganei/"
+      },
+      {
+        "id": "ai_tpark_event_search",
+        "label": "東京都公園協会 イベント検索（全公園）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/event_search/index.html"
+      },
+      {
+        "id": "ai_zoo_ueno",
+        "label": "上野動物園（イベント）",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.tokyo-zoo.net/ueno/events/index.html"
+      },
+      {
+        "id": "ai_zoo_inokashira",
+        "label": "井の頭自然文化園（イベント）",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.tokyo-zoo.net/inokashira/events/index.html"
+      },
+      {
+        "id": "ai_zoo_kasai",
+        "label": "葛西臨海水族園（イベント）",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.tokyo-zoo.net/kasai/events/index.html"
+      },
+      {
+        "id": "ai_fac_tds",
+        "label": "東京ディズニーシー（千葉県浦安市）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.tokyodisneyresort.jp/tds/"
+      },
+      {
+        "id": "ai_fac_tdr_christmas",
+        "label": "東京ディズニーリゾート ディズニー・クリスマス（千葉県浦安市）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.tokyodisneyresort.jp/treasure/christmas2026/tdl/"
+      },
+      {
+        "id": "ai_fac_hanayashiki_event",
+        "label": "浅草花やしき イベント・ステージ（台東区）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.hanayashiki.net/event_this/"
+      },
+      {
+        "id": "ai_fac_sunshine_tenbo",
+        "label": "サンシャイン60展望台 てんぼうパーク イベント（豊島区）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://sunshinecity.jp/observatory/event/"
+      },
+      {
+        "id": "ai_ev_shibuya_bosai",
+        "label": "渋谷防災キャラバン 公式サイト（渋谷区）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://shibuya-bosai-caravan.tokyo/"
+      },
+      {
+        "id": "ai_ev_sancha_ennichi",
+        "label": "三茶縁日 公式サイト（世田谷区）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://sanchaennichi.jp/"
+      },
+      {
+        "id": "ai_park_shinjuku_chuo",
+        "label": "新宿中央公園 公式サイト（新宿区）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://shinjukuchuo-park.jp/"
+      },
+      {
+        "id": "ai_park_rikugien_night",
+        "label": "六義園 夜間特別観賞（文京区）",
+        "group": "都立公園・国営公園・海上公園",
+        "url": "https://www.tokyo-park.or.jp/special/rikugien_lighting/index.html"
+      },
+      {
+        "id": "ai_tokyo_keishicho_kanda",
+        "label": "警視庁 神田警察署（千代田区）",
+        "group": "東京都・観光財団",
+        "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/kanda/about_ps/kuruma.html"
+      },
+      {
+        "id": "ai_tokyo_metro_press",
+        "label": "東京都の発表（My TOKYO）",
+        "group": "東京都・観光財団",
+        "url": "https://www.my.metro.tokyo.lg.jp/w/116-20261026-274206117"
+      },
+      {
+        "id": "ai_fac_teamlab_hamarikyu",
+        "label": "チームラボ 浜離宮（中央区）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.teamlab.art/jp/e/hamarikyu/"
+      },
+      {
+        "id": "ai_fac_timburton",
+        "label": "ティム・バートンのラビリンス 東京（江東区）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://tokyo.timburtonexhibition.com/"
+      },
+      {
+        "id": "ai_fac_andst_tokyo",
+        "label": "and ST TOKYO 特設ページ（渋谷区）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.dot-st.com/cp/sttokyo2026_xmas"
+      },
+      {
+        "id": "ai_fac_jtb_europefes",
+        "label": "JTB ヨーロッパフェス（港区）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.jtb.co.jp/kaigai/europe-fes/"
+      },
+      {
+        "id": "ai_fac_mamarial",
+        "label": "MAMARIAL fes. 公式サイト（港区）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://mamarial.com/"
+      },
+      {
+        "id": "ai_fac_toray_exhibition",
+        "label": "東レ100周年企画展（千代田区・東京国際フォーラム）",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://100th.toray/exhibition/"
+      },
+      {
+        "id": "ai_ev_prtimes",
+        "label": "PR TIMES（企業・団体・自治体の発表。公開ニュースサイトマップ）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://prtimes.jp/sitemap-news.xml"
+      },
+      {
+        "id": "ai_ev_mercari",
+        "label": "メルカリ お知らせ（企業の体験イベント）",
+        "group": "23区の自治体公式サイト",
+        "url": "https://jp-news.mercari.com/"
+      }
+    ],
+    "group_order": [
+      "市部の自治体公式サイト（多摩20市＋浦安市）",
+      "23区の自治体公式サイト",
+      "都立公園・国営公園・海上公園",
+      "動物園・水族館・博物館・美術館・科学館",
+      "テーマパーク・遊園地・大型商業施設",
+      "東京都・観光財団"
+    ]
+  },
+  "visit_status": {
+    "checked_on": "2026-11-29",
+    "method": "GitHub Actionsからの読み取り専用取得（第115回・第116回）。1ページ目のみ。",
+    "sites": {
+      "sumida": {
+        "state": "read",
+        "note": "HTTP 200・本文約2351文字・日付表記20件"
+      },
+      "asakusa": {
+        "state": "read",
+        "note": "HTTP 200・本文約2145文字・日付表記9件"
+      },
+      "ueno": {
+        "state": "read",
+        "note": "HTTP 200・本文約5432文字・日付表記117件"
+      },
+      "akihabara": {
+        "state": "read",
+        "note": "HTTP 200・本文約1955文字・日付表記10件"
+      },
+      "hibiya": {
+        "state": "read",
+        "note": "HTTP 200・本文約2819文字・日付表記21件"
+      },
+      "ikebukuro": {
+        "state": "read",
+        "note": "HTTP 200・本文約3297文字・日付表記60件"
+      },
+      "shinjuku": {
+        "state": "read",
+        "note": "HTTP 200・本文約2434文字・日付表記20件"
+      },
+      "nakano": {
+        "state": "read",
+        "note": "HTTP 200・本文約2122文字・日付表記6件"
+      },
+      "yoyogi": {
+        "state": "read",
+        "note": "HTTP 200・本文約3297文字・日付表記46件"
+      },
+      "shibuya": {
+        "state": "read",
+        "note": "HTTP 200・本文約2656文字・日付表記31件"
+      },
+      "roppongi": {
+        "state": "read",
+        "note": "HTTP 200・本文約3326文字・日付表記55件"
+      },
+      "toyosu": {
+        "state": "read",
+        "note": "HTTP 200・本文約2545文字・日付表記33件"
+      },
+      "odaiba": {
+        "state": "read",
+        "note": "HTTP 200・本文約2725文字・日付表記28件"
+      },
+      "shinagawa": {
+        "state": "read",
+        "note": "HTTP 200・本文約2817文字・日付表記42件"
+      },
+      "tachikawa": {
+        "state": "read",
+        "note": "HTTP 200・本文約2207文字・日付表記13件"
+      },
+      "iterrace": {
+        "state": "read",
+        "note": "HTTP 200・本文約2066文字・日付表記14件"
+      },
+      "nerimakanko": {
+        "state": "read",
+        "note": "HTTP 200・本文約2332文字・日付表記26件"
+      },
+      "suginami_festival": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約682文字・日付表記0件（画面表示で本文なしの可能性）"
+      },
+      "nerima_district_festivals_2026": {
+        "state": "read",
+        "note": "HTTP 200・本文約3150文字・日付表記32件"
+      },
+      "nakano_official_tourism": {
+        "state": "read",
+        "note": "HTTP 200・本文約2525文字・日付表記34件"
+      },
+      "itabashi_official_festival": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約1059文字・日付表記0件（画面表示で本文なしの可能性）"
+      },
+      "itabashi_tourism_festival": {
+        "state": "read",
+        "note": "HTTP 200・本文約7829文字・日付表記4件"
+      },
+      "tamemap_nakano": {
+        "state": "failed",
+        "note": "HTTP 403"
+      },
+      "itabashi_times_event": {
+        "state": "read",
+        "note": "HTTP 200・本文約2761文字・日付表記81件"
+      },
+      "suginami_calendar_all": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約682文字・日付表記0件（画面表示で本文なしの可能性）"
+      },
+      "nerima_forest_festa_2026": {
+        "state": "read",
+        "note": "HTTP 200・本文約5021文字・日付表記42件"
+      },
+      "shinjuku_sankaku_hiroba": {
+        "state": "read",
+        "note": "HTTP 200・本文約2041文字・日付表記20件"
+      },
+      "greensprings_tachikawa": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約943文字・日付表記10件（画面表示で本文なしの可能性）"
+      },
+      "futako_tamagawa_rise": {
+        "state": "read",
+        "note": "HTTP 200・本文約3446文字・日付表記60件"
+      },
+      "chuosen_rr_suginami": {
+        "state": "read",
+        "note": "HTTP 200・本文約1607文字・日付表記19件"
+      },
+      "hachilabo_shibuya": {
+        "state": "read",
+        "note": "HTTP 200・本文約2411文字・日付表記12件"
+      },
+      "ai_city_musashino": {
+        "state": "read",
+        "note": "HTTP 200・本文約4124文字・日付表記41件"
+      },
+      "ai_city_mitaka": {
+        "state": "read",
+        "note": "HTTP 200・本文約1861文字・日付表記24件"
+      },
+      "ai_city_chofu": {
+        "state": "read",
+        "note": "HTTP 200・本文約1403文字・日付表記5件"
+      },
+      "ai_city_fuchu": {
+        "state": "read",
+        "note": "HTTP 200・本文約2091文字・日付表記25件"
+      },
+      "ai_city_koganei": {
+        "state": "read",
+        "note": "HTTP 200・本文約1668文字・日付表記11件"
+      },
+      "ai_city_kodaira": {
+        "state": "read",
+        "note": "HTTP 200・本文約2746文字・日付表記11件"
+      },
+      "ai_city_kokubunji": {
+        "state": "read",
+        "note": "HTTP 200・本文約2571文字・日付表記25件"
+      },
+      "ai_city_kunitachi": {
+        "state": "read",
+        "note": "HTTP 200・本文約1399文字・日付表記8件"
+      },
+      "ai_city_tachikawa": {
+        "state": "read",
+        "note": "HTTP 200・本文約4212文字・日付表記19件"
+      },
+      "ai_city_akishima": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約390文字・日付表記0件（画面表示で本文なしの可能性）"
+      },
+      "ai_city_hino": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約3126文字・日付表記2件（画面表示で本文なしの可能性）"
+      },
+      "ai_city_nishitokyo": {
+        "state": "read",
+        "note": "HTTP 200・本文約2406文字・日付表記15件"
+      },
+      "ai_city_higashikurume": {
+        "state": "read",
+        "note": "HTTP 200・本文約2646文字・日付表記7件"
+      },
+      "ai_city_kiyose": {
+        "state": "read",
+        "note": "HTTP 200・本文約2562文字・日付表記9件"
+      },
+      "ai_city_higashimurayama": {
+        "state": "read",
+        "note": "HTTP 200・本文約2844文字・日付表記19件"
+      },
+      "ai_city_komae": {
+        "state": "read",
+        "note": "HTTP 200・本文約1620文字・日付表記20件"
+      },
+      "ai_city_tama": {
+        "state": "read",
+        "note": "HTTP 200・本文約2505文字・日付表記14件"
+      },
+      "ai_city_inagi": {
+        "state": "read",
+        "note": "HTTP 200・本文約2444文字・日付表記12件"
+      },
+      "ai_city_machida": {
+        "state": "read",
+        "note": "HTTP 200・本文約2811文字・日付表記9件"
+      },
+      "ai_city_hachioji": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約2091文字・日付表記2件（画面表示で本文なしの可能性）"
+      },
+      "ai_ward_chiyoda": {
+        "state": "read",
+        "note": "HTTP 200・本文約2307文字・日付表記30件"
+      },
+      "ai_ward_chuo": {
+        "state": "read",
+        "note": "HTTP 200・本文約1217文字・日付表記6件"
+      },
+      "ai_ward_minato": {
+        "state": "read",
+        "note": "HTTP 200・本文約1504文字・日付表記15件"
+      },
+      "ai_ward_shinjuku": {
+        "state": "read",
+        "note": "HTTP 200・本文約2150文字・日付表記11件"
+      },
+      "ai_ward_bunkyo": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約1788文字・日付表記1件（画面表示で本文なしの可能性）"
+      },
+      "ai_ward_taito": {
+        "state": "read",
+        "note": "HTTP 200・本文約2552文字・日付表記31件"
+      },
+      "ai_ward_sumida": {
+        "state": "read",
+        "note": "HTTP 200・本文約3277文字・日付表記16件"
+      },
+      "ai_ward_koto": {
+        "state": "read",
+        "note": "HTTP 200・本文約1133文字・日付表記8件"
+      },
+      "ai_ward_shinagawa": {
+        "state": "read",
+        "note": "HTTP 200・本文約3460文字・日付表記10件"
+      },
+      "ai_ward_meguro": {
+        "state": "read",
+        "note": "HTTP 200・本文約4736文字・日付表記82件"
+      },
+      "ai_ward_ota": {
+        "state": "read",
+        "note": "HTTP 200・本文約1753文字・日付表記13件"
+      },
+      "ai_ward_setagaya": {
+        "state": "read",
+        "note": "HTTP 200・本文約2515文字・日付表記35件"
+      },
+      "ai_ward_suginami": {
+        "state": "read",
+        "note": "HTTP 200・本文約1445文字・日付表記12件"
+      },
+      "ai_ward_toshima": {
+        "state": "read",
+        "note": "HTTP 200・本文約1623文字・日付表記19件"
+      },
+      "ai_ward_kita": {
+        "state": "read",
+        "note": "HTTP 200・本文約3627文字・日付表記11件"
+      },
+      "ai_ward_arakawa": {
+        "state": "read",
+        "note": "HTTP 200・本文約1364文字・日付表記9件"
+      },
+      "ai_ward_itabashi": {
+        "state": "read",
+        "note": "HTTP 200・本文約2744文字・日付表記8件"
+      },
+      "ai_ward_nerima": {
+        "state": "read",
+        "note": "HTTP 200・本文約1761文字・日付表記28件"
+      },
+      "ai_ward_adachi": {
+        "state": "read",
+        "note": "HTTP 200・本文約2646文字・日付表記19件"
+      },
+      "ai_ward_katsushika": {
+        "state": "read",
+        "note": "HTTP 200・本文約2664文字・日付表記7件"
+      },
+      "ai_ward_edogawa": {
+        "state": "read",
+        "note": "HTTP 200・本文約1097文字・日付表記9件"
+      },
+      "ai_ward_shibuya": {
+        "state": "read",
+        "note": "HTTP 200・本文約2349文字・日付表記15件"
+      },
+      "ai_ward_nakano": {
+        "state": "read",
+        "note": "HTTP 200・本文約1285文字・日付表記6件"
+      },
+      "ai_ward_nakano_kanko": {
+        "state": "read",
+        "note": "HTTP 200・本文約2525文字・日付表記34件"
+      },
+      "ai_ward_nakano_event": {
+        "state": "read",
+        "note": "HTTP 200・本文約2122文字・日付表記6件"
+      },
+      "ai_ward_shibuya_pgc": {
+        "state": "read",
+        "note": "HTTP 200・本文約5769文字・日付表記10件"
+      },
+      "ai_showakinen": {
+        "state": "read",
+        "note": "HTTP 200・本文約2062文字・日付表記36件"
+      },
+      "ai_tokyo_park": {
+        "state": "failed",
+        "note": "HTTP 404"
+      },
+      "ai_tpark_yoyogi": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_hibiya": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_hikarigaoka": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_kasairinkai": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_shakujii": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_kiba": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_akatsuka": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_wadabori": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_ukima": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_toneri": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_siba": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_shinozaki": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_mizumoto": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_soshigaya": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_toyama": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_takaido": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_zenpukuji": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_shioiri": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_rinshinomori": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_nerimajoshi": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_komazawa": {
+        "state": "failed",
+        "note": "HTTP 404"
+      },
+      "ai_tpark_kinuta": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_johoku_chuo": {
+        "state": "failed",
+        "note": "HTTP 404"
+      },
+      "ai_tpark_higashishirahige": {
+        "state": "failed",
+        "note": "HTTP 404"
+      },
+      "ai_tpark_aoyama": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_park_kasai_official": {
+        "state": "read",
+        "note": "HTTP 200・本文約1982文字・日付表記14件"
+      },
+      "ai_park_seaside_south": {
+        "state": "read",
+        "note": "HTTP 200・本文約2784文字・日付表記19件"
+      },
+      "ai_park_uminomori": {
+        "state": "read",
+        "note": "HTTP 200・本文約1141文字・日付表記11件"
+      },
+      "ai_park_tptc": {
+        "state": "read",
+        "note": "HTTP 200・本文約2020文字・日付表記10件"
+      },
+      "ai_park_showakinen_top": {
+        "state": "read",
+        "note": "HTTP 200・本文約2190文字・日付表記41件"
+      },
+      "ai_tokyo_zoo": {
+        "state": "read",
+        "note": "HTTP 200・本文約18883文字・日付表記488件"
+      },
+      "ai_park_yumenoshima": {
+        "state": "failed",
+        "note": "接続できず（タイムアウトまたは拒否）"
+      },
+      "ai_fac_galaxcity": {
+        "state": "read",
+        "note": "HTTP 200・本文約1934文字・日付表記15件"
+      },
+      "ai_fac_sumida_aquarium": {
+        "state": "read",
+        "note": "HTTP 200・本文約59176文字・日付表記38件"
+      },
+      "ai_fac_mizunokagaku": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約959文字・日付表記11件（画面表示で本文なしの可能性）"
+      },
+      "ai_fac_tnm": {
+        "state": "read",
+        "note": "HTTP 200・本文約5413文字・日付表記38件"
+      },
+      "ai_fac_miraikan": {
+        "state": "read",
+        "note": "HTTP 200・本文約1983文字・日付表記7件"
+      },
+      "ai_fac_mot": {
+        "state": "read",
+        "note": "HTTP 200・本文約2507文字・日付表記14件"
+      },
+      "ai_fac_tobikan": {
+        "state": "read",
+        "note": "HTTP 200・本文約2294文字・日付表記28件"
+      },
+      "ai_fac_edo_tokyo": {
+        "state": "read",
+        "note": "HTTP 200・本文約3464文字・日付表記36件"
+      },
+      "ai_fac_teien": {
+        "state": "read",
+        "note": "HTTP 200・本文約1905文字・日付表記15件"
+      },
+      "ai_fac_fire_museum": {
+        "state": "failed",
+        "note": "接続できず（タイムアウトまたは拒否）"
+      },
+      "ai_fac_chihiro": {
+        "state": "read",
+        "note": "HTTP 200・本文約2965文字・日付表記25件"
+      },
+      "ai_yomiuriland": {
+        "state": "read",
+        "note": "HTTP 200・本文約1546文字・日付表記20件"
+      },
+      "ai_puroland": {
+        "state": "read",
+        "note": "HTTP 200・本文約1260文字・日付表記4件"
+      },
+      "ai_tokyo_dome_city": {
+        "state": "read",
+        "note": "HTTP 200・本文約2553文字・日付表記43件"
+      },
+      "ai_wb_studio_tour": {
+        "state": "read",
+        "note": "HTTP 200・本文約2462文字・日付表記11件"
+      },
+      "ai_fac_skytree": {
+        "state": "read",
+        "note": "HTTP 200・本文約5631文字・日付表記32件"
+      },
+      "ai_fac_solamachi": {
+        "state": "read",
+        "note": "HTTP 200・本文約2233文字・日付表記53件"
+      },
+      "ai_fac_hanayashiki": {
+        "state": "read",
+        "note": "HTTP 200・本文約1740文字・日付表記45件"
+      },
+      "ai_fac_joypolis": {
+        "state": "read",
+        "note": "HTTP 200・本文約2553文字・日付表記35件"
+      },
+      "ai_fac_sunshine": {
+        "state": "read",
+        "note": "HTTP 200・本文約4538文字・日付表記54件"
+      },
+      "ai_fac_legoland": {
+        "state": "read",
+        "note": "HTTP 200・本文約7028文字・日付表記105件"
+      },
+      "ai_fac_tdl": {
+        "state": "failed",
+        "note": "接続できず（タイムアウトまたは拒否）"
+      },
+      "ai_tcvb": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約0文字・日付表記0件（画面表示で本文なしの可能性）"
+      },
+      "ai_metro_kodomo_smile": {
+        "state": "read",
+        "note": "HTTP 200・本文約4189文字・日付表記27件"
+      },
+      "ai_metro_metro": {
+        "state": "read",
+        "note": "HTTP 200・本文約11864文字・日付表記81件"
+      },
+      "ai_city_urayasu": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約1461文字・日付表記0件（画面表示で本文なしの可能性）"
+      },
+      "ai_tpark_inokashira": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_ueno": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_jindai": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_koganei": {
+        "state": "no_body",
+        "note": "HTTP 200・公園の紹介ページ（イベントは「お知らせ」「イベント」の別ページにあり、個別取得が必要）"
+      },
+      "ai_tpark_event_search": {
+        "state": "read",
+        "note": "HTTP 200・本文約2573文字・日付表記27件"
+      },
+      "ai_zoo_ueno": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約1934文字・日付表記0件（画面表示で本文なしの可能性）"
+      },
+      "ai_zoo_inokashira": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約1697文字・日付表記0件（画面表示で本文なしの可能性）"
+      },
+      "ai_zoo_kasai": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約1757文字・日付表記0件（画面表示で本文なしの可能性）"
+      },
+      "ai_fac_tds": {
+        "state": "failed",
+        "note": "接続できず（タイムアウトまたは拒否）"
+      },
+      "ai_fac_tdr_christmas": {
+        "state": "failed",
+        "note": "接続できず（タイムアウトまたは拒否）"
+      },
+      "ai_fac_hanayashiki_event": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約343文字・日付表記0件（画面表示で本文なしの可能性）"
+      },
+      "ai_fac_sunshine_tenbo": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約514文字・日付表記0件（画面表示で本文なしの可能性）"
+      },
+      "ai_ev_shibuya_bosai": {
+        "state": "read",
+        "note": "HTTP 200・本文約2293文字・日付表記15件"
+      },
+      "ai_ev_sancha_ennichi": {
+        "state": "read",
+        "note": "HTTP 200・本文約4141文字・日付表記3件"
+      },
+      "ai_park_shinjuku_chuo": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約952文字・日付表記27件（画面表示で本文なしの可能性）"
+      },
+      "ai_park_rikugien_night": {
+        "state": "read",
+        "note": "HTTP 200・本文約4704文字・日付表記8件"
+      },
+      "ai_tokyo_keishicho_kanda": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約1285文字・日付表記2件（画面表示で本文なしの可能性）"
+      },
+      "ai_tokyo_metro_press": {
+        "state": "read",
+        "note": "HTTP 200・本文約5656文字・日付表記11件"
+      },
+      "ai_fac_teamlab_hamarikyu": {
+        "state": "read",
+        "note": "HTTP 200・本文約13555文字・日付表記16件"
+      },
+      "ai_fac_timburton": {
+        "state": "read",
+        "note": "HTTP 200・本文約5548文字・日付表記4件"
+      },
+      "ai_fac_andst_tokyo": {
+        "state": "no_body",
+        "note": "HTTP 200・本文約4038文字・日付表記1件（画面表示で本文なしの可能性）"
+      },
+      "ai_fac_jtb_europefes": {
+        "state": "read",
+        "note": "HTTP 200・本文約12958文字・日付表記54件"
+      },
+      "ai_fac_mamarial": {
+        "state": "read",
+        "note": "HTTP 200・本文約5649文字・日付表記4件"
+      },
+      "ai_fac_toray_exhibition": {
+        "state": "read",
+        "note": "HTTP 200・本文約8352文字・日付表記26件"
+      },
+      "ai_ev_prtimes": {
+        "state": "read",
+        "note": "HTTP 200・本文約19173文字・日付表記122件"
+      },
+      "ai_ev_mercari": {
+        "state": "read",
+        "note": "HTTP 200・本文約2271文字・日付表記9件"
+      }
+    }
+  }
+}

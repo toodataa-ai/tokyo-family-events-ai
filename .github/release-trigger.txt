@@ -1,15 +1,15 @@
-# User-approved v1.53 (chat 2026-11-28 "本番OK", scope confirmed "両方"): Canva reordering and lottery labels.
+# User-approved v1.54 (chat 2026-11-29 "本番OK", scope confirmed "2サイトも含める"): pending issues page and source list.
 operation=release
 production_ref=production
-production_sha=1bd4dec9c9d0819483d4f7805c8094ec46962a41
-previous_production_sha=70a923eb6d6ba4d42ab3f3e9bdd8eb2346935ff8
-candidate_sha=6508bcad79672d4e6ff6504a654ef6e55b9d4157
-pr=153
-target_public_version=1.53
-previous_public_release=release/2026-11-28-r1078
-release_date_jst=2026-11-28
-expected_data_production_sha=e2a1b2ed54bfee63647227a72222ffd2b9c80f55
-approved_scope=site/app.js,site/copy.html,site/search.html,site/canva.html,site/canva-draft.css,site/canva-fluid-sort.js,tests/lottery_label.test.mjs,tests/canva_draft_contract.test.mjs
+production_sha=657a656c3995c685d8a5324cd1fcb7f264a142a8
+previous_production_sha=1bd4dec9c9d0819483d4f7805c8094ec46962a41
+candidate_sha=0a6878a390f19de56b1bf1c8691a3b32c75c5b81
+pr=154
+target_public_version=1.54
+previous_public_release=release/2026-11-28-r1085
+release_date_jst=2026-11-29
+expected_data_production_sha=36092d93852d3f186c38e6782687f532803f2361
+approved_scope=site/audit/pending_issues_catalog.json,site/data/discovery_sources.json,tests/pending_issues_release.test.mjs
 event_record_mutation=none
 curation_record_mutation=none
-note=Reordering usability and lottery labels only. Source list additions and other staging-only pages are not included. No event data changes.
+note=Pending issues content (2026-11-29) and source visit status plus PR TIMES and Mercari source entries. Other staging-only pages are not included. No event data changes.

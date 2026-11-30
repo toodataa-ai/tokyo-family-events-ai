@@ -7,7 +7,7 @@
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1296,
+  "expected_total_differences_after_governance": 1299,
   "allowed_differences": [
     {
       "path": ".github/data-deploy-trigger.txt",
@@ -10854,6 +10854,30 @@
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true,
       "release_state": "pending_release"
+    },
+    {
+      "path": "tools/closed_registration_removal_20261130.py",
+      "kind": "staging_only",
+      "category": "daily_update_20261130",
+      "reason": "2026-11-30 受付終了5件の取り下げツールと公式ページ（利用者承認）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tools/validate_closed_registration_removal_20261130.py",
+      "kind": "staging_only",
+      "category": "daily_update_20261130",
+      "reason": "2026-11-30 受付終了5件の取り下げツールと公式ページ（利用者承認）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/chiyoda_closed_20261130.html",
+      "kind": "staging_only",
+      "category": "daily_update_20261130",
+      "reason": "2026-11-30 受付終了5件の取り下げツールと公式ページ（利用者承認）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
     }
   ],
   "latest_verified_staging_baseline_commit": "3fe5f316dfde618ad02a187f64657b93bb5c5f4f",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-11-29-r1105",
+  "current_public_release": "release/2026-11-30-r1122",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -500,7 +500,16 @@
       "workflow_run_id": 46213904634,
       "public_version": "1.54",
       "note": "ユーザー承認の本番v1.54（PR #154）。残課題ページの内容（11/29版）と、取得元の訪問状況・AI探索先2件（PR TIMES、メルカリお知らせ）の追加。イベントデータは変更なし。data-production 36092d93852d3f186c38e6782687f532803f2361（1,021件）。"
+    },
+    {
+      "release_id": "release/2026-11-30-r1122",
+      "branch": "release/2026-11-30-r1122",
+      "commit_sha": "6c6f13bd460801730d5624015aabef0af7294d7b",
+      "deployed_at": "2026-11-30T04:09:16+00:00",
+      "workflow_run_id": 46351324036,
+      "public_version": "1.55",
+      "note": "ユーザー承認の本番v1.55（PR #155、チャット「残課題は本番OK」）。残課題ページの内容（11/30版）のみ。同日のデータ更新は別ゲート。data-production 4979e78b372a78ac3dfb9280853dd2d9f727f1eb（1,047件）。"
     }
   ],
-  "current_public_version": "1.54"
+  "current_public_version": "1.55"
 }

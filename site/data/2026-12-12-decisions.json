@@ -5,13 +5,13 @@
   "migration_incomplete": false,
   "summary": {
     "candidate_total": 167,
-    "published": 165,
-    "excluded": 2,
+    "published": 160,
+    "excluded": 7,
     "duplicate": 0,
     "hard_excluded": 0,
-    "soft_excluded": 2,
+    "soft_excluded": 7,
     "reason_counts": {
-      "reservation_unavailable": 1,
+      "reservation_unavailable": 6,
       "adult_oriented": 1
     }
   },
@@ -5060,12 +5060,12 @@
       "candidate_id": "next-primary-20261213-chiyoda-bosai-vr",
       "name": "VR防災体験車 乗車体験",
       "ward": "千代田区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "A",
-        "overall": "A",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "小学生が映像と揺れを体験し、災害への備えを親子で考えられる。 居住地・学年・身長の条件がある抽選枠。揺れや映像への感じ方と安全上の条件は参加案内を確認。",
+        "reason": "公式ページで「VR防災体験車 乗車体験」の事前申込（受付期間11/9〜11/29・抽選）が「受付終了」と表示されたため取り下げた。申込条件が千代田区内在住に限られる点も、住民限定を載せない方針の対象。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -5092,8 +5092,8 @@
             "reason": "無料"
           },
           "reservation": {
-            "grade": "B",
-            "reason": "11/9〜11/29事前申込・抽選。参加決定・各回の条件は公式申込先で確認。 雨天決行、一部変更・中止の場合あり。"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-11-30確認）。"
           },
           "family_value": {
             "grade": "A",
@@ -5141,36 +5141,37 @@
         "child_explicit",
         "family_value"
       ],
-      "negative_signals": [],
+      "negative_signals": [
+        "reservation_unavailable"
+      ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "body_verified_backlog_addition",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "body_verified_backlog_addition"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "小学生が映像と揺れを体験し、災害への備えを親子で考えられる。",
-        "既存448個票と日付・会場・参加単位を照合し、同一の掲載がない。"
+        "公式ページで「VR防災体験車 乗車体験」の事前申込（受付期間11/9〜11/29・抽選）が「受付終了」と表示されたため取り下げた。申込条件が千代田区内在住に限られる点も、住民限定を載せない方針の対象。"
       ],
       "evidence": [
         {
           "url": "https://www.chiyoda-bosai.tokyo/",
-          "basis": "取得した主催者/自治体の本文、開催日と会場。"
+          "kind": "official_event_page",
+          "checked_at": "2026-11-30"
         }
       ],
-      "override_reason": "",
       "tradeoff_reason": ""
     },
     {
       "candidate_id": "next-primary-20261213-chiyoda-bosai-ladder",
       "name": "はしご車 乗車体験",
       "ward": "千代田区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "A",
-        "overall": "A",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "親子で消防車両に乗り、消防の仕事と防災を実際の体験から学べる。 区内在住の親子限定・抽選。高所への不安や細かな乗車条件は主催者案内を確認。",
+        "reason": "公式ページで「はしご車 乗車体験」の事前申込（受付期間11/9〜11/29・抽選）が「受付終了」と表示されたため取り下げた。申込条件が千代田区内在住に限られる点も、住民限定を載せない方針の対象。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -5197,8 +5198,8 @@
             "reason": "無料"
           },
           "reservation": {
-            "grade": "B",
-            "reason": "11/9〜11/29事前申込・抽選。参加決定・各回の条件は公式申込先で確認。 雨天決行、一部変更・中止の場合あり。"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-11-30確認）。"
           },
           "family_value": {
             "grade": "A",
@@ -5246,36 +5247,37 @@
         "child_explicit",
         "family_value"
       ],
-      "negative_signals": [],
+      "negative_signals": [
+        "reservation_unavailable"
+      ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "body_verified_backlog_addition",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "body_verified_backlog_addition"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "親子で消防車両に乗り、消防の仕事と防災を実際の体験から学べる。",
-        "既存448個票と日付・会場・参加単位を照合し、同一の掲載がない。"
+        "公式ページで「はしご車 乗車体験」の事前申込（受付期間11/9〜11/29・抽選）が「受付終了」と表示されたため取り下げた。申込条件が千代田区内在住に限られる点も、住民限定を載せない方針の対象。"
       ],
       "evidence": [
         {
           "url": "https://www.chiyoda-bosai.tokyo/",
-          "basis": "取得した主催者/自治体の本文、開催日と会場。"
+          "kind": "official_event_page",
+          "checked_at": "2026-11-30"
         }
       ],
-      "override_reason": "",
       "tradeoff_reason": ""
     },
     {
       "candidate_id": "next-primary-20261213-chiyoda-bosai-horse",
       "name": "警視庁騎馬隊 乗馬体験",
       "ward": "千代田区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "A",
-        "overall": "A",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "小さな子どもが騎馬隊の馬に乗る、対象を絞った短時間の体験。 年齢に加え身長上限と居住地の条件がある抽選枠。保護者は同乗できず、動物への不安に配慮。",
+        "reason": "公式ページで「警視庁騎馬隊 乗馬体験」の事前申込（受付期間11/9〜11/29・抽選）が「受付終了」と表示されたため取り下げた。申込条件が千代田区内在住に限られる点も、住民限定を載せない方針の対象。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -5302,8 +5304,8 @@
             "reason": "無料"
           },
           "reservation": {
-            "grade": "B",
-            "reason": "11/9〜11/29事前申込・抽選。参加決定・各回の条件は公式申込先で確認。 雨天決行、一部変更・中止の場合あり。"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-11-30確認）。"
           },
           "family_value": {
             "grade": "A",
@@ -5351,36 +5353,37 @@
         "child_explicit",
         "family_value"
       ],
-      "negative_signals": [],
+      "negative_signals": [
+        "reservation_unavailable"
+      ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "body_verified_backlog_addition",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "body_verified_backlog_addition"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "小さな子どもが騎馬隊の馬に乗る、対象を絞った短時間の体験。",
-        "既存448個票と日付・会場・参加単位を照合し、同一の掲載がない。"
+        "公式ページで「警視庁騎馬隊 乗馬体験」の事前申込（受付期間11/9〜11/29・抽選）が「受付終了」と表示されたため取り下げた。申込条件が千代田区内在住に限られる点も、住民限定を載せない方針の対象。"
       ],
       "evidence": [
         {
           "url": "https://www.chiyoda-bosai.tokyo/",
-          "basis": "取得した主催者/自治体の本文、開催日と会場。"
+          "kind": "official_event_page",
+          "checked_at": "2026-11-30"
         }
       ],
-      "override_reason": "",
       "tradeoff_reason": ""
     },
     {
       "candidate_id": "next-primary-20261213-chiyoda-bosai-baby",
       "name": "ベビーキッズ防災講座",
       "ward": "千代田区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "B",
-        "overall": "B",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "乳幼児連れの家庭に合わせ、助産師・消防署員から災害時の備えを学べる。 90分の保護者向け学習を含む抽選講座。乳幼児自身の遊びプログラムや託児の細かな条件は未確認。",
+        "reason": "公式ページで「ベビーキッズ防災講座」の事前申込（受付期間11/9〜11/29・抽選）が「受付終了」と表示されたため取り下げた。申込条件が千代田区内在住に限られる点も、住民限定を載せない方針の対象。",
         "axes": {
           "child_target": {
             "grade": "B",
@@ -5407,8 +5410,8 @@
             "reason": "無料"
           },
           "reservation": {
-            "grade": "B",
-            "reason": "11/9〜11/29事前申込・抽選。参加決定・各回の条件は公式申込先で確認。 雨天決行、一部変更・中止の場合あり。"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-11-30確認）。"
           },
           "family_value": {
             "grade": "B",
@@ -5455,36 +5458,37 @@
       "positive_signals": [
         "family_value"
       ],
-      "negative_signals": [],
+      "negative_signals": [
+        "reservation_unavailable"
+      ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "body_verified_backlog_addition",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "body_verified_backlog_addition"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "乳幼児連れの家庭に合わせ、助産師・消防署員から災害時の備えを学べる。",
-        "既存448個票と日付・会場・参加単位を照合し、同一の掲載がない。"
+        "公式ページで「ベビーキッズ防災講座」の事前申込（受付期間11/9〜11/29・抽選）が「受付終了」と表示されたため取り下げた。申込条件が千代田区内在住に限られる点も、住民限定を載せない方針の対象。"
       ],
       "evidence": [
         {
           "url": "https://www.chiyoda-bosai.tokyo/",
-          "basis": "取得した主催者/自治体の本文、開催日と会場。"
+          "kind": "official_event_page",
+          "checked_at": "2026-11-30"
         }
       ],
-      "override_reason": "",
       "tradeoff_reason": ""
     },
     {
       "candidate_id": "next-primary-20261213-chiyoda-bosai-attraction",
       "name": "映像で体感！防災アトラクション",
       "ward": "千代田区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "A",
-        "overall": "A",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "映像の中で災害時の知識と行動を親子で体験的に学べる。 各75分の抽選枠。強い映像への感じ方に配慮し、未就学児の参加枠とは分けて選ぶ。",
+        "reason": "公式ページで「映像で体感！防災アトラクション」の事前申込（受付期間11/9〜11/29・抽選）が「受付終了」と表示されたため取り下げた。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -5511,8 +5515,8 @@
             "reason": "無料"
           },
           "reservation": {
-            "grade": "B",
-            "reason": "11/9〜11/29事前申込・抽選。参加決定・各回の条件は公式申込先で確認。 雨天決行、一部変更・中止の場合あり。"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-11-30確認）。"
           },
           "family_value": {
             "grade": "A",
@@ -5560,24 +5564,25 @@
         "child_explicit",
         "family_value"
       ],
-      "negative_signals": [],
+      "negative_signals": [
+        "reservation_unavailable"
+      ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "body_verified_backlog_addition",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "body_verified_backlog_addition"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "映像の中で災害時の知識と行動を親子で体験的に学べる。",
-        "既存448個票と日付・会場・参加単位を照合し、同一の掲載がない。"
+        "公式ページで「映像で体感！防災アトラクション」の事前申込（受付期間11/9〜11/29・抽選）が「受付終了」と表示されたため取り下げた。"
       ],
       "evidence": [
         {
           "url": "https://www.chiyoda-bosai.tokyo/",
-          "basis": "取得した主催者/自治体の本文、開催日と会場。"
+          "kind": "official_event_page",
+          "checked_at": "2026-11-30"
         }
       ],
-      "override_reason": "",
       "tradeoff_reason": ""
     },
     {

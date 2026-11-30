@@ -7,7 +7,7 @@
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1295,
+  "expected_total_differences_after_governance": 1296,
   "allowed_differences": [
     {
       "path": ".github/data-deploy-trigger.txt",
@@ -10845,6 +10845,15 @@
       "reason": "毎日更新（2026-11-30）のlead52追加専用ツールと保存した公式ページ。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
+    },
+    {
+      "path": "site/audit/pending_issues_catalog.json",
+      "kind": "different",
+      "category": "pending_staging_app",
+      "reason": "2026-11-30の毎日更新で残課題ページの内容を更新。本番反映は利用者の「本番OK」待ち。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true,
+      "release_state": "pending_release"
     }
   ],
   "latest_verified_staging_baseline_commit": "3fe5f316dfde618ad02a187f64657b93bb5c5f4f",

@@ -1,0 +1,4212 @@
+<!DOCTYPE html><html lang="ja"><head>
+<meta charset="UTF-8">
+<script>document.documentElement.classList.add("initial-loading");</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TMCLVVN');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5V7WDH5');</script>
+<!-- End Google Tag Manager -->
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="MARUNOUCHI BRIGHT HOLIDAY">
+<link rel="stylesheet" href="reset.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style_pc.css">
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<link rel="stylesheet" href="loading.css">
+
+<style>
+/* 初回アクセス時：全画像の読み込みと初期アンカー移動が終わるまで表示を隠す */
+html.initial-loading body > :not(#initial-loader) {
+  opacity: 0;
+  visibility: hidden;
+}
+body > :not(#initial-loader) {
+  transition: opacity 0.85s ease;
+}
+#initial-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  background: #000;
+  color: #fff;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.75s ease, visibility 0.75s ease;
+  font-family: Arial, sans-serif;
+}
+#initial-loader .loader-spinner {
+  width: 46px;
+  height: 46px;
+  border: 4px solid rgba(255,255,255,.22);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: initialLoaderSpin .8s linear infinite;
+}
+#initial-loader .loader-label {
+  font-size: 12px;
+  letter-spacing: .18em;
+}
+#initial-loader.is-hiding {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+@keyframes initialLoaderSpin {
+  to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #initial-loader .loader-spinner { animation-duration: 1.8s; }
+  body > :not(#initial-loader), #initial-loader { transition-duration: .01ms; }
+}
+</style>
+
+<title>MARUNOUCHI BRIGHT HOLIDAY</title>
+<script>
+/* 画像の503など一時的な読み込み失敗に備えた自動リトライ */
+(function () {
+  var MAX_RETRIES = 3;
+  var RETRY_DELAYS = [1000, 2000, 4000];
+
+  // capture=true で、ページ内のimgの読み込みエラーをまとめて検知
+  window.addEventListener('error', function (event) {
+    var img = event.target;
+    if (!img || img.tagName !== 'IMG') return;
+
+    var retryCount = Number(img.dataset.retryCount || 0);
+    if (retryCount >= MAX_RETRIES) return;
+
+    var originalSrc = img.dataset.retryOriginal || img.getAttribute('src');
+    if (!originalSrc || /^(data:|blob:)/i.test(originalSrc)) return;
+
+    img.dataset.retryOriginal = originalSrc;
+    img.dataset.retryCount = String(retryCount + 1);
+
+    window.setTimeout(function () {
+      // 既に別の画像へ差し替えられていないことを確認
+      if (!img.isConnected || img.dataset.retryOriginal !== originalSrc) return;
+
+      try {
+        var retryUrl = new URL(originalSrc, document.baseURI);
+        retryUrl.searchParams.set('_img_retry', Date.now() + '-' + (retryCount + 1));
+        img.src = retryUrl.toString();
+      } catch (error) {
+        // URLを生成できない場合は元の指定で再試行
+        img.src = originalSrc;
+      }
+    }, RETRY_DELAYS[retryCount]);
+  }, true);
+})();
+</script>
+
+
+<script>
+/* CSS background-image の一時的な読み込み失敗に備えた自動リトライ */
+(function () {
+  var MAX_RETRIES = 3;
+  var RETRY_DELAYS = [1000, 2000, 4000];
+  var checked = Object.create(null);
+
+  function getBackgroundUrls(value) {
+    var found = [];
+    var re = /url\(\s*(['"]?)(.*?)\1\s*\)/g;
+    var match;
+    while ((match = re.exec(value || "")) !== null) {
+      try {
+        var url = new URL(match[2], document.baseURI);
+        if (url.protocol === "http:" || url.protocol === "https:") {
+          found.push({ absolute: url.href, token: match[0] });
+        }
+      } catch (e) {}
+    }
+    return found;
+  }
+
+  function applyRecoveredBackground(originalUrl, recoveredUrl) {
+    document.querySelectorAll("*").forEach(function (el) {
+      var computed = window.getComputedStyle(el).backgroundImage;
+      var urls = getBackgroundUrls(computed);
+      if (!urls.some(function (item) { return item.absolute === originalUrl; })) return;
+
+      var replacement = computed.replace(/url\(\s*(['"]?)(.*?)\1\s*\)/g, function (whole, quote, rawUrl) {
+        try {
+          var absolute = new URL(rawUrl, document.baseURI).href;
+          return absolute === originalUrl ? 'url("' + recoveredUrl + '")' : whole;
+        } catch (e) {
+          return whole;
+        }
+      });
+      el.style.backgroundImage = replacement;
+    });
+  }
+
+  function retryBackground(url, attempt) {
+    var image = new Image();
+    var retryUrl;
+
+    try {
+      var parsed = new URL(url, document.baseURI);
+      parsed.searchParams.set("_bg_retry", Date.now() + "-" + (attempt + 1));
+      retryUrl = parsed.href;
+    } catch (e) {
+      return;
+    }
+
+    image.onload = function () {
+      applyRecoveredBackground(url, retryUrl);
+    };
+
+    image.onerror = function () {
+      if (attempt >= MAX_RETRIES - 1) return;
+      window.setTimeout(function () {
+        retryBackground(url, attempt + 1);
+      }, RETRY_DELAYS[attempt]);
+    };
+
+    image.src = retryUrl;
+  }
+
+  function scanBackgrounds() {
+    document.querySelectorAll("*").forEach(function (el) {
+      var value = window.getComputedStyle(el).backgroundImage;
+      getBackgroundUrls(value).forEach(function (item) {
+        if (checked[item.absolute]) return;
+        checked[item.absolute] = true;
+
+        // 通常の読み込みが成功していれば何もしない。失敗時のみ再試行。
+        var test = new Image();
+        test.onerror = function () {
+          retryBackground(item.absolute, 0);
+        };
+        test.src = item.absolute;
+      });
+    });
+  }
+
+  function start() {
+    scanBackgrounds();
+    window.addEventListener("resize", scanBackgrounds, { passive: true });
+
+    // 後から追加される要素の背景画像も確認
+    if (window.MutationObserver) {
+      var observer = new MutationObserver(function () {
+        scanBackgrounds();
+      });
+      observer.observe(document.documentElement, {
+        childList: true,
+        subtree: true
+      });
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start);
+  } else {
+    start();
+  }
+})();
+</script>
+
+<script src="https://j.wovn.io/1" data-wovnio="key=kfPrYJ&amp;defaultLang=ja&amp;currentLang=ja&amp;urlPattern=path&amp;backend=true&amp;langParamName=wovn&amp;backendVersion=WOVN.proxy_0.29.2" async=""></script><link hreflang="ja" href="https://www.marunouchi.com/lp/brightholiday2026/" rel="alternate"><link hreflang="en" href="https://www.marunouchi.com/en/lp/brightholiday2026/" rel="alternate"><link hreflang="zh-Hans" href="https://www.marunouchi.com/zh-CHS/lp/brightholiday2026/" rel="alternate"><link hreflang="zh-Hant" href="https://www.marunouchi.com/zh-CHT/lp/brightholiday2026/" rel="alternate"><link hreflang="ko" href="https://www.marunouchi.com/ko/lp/brightholiday2026/" rel="alternate"><link hreflang="x-default" href="https://www.marunouchi.com/lp/brightholiday2026/" rel="alternate" data-wovn="true"></head>
+<body>
+<div id="initial-loader" role="status" aria-live="polite">
+  <div class="loader-spinner" aria-hidden="true"></div>
+  <div class="loader-label">(LOADING...)</div>
+</div>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TMCLVVN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5V7WDH5"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+
+<div id="page-transition">
+</div>
+
+<div id="top">
+</div>
+
+<div class="header">
+
+  <div id="menu-trigger" class="">
+    <img src="img/menu_btn.webp" class="menu_btn" alt="MENU" loading="eager" fetchpriority="high">
+  </div>
+
+  <a href="#top" class="header-main-logo">
+    <img src="img/header_logo.webp" class="header_logo" alt="" loading="eager" fetchpriority="high">
+  </a>
+
+  <!-- ドロップダウンメニュー PC -->
+  <nav id="dropdown-menu" class="dropdown-menu">
+
+    <ul class="menu-column menu-left">
+      <li><img src="img/menu_btn.webp" class="menu_btn2" alt="MENU" loading="eager" fetchpriority="high"></li>
+      <li><hr class="menu_hr2"></li>
+      <li><a href="#map">MARUNOUCHI BRIGHT<br>HOLIDAY TOWN</a></li>
+      <li><hr class="menu_hr"></li>
+      <li><a href="#link_eve_top">CHRISTMAS<br>SPECIAL EVENT</a></li>
+      <li><hr class="menu_hr"></li>
+      <li><a href="#stamp_rally">STAMP RALLY</a></li>
+      <li><hr class="menu_hr"></li>
+      <li><a href="#link3">CAMPAIGN</a></li>
+      <li><hr class="menu_hr"></li>
+      <li><a href="#link4">POP UP STORE</a></li>
+      <li><hr class="menu_hr"></li>
+      <li><a href="#workshop">WORKSHOP</a></li>
+      <li><hr class="menu_hr"></li>
+      <li><a href="#collaboration_goods">SPECIAL GOODS&amp;MENU</a></li>
+      <li><hr class="menu_hr"></li>
+      <li><a href="#link7">Harry Potter INFORMATION</a></li>
+       <li><hr class="menu_hr"></li>
+       <li class="has-submenu">
+         <a href="" class="submenu-toggle" aria-haspopup="true" aria-expanded="false">GIFT&amp;FOOD</a>
+         <ul class="menu-submenu">
+           <li><a href="#jewelry">JEWELRY</a></li>
+           <li><hr class="menu_hr"></li>
+           <li><a href="#winteritems">WINTER ITEMS</a></li>
+           <li><hr class="menu_hr"></li>
+           <li><a href="#dinner">CHRISTMAS DINNER</a></li>
+           <li><hr class="menu_hr"></li>
+           <li><a href="#sweets">CHRISTMAS SWEETS</a></li>
+           <li><hr class="menu_hr"></li>
+           <li><a href="#wintergifts">WINTER GIFTS</a></li>
+         </ul>
+       </li>
+       <li><hr class="menu_hr"></li>
+       <li><a href="#otherevent">OTHER EVENT</a></li>
+       <li><hr class="menu_hr"></li>
+    </ul>
+  </nav>
+</div>
+
+<div class="pc_new_menu_fixed">
+<div class="pc_new_top_menu pc">
+<a href="#map">
+<img src="img/pc_topm1.webp" class="topm1" loading="lazy">
+</a>
+<p>|</p>
+<a href="#link_eve_top">
+<img src="img/pc_topm2.webp" class="topm2" loading="lazy">
+</a>
+<p>|</p>
+<a href="#stamp_rally">
+<img src="img/pc_topm3.webp" class="topm3" loading="lazy">
+</a>
+<p>|</p>
+<a href="#link3">
+<img src="img/pc_topm4.webp" class="topm4" loading="lazy">
+</a>
+<p>|</p>
+<a href="#link4">
+<img src="img/pc_topm5.webp" class="topm5" loading="lazy">
+</a>
+<p>|</p>
+<a href="#workshop">
+<img src="img/pc_topmxx.webp" class="topm5" loading="lazy">
+</a>
+<p>|</p>
+<a href="#collaboration_goods">
+<img src="img/pc_topm6.webp" class="topm6" loading="lazy">
+</a>
+<p>|</p>
+<a href="#link7">
+<img src="img/pc_topm7.webp" class="topm7" loading="lazy">
+</a>
+
+<p>|</p>
+<div class="pc_topm8_wrap">
+<img src="img/pc_topm8.webp" class="topm8" loading="lazy">
+<div class="topmx_dropdown">
+<hr class="l_menu_hr">
+<a href="#jewelry">
+<img src="img/topmx1.webp" alt="" loading="lazy">
+</a>
+<hr class="l_menu_hr">
+<a href="#winteritems">
+<img src="img/topmx2.webp" alt="" loading="lazy">
+</a>
+<hr class="l_menu_hr">
+<a href="#dinner">
+<img src="img/topmx3.webp" alt="" loading="lazy">
+</a>
+<hr class="l_menu_hr">
+<a href="#sweets">
+<img src="img/topmx4.webp" alt="" loading="lazy">
+</a>
+<hr class="l_menu_hr">
+<a href="#wintergifts">
+<img src="img/topmx5.webp" alt="" loading="lazy">
+</a>
+<hr class="l_menu_hr">
+</div>
+</div>
+<p>|</p>
+<a href="#otherevent">
+<img src="img/pc_topm9.webp" class="topm9" loading="lazy">
+</a>
+</div>
+</div>
+
+
+
+<img src="img/top_img.webp" class="top_img pc" alt="" loading="eager" fetchpriority="high">
+<img src="img/mb_top.webp" class="top_img mb" alt="" loading="eager" fetchpriority="high">
+
+<div class="state pc">
+<img src="img/pc_state.webp" class="">
+</div>
+
+<div class="state mb">
+<img src="img/mb_state.webp" class="">
+</div>
+
+<div id="map">
+</div>
+
+<!-- PC MAP  -->
+    
+<div class="pc_map_area pc">
+
+  <div class="pc_map_bg">
+      <!-- 背景地図 -->
+    <img src="img/map.webp" class="pc_map_image" alt="" loading="lazy">
+  <img src="img/pc_map_title.webp" class="pc_map_logo" alt="" loading="lazy">
+    <!-- 地図上のリンク付きPNG -->
+   <a href="#link1" class="pc_map_item item1">
+      <img src="img/map_icon1.webp" alt="" loading="lazy">
+   </a>
+   <a href="#link1" class="pc_map_item item2">
+      <img src="img/map_icon2.webp" alt="" loading="lazy">
+    </a>
+
+    <a href="#link_e7" class="pc_map_item item3">
+      <img src="img/map_icon3.webp" alt="" loading="lazy">
+    </a>
+
+    <a href="#link_e3" class="pc_map_item item4">
+      <img src="img/map_icon4.webp" alt="" loading="lazy">
+    </a>
+    
+    <a href="#link_ex" class="pc_map_item item5">
+      <img src="img/map_icon5.webp" alt="" loading="lazy">
+    </a>
+    
+    <a href="#link_e9" class="pc_map_item item6">
+      <img src="img/map_icon6.webp" alt="" loading="lazy">
+    </a>
+    
+    <a href="#link_estar" class="pc_map_item item7">
+      <img src="img/map_icon7.webp" alt="" loading="lazy">
+    </a>
+    
+    <a href="#link_estar2" class="pc_map_item item8">
+      <img src="img/map_icon8.webp" alt="" loading="lazy">
+    </a>
+    
+    <a href="#link_eslit" class="pc_map_item item9">
+      <img src="img/map_icon9.webp" alt="" loading="lazy">
+    </a>
+    
+    <a href="#link_eotemachi" class="pc_map_item item10">
+      <img src="img/map_icon10.webp" alt="" loading="lazy">
+    </a>
+    
+    <a href="#link_eat" class="pc_map_item item11">
+      <img src="img/map_icon11.webp" alt="" loading="lazy">
+    </a>
+    <a href="#link_ex2" class="pc_map_item item12">
+      <img src="img/map_icon12.webp" alt="" loading="lazy">
+    </a>
+ <img src="img/map_left_item.webp" class="pc_map_attention" alt="" loading="lazy">
+</div>
+</div><!-- PC MAP AREA END -->
+
+
+
+<!-- MB MAP  -->
+<div class="map_area mb">
+<img src="img/mb_map_title.webp" class="map_title" alt="タイトル" loading="lazy">
+ <div class="map_view">
+   <div class="map_content">
+<!-- 地図本体 -->
+  <img src="img/mb_map.webp" class="map_bg" alt="地図" loading="lazy">
+<!-- 地図上のリンク付きPNG -->
+  <a href="#link1" class="map_item item1">
+  <img src="img/pop1.webp" alt="スポット1" loading="lazy">
+  </a>
+  <a href="#mb_link2" class="map_item item2">
+  <img src="img/pop2.webp" alt="スポット2" loading="lazy">
+  </a>
+   <a href="#link_e7" class="map_item item3">
+  <img src="img/pop3.webp" alt="スポット3" loading="lazy">
+  </a>
+    <a href="#mb_link4" class="map_item item4">
+  <img src="img/pop4.webp" alt="スポット4" loading="lazy">
+  </a>
+  <a href="#mb_link_ex" class="map_item item5">
+  <img src="img/pop5.webp" alt="スポット5" loading="lazy">
+  </a>
+   <a href="#mb_link6" class="map_item item6">
+  <img src="img/pop6.webp" alt="スポット6" loading="lazy">
+  </a>
+   <a href="#mb_link_ex2" class="map_item item7">
+  <img src="img/pop7.webp" alt="スポット7" loading="lazy">
+  </a>
+  <a href="#mb_link8" class="map_item item8">
+  <img src="img/pop8.webp" alt="スポット8" loading="lazy">
+  </a>
+  <a href="#link_eslit" class="map_item item9">
+  <img src="img/pop9.webp" alt="スポット9" loading="lazy">
+  </a>
+  <a href="#link_eotemachi" class="map_item item10">
+  <img src="img/pop10.webp" alt="スポット10" loading="lazy">
+  </a>
+  <a href="#link_eat" class="map_item item11">
+  <img src="img/pop11.webp" alt="スポット11" loading="lazy">
+  </a>
+  <a href="#mb_link_estar" class="map_item item12">
+  <img src="img/map_icon12.webp" alt="スポット11" loading="lazy">
+  </a>
+</div>
+</div>
+<button class="map_btn map_prev" aria-label="左へ移動">◀</button>
+<button class="map_btn map_next" aria-label="右へ移動">▶</button>
+</div>
+<!-- MB MAP AREA END -->
+
+
+<div class="top_content2">
+<p class="under_map">※本画像はイメージです。実際の位置関係とは異なる場合があります。詳しい位置は「MARUNOUCHI BRIGHT HOLIDAY TOWN MAP」でご確認ください。</p>
+
+<div class="pc">
+<div class="top2_img1">
+<div class="t2d1">
+<p>丸の内に広がる様々な“魔法の雪” スポット。この冬の丸の内でしか楽しめない「ハリー・ポッター」の魔法の世界に浸りながら、特別な景色をまわって魔法のような瞬間を撮影しましょう！</p>
+</div>
+<div class="t2d2">
+<p>シャンパンゴールド色に灯った全長約1.2kmにもわたる街路樹は歩くだけで心がときめく丸の内の冬の風物詩。特別な夜を灯す、冬散歩をお楽しみください。</p>
+</div>
+<div class="t2d3">
+<p>ホリデー気分を高めるクリスマスマーケットが今年も丸の内に登場！イルミネーションに包まれた丸の内でクリスマス雑貨やフード・ドリンクを楽しみながら、この季節ならではの特別なひとときをお過ごしください。</p>
+</div>
+</div>
+</div>
+
+<div class="mb_content1 mb">
+<img src="img/mb_top3_1.webp" alt="" loading="lazy">
+<div class="mb_content1_in">
+<div class="mb_content1_in_in">
+<img src="img/mb_top3_img1.webp" alt="" loading="lazy">
+<p class="mb_t1_com">丸の内に広がる様々な“魔法の雪”スポット。この冬の丸の内でしか楽しめない「ハリー・ポッター」の魔法の世界に浸りながら、特別な景色をまわって魔法のような瞬間を撮影しましょう！</p>
+</div>
+<div class="mb_content1_in_in">
+<img src="img/mb_top3_img2.webp" alt="" loading="lazy">
+<p class="mb_t1_com">シャンパンゴールド色に灯った全長約1.2kmにもわたる街路樹は歩くだけで心がときめく丸の内の冬の風物詩。特別な夜を灯す、冬散歩をお楽しみください。</p>
+</div>
+<div class="mb_content1_in_in">
+<img src="img/mb_top3_img3.webp" alt="" loading="lazy">
+<p class="mb_t1_com2">ホリデー気分を高めるクリスマスマーケットが今年も丸の内に登場！イルミネーションに包まれた丸の内でクリスマス雑貨やフード・ドリンクを楽しみながら、この季節ならではの特別なひとときをお過ごしください。</p>
+</div>
+
+</div>
+</div>
+
+
+
+<div id="link_eve_top">
+</div>
+<div class="top2_waku">
+<img src="img/mb_event_title.webp" class="mb_event_title mb" alt="" loading="lazy">
+
+<img src="img/e_map.webp" class="e_map">
+
+<div class="top2_waku_in">
+<div id="link1">
+</div>
+<div class="e1_left">
+<img src="img/event1.webp" alt="" loading="lazy">
+<div class="e_comment">
+<p>作中に登場する４寮のエレメントが広がる空間を無数のきらめく雪が包み込み、訪れた皆さまをホグワーツの世界へ誘うクリスマスツリー。「ハリー・ポッター」の印象的な音楽に合わせ、空間に浮かぶ“魔法の雪”がきらめきながら舞い踊るライティングショーでは、幻想的な演出を通して、「ハリー・ポッター」の魔法の世界観に包まれる特別なクリスマス体験をお届けします。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 6:00～24:30</p>
+<p class="e_jikan2">ライティングショー各日17:00～21:00(15分毎に実施）<br class="mb">演出時間3分程度</p>
+</div>
+</div>
+<div class="e1_right">
+<div id="mb_link2">
+</div>
+<img src="img/event2.webp" class="event_pad" alt="" loading="lazy">
+<div class="e_comment">
+<p>ホグワーツから届いた手紙で彩られたクリスマスツリーが出現。“魔法の雪”が上からゆっくりと降り積もるように光が移ろい、ツリーがきらめく雪化粧に包まれていきます。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11.27(金)～11.30(月)11:00～23:00</p>
+<p class="e_jikan3">12.1(火)～12.25(金)11:00～24:00</p>
+<p class="e_jikan_new">※本装飾拠点には、HBOオリジナル新シリーズ「ハリー・ポッターと賢者の石」のアートを使用しています。</p>
+</div>
+</div>
+</div>
+
+<div class="top2_waku_in2">
+<div id="link_estar2">
+</div>
+<div id="link_eat">
+</div>
+<div class="e1_left">
+<img src="img/event3.webp" alt="" loading="lazy">
+<div class="e_comment">
+<p>クリスマスを迎えたグリフィンドールの談話室をイメージした空間。暖炉上に飾られた絵画をフラッシュ撮影すると、そこに“魔法の雪”が出現。 ハリー・ポッターグッズを扱う期間限定のポップアップストアも併設しております。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11:00～21:00（日・祝は20:00まで）</p>
+</div>
+</div>
+<div class="e1_right">
+<div id="mb_link8">
+</div>
+<img src="img/event4.webp" class="event_pad" alt="" loading="lazy">
+<div class="e_comment">
+<p>フレッドとジョージの遊び心あふれる「ウィーズリー・ウィザード・ウィーズ」のフォトスポットが登場。ギフトボックスから飛び出したような、思わず笑顔があふれる写真が撮影できます。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11:00～22:00</p>
+</div>
+</div>
+</div>
+
+<div class="top2_waku_in2">
+<div class="e1_left">
+<div id="link_eotemachi">
+</div>
+<div id="link_e3">
+</div>
+<img src="img/event5.webp" alt="" loading="lazy">
+<div class="e_comment">
+<p>ホグワーツの4寮のエンブレムを背景に、フォトスポットとして写真撮影をお楽しみいただけます。日没以降は、4寮のエンブレムが色鮮やかな光となって足元に浮かび上がり、まるで魔法にかけられたように踊り出し、次々と舞い踊る光がまちを彩ります。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11:00～24:00 ※光の演出は16:00〜を予定しております。</p>
+<p class="e_jikan_new">※本装飾拠点には、HBOオリジナル新シリーズ「ハリー・ポッターと賢者の石」のアートを使用しています。</p>
+</div>
+</div>
+<div class="e1_right">
+<div id="mb_link4">
+</div>
+<img src="img/event6.webp" class="event_pad" alt="" loading="lazy">
+<div class="e_comment">
+<p>きらきらと輝く“魔法の雪”が舞い、幻想的な雪景色に包まれる静寂の森。守護霊がそっと姿を現し、やがて静かに消えていきます。神秘的で美しい世界をお楽しみください。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11:00～21:00（日・祝は20:00まで）</p>
+</div>
+</div>
+</div>
+
+<div class="top2_waku_in2">
+<div id="link_e7">
+</div>
+<div id="link_e9">
+</div>
+<div class="e1_left">
+<img src="img/event7.webp" alt="" loading="lazy">
+<div class="e_comment">
+<p>きらめく“魔法の雪”が降り注ぐ幻想的な冬景色。その雪の中を金のスニッチが駆け巡り、輝く光の軌跡によってクリスマスツリーが浮かび上がります。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11:00～23:00</p>
+</div>
+</div>
+<div class="e1_right">
+<div id="mb_link6">
+</div>
+<img src="img/event8.webp" class="event_pad" alt="" loading="lazy">
+<div class="e_comment">
+<p>「ハニーデュークス」の魔法のお菓子に彩られた、ファンタジックなクリスマス。イルミネーションで輝く丸の内仲通りを、お菓子と“魔法の雪”が彩ります。お菓子のパッケージの中に入り込んだような、ユニークな写真を撮影できるフォトスポットも登場します。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11:00～22:00</p>
+</div>
+</div>
+</div>
+
+<div class="top2_waku_in2">
+<div id="link_eslit">
+</div>
+<div class="e1_left">
+<img src="img/event9.webp" alt="" loading="lazy">
+<div class="e_comment">
+<p>頭上を舞うホグワーツから届いたたくさんの手紙と壁面のエンブレムとともに、特別な一枚を撮影いただけます。「ハリー・ポッター」とコラボレーションしたドリンク販売もございます。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11:00～20:00</p>
+<p class="e_jikan_new">※本装飾拠点には、HBOオリジナル新シリーズ「ハリー・ポッターと賢者の石」のアートを使用しています。</p>
+</div>
+</div>
+<div class="e1_right">
+</div>
+</div>
+
+<a href="BRIGHT_HOLIDAY_TOWN_MAP.pdf" target="_blank" rel="noopener noreferrer">
+<img src="img/link_btn1.webp" class="link_btn1" alt="" loading="lazy">
+</a>
+<p class="event_kome2">※クリックするとPDFが別ウィンドウで開きます。</p>
+<p class="event_kome">※イベント内容は変更する場合がございます。 ※画像はイメージです。</p>
+</div><!-- top2_waku END -->
+
+<div class="pc_ex_img_box pc">
+<div id="link_ex">
+</div>
+<div id="link_ex2">
+</div>
+<div id="link_estar">
+</div>
+<img src="img/pc_ex_img.webp" class="pc_ex_img">
+<a href="https://marunouchi-streetpark.com/" target="_blank">
+<img src="img/link_btn3.webp" class="link_btn3" alt="" loading="lazy">
+</a>
+<a href="/pickup/event/11040/" target="_blank">
+<img src="img/link_btn3.webp" class="link_btn3xx" alt="" loading="lazy">
+</a>
+<a href="illumination/marunouchi_illumination_2026.pdf" target="_blank">
+<img src="img/link_btn3.webp" class="link_btn3new" alt="" loading="lazy">
+</a>
+<a href="BRIGHT_HOLIDAY_TOWN_MAP.pdf" target="_blank">
+<img src="img/yuki_link.webp" class="link_btn3yuki" alt="" loading="lazy">
+</a>
+<a href="BRIGHT_HOLIDAY_TOWN_MAP.pdf" target="_blank">
+<img src="img/yuki_link.webp" class="link_btn3xxyuki" alt="" loading="lazy">
+</a>
+<a href="BRIGHT_HOLIDAY_TOWN_MAP.pdf" target="_blank">
+<img src="img/yuki_link.webp" class="link_btn3newyuki" alt="" loading="lazy">
+</a>
+
+</div>
+
+<div class="pc_ex_img_box mb">
+<div id="mb_link_ex">
+</div>
+<div id="mb_link_ex2">
+</div>
+<div id="mb_link_estar">
+</div>
+<img src="img/mb_ex_img.webp" class="pc_ex_img">
+<a href="https://marunouchi-streetpark.com/" target="_blank">
+<img src="img/link_btn3.webp" class="link_btn3" alt="" loading="lazy">
+</a>
+<a href="/pickup/event/11040/" target="_blank">
+<img src="img/link_btn3.webp" class="link_btn3xx" alt="" loading="lazy">
+</a>
+<a href="illumination/marunouchi_illumination_2026.pdf" target="_blank">
+<img src="img/link_btn3.webp" class="link_btn3new" alt="" loading="lazy">
+</a>
+<a href="BRIGHT_HOLIDAY_TOWN_MAP.pdf" target="_blank">
+<img src="img/yuki_link.webp" class="link_btn3yuki" alt="" loading="lazy">
+</a>
+<a href="BRIGHT_HOLIDAY_TOWN_MAP.pdf" target="_blank">
+<img src="img/yuki_link.webp" class="link_btn3xxyuki" alt="" loading="lazy">
+</a>
+<a href="BRIGHT_HOLIDAY_TOWN_MAP.pdf" target="_blank">
+<img src="img/yuki_link.webp" class="link_btn3newyuki" alt="" loading="lazy">
+</a>
+</div>
+
+<div class="padxx">
+</div>
+
+<div id="stamp_rally">
+</div>
+
+<div class="c1">
+<div class="c1_inbox">
+
+<a href="/building/marubiru/floorguide/?floor=5" target="_blank">
+<div class="c1_b1">
+<p class="c1_red">❶</p>
+<p class="c1_com">丸ビル 5F<br>マルデッキ前</p>
+</div>
+</a>
+
+<a href="/building/shinmaru/floorguide/?floor=4" target="_blank">
+<div class="c1_b2">
+<p class="c1_red">❷</p>
+<p class="c1_com">新丸ビル 4F<br>クラークス前</p>
+</div>
+</a>
+
+<a href="/building/marunouchiterrace/floorguide/" target="_blank">
+<div class="c1_b3">
+<p class="c1_red">❸</p>
+<p class="c1_com">丸の内テラス 1F<br>MARUNOUCHI BASE前</p>
+</div>
+</a>
+
+<a href="https://www.otemachi-financialcity.jp/floor_guide/" target="_blank">
+<div class="c1_b4">
+<p class="c1_red">❹</p>
+<p class="c1_com2">大手町フィナンシャルシティ グランキューブ B1F<br>
+NIKU九前</p>
+</div>
+</a>
+
+<a href="/building/tokyotorchterrace/floorguide/" target="_blank">
+<div class="c1_b5">
+<p class="c1_red">❺</p>
+<p class="c1_com">TOKYO TORCH Terrace 1F<br>
+8TH SEA OYSTER Terrace前</p>
+</div>
+</a>
+
+<a href="/building/oazo/floorguide/?floor=6" target="_blank">
+<div class="c1_b6">
+<p class="c1_red">❻</p>
+<p class="c1_com">丸の内オアゾ 6F<br>エスカレーター横</p>
+</div>
+</a>
+
+<a href="/building/tokia/floorguide/?floor=B1" target="_blank">
+<div class="c1_b7">
+<p class="c1_red">❼</p>
+<p class="c1_com">東京ビル TOKIA B1F<br>トナリ横</p>
+</div>
+</a>
+
+<a href="/building/shinkokusai/" target="_blank">
+<div class="c1_b8">
+<p class="c1_red">❽</p>
+<p class="c1_com">新国際ビル 1F<br>Slit Park</p>
+</div>
+</a>
+
+<a href="/building/yurakucho_denki/" target="_blank">
+<div class="c1_b9">
+<p class="c1_red">❾</p>
+<p class="c1_com">有楽町電気ビル 1F<br>ビームス ゴルフ横</p>
+</div>
+</a>
+
+<a href="/building/nijubashi/floorguide/?floor=B1" target="_blank">
+<div class="c1_b10">
+<p class="c1_red">➓</p>
+<p class="c1_com">二重橋スクエア B1F<br>焼き鳥 松元横</p>
+</div>
+</a>
+
+</div>
+<a href="" target="_blank">
+<img src="img/c1_marunouchi.webp" class="c1_link2" alt="" loading="lazy">
+</a>
+<a href="#collaboration_goods" target="_blank">
+<img src="img/c1_link.webp" class="c1_link" alt="" loading="lazy">
+</a>
+</div>
+
+<div id="link3">
+</div>
+<div class="c2">
+<div class="c2_in">
+<p class="c2_red">❶</p> 
+<p class="c2xx"><a href="https://www.instagram.com/marunouchi.com_official/">Marunouchi.com（@marunouchi.com_oﬃcial）</a>のアカウントをフォロー</p>
+<p class="c2_red2">❷</p> 
+<p class="c2xx2">「#丸の内を彩る魔法の雪」のタグとともに<br>@marunouchi.com_officialを<br>メンションしてInstagramに<br>投稿しよう！</p>
+</div>
+<div class="c2_bottom">
+<p>※応募にあたっては、SNSキャンペーン応募規約を御確認ください。</p>
+<p class="c2_bottom_link2"><a href="sns-terms/Instagram_Campaign_Terms_and_Conditions.pdf" target="_blank">SNSキャンペーン応募規約はこちら</a></p>
+<p>※当選発表は商品の発送をもって代えさせていただきます。</p>
+</div>
+</div>
+<div class="padxx">
+</div>
+
+<div class="c3">
+<a href="https://upload.content-mmpa.com/static/etc/marunouchi/deeplink/marupon_base/campaigndetail/deeplink.html?id=10180032000003172" target="_blank">
+<img src="img/link_btn2.webp" class="link_btn2" alt="" loading="lazy">
+</a>
+</div>
+
+<div class="c4">
+<div class="c4_in">
+<a href="/shopservice/" target="_blank">
+<img src="img/c4_link1.webp" class="">
+</a>
+<a href="/restaurants/" target="_blank">
+<img src="img/c4_link2.webp" class="c4_link2">
+</a>
+</div>
+
+</div>
+
+<div id="link4">
+</div>
+<div class="c5">
+</div>
+
+
+<div id="workshop">
+</div>
+<div class="c6">
+<a href="https://peatix.com/event/5240108" target="_blank">
+<img src="img/c6_btn.webp" class="c6_btn">
+</a>
+</div>
+
+<div class="c7">
+</div>
+
+<!-- xxxxxxxxx SPECIAL GOODS xxxxxxxxxxxx -->
+<div id="collaboration_goods">
+</div>
+<div class="padxx">
+</div>
+<div class="goods_box_out">
+
+<img src="img/mb_goods_title.webp" class="mb_goods_title" alt="" loading="lazy">
+
+<div class="g_top_pad">
+</div>
+
+<div class="goods_out">
+
+<div class="goods_inline2">
+
+<div class="goods_box">
+<a href="/tenants/7348/" target="_blank">
+<img src="img/item/item1.webp" class="goods1" alt="" loading="lazy">
+</a>
+<div class="gpad1">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop">ポール・スミス丸の内店</p>
+<p class="item_floor">新東京ビル1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ハリー・ポッター シャツ </p>
+<p class="g_color">(白)</p>
+<p class="kakaku">¥26,400<span class="zei">(税込)</span></p>
+<p class="goods_comment">「ハリー・ポッター」からインスパイアされた、オールドイングリッシュ調のワッペンを施し、星型の刺繍をデザインしたカジュアルシャツ。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/7348/" target="_blank">
+<img src="img/item/item2.webp" class="goods2" alt="" loading="lazy">
+</a>
+<div class="gpad2">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop">ポール・スミス丸の内店</p>
+<p class="item_floor">新東京ビル1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ハリー・ポッター パーカー </p>
+<p class="g_color">(ブラック / チャコール)</p>
+<p class="kakaku">各¥27,500<span class="zei">(税込)</span></p>
+<p class="goods_comment">「ハリー・ポッター」からインスパイアされた、オールドイングリッシュ調のワッペンを施し、大きめのシルエットで綺麗に着られるダンボールニットパーカー。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/7348/" target="_blank">
+<img src="img/item/item3.webp" class="goods3" alt="" loading="lazy">
+</a>
+<div class="gpad3">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop">ポール・スミス丸の内店</p>
+<p class="item_floor">新東京ビル1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ハリー・ポッター トートバッグ </p>
+<p class="g_color">(バーガンディ)</p>
+<p class="kakaku">¥16,500<span class="zei">(税込)</span></p>
+<p class="goods_comment">「ハリー・ポッター」からインスパイアされた、バーガンディのカラーに星型の刺繍が映えるトートバッグ。</p>
+</div>
+</div>
+</div>
+</div><!-- goods inline END -->
+
+<div class="goods_inline">
+
+<div class="goods_box">
+<a href="/tenants/7348/" target="_blank">
+<img src="img/item/item4.webp" class="goods4" alt="" loading="lazy">
+</a>
+<div class="gpad4">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop">ポール・スミス丸の内店</p>
+<p class="item_floor">新東京ビル1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ハリー・ポッター ニット帽 </p>
+<p class="g_color">(チャコール / バーガンディ)</p>
+<p class="kakaku">各¥7,700<span class="zei">(税込)</span></p>
+<p class="goods_comment">「ハリー・ポッター」からインスパイアされた、オールドイングリッシュ調のワッペンを配置したクラシックなウールニット帽。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/10278/" target="_blank">
+<img src="img/item/item5.webp" class="goods5" alt="" loading="lazy">
+</a>
+<div class="gpad5">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop">Marunouchi Happ.STORE</p>
+<p class="item_floor">三菱ビル 1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">❶ハリー・ポッター クルックシャンクス </p>
+<p class="kakaku">¥1,100<span class="zei">(税込)</span></p>
+<p class="goods_comment">ハーマイオニーの愛猫・クルックシャンクスの気ままな日常を描いた、愛嬌あふれる一枚。</p>
+<p class="item_namexx">❷ハリー・ポッター アンブリッジ キャット/ コレクション</p>
+<p class="kakaku">¥1,100<span class="zei">(税込)</span></p>
+<p class="goods_comment">アンブリッジ先生の愛らしい猫たちを散りばめた上品で華やかな一枚。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/10312/" target="_blank">
+<img src="img/item/item6.webp" class="goods6" alt="" loading="lazy">
+</a>
+<div class="gpad6">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop2">TSUTAYA BOOKSTORE<br>MARUNOUCHI</p>
+<p class="item_floor">丸ビル 4F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">TENJI BOOK COVER </p>
+<p class="g_color2">（ 「Harry Potter」/「Hermione Granger」/ 「Ron Weasley」 ）</p>
+<p class="kakaku">各¥2,420<span class="zei">(税込)</span></p>
+<p class="goods_comment">守護霊の呪文を唱えているアートの文庫本ブックカバー。点字蔵書をリサイクルした凹凸がポイント。文庫本サイズのノート付き。</p>
+</div>
+</div>
+</div>
+</div><!-- goods inline END -->
+
+<div class="goods_inline">
+
+<div class="goods_box">
+<a href="/tenants/10312/" target="_blank">
+<img src="img/item/item7.webp" class="goods7" alt="" loading="lazy">
+</a>
+<div class="gpad7">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop2">TSUTAYA BOOKSTORE<br>MARUNOUCHI</p>
+<p class="item_floor">丸ビル 4F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">Harry Potter 「PATRONUS」Tumbler </p>
+<p class="kakaku">¥7,980<span class="zei">(税込)</span></p>
+<p class="goods_comment">呪文「エクスペクト・パトローナム」をモチーフにした、機能性のあるSTTOKEとのコラボ商品。 暗闇に持っていくとまるで魔法がかかったように光を放ちます。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/2018/" target="_blank">
+<img src="img/item/item8.webp" class="goods8 goods8xx" alt="" loading="lazy">
+</a>
+<div class="gpad8">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop">Tabio MEN 丸の内オアゾ店</p>
+<p class="item_floor">丸の内オアゾ 1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_namerr">❶【ハリー・ポッター】ホグワーツ プリントソックス</p>
+<p class="g_color3">(モスグリーン)</p>
+<p class="kakaku">¥2,750<span class="zei">(税込)</span></p>
+<p class="goods_comment">ホグワーツ4つの寮のモチーフと象徴動物をデザインした、爽やかなカラーが目を引くソックス。</p>
+<p class="item_namezz">❷【ハリー・ポッター】ヘドウィグ プリントソックス</p>
+<p class="g_color3">(オフホワイト)</p>
+<p class="kakaku">¥2,750<span class="zei">(税込)</span></p>
+<p class="goods_comment">ヘドウィグなど、ハリー・ポッターの世界を彩るおなじみのモチーフを、遊び心たっぷりにちりばめた総柄ソックス。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/9661/" target="_blank">
+<img src="img/item/item9.webp" class="goods8 goods9xx" alt="" loading="lazy">
+</a>
+<div class="gpad9">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop3">CANTERBURY MARUNOUCHI</p>
+<p class="item_floor">新丸ビル 4F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">L/S HARRY POTTER RUGBY JERSEY </p>
+<p class="g_color">（MR/FG/ N/ DM ）</p>
+<p class="kakaku">各¥16,500<span class="zei">(税込)</span></p>
+<p class="goods_comment">カンタベリー定番のラグビージャージーをベースに、「ハリー・ポッター」に登場する4寮のカラーを先染めストライプで表現、また右胸には各寮のエンブレムロゴを刺繍加工しました。背面には、「ハリー・ポッター」のロゴが刺繍加工されています。</p>
+</div>
+</div>
+</div>
+</div><!-- goods inline END -->
+
+<div class="goods_inline3">
+
+<div class="goods_box">
+<a href="/tenants/10304/" target="_blank">
+<img src="img/item/item10.webp" class="goods9 goods9zz" alt="" loading="lazy">
+</a>
+<div class="gpad10">
+<div class="item_box2">
+<div class="item_left">
+<p class="item_shop">(Epoi)</p>
+<p class="item_floor">新丸ビル 3F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ストラップ付きIDケース（ハリー・ポッター）</p>
+<p class="g_color">（黒 / きり）</p>
+<p class="kakaku">各¥25,300<span class="zei">(税込)</span></p>
+<p class="goods_comment">本革IDケース。ホグワーツからの招待状を想起させる絵柄は、魔法の世界への扉を開くようなワクワク感を高めてくれます。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/10304/" target="_blank">
+<img src="img/item/item11.webp" class="goods10" alt="" loading="lazy">
+</a>
+<div class="gpad11">
+<div class="item_box2">
+<div class="item_left">
+<p class="item_shop">(Epoi)</p>
+<p class="item_floor">新丸ビル 3F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ペンケース（ハリー・ポッター） </p>
+<p class="g_color">（黒 / きり）</p>
+<p class="kakaku">各¥20,900<span class="zei">(税込)</span></p>
+<p class="goods_comment">日本製の上質なレザーを使用したペンケース。ペンが4～5本入る丁度いいサイズ感で、ポーチ代わりにもおすすめです。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/2015/" target="_blank">
+<img src="img/item/item12.webp" class="goods11" alt="" loading="lazy">
+</a>
+<div class="gpad12">
+<div class="item_box2">
+<div class="item_left">
+<p class="item_shop">丸善・丸の内本店</p>
+<p class="item_floor">丸の内オアゾ 1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ハリー・ポッター／クリアファイル </p>
+<p class="g_color">（ハーマイオニー / ルーナ）</p>
+<p class="kakaku">各¥880<span class="zei">(税込)</span></p>
+<p class="goods_comment">知性と勇気で知られるハーマイオニー・グレンジャー。自由な心と不思議な魅力にあふれるルーナ・ラブグッド。お気に入りの書類を入れて、毎日の学校や仕事にも魔法を。</p>
+</div>
+</div>
+</div>
+</div><!-- goods inline END -->
+
+<div class="goods_inline">
+
+<div class="goods_box">
+<a href="/tenants/2015/" target="_blank">
+<img src="img/item/item13.webp" class="goods12" alt="" loading="lazy">
+</a>
+<div class="gpad13">
+<div class="item_box2">
+<div class="item_left">
+<p class="item_shop">丸善・丸の内本店</p>
+<p class="item_floor">丸の内オアゾ 1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ハリー・ポッター／マグカップ</p>
+<p class="g_color">（ハーマイオニー/ルーナ）</p>
+<p class="kakaku">各¥2,200<span class="zei">(税込)</span></p>
+<p class="goods_comment">知性と勇気で知られるハーマイオニー・グレンジャー。自由な心と唯一無二の感性を持つ、ルーナ・ラブグッド。 ふたりの魅力を、暮らしに寄り添うマグカップに込めました。 赤を基調としたハーマイオニー マグカップ。青を基調としたルーナ マグカップ。毎日使うたびに、ホグワーツの思い出や魔法の世界を感じられるアイテムです。</p>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- goods_out END -->
+
+<p class="goods_bottom_com">※掲載内容は予告なく変更となる場合がございます。※店舗により、販売時期が異なる場合がございます。※掲載商品には数に限りがございます。売り切れの際はご容赦ください。詳細は店舗にお問い合わせください。</p>
+
+
+
+</div>
+
+<!-- xxxxxxxxx SPECIAL GOODS END xxxxxxxxxxxx -->
+
+
+<!-- xxxxxxxxx SPECIAL MENU xxxxxxxxxxxx -->
+<div id="collaboration_menu">
+</div>
+<div class="menu_box_out">
+<div class="pad1 pc">
+</div>
+
+<img src="img/mb_menu_title.webp" class="mb_menu_title" alt="" loading="lazy">
+<img src="img/mb_menu_title2.webp" class="mb_menu_title2" alt="" loading="lazy">
+
+<div class="m_shiromado">
+<p>店舗により、販売時間・時期が異なる場合がございます。<br>
+掲載商品には数に限りがある場合がございます。<br>
+詳細は店舗にお問い合わせください。</p>
+</div>
+
+<div class="menu_menu_menu">
+
+<div class="menu_box1">
+<div class="menu_left">
+<a href="/tenants/1096/" target="_blank">
+<img src="img/s_menu/menu1_photo.webp" class="" alt="" loading="lazy">
+</a>
+</div>
+<div class="menu_right">
+<p class="menu_shop1ttt">グリル満天星 麻布十番<img src="img/eatin.webp" alt="" loading="lazy"></p>
+<p class="menu_floor1">丸ビル 5F<img src="img/menu_line1.webp" alt="" class="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item">❶ マンドレイク ガーデンサラダ </p>
+<p class="menu_kakaku">¥2,420<span class="zei2">(税込)</span></p>
+<p class="menu_item">❷ ハグリッド パンプキンスープ </p>
+<p class="menu_kakaku">¥1,760<span class="zei2">(税込)</span></p>
+<p class="menu_item">❸ ドラゴンエッグ メンチ </p>
+<p class="menu_kakaku">¥2,640<span class="zei2">(税込)</span></p>
+<p class="menu_item">❹ 大広間 ごちそう ローストビーフ </p>
+<p class="menu_kakaku">¥5,500<span class="zei2">(税込)</span></p>
+<p class="menu_item">❺ 9と3/4番線 マカロニグラタン </p>
+<p class="menu_kakaku">¥2,640<span class="zei2">(税込)</span></p>
+<p class="menu_item">❻ ヘドウィグ カヌレ </p>
+<p class="menu_kakaku">¥2,530<span class="zei2">(税込)</span></p>
+<p class="menu_item">❼ ハウスプライド サプライズ </p>
+<p class="menu_kakaku">¥2,310<span class="zei2">(税込)</span></p>
+<p class="menu_item">ホグワーツ クリスマスディナーコース</p>
+<p class="menu_kakaku">¥13,000<span class="zei2">(税込) ※12.18(金)販売開始、要予約 ※数量限定</span></p>
+</div>
+</div>
+</div>
+
+<div class="menu_box2">
+<div class="menu_left">
+<a href="https://marunouchi-streetpark.com/map_contents/" target="_blank">
+<img src="img/s_menu/menu2_photo.webp" class="" alt="" loading="lazy">
+</a>
+</div>
+<div class="menu_right2">
+<p class="menu_shop1">Marunouchi Street Park Christmas market</p>
+<p class="menu_floorxx">丸の内仲通り・行幸通り<img src="img/menu_line1.webp" alt="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item">❶ ホグワーツ クリスマスシチューパイ </p>
+<p class="menu_kakaku">¥1,600<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❷ ホグワーツ 雪のプレッツェル </p>
+<p class="menu_kakaku">¥900<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❸ グリフィンドール チェリーとイチゴソーダ </p>
+<p class="menu_kakaku">¥800<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❹ ハッフルパフ 洋ナシとハニーソーダ </p>
+<p class="menu_kakaku">¥800<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❺ レイブンクロー ブルーベリーソーダ </p>
+<p class="menu_kakaku">¥800<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❻ スリザリン グリーンアップルソーダ </p>
+<p class="menu_kakaku">¥800<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❼ ヘドウィグ ホットココア </p>
+<p class="menu_kakaku">¥900<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❽ 爆発ボンボン ソーダ </p>
+<p class="menu_kakaku">¥900<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_kikan">※行幸通りクリスマスマーケット開催期間中(11.27(金)〜予定)<br>※詳細は<a href="https://marunouchi-streetpark.com/" target="_blank">Marunouchi Street Park 2026 ホームページ</a>をご確認ください。</p>
+</div>
+</div>
+</div>
+
+<div class="menu_box3">
+<div class="menu_left">
+<a href="/tenants/10288/" target="_blank">
+<img src="img/s_menu/menu3_photo.webp" class="" alt="" loading="lazy">
+</a>
+</div>
+<div class="menu_right3">
+<p class="menu_shop1ppp">THE FRONT ROOM<img src="img/eatin.webp" alt="" loading="lazy"></p>
+<p class="menu_floor1">丸ビル 1F<img src="img/menu_line1.webp" alt="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item">❶ グレイトホール シェパーズパイ</p>
+<p class="menu_kakaku">¥1,980<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❷ グリフィンドール 4種ベリー</p>
+<p class="menu_kakaku">¥1,045<span class="zei2">(税込)</span></p>
+<p class="menu_item">❸ ハッフルパフ 洋ナシ＆レモン </p>
+<p class="menu_kakaku">¥1,045<span class="zei2">(税込)</span></p>
+<p class="menu_item">❹ レイブンクロー ヨーグルト＆ブルーキュラソー </p>
+<p class="menu_kakaku">¥1,045<span class="zei2">(税込)</span></p>
+<p class="menu_item">❺ スリザリン メロン＆ライム </p>
+<p class="menu_kakaku">¥1,045<span class="zei2">(税込)</span></p>
+<p class="menu_kakaku_tsuika">※平日土日祝11:00～ラストオーダーでのご提供になります。</p>
+</div>
+</div>
+</div>
+
+<div class="menu_box4">
+<div class="menu_left">
+<a href="/tenants/4017/" target="_blank">
+<img src="img/s_menu/menu4_photo.webp" class="" alt="" loading="lazy">
+</a>
+</div>
+<div class="menu_right4">
+<p class="menu_shop1rrr">BARBARA market place 151<img src="img/eatin.webp" alt="" loading="lazy"></p>
+<p class="menu_floor1qq">新丸ビル B1F<img src="img/menu_line1.webp" alt="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item">❶ ホグワーツ クラシック ミートパイ</p>
+<p class="menu_kakaku">¥1,100<span class="zei2">(税込)</span></p>
+<p class="menu_item">❷ ホグワーツ入学許可証 クレープ</p>
+<p class="menu_kakaku">¥1,760<span class="zei2">(税込)</span></p>
+<p class="menu_item">❸ COLOVARIA ハーブティ</p>
+<p class="menu_kakaku">¥990<span class="zei2">(税込)</span></p>
+<p class="menu_item">❹ ホグズミード ホットチョコレート</p>
+<p class="menu_kakaku">¥990<span class="zei2">(税込)</span></p>
+<p class="menu_kakaku_tsuika2">※平日15:00～ 土日祝 終日でのご提供になります。</p>
+</div>
+</div>
+</div>
+
+<div class="menu_box5">
+<div class="menu_left">
+<a href="/tenants/20095/" target="_blank">
+<img src="img/s_menu/menu5_photo.webp" class="" alt="" loading="lazy">
+</a>
+</div>
+<div class="menu_right5">
+<p class="menu_shop1aa">Slit Park YURAKUCHO<img src="img/takeout.webp" alt="" loading="lazy"></p>
+<p class="menu_floor1qq">新国際ビル 1F<img src="img/menu_line1.webp" alt="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item">❶ Gryffindor Strawberry Lemonade (Hot/Iced) </p>
+<p class="menu_kakaku">¥900<span class="zei2">(税込)</span></p>
+<p class="menu_item">❷ Huﬄepuﬀ Honey Pumpkin Oat Café au Lait<br><span class="hi">(Hot/Iced)</span></p>
+<p class="menu_kakaku">¥900<span class="zei2">(税込)</span></p>
+<p class="menu_item">❸ Ravenclaw Lavender Chocolate (Hot/Iced)</p>
+<p class="menu_kakaku">¥900<span class="zei2">(税込)</span></p>
+<p class="menu_item">❹ Slytherin Botanical Infusion (Hot/Iced)</p>
+<p class="menu_kakaku">¥900<span class="zei2">(税込)</span></p>
+<p class="menu_kakaku_tsuika3">※平日11:00～20:00 土日祝12:00～20:00でのご提供になります。<br>
+※期間中は、日曜・祝日も営業いたします。</p>
+</div>
+</div>
+</div>
+
+<div class="menu_box6">
+<div class="menu_left">
+<a href="/tenants/2024/" target="_blank">
+<img src="img/s_menu/menu6_photo.webp" class="" alt="" loading="lazy">
+</a>
+</div>
+<div class="menu_right6">
+<p class="menu_shop1qqq">エムシー・カフェ<img src="img/eatin.webp" alt="" loading="lazy"></p>
+<p class="menu_floorzz">丸の内オアゾ 4F<img src="img/menu_line1.webp" alt="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item">❶ Gryﬃndor Parfait</p>
+<p class="menu_kakaku">¥1,280<span class="zei2">(税込)</span></p>
+<p class="menu_item">❷ Huﬄepuﬀ Parfait</p>
+<p class="menu_kakaku">¥1,280<span class="zei2">(税込)</span></p>
+<p class="menu_item">❸ Ravenclaw Parfait </p>
+<p class="menu_kakaku">¥1,280<span class="zei2">(税込)</span></p>
+<p class="menu_item">❹ Slytherin Parfait</p>
+<p class="menu_kakaku">¥1,280<span class="zei2">(税込)</span></p>
+</div>
+</div>
+</div>
+
+<div class="menu_menu_inline">
+<div class="menu_box7">
+<a href="/tenants/1097/" target="_blank">
+<img src="img/s_menu/menu7_photo.webp" class="menu_photo2" alt="" loading="lazy">
+</a>
+<p class="menu_shop2">小岩井農場TOKYO<img src="img/eatin.webp" alt=""></p>
+<p class="menu_floor3">丸ビル 5F<img src="img/menu_line1.webp" class="mb" alt="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item2">ハリー・ポッター ハンバーグ </p>
+<p class="menu_kakaku2">¥3,400<span class="zei2">(税込)</span></p>
+<p class="menu_kakaku_tsuika4">※平日土日祝11:00～14:00でのご提供になります。</p>
+</div>
+</div>
+
+<div class="menu_box8">
+<a href="/tenants/9745/" target="_blank">
+<img src="img/s_menu/menu8_photo.webp" class="menu_photo2" alt="">
+</a>
+<p class="menu_shop3">Marunouchi Happ. Stand &amp; Gallery<img src="img/eatin.webp" alt="" loading="lazy"><img src="img/takeout.webp" alt="" loading="lazy"></p>
+<p class="menu_floor3">丸の内二丁目ビル 1F<img src="img/menu_line1.webp" class="mb" alt="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item2">Hot Chocolate Frog </p>
+<p class="menu_kakaku2">¥990<span class="zei2">(税込)</span></p>
+<p class="menu_kakaku_tsuika4">※平日14:30～21:30　土日祝11:00～19:30でのご提供になります。</p>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+<!-- xxxxxxxxx SPECIAL MENU END xxxxxxxxxxxx -->
+
+<div id="link7">
+</div>
+<img src="img/dd_title.webp" class="dd_title" alt="" loading="lazy">
+<div class="dd1">
+<a href="https://www.wbstudiotour.jp/magical-winter/?utm_source=postcard&amp;utm_medium=qr&amp;utm_campaign=Marunouchi&amp;utm_content=magicalwinter" target="blank">
+<img src="img/d_btn1.webp" class="d_btn1" alt="" loading="lazy">
+</a>
+<div class="dd1_box">
+<div class="dd1_left">
+<a href="https://www.harrypotter-mahou-dokoro-benelic.com/" target="_blank">
+<img src="img/d_btn1.webp" class="dd1_img1" alt="" loading="lazy">
+</a>
+
+</div>
+<div class="dd1_right">
+<a href="https://tcg.movic.jp/harrypotter/" target="_blank">
+    <img src="img/d_btn1.webp" class="dd1_img2xx" alt="" loading="lazy">
+</a>
+</div>
+</div>
+
+<div class="dd_box2">
+<div class="dd_box2_left">
+<a href="https://www.harrypotter.com/ja/sorting-hat" target="_blank">
+<img src="img/d_btn2.webp" class="dd1_img2" alt="" loading="lazy">
+</a>
+</div>
+<div class="dd_box2_right">
+<a href="https://x.com/HP_jp_official" target="_blank">
+<img src="img/d_btn3.webp" class="sns1" alt="" loading="lazy">
+</a>
+<a href="https://www.instagram.com/harrypotter_jp_official/" target="_blank">
+<img src="img/d_btn4.webp" class="sns1" alt="" loading="lazy">
+</a>
+<a href="https://www.tiktok.com/@harrypotter_japan" target="_blank">
+<img src="img/d_btn5.webp" class="sns1" alt="" loading="lazy">
+</a>
+</div>
+</div>
+
+<div class="dd_pad">
+</div>
+
+</div>
+
+<div class="dd_pad2">
+</div>
+
+
+
+
+<img src="img/copylight.webp" class="copylight" loading="lazy">
+
+</div>
+
+<div id="jewelry">
+</div>
+<div id="jewelry_gift">
+</div>
+
+
+<!-- xxxxxx ジュエリー xxxxxxx -->
+<div class="j_section">
+<div class="j_bg">
+   <div class="j_bg_top"></div>
+   <div class="j_bg_loop"></div>
+</div>
+
+<img src="img/j_title.webp" class="j_title">
+
+<div class="j_contents">
+    
+<div class="j_item_box">
+<a href="/tenants/1163/" target="_blank">
+<img src="img/j_item/j01.webp" alt="シエナ ロゼ">
+</a>
+<div class="j_item_com">
+<p class="j_shop">シエナ ロゼ</p>
+<p class="j_floor">丸ビル 4F</p>
+<img src="img/line1.webp" class="j_line">
+
+<p class="j_item">左｜irony・ハートピアス M</p>
+<p class="j_size">カラー：ロゼテン</p>
+<p class="j_size">素材：K10</p>
+<p class="j_kakaku">21,450円<span class="j_zei">(税込)</span></p>
+
+<p class="j_itemzz">中｜9粒ダイヤネックレス</p>
+<p class="j_size">カラー：ロゼテン</p>
+<p class="j_size">素材：K10</p>
+<p class="j_size">サイズ：チェーン40cm</p>
+<p class="j_kakaku">57,750円<span class="j_zei">(税込)</span></p>
+
+<p class="j_itemzz">右｜petit・ハートダイヤネックレス</p>
+<p class="j_size">カラー：ロゼテン</p>
+<p class="j_size">素材：K10</p>
+<p class="j_size">サイズ：チェーン40cm</p>
+<p class="j_kakaku">56,760円<span class="j_zei">(税込)</span></p>
+
+
+<p class="j_comment">シエナ ロゼのオリジナル素材「ロゼテン」は、金にパラジウムを掛け合わせた独自のK10素材。ピンクゴールドの華やかさとシルバーのしとやかさ、2つの表情が溶け合うニュアンスカラーです。</p>
+<p class="j_comment">左｜ロゼテンカラーを引き立てる、ぷっくりとしたハートデザインのピアス。肌になじむやわらかな色合いが、甘くなりすぎない大人の可愛らしさを演出します。</p>
+<p class="j_comment">中｜カーブを描いて連なるダイヤと、肌になじむロゼテンカラーが女性らしさを引き立てます。飽きのこない定番デザインで、長く愛用いただけます。</p>
+<p class="j_comment">右｜肌になじむロゼテン素材のチェーンがキラキラと輝き、首元を美しく演出します。メレダイヤをあしらったハートモチーフは、デイリーにも活躍します。</p>
+</div>
+</div>
+
+
+<div class="j_item_box">
+<a href="/tenants/9711/" target="_blank">
+<img src="img/j_item/j02.webp" alt="ミハエル ネグリン">
+</a>
+<div class="j_item_com">
+<p class="j_shop">ミハエル ネグリン</p>
+<p class="j_floor">丸ビル 4F</p>
+<img src="img/line1.webp" class="j_line">
+<p class="j_item">&lt;マリアナ&gt;<br>
+月モチーフネックレス／ピアス／イヤリング<br>／モチーフリング</p>
+<p class="j_size">カラー：パステル、ネイビー、ライトヴィトレイユ</p>
+<p class="j_size">素材：クリスタルガラス、真鍮</p>
+<p class="j_size">コーティング：<br>
+&lt;ネイビー&gt;イングリッシュゴールドコーティング<br>
+&lt;ライトヴィ トレイユ&gt;ロジウムコーティング<br>
+&lt;パステル&gt;ピンクゴールドコーティング</p>
+<p class="j_kakaku2">ネックレス｜各11,550円<span class="j_zei">(税込)</span><br>
+ピアス・イヤリング｜各11,550円<span class="j_zei">(税込)</span><br>
+リング｜各7,920円<span class="j_zei">(税込)</span></p>
+<p class="j_comment">キラキラと輝くクリスタルガラスが印象的な、月モチーフのネックレス、ピアス／イヤリング、リング。キュートなワンポイントデザインで、デイリーユースにもぴったりです。リングはフリーサイズなので、ギフトにもおすすめです。</p>
+</div>
+</div>
+
+
+<div class="j_item_box">
+<a href="/tenants/10143/" target="_blank">
+<img src="img/j_item/j03.webp" alt="Jouete 丸ビル店">
+</a>
+<img src="img/suuryou.webp" class="j_gentei1">
+<div class="j_item_com">
+<p class="j_shop">Jouete 丸ビル店</p>
+<p class="j_floor">丸ビル 3F</p>
+<img src="img/line1.webp" class="j_line">
+
+<p class="j_item">左｜2026 winter限定 "SHINY DUST"<br>ブレスレット</p>
+<p class="j_size">サイズ：17cm</p>
+<p class="j_kakaku">16,500円<span class="j_zei">(税込)</span></p>
+
+<p class="j_itemzz">右｜2026 winter限定 "SHINY DUST"<br>セットリング</p>
+<p class="j_size">サイズ：7・9・11・13・15号</p>
+<p class="j_kakaku">19,800円<span class="j_zei">(税込)</span></p>
+
+<p class="j_size pc">カラー：イエローゴールド<br>
+</p><p class="j_sizeee mb">カラー：イエローゴールド<br>
+</p><p class="j_size">素材 : SV925+YGコーティング、キュービックジルコニア</p>
+<p class="j_comment">雪をまとった木の枝から着想を得た、2026 winter限定「SHINY DUST（シャイニーダスト）」。ランダムに配したキュービックジルコニアが、儚くも凛々しい煌めきを放ちます。季節の一瞬を切り取ったようなジュエリーは、自分へのご褒美やホリデーシーズンの特別なギフトにもおすすめです。</p>
+<p class="j_kikan">販売期間 : 12月31日(木)までの期間・数量限定販売</p>
+</div>
+</div>
+
+<div class="j_item_box">
+<a href="/tenants/20026/" target="_blank">
+<img src="img/j_item/j04.webp" alt="cui-cui 丸ビル店">
+</a>
+<div class="j_item_com">
+<p class="j_shop">cui-cui 丸ビル店</p>
+<p class="j_floor">丸ビル 3F</p>
+<img src="img/line1.webp" class="j_line">
+<p class="j_item">左｜【FENE/フェネ】ダイヤモンドリング</p>
+<p class="j_size">素材：K10YG ダイヤモンド0.04ct</p>
+<p class="j_size">サイズ：9・11・13号<br>※一部オーダーでサイズ対応</p>
+<p class="j_kakaku">49,500円<span class="j_zei">(税込)</span></p>
+
+<p class="j_itemzz">右｜【FENE/フェネ】<br>ダイヤモンドスナップピアス</p>
+<p class="j_size">素材：K10YG ダイヤモンド0.02ct</p>
+<p class="j_kakaku">59,400円<span class="j_zei">(税込)</span></p>
+
+<p class="j_comment">都会の窓には、いつもより多くの光が灯る。誰かを待つ部屋、大切な人と過ごす部屋。彩る光が夜景をつくるように、見つける人だけの物語と輝きがありますように。繊細なダイヤモンドの輝きが、手元や耳元を上品に彩るリングとピアス。大切な方への冬のギフトにもおすすめです。</p>
+</div>
+</div>
+
+<div class="j_item_box">
+<a href="/tenants/1041/" target="_blank">
+<img src="img/j_item/j05.webp" alt="アッシュ・ペー・フランス ビジュー">
+</a>
+<div class="j_item_com">
+<p class="j_shop">アッシュ・ペー・フランス ビジュー</p>
+<p class="j_floor">丸ビル 1F</p>
+<img src="img/line1.webp" class="j_line">
+<p class="j_item">redline GOSSIP RUBISブレスレット </p>
+<p class="j_size">カラー：ゴールド</p>
+<p class="j_size">素材：18Kイエローゴールド、ダイヤモンド、ルビー</p>
+<p class="j_size">サイズ：全長約16.5cm</p>
+<p class="j_kakaku">315,700円<span class="j_zei">(税込)</span></p>
+<p class="j_comment">ホリデーシーズンにぴったりな、ルビーとダイヤモンドをあしらったハイヒールチャームのブレスレット。贅沢にあしらわれたダイヤモンドと、ルージュのようなルビーの輝きがポイントです。</p>
+</div>
+</div>
+
+<div class="j_item_box">
+<a href="/tenants/4307/" target="_blank">
+<img src="img/j_item/j06.webp" alt="OCOSHNIK">
+</a>
+<div class="j_item_com">
+<p class="j_shop">COCOSHNIK</p>
+<p class="j_floor">新丸ビル 3F</p>
+<img src="img/line1.webp" class="j_line">
+<p class="j_item">左｜K10ダイヤモンド<br>ドームパヴェ丸玉 リング</p>
+<p class="j_kakaku">78,100円<span class="j_zei">(税込)</span></p>
+<p class="j_itemzz">中｜K10ダイヤモンド<br>ドームパヴェ甲丸 リング</p>
+<p class="j_kakaku">102,300円<span class="j_zei">(税込)</span></p>
+<p class="j_itemzz">右｜K10ダイヤモンド<br>クロスチャーム ネックレス大</p>
+<p class="j_kakaku">129,800円<span class="j_zei">(税込)</span></p>
+<p class="j_sizexx">カラー：イエローゴールド</p>
+<p class="j_size">素材：10K</p>
+<p class="j_comment">左｜程よい立体感が手元にアクセントを加え、シンプルなリングとのコーディネートにも映える、洗練されたジュエリーです。</p>
+<p class="j_comment">中｜ドーム状の立体パーツをセンターに配置したデザインリング。程よい存在感があり、幅広いコーディネートに自然になじみます。</p>
+<p class="j_comment">右｜洗練されたフォルムとK10ゴールドのやわらかな艶が美しく調和し、デイリーに取り入れやすいデザインです。</p>
+</div>
+</div>
+
+<div class="j_item_box">
+<a href="/tenants/20097/" target="_blank">
+<img src="img/j_item/j07.webp" alt="ビズー 丸の内店">
+</a>
+<div class="j_item_com">
+<p class="j_shop">ビズー 丸の内店</p>
+<p class="j_floor">新丸ビル 3F</p>
+<img src="img/line1.webp" class="j_line">
+<p class="j_item">マルチカラージュエル<br>PTリング・スノールナコフレ</p>
+<p class="j_size">カラー：マルチカラー</p>
+<p class="j_size">素材：プラチナ900</p>
+<p class="j_size">サイズ：5～18号</p>
+<p class="j_kakakuqq">297,000円<span class="j_zei">(税込)</span></p>
+<p class="j_comment">17石、5つのシェイプで彩る「雪月夜の宝石箱」。地球上に散らばる多彩な宝石から、雪月夜を思わせるやわらかな色合いを集め、宝石箱をのぞいたときのような華やかなデザインに仕上げました。11種類の石が夜空の青を映したような美しい彩りを宿し、ロイヤルブルームーンストーンをはじめ、ブルーダイヤモンド、タンザナイト、パライバトルマリン、アクアマリンなど、人気の宝石を贅沢にセレクト。ジュエリー好きの方はもちろん、カラーストーンがお好きな方にもおすすめのリングです 。</p>
+<p class="j_kikan">※受注生産対応　在庫のあるサイズには限りがございます。</p>
+</div>
+</div>
+
+<div class="j_item_box">
+<a href="/tenants/9642/" target="_blank">
+<img src="img/j_item/j08.webp" alt="ete bijoux">
+</a>
+<img src="img/suuryou.webp" class="j_gentei1">
+<div class="j_item_com">
+<p class="j_shop">ete bijoux</p>
+<p class="j_floor">新丸ビル 3F</p>
+<img src="img/line1.webp" class="j_line">
+
+<p class="j_item">左｜Silent Glow - Fragment of Pavé -</p>
+<p class="j_size">カラー：ロウブラウンゴールド</p>
+<p class="j_size">素材：K18RBG、ナチュラルグレーダイヤモンド</p>
+<p class="j_kakakuqq">88,000円<span class="j_zei">(税込)</span></p>
+
+<p class="j_itemzz">右｜Silent Glow - Puzzle Ring -</p>
+<p class="j_size">カラー：イエローゴールド・ロウブラウンゴールド</p>
+<p class="j_size">素材：SV925+ロウブラウンゴールドコーティング、<br>K10YG、ナチュラルグレーダイヤモンド</p>
+<p class="j_kakaku">47,300円<span class="j_zei">(税込)</span></p>
+<p class="j_comment">左｜夜のきらめきをあつめた、パヴェの欠片。不完全の美を讃えるフォルムに、ロウブラウンゴールドとグレーダイヤモンドのコントラストが豊かなニュアンスをもたらします。</p>
+<p class="j_comment">右｜「Silent Glow」に寄り添う、モダンなパズルリング。プレーンなアームと重なり合う光のラインが、冬の装いにさりげない贅沢さと特別感を添えます。2連リングの間にトップリングをはめたり、上下にレイヤードしたりと、さまざまなアレンジを楽しめます。ナチュラルグレーダイヤモンドと、星の軌道をイメージした優美な曲線もポイントです。</p>
+<p class="j_kikan">販売期間 : 12.25(金)までの期間・数量限定販売</p>
+</div>
+</div>
+
+<div class="j_item_box">
+<a href="/tenants/4202/" target="_blank">
+<img src="img/j_item/j09.webp" alt="e.m.">
+</a>
+<div class="j_item_com">
+<p class="j_shop">e.m.</p>
+<p class="j_floor">新丸ビル 2F</p>
+<img src="img/line1.webp" class="j_line">
+<p class="j_item">上｜パールとキュービックジルコニアの<br>リング</p>
+<p class="j_kakaku">47,300円<span class="j_zei">(税込)</span></p>
+
+<p class="j_itemzz">中｜ハートモチーフのコインリング</p>
+<p class="j_kakaku">61,600円<span class="j_zei">(税込)</span></p>
+
+<p class="j_itemzz">下｜キュービックジルコニア U字リング</p>
+<p class="j_kakaku">33,000円<span class="j_zei">(税込)</span></p>
+<p class="j_sizexx">カラー：シルバーカラー</p>
+<p class="j_size">素材：シルバー925</p>
+<p class="j_size">サイズ：#9〜#19の奇数号のみ</p>
+<p class="j_comment">上｜ブランドのアイコンシリーズ「e.m.eternal」のリング。輝くキュービックジルコニアと大粒パールに、無骨なテクスチャーのアームを組み合わせた対照的なデザイン。モチーフの揺れや、身につけたときに奏でる音も楽しめます。</p>
+<p class="j_comment">中｜コインを投げて占う運命。表裏どちらにも幸運の印を刻んだ特別なコインに、愛情を司るハートをあしらいました。明るい未来をもたらすお守りジュエリーとしても魅力的なシリーズです。</p>
+<p class="j_comment">下｜大きなものを受け止めるように弧を描くフォルム。重ねることで生まれる新しいバランスが、主役を引き立てつつも確かな存在感を放ちます。ジュエリーの新たな可能性を引き出す、レイヤードにも最適なシリーズです。</p>
+</div>
+</div>
+
+<div class="j_item_box">
+<a href="/tenants/20134/" target="_blank">
+<img src="img/j_item/j10.webp" alt="GIGI">
+</a>
+<div class="j_item_com">
+<p class="j_shop">GIGI</p>
+<p class="j_floor">新丸ビル 1F</p>
+<img src="img/line1.webp" class="j_line">
+
+<p class="j_item">上｜HELIOS / Onyx square ring</p>
+<p class="j_size">カラー：ゴールド×ブラック</p>
+<p class="j_size">素材：K18YG、Onyx</p>
+<p class="j_kakakuqq pc">137,500円<span class="j_zei">(税込)</span></p>
+<p class="j_kakakuee mb">137,500円<span class="j_zei">(税込)</span></p>
+
+<p class="j_itemzz">下｜SOPHISTICATED VINTAGE / <br>
+Vis stone earrings (heart) / Carnelian</p>
+<p class="j_size">カラー：ゴールド×レッド</p>
+<p class="j_size">素材：K18YG、Carnelian</p>
+<p class="j_kakaku">189,200円<span class="j_zei">(税込)</span></p>
+<p class="j_comment">上｜ラテン語で太陽を意味する「HELIOS」。太陽の様に輝くゴールドに、古くから魔除けの石として重宝されてきたオニキスをセット。ダイヤモンドカットや彫り込んだテクスチャが、モダンで表情豊かな印象を演出します。</p>
+<p class="j_comment">下｜シンプルなハート形のカーネリアンをセットしたモダンなピアス。愛情や幸福を象徴するハートに、目標の達成や成功へ導く石として知られるカーネリアンを組み合わせた、想いを込めて身に着けたいジュエリーです。</p>
+</div>
+</div>
+
+<div class="j_item_box">
+<a href="/tenants/10144/" target="_blank">
+<img src="img/j_item/j11.webp" alt="Hirotaka 丸の内店">
+</a>
+<img src="img/suuryou.webp" class="j_gentei1">
+<div class="j_item_com">
+<p class="j_shop">Hirotaka 丸の内店</p>
+<p class="j_floor">丸の内ブリックスクエア 1F</p>
+<img src="img/line1.webp" class="j_line">
+<p class="j_item">【HOLIDAY COFFRET】L.a.brown<br>ヒプノティック ラボグロウンダイヤモンド<br>ミニアロー ピアス</p>
+<p class="j_size">カラー：イエローゴールド</p>
+<p class="j_size">素材：K10,ラボグロウンダイヤモンド</p>
+
+<p class="j_kakakuqq">52,800円<span class="j_zei">(税込)</span></p>
+<p class="j_comment">ハートシェイプ・ラボグロウンダイヤモンドをあしらったミニアロー。矢をイメージしてデザインされた、Hirotakaのシグネチャーアイテムのひとつ。耳の後ろからさりげなくのぞくゴールドのバーがアクセント。</p>
+<p class="j_kikan">販売期間 : 12.27(日)までの期間・数量限定販売</p>
+</div>
+</div>
+
+</div><!-- j_contents END -->
+</div>
+
+
+
+<!-- xxxxxx ギフト xxxxxxx -->
+<div id="winteritems">
+</div>
+
+<div class="g_section">
+
+<div class="g_bg">
+   <div class="g_bg_top"></div>
+   <div class="g_bg_loop"></div>
+</div>
+
+<img src="img/g_title.webp" class="g_title">
+
+<div class="g_contents">
+    
+<div class="g_item_box">
+<a href="/tenants/10311/" target="_blank">
+<img src="img/g_item/f01.webp" alt="garage TOKYO">
+</a>
+<div class="g_item_com">
+<p class="g_shop">garage TOKYO</p>
+<p class="g_floor">丸ビル 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">THE MELT AROMA CANDLE</p>
+<p class="g_kakaku">S Size｜2,420円<span class="g_zei">(税込)</span><br>
+M Size｜5,280円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">マーブリングカラーが美しいガラス入りキャンドル。WOODの香りで癒しの時間を。<br>ギフトラッピングも承ります。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/9716/" target="_blank">
+<img src="img/g_item/f02.webp" alt="Moomin Mama Window Pass Case">
+</a>
+<div class="g_item_com">
+<p class="g_shop">マザーハウス</p>
+<p class="g_floor">丸ビル 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">Moomin Mama Window Pass Case</p>
+<p class="g_size">カラー：ブラウン<br>
+サイズ：10cm×7.5cm×1cm／ストラップの内径 17.5cm</p>
+<p class="g_kakaku">14,300円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">ムーミンコラボレーションの最新作。
+「このキャラクターだったら、こんな小物を使うんじゃないかな...」という想像からアイテムを決めていきました。個性豊かなキャラクターを思い浮かべながら、一緒に過ごしているような感覚で使っていただけることを願った作品です。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/1086/" target="_blank">
+<img src="img/g_item/f03.webp" alt="ハンドメイド ハーバルキャンドルグラス">
+</a>
+<div class="g_item_com">
+<p class="g_shop">マークスアンドウェブ</p>
+<p class="g_floor">丸ビル 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">ハンドメイド ハーバルキャンドルグラス</p>
+<p class="g_size">香り5種</p>
+<p class="g_kakaku">2,450円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">煤(スス)の出にくい植物性のパームワックスに、賦香成分として天然精油(エッセンシャルオイル)のみを配合しました。火を灯すとフロストグラスからあたたかみのある明かりが浮かび、精油の心地よい香りがゆっくりと広がります。グラス入りなので取り扱いも簡単。リビングや寝室、バスルームなど、さまざまな場所で楽しめます。使い終わったら、経済的な詰替用をぜひどうぞ。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10320/" target="_blank">
+<img src="img/g_item/f04.webp" alt="[olor] Flower Collection/DIFFUSER &amp; CANDLE">
+</a>
+<div class="g_item_com">
+<p class="g_shop">HOWMORE LIVING 丸ビル店</p>
+<p class="g_floor">丸ビル 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">[olor] Flower Collection/DIFFUSER &amp; CANDLE</p>
+<p class="g_size">左｜JAR CANDLE 145g<br>
+右｜MINI DIFFUSER 50ml</p>
+<p class="g_kakaku">11,330円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">花の香りを、冬の贈りものに。日本初上陸の英国発のフレグランスブランド「olor」から、華やかな花々にインスピレーションを得た新作「Flower Collection」が登場。繊細なフローラルの香りに、奥行きのある香調を重ね、空間を優雅に彩るフレグランスに仕上げました。クリスマスのきらめく季節に、花を一輪飾るように香りを添えて。大切な方へのギフトにはもちろん、一年頑張った自分への贈りものにも。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/9759/" target="_blank">
+<img src="img/g_item/f05.webp" alt="ソックス">
+</a>
+<div class="g_item_com">
+<p class="g_shop">LOISIR d'or</p>
+<p class="g_floor">丸ビル 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">ソックス</p>
+<p class="g_size2">カラー：アイボリー、グレー</p>
+<p class="g_size2">サイズ：フリー</p>
+<p class="g_kakaku">各2,970円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">LOISIR×塩川いづみによるコラボレーションソックス。やさしいタッチのイラストが足元にアクセントを添える、遊び心のあるアイテムです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10300/" target="_blank">
+<img src="img/g_item/f06.webp" alt="左｜スウィートテンプ 右｜イノセントレディ">
+</a>
+<div class="g_item_com">
+<p class="g_shop">meeth marunouchi</p>
+<p class="g_floor">丸ビル　4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">左｜スウィートテンプ<br>右｜イノセントレディ</p>
+<p class="g_size2">容量：各28mL</p>
+<p class="g_kakaku">各9,350円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">左｜これからの季節にぴったりな、ウッディアンバーとバニラの甘くかわいらしい香り。オードパルファンならではの、豊かな香り立ちと持続性も魅力です。まとうたび、贅沢な香りに包まれる、特別なひとときを。</p>
+<p class="g_comment">右｜ラグジュアリー感とリラックス感をあわせ持つ、フローラルウッディの香り。オードパルファンならではの、豊かな香り立ちと持続性も魅力です。季節や時間を問わず楽しめる、心地よい香りです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/20137/" target="_blank">
+<img src="img/g_item/f07.webp" alt="ReD">
+</a>
+<div class="g_item_com">
+<p class="g_shop">ReD</p>
+<p class="g_floor">丸ビル 4F　11.20(金)OPEN予定</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">ReD ぐっすりパジャマ スウェット<br>クルーネック⾧袖（メンズ/レディース）</p>
+<p class="g_itemqq">ReD ぐっすりパジャマ スウェット<br>ジョガーパンツ（メンズ/レディース）</p>
+<p class="g_size2">カラー：ブラック、オフホワイト、ネイビー、レッド、ラベンダー（レディースのみ）、カーキ（メンズのみ）</p>
+<p class="g_size2">サイズ：S、M、L、LL</p>
+<p class="g_kakaku">各9,900円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">秋冬の定番パジャマに、スウェットが新登場。血行促進繊維「VITALTECH®」を使用した、秋冬にぴったりのスウェットパジャマです。適度な厚みがありながら軽やかな着心地で、春先まで快適に楽しめます。コットン67％のやさしい肌当たりで、毎日の眠りを心地よく包み込む一着です。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10312/" target="_blank">
+<img src="img/g_item/f09.webp" alt="TSUTAYA BOOKSTORE<br>MARUNOUCHI">
+</a>
+<div class="g_item_com">
+<p class="g_shop2">TSUTAYA BOOKSTORE<br>MARUNOUCHI</p>
+<p class="g_floor">丸ビル 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">SUBU</p>
+<p class="g_size2">左｜カラー：ドット<br></p>
+<p class="g_size2">右｜カラー：ラベンダー<br>
+サイズ：0,1,2,3</p>
+<p class="g_kakaku">各5,280円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">ダウンのような暖かさとクッション性のある履き心地で、ちょっとした外出からお家時間まで、冬の日常に寄り添ってくれます。<br>
+新作カラーの「ラベンダー」と「ドット」をセレクト。冬の装いのアクセントになる遊び心のあるカラーで、性別や年代を問わず贈りやすいのも魅力です。</p>
+</div>
+</div>
+
+
+<div class="g_item_box">
+<a href="/tenants/1067/" target="_blank">
+<img src="img/g_item/f08.webp" alt="ノーリーズ">
+</a>
+<div class="g_item_com">
+<p class="g_shop">ノーリーズ</p>
+<p class="g_floor">丸ビル 3F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">上｜ヘアリーＶネックカーディガン</p>
+<p class="g_size2 pc">カラー：ミント</p>
+<p class="g_size2 pc">サイズ：ワンサイズ</p>
+<p class="g_size2x mb">カラー：ミント</p>
+<p class="g_size2x mb">サイズ：ワンサイズ</p>
+<p class="g_kakaku pc">27,500円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">27,500円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">下｜グリッターシャギーミニトートポシェット</p>
+<p class="g_size2 pc">カラー：ゴールド</p>
+<p class="g_size2 pc">サイズ：ワンサイズ</p>
+<p class="g_size2x mb">カラー：ゴールド</p>
+<p class="g_size2x mb">サイズ：ワンサイズ</p>
+<p class="g_kakaku pc">15,400円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">15,400円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">上｜上質なウールにフォックス糸を30%ブレンドした、ふんわりと高級感のあるニット。ゆったりとしたシルエットで、シャツやブラウスとのレイヤードも楽しめ、幅広い着こなしに活躍する一枚です。</p>
+<p class="g_comment">下｜キラキラのシャギーがポイントのミニバッグです。ショルダーストラップ付き。
+シーズンムードを盛り上げてくれるアイテムです。（11月下旬発売開始予定）
+</p>
+</div>
+</div>
+
+
+<div class="g_item_box">
+<a href="/tenants/20071/" target="_blank">
+<img src="img/g_item/f10.webp" alt="PYRENEX 丸の内店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">PYRENEX 丸の内店</p>
+<p class="g_floor">丸ビル 3F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">SERRES</p>
+<p class="g_size2">カラー：DEEP INK</p>
+<p class="g_size2">サイズ：38</p>
+<p class="g_kakaku">132,000円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">フェミニンなラインシルエットが美しいロングダウンコート「セール」。上質なフレンチダックダウンによる高い保温性に加え、すっきりとしたフォルムやフリース裏地付きポケットなど、機能性にもこだわった上質な一着です。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<img src="img/g_item/f11.webp" alt="Aer">
+<div class="g_item_com">
+<p class="g_shop">Aer</p>
+<p class="g_floor">丸ビル 3F　12.4(金)OPEN予定</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">City Pack 2</p>
+<p class="g_size2">カラー：ブラック</p>
+<p class="g_kakaku">31,900円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">City Pack 2は、現代のシティーライフ向けにデザインされたバックパックです。スマートな外観ながら、日々の必需品を整理して収納できる機能的なポケットを備えています。人間工学に基づいたハーネスシステムにより一日中快適に使用でき、素材には耐久性に優れた1680Dコーデュラバリスティックナイロンを使用しています。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10136/" target="_blank">
+<img src="img/g_item/f12.webp" alt="BRIEFING">
+</a>
+<div class="g_item_com">
+<p class="g_shop">BRIEFING</p>
+<p class="g_floor">丸ビル 3F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">2WAY バッグ</p>
+<p class="g_size2">カラー：ブラック</p>
+<p class="g_size2">サイズ：フリー</p>
+<p class="g_kakaku">73,700円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">ビジネスシーンで活躍する、手持ちとバックパックの2WAY仕様。キャリーケースのハンドルに通せる機能も備え、出張や旅行にも便利なバッグです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10110/" target="_blank">
+<img src="img/g_item/f13.webp" alt="JINS 丸の内店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">JINS 丸の内店</p>
+<p class="g_floor">丸ビル 3F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">Combination Titanium</p>
+<p class="g_size2">カラー：286(ブラウンデミ)</p>
+<p class="g_kakaku">13,900円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">JINS人気No.1のコンビチタニウム。お顔の見え方、快適性を追求した黄金比アイウェア。<br>
+細身のテンプルは、しなやかなフィット感をもたらすβチタン製の上質な艶感と樹脂素材の彩りが調和した、オン＆オフ使える洗練されたデザインとなっております。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/9727/" target="_blank">
+<img src="img/g_item/f14.webp" alt="KURA CHIKA">
+</a>
+<div class="g_item_com">
+<p class="g_shop">KURA CHIKA<br>by PORTER MARUNOUCHI</p>
+<p class="g_floor">丸ビル 3F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">PORTER/CALM　LONG WALLET</p>
+<p class="g_size2">カラー：キャメル</p>
+<p class="g_size2">サイズ：横200mm×高さ110mm</p>
+<p class="g_kakaku">42,900円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">ふっくらと柔らかな質感のウォレットシリーズです。内装にファスナーポケットや複数のカード段があり、紙幣やカードが見やすく整理・収納がしやすい仕様です。</p>
+</div>
+</div>
+
+
+<div class="g_item_box">
+<a href="/tenants/10207/" target="_blank">
+<img src="img/g_item/f15.webp" alt="Mila Owen">
+</a>
+<img src="img/suuryou.webp" class="g_gentei1">
+<div class="g_item_com">
+<p class="g_shop">Mila Owen</p>
+<p class="g_floor">丸ビル 3F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">左｜ツイストフリンジストール</p>
+<p class="g_size2">カラー：アイボリー、ベージュ、オレンジ、チェック</p>
+<p class="g_kakaku pc">6,930円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">6,930円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">右｜ウールカシミヤVネックニット</p>
+<p class="g_size2">カラー：ホワイト、グレー、レッド、ブラウン</p>
+<p class="g_kakaku pc">13,970円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">13,970円<span class="g_zei">(税込)</span></p>
+<p class="g_size2 pc">サイズ：フリー</p>
+<p class="g_size2ee mb">サイズ：フリー</p>
+<p class="g_comment">左｜ツイストになったフリンジがアクセントで、さっと巻くだけでサマになるサイズ感。素材はやや毛足の長い、温かみのある織り生地が特徴。ふっくらとボリュームがあります。</p>
+<p class="g_comment">右｜上質なウールカシミヤ素材を、贅沢に編み立てたニットです。高級感のあるきれいな表面感と、リッチな厚みが、ラグジュアリーな一枚。</p>
+</div>
+</div>
+
+
+<div class="g_item_box">
+<a href="/tenants/20136/" target="_blank">
+<img src="img/g_item/f16.webp" alt="BONAVENTURA">
+</a>
+<div class="g_item_com">
+<p class="g_shop">BONAVENTURA</p>
+<p class="g_floor">丸ビル 2F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">キーリング</p>
+<p class="g_size2">展開：ツリー・スター・ハート・スノーマン・リボン</p>
+<p class="g_kakaku">各19,800円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">ふっくらとしたフォルムが上品でかわいらしい印象のBONAVENTURAのキーリング。バッグやポーチ、対応のiPhoneケースに付けるだけで、華やかなフェミニンな印象に。ジンジャーマンやツリーなど、季節感を感じながら自分らしいコーディネートをお楽しみいただけます。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/1048/" target="_blank">
+<img src="img/g_item/f17.webp" alt="ガリャルダガランテ">
+</a>
+<div class="g_item_com">
+<p class="g_shop">ガリャルダガランテ</p>
+<p class="g_floor">丸ビル 2F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">コート</p>
+<p class="g_size2">カラー：ライトベージュ、ブラウン、ブラック</p>
+<p class="g_kakaku pc">74,800円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">74,800円<span class="g_zei">(税込)</span></p>
+<p class="g_size2ee mb">販売期間 : 11.15(日)～販売開始</p>
+<p class="g_comment">袖のボリュームが目を引くチェスターコート。程よい遊び心とこなれ感を添えるコクーンスリーブがポイントです。チェスターコートならではの着回しやすさも魅力です。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/9757/" target="_blank">
+<img src="img/g_item/f18.webp" alt="アルアバイル">
+</a>
+<div class="g_item_com">
+<p class="g_shop">アルアバイル</p>
+<p class="g_floor">丸ビル B1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">FOXバケットワンショルダー</p>
+<p class="g_size2">カラー：ブラウン</p>
+<p class="g_size2">サイズ：ワンサイズ</p>
+<p class="g_kakaku">19,800円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">エコフォックスファーが目を引く、秋冬シーズンにぴったりのワンショルダーバッグ。ボリューム感のある豊かな毛並みと深みのあるダークブラウンが、季節感と華やかさを添え、存在感がありながらも上品な印象を演出します。エコフォックスファーのやわらかな表情に、細身のショルダーストラップとレザー調のベルト、ゴールドカラーの金具がアクセントを添え、幅広いコーディネートに活躍します。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/9706/" target="_blank">
+<img src="img/g_item/f19.webp" alt="ACOAL The Store 丸の内店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">WACOAL The Store 丸の内店</p>
+<p class="g_floor">丸ビル B1F</p>
+<img src="img/line_f.webp" class="g_line">
+
+<p class="g_item">ブラジャー</p>
+<p class="g_size2">カラー：4色展開</p>
+<p class="g_size2">サイズ：Bカップ〜Iカップ</p>
+<p class="g_kakaku pc">17,600円〜<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">17,600円〜<span class="g_zei">(税込)</span></p>
+
+<p class="g_itemqq">Tバックショーツ</p>
+<p class="g_size2">カラー：4色展開</p>
+<p class="g_size2">サイズ：M〜Lサイズ</p>
+<p class="g_kakaku pc">7,480円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">7,480円<span class="g_zei">(税込)</span></p>
+
+<p class="g_itemqq">ガーターベルト</p>
+<p class="g_size2">カラー：4色展開</p>
+<p class="g_size2">サイズ：Mサイズ</p>
+<p class="g_kakaku pc">10,450円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">10,450円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">古代ヨーロッパで行われた冬至の『光の祝祭』から着想を得たコレクション。ホリデーシーズンにあなたを輝かせる星の刺繍やスワロフスキー、クリスタルの輝きを散りばめたゴージャスなデザインに、ベロア生地のアクセントがリュクスな美しさを叶えます。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/20076/" target="_blank">
+<img src="img/g_item/f20.webp" alt="ファミリア">
+</a>
+<div class="g_item_com">
+<p class="g_shop">ファミリア</p>
+<p class="g_floor">丸ビル B1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">バッグ</p>
+<p class="g_size2">カラー：アイボリー</p>
+<p class="g_size2">サイズ：000</p>
+<p class="g_kakaku">27,500円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">アイボリーを基調としたファミリアオリジナルのファンシーツイードに、ふわふわで柔らかい肌ざわりのエコファーを組み合わせた上品で華やかなバッグ。裏地は光沢感のあるワインレッドカラーのサテン生地を差し色に効かせました。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/1266/" target="_blank">
+<img src="img/g_item/f21.webp" alt="ウィム ガゼット 丸の内">
+</a>
+<div class="g_item_com">
+<p class="g_shop">ウィム ガゼット 丸の内</p>
+<p class="g_floor">丸ビル B1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">エナメルバニティバッグ</p>
+<p class="g_size2">カラー：ブラック、ボルドー</p>
+<p class="g_kakaku">25,300円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">艶やかなエナメルが目を引く、華やかなバニティバッグ。コーディネートのアクセントとして活躍します。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10261/" target="_blank">
+<img src="img/g_item/f22.webp" alt="クラシコ 丸の内">
+</a>
+<div class="g_item_com">
+<p class="g_shop">クラシコ 丸の内</p>
+<p class="g_floor">新丸ビル 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">上｜アクセサリー：スリムペンケース・SUEDE</p>
+<p class="g_kakaku pc">5,390円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">5,390円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">中｜ラップバック・SUEDE</p>
+<p class="g_kakaku pc">13,090円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">13,090円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">下｜ペンケース・SUEDE</p>
+<p class="g_kakaku pc">7,590円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">7,590円<span class="g_zei">(税込)</span></p>
+<p class="g_size2 pc">カラー：ピンク、ブラック<br>
+サイズ：フリー</p>
+<p class="g_size2ee mb">カラー：ピンク、ブラック<br>
+サイズ：フリー</p>
+<p class="g_comment">上｜ペンをすっきり収納でき、ペン先による衣服の汚れも防げるクラシコオリジナルのペンケース。胸ポケットからのぞく山形のカーブが、スタイリングのアクセントになります。</p>
+<p class="g_comment">中｜仕事に欠かせない小物や聴診器をまとめて収納できる、クラシコオリジナルのラップバッグ。</p>
+<p class="g_comment">下｜仕事に欠かせない小物をまとめて収納できる、クラシコオリジナルのペンケース。肩掛けや腰ポケットに入れて使える2WAY仕様で、持ち運びにも便利です。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/9656/" target="_blank">
+<img src="img/g_item/f23.webp" alt="テネリータ">
+</a>
+<img src="img/suuryou.webp" class="g_gentei1">
+<div class="g_item_com">
+<p class="g_shop">テネリータ</p>
+<p class="g_floor">新丸ビル 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">左｜ヘアタオル</p>
+<p class="g_size2">カラー：ルビーレッド</p>
+<p class="g_size2">サイズ：約52×30cm</p>
+<p class="g_kakaku pc">5,500円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">5,500円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">右｜超甘撚りフェイスタオル</p>
+<p class="g_size2">カラー：グリーン</p>
+<p class="g_size2">サイズ：約40×80cm</p>
+<p class="g_kakaku pc">3,520円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">右｜3,520円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuqq">BOX代｜550円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">左｜やわらかなパイルが髪をやさしく包み込むヘアタオル。クリスマス限定カラーとして、ルビーレッドとグリーンの2色をご用意しました。</p>
+<p class="g_comment">右｜しっとりと柔らかな肌触りが魅力の超甘撚りフェイスタオル。紫みを帯びた深みのあるルビーレッドと、鮮やかで深みのあるグリーンが、ホリデーシーズンを彩ります。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/20052/" target="_blank">
+<img src="img/g_item/f24.webp" alt="NANGA SHOP MARUNOUCHI SHIN MARUNOUCHI BUILDING">
+</a>
+<div class="g_item_com">
+<p class="g_shop">NANGA SHOP MARUNOUCHI<br>SHIN MARUNOUCHI BUILDING</p>
+<p class="g_floor">新丸ビル 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">AURORA TEX DOWN JACKET IBUKI</p>
+<p class="g_size2">カラー：ブラック、グレー、パープル</p>
+<p class="g_size2">サイズ：S、M、L、XL、XXL</p>
+<p class="g_kakaku">66,000円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">ナンガの日本製フラッグシップモデル。表地にはオーロラテックス®を使用し、立体的なフォルムがスタイリッシュな印象を演出するダウンジャケットです。</p>
+</div>
+</div>
+
+
+<div class="g_item_box">
+<a href="/tenants/20087/" target="_blank">
+<img src="img/g_item/f25.webp" alt="クラークス">
+</a>
+<div class="g_item_com">
+<p class="g_shop">クラークス</p>
+<p class="g_floor">新丸ビル 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">Torhill Bee（トーヒルビー）</p>
+<p class="g_size2">左｜Warm Sand Suede<br>
+右｜BRN Animal Print</p>
+<p class="g_size2">カラー：ベージュ、茶系</p>
+<p class="g_size2">サイズ：UK4（23cm）</p>
+<p class="g_size2">※サイズは店舗の在庫状況により異なります。</p>
+<p class="g_kakaku">20,900円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">レディースの定番モデル「Torhill Bee」から、シーズナルカラーが登場。生産数の少ないカラーなので、ホリデーシーズンの足元を彩る一足としてぜひお早めに。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/4439/" target="_blank">
+<img src="img/g_item/f26.webp" alt="TSUCHIYA KABAN">
+</a>
+<div class="g_item_com">
+<p class="g_shop">TSUCHIYA KABAN</p>
+<p class="g_floor">新丸ビル 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">左｜ビークル フォールディングウォレット</p>
+<p class="g_size2 pc">カラー：スモーキーブラウン</p>
+<p class="g_size2x mb">カラー：スモーキーブラウン</p>
+<p class="g_kakaku pc">33,000円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">33,000円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">右｜Gusset code 2wayミニファスナートート</p>
+<p class="g_size2 pc">カラー：ブラック</p>
+<p class="g_size2x mb">カラー：ブラック</p>
+<p class="g_kakaku pc">104,500円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">104,500円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">右｜土屋鞄の「Gusset」シリーズが、現代のきれいめスタイルに寄り添うデザインへアップデート。象徴的な金具や自立する上品なフォルムはそのままに、上質な革とスウェード調の内装で仕立てた「2WAYミニファスナートート」。手持ちと肩掛けの2WAY仕様で、フォーマルからカジュアルまで幅広い装いにマッチします。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/7318/" target="_blank">
+<img src="img/g_item/f27.webp" alt="ZERO HALLIBURTON 新丸ビル店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">ZERO HALLIBURTON 新丸ビル店</p>
+<p class="g_floor">新丸ビル 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">ZH Compact Sling</p>
+<p class="g_size2">サイズ：各21×14×7cm</p>
+<p class="g_kakaku">上（シルバー）｜55,000円<span class="g_zei">(税込)</span></p>
+<p class="g_kakaku">下（ブラック）｜49,500円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">ポリカーボネート製のミニショルダーシリーズ。 ブランドのアイコンであるダブルリブを配したシンプルでスタイリッシュなデザインが特徴。ワンタッチ開閉式のロックで小物の出し入れが容易に行えます。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/4436/" target="_blank">
+<img src="img/g_item/f28.webp" alt="フレッドペリー">
+</a>
+<div class="g_item_com">
+<p class="g_shop">フレッドペリー</p>
+<p class="g_floor">新丸ビル 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">M3574</p>
+<p class="g_size2">M3574-75C-M</p>
+<p class="g_kakaku">19,800円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">ハーフジップデザインのスウェット。なめらかな見た目とソフトな肌触りが特徴の裏毛スウェットを使用。プレーンなボディに、袖口のティップラインがアクセントを添えます。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10275/" target="_blank">
+<img src="img/g_item/f29.webp" alt="TENTIAL 丸の内">
+</a>
+<div class="g_item_com">
+<p class="g_shop">TENTIAL 丸の内</p>
+<p class="g_floor">新丸ビル 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">BAKUNE ベロア(上下セット)</p>
+<p class="g_kakaku">33,880円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">高級感あるたたずまいと保温性を兼ね備えた、「BAKUNE ベロア」。やわらかな肌触りが特徴のトリコットベロア生地を使用しています。大切な方への冬のギフトにもおすすめの1着です。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/4443/" target="_blank">
+<img src="img/g_item/f30.webp" alt="sot 東京">
+</a>
+<img src="img/suuryou.webp" class="g_gentei1">
+<div class="g_item_com">
+<p class="g_shop">sot 東京</p>
+<p class="g_floor">新丸ビル 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">上｜プエブロレザーテキスト<br>ショートウォレット（小銭あり）</p>
+<p class="g_kakaku pc">28,600円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">28,600円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">下｜プエブロレザーテキストカード<br>ショートウォレット（小銭無し）</p>
+<p class="g_kakaku pc">27,500円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">27,500円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">左｜プエブロレザーテキストカードケース</p>
+<p class="g_kakaku pc">16,500円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">16,500円<span class="g_zei">(税込)</span></p>
+<p class="g_size2 pc">カラー：グリーン</p>
+<p class="g_size2ee mb">カラー：グリーン</p>
+<p class="g_comment">イタリア「バダラッシー社」のプエブロをベースにしたレザー。通常のプエブロは、表面を真鍮ブラシで毛羽立たせたザラザラとした質感が特徴ですが、「プエブロテキスト」は麻袋のテクスチャーを型押しした独特な表情が魅力です。型押しの凹凸によって経年変化に差が生まれ、立体感のある風合いを楽しめます。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/9660/" target="_blank">
+<img src="img/g_item/f31.webp" alt="ニールズヤード レメディーズ">
+</a>
+<img src="img/suuryou.webp" class="g_gentei1">
+<div class="g_item_com">
+<p class="g_shop">ニールズヤード レメディーズ</p>
+<p class="g_floor">新丸ビル 3F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">ワイルドローズ ラディアンス コレクション</p>
+<p class="g_size2">赤いプロモーション箱入り<br>
+ワイルドローズビューティバーム クロス無し50g<br>
+ローズウォーター200ml<br>
+ローズフェイシャルウォッシュ25ml<br>
+ワイルドローズグロウクリーム15ml<br>
+オードパルファン ローズ8ml<br>
+ディスペンサー<br>
+専用ボックス入り</p>
+<p class="g_kakaku">18,150円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">人気のワイルドローズビューティバームをはじめ、ローズウォーターやフェイシャルウォッシュ、華やかなローズの香りを楽しめるフレグランスまで。肌を丁寧にケアしながら、ワイルドローズの豊かな香りに包まれる、クリスマスだけの特別なコレクションです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10168/" target="_blank">
+<img src="img/g_item/f32.webp" alt="BAUM新丸ビル店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">BAUM新丸ビル店</p>
+<p class="g_floor">新丸ビル 3F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">左｜オードトワレ ノーザン フォレスト</p>
+<p class="g_size2 pc">容量：60ml</p>
+<p class="g_size2x mb">容量：60ml</p>
+<p class="g_kakaku pc">19,800円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">19,800円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">右｜アロマティック ハンドクリーム n<br class="pc">ノーザン フォレスト</p>
+<p class="g_size2 pc">容量：75g</p>
+<p class="g_size2x mb">容量：75g</p>
+<p class="g_kakaku pc">3,850円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">3,850円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">幻想的な極夜に広がる白銀の世界。北欧の森にほのかに漂う、凛としたスパイシーな香りのオードトワレとハンドクリーム。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10373/" target="_blank">
+<img src="img/g_item/f33.webp" alt="アクタス・丸の内店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">アクタス・丸の内店</p>
+<p class="g_floor">新丸ビル 3F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">CULTI | THE 100ml ディフューザー STILE</p>
+<p class="g_size2">容量：100ml</p>
+<p class="g_kakaku">6,930円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">イタリアのフレグランスブランド「 CULTI (クルティ)」のウッドスティック式のルームフレグランス。 「THE（テ）」は、煎茶やベルガモットなどをブレンドした、甘く香る煎茶の香りが日本人に馴染みやすい人気の香りです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10304/" target="_blank">
+<img src="img/g_item/f34.webp" alt="( Epoi )">
+</a>
+<div class="g_item_com">
+<p class="g_shop">( Epoi )</p>
+<p class="g_floor">新丸ビル 3F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">フラグメントケース</p>
+<p class="g_size2">カラー：エクリュ、ブラック、トープ、チーク、ブルージーン、<br>バイオレット</p>
+<p class="g_size2">サイズ：縦7.5cm×横13.5cm×厚さ1.5cm</p>
+<p class="g_kakaku">各27,500円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">ふっくらとした触感のドイツシュリンクレザーを使用したフラグメントケース。
+片マチ仕様のLファスナータイプで、取り外し可能なキーチェーン付きです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/1058/" target="_blank">
+<img src="img/g_item/f36.webp" alt="ザ・コンランショップ 丸の内店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">ザ・コンランショップ 丸の内店</p>
+<p class="g_floor">新丸ビル 3F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">トーラス ポータブルランプ／パウダーブルー</p>
+<p class="g_size2">カラー：ブラック 、コバルトブルー</p>
+<p class="g_size2">サイズ：横150mm×厚さ150mm×高さ185mm</p>
+<p class="g_size2">重量：1.2kg</p>
+<p class="g_size2">素材ベース: パウダーコートスチール、シェードガラス</p>
+<p class="g_kakaku">35,200円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">The Conran Shop（ザ・コンランショップ ）オリジナルデザインのトーラス ポータブルランプは、シンプルな美しさと日常に寄り添う高い汎用性を兼ね備えた照明です。
+オパールガラスのシェードからこぼれるやわらかな光が、空間をあたたかく包み込みます。
+持ち運びができるポータブル仕様のため、ダイニングでの食事やホームパーティー、書斎での読書やリビングでのリラックスタイムなど、暮らしのさまざまなシーンで活躍します。</p>
+<p class="g_comment">
+・電球交換：不可<br>
+・電源方式：プラグ USB（Type-C マグネット式アダプター）</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/4342/" target="_blank">
+<img src="img/g_item/f37.webp" alt="イソップ 新丸ビル店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">イソップ 新丸ビル店</p>
+<p class="g_floor">新丸ビル 3F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">アームズ アウトトレッチド<br>
+・エレオス アロマティック ハンドバーム<br>
+・アン ドラム アロマティック ハンドバーム<br>
+・レバレンス ハンドバーム</p>
+<p class="g_size2">容量：各30ml</p>
+<p class="g_kakaku">6,820円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">ハンドバームのトリオが、大切な手にうるおいを与え、すこやかに保ちます。<br>
+香り豊かな3種類のハンドバームをポータブルサイズで揃えたこのギフトセットは、日々頑張る手への感謝や気遣いを形にして伝えます。料理人、職人、陶芸家、画家など、手を使うさまざまな方にふさわしい贈り物です。
+</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/4331/" target="_blank">
+<img src="img/g_item/f38.webp" alt="モルトンブラウン 新丸ビル店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">モルトンブラウン 新丸ビル店</p>
+<p class="g_floor">新丸ビル 3F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">ストッキングフィラーコレクション</p>
+<p class="g_size2">サイズ：横幅318mm×深さ203mm×高さ42mm</p>
+<p class="g_kakaku">9,570円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">10種のバス＆シャワージェルを試せるトラベルサイズのセット。シトラスやアロマティック、マリンノート、ウッディなど、バリエーション豊かな香りを詰め合わせました。バスタブに注いで泡立てれば、バブルバスとしても楽しめます。気分やシーンに合わせて香りを選びながら、毎日のバスタイムを心躍るひとときに。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/4323/" target="_blank">
+<img src="img/g_item/f39.webp" alt="MCS Marunouchi Cosmetics Selection">
+</a>
+<div class="g_item_com">
+<p class="g_shop">MCS Marunouchi Cosmetics Selection</p>
+<p class="g_floor">新丸ビル 3F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">エレガンス ラ プードル オートニュアンス</p>
+<p class="g_size2">カラー：全8色</p>
+<p class="g_kakaku">13,200円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">美しく計算された5色のペールカラーがブレンドすることで肌に透明感を与えてくれます。バリエーション豊富で印象や肌悩みに合わせて選べます。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/9700/" target="_blank">
+<img src="img/g_item/f40.webp" alt=">Dr. Vranjes Marunouchi">
+</a>
+<div class="g_item_com">
+<p class="g_shop">Dr. Vranjes Marunouchi</p>
+<p class="g_floor">新丸ビル 3F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">左｜500 D GIFT SET アルベロディ<br>ナターレ 500ml</p>
+<p class="g_kakaku pc">21,120円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">21,120円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">右｜ロッソ ノービレ ハンドソープ 410ml</p>
+<p class="g_kakaku pc">6,600円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">6,600円<span class="g_zei">(税込)</span></p>
+<p class="g_size2 pc">カラー：全8色</p>
+<p class="g_size2ee mb">カラー：全8色</p>
+<p class="g_comment">クリスマスツリーを意味する「アルベロ ディ ナターレ」は、ホリデーシーズンを彩る繊細で情感豊かな香り。トスカーナの赤ワインに着想を得た「ロッソ ノービレ」のハンドソープとともに、冬のひとときを香り豊かに彩る特別なギフトです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/4217/" target="_blank">
+<img src="img/g_item/f41.webp" alt="BRITISH MADE 丸の内店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">BRITISH MADE 丸の内店</p>
+<p class="g_floor">新丸ビル 2F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">中判ストール</p>
+<p class="g_kakaku">73,700円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">ノックモア柄の落ち着いたチェックが、クラシックな雰囲気を演出。ネイビーとアイボリーの上品な配色が魅力で、秋冬の装いに洗練されたアクセントを加えます。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/4215/" target="_blank">
+<img src="img/g_item/f42.webp" alt="evam eva 丸の内店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">evam eva 丸の内店</p>
+<p class="g_floor">新丸ビル 2F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">左｜seamless cashmere arm warmer</p>
+<p class="g_kakaku pc">13,200円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">13,200円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">右｜seamless cashmere cap</p>
+<p class="g_kakaku pc">14,850円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">14,850円<span class="g_zei">(税込)</span></p>
+<p class="g_size2 pc">カラー：モカ、ライトグレー、チャコール</p>
+<p class="g_size2ee mb">カラー：モカ、ライトグレー、チャコール</p>
+<p class="g_size2">サイズ：フリー</p>
+
+<p class="g_comment">太めのカシミヤ糸を使用した、ふんわりやわらかなカシミヤ小物。あたたかく心地よい着け心地で、寒い時期にぴったりです。自宅で洗えるのもうれしいポイント。毎年、贈り物にも好評の人気シリーズです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/4216/" target="_blank">
+<img src="img/g_item/f43.webp" alt="フェリージ 丸の内店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">フェリージ 丸の内店</p>
+<p class="g_floor">新丸ビル 2F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">左｜9248/LD FOREST GREEN</p>
+<p class="g_size2">カラー：BORDEAUX、COBALT BLUE、ASPHALT、<br>FOREST GREEN、TAUPE</p>
+<p class="g_kakaku pc">42,900円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">42,900円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">右｜9333/DS+OS+A003 ORANGE</p>
+<p class="g_size2">カラー：BLACK、BLUE、MARRONE、L.GREEN、ORANGE</p>
+<p class="g_kakaku pc">157,300円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">157,300円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">左｜コイル状のノットをモチーフにした、精緻なつくりのキーリング。
+手のひらに収まるサイズ感で、手になじむ使い心地も魅力です。</p>
+<p class="g_comment">右｜流麗な円弧を描くレザーハンドルと、丸みのある立体的なフォルムが、洗練されたクラフツマンシップを感じさせるブランドのアイコンバッグ。イタリアンナイロンは軽量で耐久性に優れ、シルクのような上品な光沢を兼ね備えています。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10328/" target="_blank">
+<img src="img/g_item/f44.webp" alt="ダヴィネス">
+</a>
+<img src="img/suuryou.webp" class="g_gentei1">
+<div class="g_item_com">
+<p class="g_shop">ダヴィネス</p>
+<p class="g_floor">新丸ビル 2F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">ラブ コフレ</p>
+<p class="g_size2">ラブ シャンプー、ラブ コンディショナー 、リーブインマスク<br>ピッコロ、ルネッサンス サークル</p>
+<p class="g_kakaku">11,440円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">くせやうねりを整え、しなやかな髪に導くラブシリーズのシャンプー、コンディショナーと髪の修復・保護・質感コントロールができるヘアミルク、ダメージヘアを補修するヘアマスクがついたクリスマス限定コフレ。日本限定のトートバッグつき。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/5051/" target="_blank">
+<img src="img/g_item/f45.webp" alt="エポカ ザ ショップ丸の内">
+</a>
+<div class="g_item_com">
+<p class="g_shop">エポカ ザ ショップ丸の内</p>
+<p class="g_floor">新丸ビル 2F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">バッグ</p>
+<p class="g_size2 pc">左｜カラー：ブラウン</p>
+<p class="g_size2ee mb">左｜カラー：ブラウン</p>
+<p class="g_size2">サイズ：横幅29cm×高さ29cm×マチ9cm</p>
+<p class="g_kakaku pc">38,500円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">38,500円<span class="g_zei">(税込)</span></p>
+<p class="g_size2 pc">右｜カラー：ピンク</p>
+<p class="g_size2ee mb">右｜カラー：ピンク</p>
+<p class="g_size2">サイズ：横幅28cm×高さ15cm</p>
+<p class="g_kakaku pc">40,700円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">40,700円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">左｜ミンクのような滑らかな風合いが魅力のシンセティックファートートバッグです。レザーロープショルダーとゴールド金具が上品なアクセント。サイドホックでフォルムの変化も楽しめます。</p>
+<p class="g_comment">右｜スペイン製の上質なグリッター素材を使用したフラットミニクラッチバッグです。繊細な輝きがスタイリングに華やかさを添え、アクセサリーのような洗練された印象に。取り外し可能なストラップ付きです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/4206/" target="_blank">
+<img src="img/g_item/f46.webp" alt="decora TOKYO">
+</a>
+<div class="g_item_com">
+<p class="g_shop">decora TOKYO</p>
+<p class="g_floor">新丸ビル 2F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">YELLOWS PLUS / MIZUKI<br>（イエローズプラス / ミズキ）</p>
+<p class="g_size2">カラー：Black pattern 、silver</p>
+<p class="g_kakaku">183,700円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">希少な天然バッファローホーンを贅沢に使用した「MIZUKI」。自然が生み出す唯一無二の表情と、上品な光沢が魅力です。クラウンパントシェイプの洗練されたデザインと、驚くほど軽やかな掛け心地をお楽しみいただけます。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10255/" target="_blank">
+<img src="img/g_item/f47.webp" alt="MONOLITH MARUNOUCHI">
+</a>
+<div class="g_item_com">
+<p class="g_shop">MONOLITH MARUNOUCHI</p>
+<p class="g_floor">新丸ビル 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">BACKPACK STANDARD NEUTRAL M BLACK</p>
+<p class="g_size2">カラー：ブラック</p>
+<p class="g_size2">サイズ：M</p>
+<p class="g_kakaku">28,600円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">SOLOTEX<sup>®</sup>素材の柔らかく軽やかな仕上がりと、しなやかな生地感が魅力。スマートフォンへスムーズにアクセスできるマグネットポケットや、必要最低限のオーガナイザーを備え、快適な使い心地を実現。気負わず使えて、どんな装いにもフィットするバックパックです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/2015/" target="_blank">
+<img src="img/g_item/f57.webp" alt="丸善・丸の内本店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">丸善・丸の内本店</p>
+<p class="g_floor">丸の内オアゾ 4F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">パーカー インジェニュイティ ボールペン</p>
+<p class="g_size2">カラー：ブラックGT、ダークブルーGT、ブラックCT、ブラックBT</p>
+<p class="g_kakaku">22,000円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">重厚感のある佇まいが、信頼と品格を感じさせるボールペン。ビジネスシーンに寄り添う、長く愛用したくなる一本です。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/9561/" target="_blank">
+<img src="img/g_item/f58.webp" alt="マリネッラ ナポリ 丸の内">
+</a>
+<div class="g_item_com">
+<p class="g_shop">マリネッラ ナポリ 丸の内</p>
+<p class="g_floor">丸の内ブリックスクエア 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">レギュラー ソリッドタイ</p>
+<p class="g_size2">カラー：ネイビー、パープル、マリネッラブルー</p>
+<p class="g_kakaku">35,200円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">シルク素材にこだわり、熟練職人の手仕事で仕立てられたネクタイ。自然な立体感と結びやすさに定評があり、素材と仕立ての良さを存分に感じられるソリッドタイです。大切な方への贈り物にもおすすめです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10282/" target="_blank">
+<img src="img/g_item/f59.webp" alt="Officine Universelle Buly">
+</a>
+<div class="g_item_com">
+<p class="g_shop">Officine Universelle Buly</p>
+<p class="g_floor">丸の内ブリックスクエア 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">スティロ・ア・ビーユ・オドリフェラン</p>
+<p class="g_size2">香調：全3種</p>
+<p class="g_kakaku">21,670円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">香りとファンタジーが融合した、遊び心あふれる逸品。ギョーシェ彫のペン型ホルダーにおさめた芳醇なパフュームオイルは、紙上をなめらかにすべる筆先のように、手首や首筋、デコルテの曲線にも塗布しやすいロールオンタイプです。軽量で洗練されたデザインと、スマートに持ち運べるサイズも魅力です。お気に入りの香りの余韻が、1日を通してあなたに寄り添います。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/9101/" target="_blank">
+<img src="img/g_item/f60.webp" alt="ランド オブ トゥモロー 丸の内店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">ランド オブ トゥモロー 丸の内店</p>
+<p class="g_floor">丸の内ブリックスクエア 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">上｜LOEWE WALLET</p>
+<p class="g_size2 pc">カラー：BEG、PNK ほか、カラー展開あり</p>
+<p class="g_size2x mb">カラー：BEG、PNK ほか、カラー展開あり</p>
+<p class="g_kakaku pc">88,000円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">88,000円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">中・下｜LOEWE COIN CARDHORDER</p>
+<p class="g_size2 pc">カラー：PNK、BRN</p>
+<p class="g_size2x mb">カラー：PNK、BRN</p>
+<p class="g_kakaku pc">各55,000円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">各55,000円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">上｜ソフトグレインカーフスキンを使用したトライフォールドウォレット。カードスロット6つ有り。</p>
+<p class="g_comment">中・下｜グレインカーフスキンを使用した定番のコインカードホルダー。フロントにエクストラカードホルダー。<br>
+※デザインは無くなる可能性がございます。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/9542/" target="_blank">
+<img src="img/g_item/f55.webp" alt="THE NORTH FACE FLIGHT TOKYO">
+</a>
+<div class="g_item_com">
+<p class="g_shop">THE NORTH FACE FLIGHT TOKYO</p>
+<p class="g_floor">iiyo!!（イーヨ!!） 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">Red Run Pro Glove</p>
+<p class="g_size2">カラー：ブラック</p>
+<p class="g_size2">サイズ：S、M、L</p>
+<p class="g_kakaku">8,800円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">ランニングなどのアクティビティからデイリーユースまで、幅広いシーンで活躍するグローブ。防風性に優れた「Pertex Quantum ECO」を表地に、中わたには「THERMOBALL Bio」を使用し、高い保温性とやわらかな着用感を実現しています。タッチスクリーン対応に加え、指先のスリット仕様でスマートフォンの操作もスムーズです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/20081/" target="_blank">
+<img src="img/g_item/f56.webp" alt="ウイルソン 東京丸の内ブランドストア">
+</a>
+<div class="g_item_com">
+<p class="g_shop">ウイルソン 東京丸の内ブランドストア</p>
+<p class="g_floor">iiyo!!（イーヨ!!） 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">パークサイドクルー (Sweat)</p>
+<p class="g_size2">カラー：サンド、ネイビー</p>
+<p class="g_size2">サイズ：M</p>
+<p class="g_kakaku">各13,200円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">肌触りの良いフレンチテリー生地を使用した、オン・オフ問わず着用できるアイテムです。ユニセックスで着用でき、色違いでもお楽しみいただけます。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10270/" target="_blank">
+<img src="img/g_item/f50.webp" alt="Paraboot 丸の内店">
+</a>
+<img src="img/suuryou.webp" class="g_gentei1">
+<div class="g_item_com">
+<p class="g_shop">Paraboot 丸の内店</p>
+<p class="g_floor">二重橋スクエア 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">CLUSAZ/UNISEX</p>
+<p class="g_size2">上｜NOIR(カラー：ブラック)<br>
+下｜ECORCE(カラー：ブラウン)</p>
+<p class="g_size2">サイズ：各UK2.0 - UK9.5</p>
+<p class="g_kakaku">各110,000円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">マウンテンブーツAVORIAZをローカットにアレンジした「CLUSAZ」。ガリビエ時代の定番ソールを、街履きしやすいよう屈曲性を高めて受け継いでいます。脱ぎ履きしやすく、シーズンを問わず楽しめる一足。程よいボリューム感も魅力です。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10222/" target="_blank">
+<img src="img/g_item/f48.webp" alt="Allbirds 丸の内">
+</a>
+<div class="g_item_com">
+<p class="g_shop">Allbirds 丸の内</p>
+<p class="g_floor">新国際ビル 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">Wool runner NZ Natural White<br>(Natural White Sole)</p>
+<p class="g_size2">カラー：Natural White (Natural White Sole) </p>
+<p class="g_size2">サイズ：メンズ26cm</p>
+<p class="g_kakaku">9,350円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">あたたかく快適なメリノウール混素材に、ふんわり柔らかな裏地と2層クッションのインソールを使用。軽やかな履き心地で、お出かけやお仕事、普段使いなど、毎日のさまざまなシーンで活躍します。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10246/" target="_blank">
+<img src="img/g_item/f49.webp" alt="JANTJE_ONTEMBAAR">
+</a>
+<div class="g_item_com">
+<p class="g_shop">JANTJE_ONTEMBAAR</p>
+<p class="g_floor">新国際ビル 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">上下｜J_O モノグラムキャップ</p>
+<p class="g_size2">カラー：ダークグリーン、オフホワイト</p>
+<p class="g_size2">サイズ：ワンサイズ</p>
+<p class="g_kakaku pc">19,800円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">19,800円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">中央｜J_O×FUMIE=TANAKA<br class="pc">ジャガードボアベスト</p>
+<p class="g_size2">カラー：Craftsmanship×ベージュ</p>
+<p class="g_size2">サイズ:S、M</p>
+<p class="g_kakaku pc">52,800円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">52,800円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">上下｜ディレクターが作り上げたオリジナルキャップ。 プリムやクラウンのバランス、色味など細部までこだわりました。</p>
+<p class="g_comment">中央｜ARTをベージュ系のジャガード織りで表現したベスト。上品でスタイリングに取り入れやすく、幅広いアイテムと好相性です。</p>
+</div>
+</div>
+
+
+
+<div class="g_item_box">
+<a href="/tenants/7343/" target="_blank">
+<img src="img/g_item/f51.webp" alt="パパス・マドモアゼルノンノン">
+</a>
+<img src="img/suuryou.webp" class="g_gentei1">
+<div class="g_item_com">
+<p class="g_shop">パパス・マドモアゼルノンノン</p>
+<p class="g_floor">新東京ビル 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">左｜PIACENZAシルクマフラー</p>
+<p class="g_size2">カラー：キャメル、ブラウン、ブルー、マスタード、レッド</p>
+<p class="g_size2">サイズ：幅35cm×長さ180cm</p>
+<p class="g_kakaku pc">各55,000円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">各55,000円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">右｜ブライドルトートバック</p>
+<p class="g_size2">カラー：ブラック</p>
+<p class="g_size2">サイズ：フリー</p>
+<p class="g_kakaku pc">178,000円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">178,000円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">左｜老舗カシミヤメーカーPIACENZAのシルクマフラー。丸の内限定で、各色2点ずつご用意しました。シルクならではの艶やかな発色と深みを感じられる、プレミアムなアイテムです。肌あたりも柔らかく、自分へのご褒美にはもちろん、ギフトにもおすすめです。</p>
+<p class="g_comment">右｜ 英国伝統のブライドルレザーを使用。使うほどに味わいが深まり、長く愛用できる上質で堅牢なバッグです。1点のみの限定アイテムです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/20031/" target="_blank">
+<img src="img/g_item/f52.webp" alt="TRADMAN’S TOKYO">
+</a>
+<div class="g_item_com">
+<p class="g_shop">TRADMAN’S TOKYO</p>
+<p class="g_floor">新東京ビル 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">TRADMAN’S BONSAI FIGURE ”五葉松”</p>
+<p class="g_size2">カラー：OTHER</p>
+<p class="g_size2">サイズ：FREE</p>
+<p class="g_kakaku">12,800円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">環境に優しいバイオマスPVCを、盆栽業界で初めて使用したTRADMAN’S BONSAI FIGURE。<br>
+五葉松は、ひとつの葉の付け根から5本の葉が出ていることからその名が付けられ、「盆栽は五葉松で始まり、五葉松で終わる」とも言われています。また、「御用を待つ」という語呂から、仕事が舞い込む縁起物としても親しまれています。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/20006/" target="_blank">
+<img src="img/g_item/f54.webp" alt="THE PEARLY GATES FLAG">
+</a>
+<div class="g_item_com">
+<p class="g_shop">THE PEARLY GATES FLAG</p>
+<p class="g_floor">新東京ビル 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">カートバッグ</p>
+<p class="g_size2">カラー：ホワイト、ネイビー</p>
+<p class="g_size2">サイズ：フリー</p>
+<p class="g_kakaku">22,000円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">まばゆい輝きだけでなく、幸運を呼びこむモチーフとして、PEARLY GATESが今シーズン選んだ六角星。どこか大人らしい雰囲気を醸し出し、気持ちのエネルギーを高めてくれるようなデザインです。</p>
+</div>
+</div>
+
+
+
+<div class="g_item_box">
+<a href="/tenants/5078/" target="_blank">
+<img src="img/g_item/f61.webp" alt="CABaN 丸の内店">
+</a>
+<img src="img/suuryou.webp" class="g_gentei1">
+<div class="g_item_com">
+<p class="g_shop">CABaN 丸の内店</p>
+<p class="g_floor">丸の内仲通りビル 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">アルパカ ストール</p>
+<p class="g_size2">カラー：ピンク、アイボリー、グリーン、オレンジ</p>
+<p class="g_kakaku">39,600円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">アルパカ特有の鮮やかな発色と、シルキーでソフトな肌触りが魅力のストール。縦横に異なる2色を組み合わせ、奥行きのあるメランジ調に仕上げました。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/9600/" target="_blank">
+<img src="img/g_item/f62.webp" alt="ENFOLD">
+</a>
+<img src="img/suuryou.webp" class="g_gentei1">
+<div class="g_item_com">
+<p class="g_shop">ENFOLD</p>
+<p class="g_floor">丸の内仲通りビル 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">Cash feelレースヘムC/D</p>
+<p class="g_size2">カラー：ダークネイビー、トップグレー</p>
+<p class="g_size2">サイズ：フリー</p>
+<p class="g_kakaku">44,000円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">3種類の生地をレイヤードし、裾からのぞくレースが華やかな印象を添えるカーディガン。ゆったりとした身幅で羽織りやすく、リラックス感のある着心地も魅力です。（12.16(水)発売開始予定）</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/9676/" target="_blank">
+<img src="img/g_item/f63.webp" alt="LARDINI丸の内<">
+</a>
+<div class="g_item_com">
+<p class="g_shop">LARDINI丸の内</p>
+<p class="g_floor">丸の内二丁目ビル 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">ブートニエール</p>
+<p class="g_size2">カラー：ゴールド</p>
+<p class="g_kakaku">14,300円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">ラルディーニのアイコンであるブートニエールをモチーフにしたラペルピン。スペシャルカラーのゴールドが、スーツやジャケットの装いに華やかなアクセントを添えます。コーディネートや気分に合わせて、付け替えを楽しめるアイテムです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/5052/" target="_blank">
+<img src="img/g_item/f64.webp" alt="トゥモローランド 丸の内店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">トゥモローランド 丸の内店</p>
+<p class="g_floor">丸の内二丁目ビル 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">ニットカーディガン</p>
+<p class="g_size2">カラー：ホワイト、チャコールグレー、イエロー</p>
+<p class="g_size2">サイズ：ワンサイズ</p>
+<p class="g_kakaku">29,700円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">パッと目を引く鮮やかなイエローと、ウールファーならではの優しい風合いが魅力のカーディガン。軽やかで暖かい贅沢な着心地が、特別なホリデーシーズンを彩ります。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/10278/" target="_blank">
+<img src="img/g_item/f65.webp" alt="Marunouchi Happ.STORE<">
+</a>
+<div class="g_item_com">
+<p class="g_shop">Marunouchi Happ.STORE</p>
+<p class="g_floor">三菱ビル 1F</p>
+<img src="img/line_f.webp" class="g_line">
+
+<p class="g_item">左右｜グラーストウキョウ ボディスクラブ</p>
+<p class="g_kakaku pc">1,010円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">1,010円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">中｜ディック・ブルーナ<br class="pc">オイルインバスパールセット</p>
+<p class="g_kakaku pc">640円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">640円<span class="g_zei">(税込)</span></p>
+<p class="g_itemqq">右｜ゆるりと お米のハンドケアクリーム 金木犀</p>
+<p class="g_kakaku pc">1,450円<span class="g_zei">(税込)</span></p>
+<p class="g_kakakuee mb">1,450円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">冬の乾燥が気になる季節にうれしい、バスアイテムやハンドクリームをご用意しました。毎日のケアに取り入れて、寒い季節も心地よく。自分へのご褒美にはもちろん、冬のギフトにもおすすめです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/20105/" target="_blank">
+<img src="img/g_item/f66.webp" alt="ローランズ 丸の内店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">ローランズ 丸の内店</p>
+<p class="g_floor">三菱商事ビル 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">ドライフラワーブーケ&amp;<br>ドライフルーツ セット</p>
+<p class="g_kakaku">2,200円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">ホリデー気分を高める季節の花材を束ねた、特別なミニブーケをアソートでご用意。彩り豊かなドライフルーツとセットにしました。花を飾る楽しみと味わう楽しみをひとつに。冬の暮らしに小さな華やぎを添える、心あたたまるギフトです。</p>
+</div>
+</div>
+
+<div class="g_item_box">
+<a href="/tenants/9633/" target="_blank">
+<img src="img/g_item/f67.webp" alt="Premium Marunouchi 本店">
+</a>
+<div class="g_item_com">
+<p class="g_shop">Premium Marunouchi 本店</p>
+<p class="g_floor">有楽町電気ビル 1F</p>
+<img src="img/line_f.webp" class="g_line">
+<p class="g_item">ギフト券</p>
+<p class="g_kakaku">16,500円 / 33,000円 / 55,000円 / <br>77,000円 / 110,000円<span class="g_zei">(税込)</span></p>
+<p class="g_comment">オーダースーツ専門店「グローバルスタイル」全店でご利用いただけるギフト券。オーダースーツやオーダーシャツをはじめ、ネクタイやシューズなどの小物にもご利用いただけます。</p>
+</div>
+</div>
+
+
+</div><!-- g_contents END -->
+</div>
+
+<div id="dinner_gift">
+</div>
+<!-- xxxxxxxx DINNER xxxxxxxxxxx -->
+<div id="dinner">
+</div>
+<div class="d_section">
+<div class="d_bg">
+   <div class="d_bg_top"></div>
+   <div class="d_bg_loop"></div>
+</div>
+
+<img src="img/d_title.webp" class="d_title">
+
+<div class="d_contents">
+    
+<div class="d_item_box">
+<a href="/tenants/1130/" target="_blank">
+<img src="img/d_item/d1.webp" alt="レストラン・モナリザ">
+</a>
+<div class="d_item_com">
+<div class="d_item_in">
+<p class="d_genre">フランス料理</p>
+<p class="d_shop">レストラン・モナリザ</p>
+<p class="d_floor2">丸ビル 36F／03-3240-5775</p>
+<div class="d_gold">
+<p class="d_kikan">12.19(土)～12.26(土)</p>
+<p class="d_item">Menu Noël 2026</p>
+<p class="d_kakaku">22,000円<span class="d_zei">(税込・サービス料込）</span></p>
+<p class="d_yoyaku">予約不要</p>
+</div>
+<p class="d_comment">コースに使用されているのは、クリスマスカラーを取り入れた、オーナーシェフ自らがデザインしたオリジナルの食器。この時期にしか味わえない特別なコースメニューをぜひお楽しみください。（国産牛ロース肉のローストは、＋2,200円）</p>
+</div>
+</div>
+</div>
+
+<div class="d_item_box">
+<a href="/tenants/1129/" target="_blank">
+<img src="img/d_item/d2.webp" alt=">BREEZE OF TOKYO">
+</a>
+<div class="d_item_com">
+<div class="d_item_in">
+<p class="d_genre">フレンチグリル＆バー</p>
+<p class="d_shop">BREEZE OF TOKYO</p>
+<p class="d_yomi">ブリーズ・オブ・トウキョウ</p>
+<p class="d_floor">丸ビル 36F／03-5220-5551</p>
+<div class="d_gold">
+<p class="d_kikan">12.11(金)〜12.27(日)</p>
+<p class="d_item">Xmasメニュー</p>
+<p class="d_kakaku">25,000円<span class="d_zei">(税込・サービス料10%別)</span></p>
+<p class="d_yoyaku">予約不要</p>
+</div>
+<p class="d_comment2">シェフが厳選した旬の食材を、こだわりの火入れで一皿一皿丁寧に仕上げた、クリスマス限定のフレンチコース。丸ビル最上階から望む大パノラマとともに、特別な夜をお楽しみください。</p>
+</div>
+</div>
+</div>
+
+<div class="d_item_box">
+<a href="/tenants/1125/" target="_blank">
+<img src="img/d_item/d3.webp" alt="アンティカ オステリア デル ポンテ">
+</a>
+<div class="d_item_com">
+<div class="d_item_in">
+<p class="d_genre">イタリア料理</p>
+<p class="d_shop">アンティカ オステリア デル ポンテ</p>
+<p class="d_floor2">丸ビル 36F／03-5220-4686</p>
+<div class="d_gold">
+<p class="d_kikan">12.19(土)～12.25(金)</p>
+<p class="d_item">クリスマス限定スペシャルディナーコース</p>
+<p class="d_kakaku">39,800円<span class="d_zei">(税込）</span></p>
+<p class="d_kakaku2">※窓際席指定の場合は＋5,000円 / 人</p>
+<p class="d_yoyaku">要予約／当日15時まで</p>
+</div>
+<p class="d_comment">ミラノで2番目に三ツ星を獲得した、”橋のたもとに立つ古い旅籠”を意味する「アンティカ・オステリア・デル・ポンテ」の海外初の姉妹店。ミラノの味を継承したこの時期だけの至極のコースをお楽しみください。</p>
+</div>
+</div>
+</div>
+
+<div class="d_item_box">
+<a href="/tenants/1124/" target="_blank">
+<img src="img/d_item/d4.webp" alt="RISTORANTE HiRo CENTRO">
+</a>
+<div class="d_item_com">
+<div class="d_item_in">
+<p class="d_genre">イタリア料理</p>
+<p class="d_shop">RISTORANTE HiRo CENTRO</p>
+<p class="d_yomi">リストランテ・ヒロ・チェントロ</p>
+<p class="d_floor">丸ビル 35F／03-5221-8331</p>
+<div class="d_gold">
+<p class="d_kikan">12.24(木)～12.26(土)</p>
+<p class="d_item">Buon Natale 2026　クリスマスコース</p>
+<p class="d_kakaku">22,000円<span class="d_zei">（税込・サービス料10%別）</span></p>
+<p class="d_yoyaku">要予約／予約は当日16時まで</p>
+</div>
+<p class="d_comment">キャビアや黒毛和牛に伊勢海老など豪華食材を散りばめた極上イタリアン。至高のフルコースがラグジュアリーで洗練された特別なクリスマスを華やかに彩ります。</p>
+</div>
+</div>
+</div>
+
+<div class="d_item_box">
+<a href="/tenants/1118/" target="_blank">
+<img src="img/d_item/d5.webp" alt="AUXAMIS TOKYO">
+</a>
+<div class="d_item_com">
+<div class="d_item_in">
+<p class="d_genre">フランス料理・ワインバー</p>
+<p class="d_shop">AUXAMIS TOKYO</p>
+<p class="d_yomi">オザミ トーキョー</p>
+<p class="d_floor">丸ビル 35F／03-5220-4011</p>
+<div class="d_gold">
+<p class="d_kikan">12.1(火)〜12.26(土)</p>
+<p class="d_item">ムニュ ノエル</p>
+<p class="d_kakaku">28,800円<span class="d_zei">（税込・サービス料10%込）</span></p>
+<p class="d_yoyaku">要予約／予約は3日前まで</p>
+</div>
+<p class="d_comment">オマール海老、黒毛和牛とフォアグラのロッシーニなどを贅沢に味わう、限定ディナーコース。丸ビル35Fからの夜景とともに、思い出に残る特別なひとときを演出します。</p>
+</div>
+</div>
+</div>
+
+<div class="d_item_box">
+<a href="/tenants/20124/" target="_blank">
+<img src="img/d_item/d6.webp" alt="ジャルダン・デ・サンス 東京">
+</a>
+<div class="d_item_com">
+<div class="d_item_in">
+<p class="d_genre">フランス料理店</p>
+<p class="d_shop">ジャルダン・デ・サンス 東京</p>
+<p class="d_floor2">丸ビル 35F／03-5220-2701</p>
+<div class="d_gold">
+<p class="d_kikan">12.18日(金)～12.25(金)</p>
+<p class="d_item">クリスマス特別コース</p>
+<p class="d_kakaku">35,420円<span class="d_zei">(税込)</span></p>
+<p class="d_yoyaku">要予約／予約は前日まで</p>
+</div>
+<p class="d_comment">20年以上にわたり愛されてきた「サンス・エ・サヴール」が、今秋「ジャルダン・デ・サンス 東京」として新章をスタート。初めてのクリスマスを彩るのは、「ジャルダン・デ・サンス」の世界観が楽しめる特別コースです。</p>
+</div>
+</div>
+</div>
+
+<div class="d_item_box">
+<a href="/tenants/4526/" target="_blank">
+<img src="img/d_item/d7.webp" alt="ランス・YANAGIDATE 丸の内<">
+</a>
+<div class="d_item_com">
+<div class="d_item_in">
+<p class="d_genre">フランス料理</p>
+<p class="d_shop">ランス・YANAGIDATE 丸の内</p>
+<p class="d_yomi">ランス・ヤナギダテ</p>
+<p class="d_floor">新丸ビル 5F／03-5224-8771</p>
+<div class="d_gold">
+<p class="d_kikan">12.19(土)～12.25(金)以外</p>
+<p class="d_item">シェフおまかせの特別コース</p>
+<p class="d_kakaku">13,200円<span class="d_zei">（税込・サービス料10%別）</span></p>
+<p class="d_yoyaku">1日の限定数あり・要予約／予約は前日15時まで</p>
+</div>
+<p class="d_comment">日本とフランス、それぞれの技と素材の融合や、出汁を掛け合わせるなど、クラシカルなフレンチに革新的なエスプリが取り入れられたモダンフレンチの名店。この時期だけのシェフのおまかせコースをお楽しみください。</p>
+</div>
+</div>
+</div>
+
+<div class="d_item_box">
+<a href="/tenants/10362/" target="_blank">
+<img src="img/d_item/d8.webp" alt="Mon an Marunouchi">
+</a>
+<div class="d_item_com">
+<div class="d_item_in">
+<p class="d_genre">No border Ethnic food<br>（無国籍エスニック）</p>
+<p class="d_shop">Mon an Marunouchi</p>
+<p class="d_yomi">モン アン　マルノウチ</p>
+<p class="d_floor">新丸ビル 5F／03-6275-6708</p>
+<div class="d_gold">
+<p class="d_item">レッドカレーグラタン</p>
+<p class="d_kakaku">1,830円<span class="d_zei">（税込）</span></p>
+<p class="d_yoyaku">予約不要</p>
+</div>
+<p class="d_comment">世界各国の“おいしい”をMon an流にアレンジした、エスニックなクリスマスメニュー。ピリ辛のタイ・レッドカレーを熱々のグラタンに仕上げた、一度食べたらやみつきになる一品です。</p>
+</div>
+</div>
+</div>
+
+<div class="d_item_box">
+<a href="/tenants/10308/" target="_blank">
+<img src="img/d_item/d14.webp" alt="byebyeblues TOKYO">
+</a>
+<div class="d_item_com">
+<div class="d_item_in">
+<p class="d_genre">イタリアン</p>
+<p class="d_shop">byebyeblues TOKYO</p>
+<p class="d_yomi">バイバイブルース トウキョウ</p>
+<p class="d_floor">東京ビル TOKIA 1F／03-6812-2131</p>
+<div class="d_gold">
+<p class="d_kikan">12.1(火)～12.30(水)</p>
+<p class="d_item">ピスタチオのクレモーゾ<br>
+ホワイトチョコのドーム</p>
+<p class="d_yoyaku2">（写真はディナーコースのデザート）</p>
+<p class="d_kakaku pc">8品のコース：11,000円<span class="d_zei">（税込・サービス料10%別）</span></p>
+<p class="d_kakaku pc">10品のコース：16,500円<span class="d_zei">（税込・サービス料10%別）</span></p>
+<p class="d_kakaku3 mb">8品のコース：11,000円<span class="d_zei">（税込・サービス料10%別）</span></p>
+<p class="d_kakaku4 mb">10品のコース：16,500円<span class="d_zei">（税込・サービス料10%別）</span></p>
+<p class="d_yoyaku">※各ディナーコースより</p>
+<p class="d_yoyaku">要予約／空席時は当日予約可</p>
+</div>
+<p class="d_comment">濃厚なピスタチオクリームとフレッシュなベリーを、ホワイトチョコレートのドームに閉じ込めた一皿。温かな苺のソースをかけ、ドームを崩しながらお楽しみください。</p>
+</div>
+</div>
+</div>
+
+<div class="d_item_box">
+<a href="/tenants/9201/" target="_blank">
+<img src="img/d_item/d15.webp" alt="GRILL UKAI MARUNOUCHI">
+</a>
+<div class="d_item_com">
+<div class="d_item_in">
+<p class="d_genre">グリル料理</p>
+<p class="d_shop">GRILL UKAI MARUNOUCHI</p>
+<p class="d_yomi">グリルウカイ　マルノウチ</p>
+<p class="d_floor">丸の内ブリックスクエア 2F／03-5221-5252</p>
+<div class="d_gold">
+<p class="d_kikan">11.12(木)～12.22(火)</p>
+<p class="d_item">黒毛和牛炭火焼き</p>
+<p class="d_kikan">コースのメインディッシュ</p>
+<p class="d_kakaku">16,500円<span class="d_zei">（税込）</span></p>
+<p class="d_yoyaku">予約不要</p>
+</div>
+<p class="d_comment">厳選した黒毛和牛を炭火でじっくりと焼き上げ、外は香ばしく、中は肉本来の旨味を閉じ込めジューシーに。炭火ならではの薫香と、うかいの職人技が光る絶妙な火入れをご堪能ください。</p>
+</div>
+</div>
+</div>
+
+<div class="d_item_box">
+<a href="/tenants/10085/" target="_blank">
+<img src="img/d_item/d11.webp" alt="Morton's The Steakhouse Marunouchi">
+</a>
+<div class="d_item_com">
+<div class="d_item_in">
+<p class="d_genre">アメリカン・ステーキハウス</p>
+<p class="d_shop">Morton's The Steakhouse Marunouchi</p>
+<p class="d_yomi">モートンズ・ザ・ステーキハウス</p>
+<p class="d_floor">二重橋スクエア 2F／03-6270-3900</p>
+<div class="d_gold">
+<p class="d_kikan">12.23(水)～12.25(金)</p>
+<p class="d_item">2026クリスマススペシャルメニュー</p>
+<p class="d_kakaku">30,000円<span class="d_zei">（税込・サービス料10%別）</span></p>
+<p class="d_yoyaku">要予約</p>
+</div>
+<p class="d_comment">シカゴ発祥の本格ステーキをはじめとする2種からメインディッシュが選べるクリスマスを彩るスペシャルコース。丸の内のイルミネーションとともに大人の贅沢なクリスマスを！</p>
+</div>
+</div>
+</div>
+
+<div class="d_item_box">
+<a href="/tenants/10082/" target="_blank">
+<img src="img/d_item/d12.webp" alt="Le Beurre Noisette">
+</a>
+<div class="d_item_com">
+<div class="d_item_in">
+<p class="d_genre">ビストロ / ワイン&amp;タパス</p>
+<p class="d_shop">Le Beurre Noisette</p>
+<p class="d_yomi">ル・ブール・ノワゼット</p>
+<p class="d_floor">二重橋スクエア 1F／03-6275-6007</p>
+<div class="d_gold">
+<p class="d_item">ズワイガニと魚介のマカロニグラタン</p>
+<p class="d_kakaku">1,650円<span class="d_zei">（税込）</span></p>
+<p class="d_yoyaku">予約不要</p>
+</div>
+<p class="d_comment">ズワイガニと魚介を贅沢に楽しむ、熱々のマカロニグラタン。こんがり香ばしく焼き上げた、冬にぴったりの一品です。</p>
+</div>
+</div>
+</div>
+
+<div class="d_item_box">
+<a href="/tenants/20013/" target="_blank">
+<img src="img/d_item/d13.webp" alt="目白旬香亭 丸の内">
+</a>
+<div class="d_item_com">
+<div class="d_item_in">
+<p class="d_genre">洋食</p>
+<p class="d_shop">目白旬香亭 丸の内</p>
+<p class="d_yomi">めじろしゅんこうていまるのうち</p>
+<p class="d_floor">二重橋スクエア B1F／03-6273-4500</p>
+<div class="d_gold">
+<p class="d_item">旬香亭ホリデーコース</p>
+<p class="d_kakaku">6,000円<span class="d_zei">（税込）</span></p>
+<p class="d_yoyaku">要予約／予約は4日前まで</p>
+</div>
+<p class="d_comment">ホリデーシーズン限定のスペシャルコースをご用意。前菜からスープ、フライ料理、選べるメインまで、6品以上を楽しめる充実のコースです。</p>
+</div>
+</div>
+</div>
+
+<div class="d_item_box">
+<a href="/tenants/10199/" target="_blank">
+<img src="img/d_item/d9.webp" alt="THE UPPER">
+</a>
+<div class="d_item_com">
+<div class="d_item_in">
+<p class="d_genre">フレンチブラッスリー＆バー</p>
+<p class="d_shop">THE UPPER</p>
+<p class="d_yomi">ジ・アッパー</p>
+<p class="d_floor">丸の内テラス 10F／03-5962-9909</p>
+<div class="d_gold">
+<p class="d_kikan">11.12(木)～12.25(金)</p>
+<p class="d_item">みんなで楽しむ炭火焼ステーキの<br>
+フリーフロー付きプラン</p>
+<p class="d_kakaku pc">日曜ｰ木曜　9,800円<span class="d_zei">（税込・サービス料込）</span></p>
+<p class="d_kakaku pc">金曜＆土曜　12,000円<span class="d_zei">（税込・サービス料込）</span></p>
+<p class="d_kakaku3 mb">日曜ｰ木曜　9,800円<span class="d_zei">（税込・サービス料込）</span></p>
+<p class="d_kakaku4 mb">金曜＆土曜　12,000円<span class="d_zei">（税込・サービス料込）</span></p>
+<p class="d_yoyaku">要予約／予約は前日まで</p>
+</div>
+<p class="d_comment">グループでのご利用にぴったりなメニュー＋フリーフロー付きのパーティプラン。専用のチャコールで表面をカリッと香ばしく焼き上げたステーキと定番の前菜、デザートまでお楽しみいただける大皿のシェア・コースです。</p>
+</div>
+</div>
+</div>
+
+<div class="d_item_box">
+<a href="/tenants/10236/" target="_blank">
+<img src="img/d_item/d10.webp" alt="BRIANZA TOKYO">
+</a>
+<div class="d_item_com">
+<div class="d_item_in">
+<p class="d_genre">炭火焼きラテンイタリアン</p>
+<p class="d_shop">BRIANZA TOKYO</p>
+<p class="d_yomi">ブリアンツァ トーキョー</p>
+<p class="d_floor">TOKYO TORCH Terrace 2F／03-6262-7862</p>
+<div class="d_gold">
+<p class="d_kikan">12.1(火)～12.27(日)</p>
+<p class="d_item">Christmas Course 2026<br>クリスマスホールケーキ付き</p>
+<p class="d_kakaku">15,400円<span class="d_zei">（税込）</span></p>
+<p class="d_yoyaku">予約不要</p>
+</div>
+<p class="d_comment">コンセプトは「炭火焼きラテンイタリアン」。ビル街にありながら開放感が味わえるテラス席では、日常からかけ離れた空間を楽しめます。ぜひ、この時期だけの、シェフ渾身のコースをご堪能下さい。</p>
+</div>
+</div>
+</div>
+
+</div><!-- d_contents END -->
+</div>
+
+<!-- xxxxxxxxxx ケーキ xxxxxxxxxxxxx -->
+<div id="sweets">
+</div>
+<div id="cake_gift">
+</div>
+
+<div class="cake_section">
+<div class="c_bg">
+
+<div class="cc_pad">
+</div>
+<div class="c_bg2">
+
+<div class="c_contents">
+<img src="img/cake_title.webp" class="c_title">    
+    
+<div class="c_item_box">
+<a href="/tenants/1256/" target="_blank">
+<img src="img/c_item/c01.webp" alt="ストロベリーショートケーキ 5号">
+</a>
+<div class="c_item_com">
+<p class="c_shop">銀座和館 椿屋茶房</p>
+<p class="c_floor">丸ビル 5F／03-5220-2588</p>
+<hr class="cc_hr">
+<p class="c_item">ストロベリーショートケーキ 5号</p>
+<p class="c_size"><span class="c_yen">5,500円</span>(税込)</p>
+<p class="c_comment">クリスマスのひとときを彩る、椿屋を代表するストロベリーショートケーキ。厳選した甘酸っぱい苺に上品な甘さの生クリーム、ふわふわなスポンジの優しい口溶けをお楽しみください。</p>
+<p class="c_kikanxx">販売期間 : 12.21(月)～12.25(金)</p>
+<p class="c_kikan">予約期間 : ～12.10(木)</p>
+<p class="c_kikan">受取期間 : 12.21(月)～12.25(金)</p>
+
+<p class="c_yoyaku">※要予約</p>
+</div>
+</div>
+
+<div class="c_item_box">
+<a href="/tenants/10365/" target="_blank">
+<img src="img/c_item/c02.webp" alt="ブッシュ・ピレネー・ノワゼット">
+</a>
+<img src="img/suuryou.webp" class="c_gentei1">
+<div class="c_item_com">
+<p class="c_shop">ルノートル東京</p>
+<p class="c_floor">新丸ビル 1F／03-6551-2850</p>
+<hr class="cc_hr">
+<p class="c_item">ブッシュ・ピレネー・ノワゼット</p>
+<p class="c_size"><span class="c_yen">7,560円</span>(税込)</p>
+<p class="c_size">サイズ：約 縦8cm×横11.5cm×高さ8cm</p>
+<p class="c_comment">香ばしいヘーゼルナッツを主役に、チョコレートの深いコクとキャラメルのほろ苦さが織りなす、奥行きのある味わいに仕上げた、12層仕立てのブッシュ・ドゥ・ノエル。贅沢なハーモニーをご堪能ください。</p>
+<p class="c_kikanxx">販売期間 : 12.19(土)～12.25(金)</p>
+<p class="c_kikan">予約期間 : ～12.15(火）</p>
+<p class="c_kikan">受取期間 : 12.19(土)～12.25(金)</p>
+</div>
+</div>
+
+<div class="c_item_box">
+<a href="/tenants/4109/" target="_blank">
+<img src="img/c_item/c03.webp" alt="クリスマスツリーショコラ">
+</a>
+<img src="img/suuryou.webp" class="c_gentei1">
+<div class="c_item_com">
+<p class="c_shop">ショコラティエ　パレ ド オール</p>
+<p class="c_floor">新丸ビル 1F／03-5293-8877</p>
+<hr class="cc_hr">
+<p class="c_item">クリスマスツリーショコラ</p>
+<p class="c_size"><span class="c_yen">9,936円 </span>(税込)</p>
+<p class="c_size">サイズ：縦32cm×横20cm×高さ4cm</p>
+<p class="c_comment">毎年ご好評のクリスマスツリーショコラ。赤と緑の2種類のBOXに、自家製チョコレートやベリー、ピスタチオ、コーヒー風味のショコラを詰め合わせました。</p>
+<p class="c_kikanxx">販売期間 : 12.1(火)～12.25(金)</p>
+<p class="c_kikan">予約期間 : ～11.30(月)</p>
+<p class="c_kikan">受取期間 : 12.1(火)～12.25(金)</p>
+</div>
+</div>
+
+<div class="c_item_box">
+<a href="/tenants/10357/" target="_blank">
+<img src="img/c_item/c04.webp" alt="グラスドブロンド">
+</a>
+<img src="img/suuryou.webp" class="c_gentei1">
+<div class="c_item_com">
+<p class="c_shop">Péché Mignon</p>
+<p class="c_floor">新丸ビル 1F／03-6665-7882</p>
+<hr class="cc_hr">
+<p class="c_item">グラスドブロンド</p>
+<p class="c_size"><span class="c_yen">6,480円</span>(税込)</p>
+<p class="c_size">サイズ：縦15cm x横10cm x 高さ9cm</p>
+<p class="c_comment">誰もが魅了されるミルフィーユナポレオン。コクがあり、口溶けの良い味わいのオリジナルクリームを、バターが香るフィユタージュでサンドした渾身のアイスガトーです。</p>
+<p class="c_kikanxx">販売期間 : 12.23(水)〜12.25(金)</p>
+<p class="c_kikan">予約期間 : 11.16(月)～12.18(金)　※予定数に達し次第終了</p>
+<p class="c_kikan">受取期間 : 12.23(水)～12.25(金)</p>
+<p class="c_yoyaku">※予約推奨</p>
+</div>
+</div>
+
+<div class="c_item_box">
+<img src="img/c_item/c05.webp" alt="ショートケーキ・ラデュレ">
+<img src="img/suuryou.webp" class="c_gentei1">
+<div class="c_item_com">
+<p class="c_shop">カフェ・ラデュレ　新丸ビル店</p>
+<p class="c_floor">新丸ビル B1F 11.16(月)OPEN予定</p>
+<hr class="cc_hr">
+<p class="c_item">ショートケーキ・ラデュレ</p>
+<p class="c_size"><span class="c_yen">7,992円</span>(税込)</p>
+<p class="c_comment">ジェノワーズ生地に、バニラが香る軽やかなガナッシュ・モンテと甘酸っぱい苺のクーリを重ね、艶やかなホワイトチョコレートで包み込みました。トップの華やかな飾りがクリスマス気分を盛り上げます。</p>
+<p class="c_kikanxx">販売期間 : 12.22(火)～12.25(金)</p>
+<p class="c_kikan">受取期間 : 12.22(火)～12.25(金)</p>
+<p class="c_yoyaku">※予約不要</p>
+</div>
+</div>
+
+<div class="c_item_box">
+<a href="/tenants/9102/" target="_blank">
+<img src="img/c_item/c08.webp" alt="ノエルローズマリーアントワネット">
+</a>
+<img src="img/suuryou.webp" class="c_gentei1">
+<div class="c_item_com">
+<p class="c_shop2">ラ ブティック ドゥ ジョエル・ロブション<br>丸の内店</p>
+<p class="c_floor">丸の内ブリックスクエア 1F／03-3217-2877</p>
+<hr class="cc_hr">
+<p class="c_item">ノエルローズマリーアントワネット</p>
+<p class="c_size"><span class="c_yen">8,800円</span>(税込)</p>
+<p class="c_comment">マリー・アントワネットが愛したバラの花びらとヴェルサイユの王の菜園で採れたりんごで香り付けした「マリー・アントワネットティー」を使用。チョコレートムースにバラ風味のラズベリージュレを閉じ込めた一品です。</p>
+<p class="c_kikanxx">販売期間 : 12.19(土)～12.25(金)</p>
+<p class="c_kikan">予約期間 : 予定数に達し次第終了</p>
+<p class="c_kikan">受取期間 : 12.19(土)～12.25(金)</p>
+<p class="c_yoyaku">※要予約</p>
+</div>
+</div>
+
+<div class="c_item_box">
+<a href="/tenants/10081/" target="_blank">
+<img src="img/c_item/c09.webp" alt="アンフィニマン ヴァニーユ クール メレ">
+</a>
+<img src="img/suuryou.webp" class="c_gentei1">
+<div class="c_item_com">
+<p class="c_shop">ピエール・エルメ・パリ</p>
+<p class="c_floor">二重橋スクエア 1F／03-3215-6622</p>
+<hr class="cc_hr">
+<p class="c_item">アンフィニマン ヴァニーユ クール メレ</p>
+<p class="c_size"><span class="c_yen">4,536円</span>(税込)</p>
+<p class="c_size">サイズ：幅12cm×高さ4.5cm</p>
+<p class="c_comment">ピエール・エルメのバニラ感が込められた一品。2種のガナッシュの豊かな味わいと、さくさくサブレのコントラストが見事に活かされた、“自家製バニラテースト”をお楽しみください。</p>
+<p class="c_kikanxx">販売期間 : 12.20(日)～12.25(金)</p>
+<p class="c_kikan">予約期間 : ～12.18(金)</p>
+<p class="c_kikan">受取期間 : 12.20(日)〜12.25(金)</p>
+<p class="c_yoyaku">※販売個数に達した場合は早めに終了となる場合がございます。</p>
+</div>
+</div>
+
+<div class="c_item_box">
+<a href="/tenants/7161/" target="_blank">
+<img src="img/c_item/c06.webp" alt="ビュッシュ ドゥ ノエル カラカス">
+</a>
+<img src="img/suuryou.webp" class="c_gentei1">
+<div class="c_item_com">
+<p class="c_shop2">ラ・メゾン・デュ・ショコラ<br>丸の内店</p>
+<p class="c_floor">新国際ビル 1F／03-3201-6006</p>
+<hr class="cc_hr">
+<p class="c_item">ビュッシュ ドゥ ノエル カラカス</p>
+<p class="c_size"><span class="c_yen">7,452円</span>(税込)</p>
+<p class="c_comment">アーモンドとチョコレートの生地、サクサクとしたクランブル、柔らかなチョコレート生地、ミルクチョコレートのクレームを重ね、濃厚なダークチョコレートムースで包み込んだクラシックなチョコレートケーキ。</p>
+<p class="c_kikanxx">販売期間 : ～12.25(金)</p>
+<p class="c_kikan">予約期間 : 予定数に達し次第終了</p>
+<p class="c_kikan">受取期間 : 12.24(木)～12.25(金)</p>
+<p class="c_yoyaku">※要予約</p>
+</div>
+</div>
+
+<div class="c_item_box">
+<a href="/tenants/7160/" target="_blank">
+<img src="img/c_item/c07.webp" alt="ルージュ ド ノエル">
+</a>
+<div class="c_item_com">
+<p class="c_shop">パティスリー・サダハル・アオキ・パリ</p>
+<p class="c_floor">新国際ビル 1F／03-5293-2800</p>
+<hr class="cc_hr">
+<p class="c_item">ルージュ ド ノエル</p>
+<p class="c_size"><span class="c_yen">6,156円</span>(税込)</p>
+<p class="c_size">サイズ：約 直径15cm×高さ4cm</p>
+<p class="c_comment">ホワイトチョコレートで仕立てたイチゴのクリームと、香り高いピスタチオクリームを重ねたドーム型のケーキ。イチゴの甘酸っぱさとピスタチオのまろやかな旨味とコク、アールグレイの風味が広がります。</p>
+<p class="c_kikanxx">販売期間 : 12.19(土)・20(日)・23(水)・24(木)・25(金)</p>
+<p class="c_kikan">予約期間 : ～12.15(火)正午12：00</p>
+<p class="c_kikan">受取期間 : 12.19(土)・20(日)・23(水)・24(木)・25(金)</p>
+<p class="c_yoyaku">※要予約</p>
+</div>
+</div>
+
+<div class="c_item_box">
+<a href="/tenants/20037/" target="_blank">
+<img src="img/c_item/c10.webp" alt="NOËL CHOCOLAT<">
+</a>
+<img src="img/suuryou.webp" class="c_gentei1">
+<div class="c_item_com">
+<p class="c_shop">MAISON CACAO 丸の内店</p>
+<p class="c_floor">新東京ビル 1F／0120-970-814</p>
+<hr class="cc_hr">
+<p class="c_item">NOËL CHOCOLAT</p>
+<p class="c_size"><span class="c_yen">7,020円</span>(税込)</p>
+<p class="c_comment">一年に一度、メゾンカカオが届けるチョコレートのご馳走。クリスマスだからこそカカオそのものの美味しさを。香り、酸味、ビター感を繊細にブレンドすることで表現しました。重なり合うカカオの味わいを、なめらかな口溶けとともにお楽しみください。</p>
+<p class="c_kikanxx">予約期間 : ～12.18(金)</p>
+<p class="c_kikan">受取期間 : 12.23(水)～12.25(金)</p>
+<p class="c_yoyaku">※要予約</p>
+</div>
+</div>
+
+
+
+
+</div><!-- c_contents END -->
+</div>
+<div class="cc_pad">
+</div>
+</div>
+
+<!-- xxxxxxxxxx ウィンターギフト xxxxxxxxxxxxx -->
+<div id="wintergifts">
+</div>
+<div id="food_gift">
+</div>
+
+<div class="wg_bg">
+<img src="img/wg_top.webp" class="wg_top"> 
+<div class="wg_pad">
+</div>
+<div class="wg_bg2">
+
+
+<div class="wg_contents">
+<img src="img/wg_title.webp" class="wg_title">    
+    
+<div class="wg_item_box">
+<a href="/tenants/10341/" target="_blank">
+<img src="img/wg_item/wg01.webp" alt="リムテークリスマスプチギフト">
+</a>
+<img src="img/genteixx.webp" class="wg_genteiqq">
+<div class="wg_item_com">
+<p class="wg_shop">中国茶専門店 RIMTAE</p>
+<p class="wg_floor">丸ビル B1F／03-6256-0710</p>
+<hr class="wg_hr">
+<p class="wg_item">リムテークリスマスプチギフト</p>
+<p class="wg_size"><span class="wg_yen">950円</span>(税込)</p>
+<p class="wg_comment">お湯を注ぐとお花が開く、この季節限定の【工芸紅茶】が登場。可愛い黄色の菊が現れる、柔らかな甘味と華やかな香りが特徴の【金絲菊】の他、ティーバッグタイプの中国緑茶とジャスミン茶がセットに。</p>
+</div>
+</div>
+
+
+<div class="wg_item_box">
+<a href="/tenants/20080/" target="_blank">
+<img src="img/wg_item/wg02.webp" alt="クリスマスストーリー">
+</a>
+<img src="img/suuryou2.webp" class="wg_gentei1">
+<div class="wg_item_com">
+<p class="wg_shop">紅茶専門店TEAPOND</p>
+<p class="wg_floor">丸ビル B1F／03-6257-5077</p>
+<hr class="wg_hr">
+<p class="wg_item">クリスマスストーリー</p>
+<p class="wg_size"><span class="wg_yen">486円</span>(税込)〜</p>
+<p class="wg_size"><span class="wg_yen2">※商品により異なります。表示は右下Tea for Twoの価格です</span></p>
+<p class="wg_comment">セイロンティーをメインベースに、キャラメルの甘い香りとスパイシーで温かな香りをプラス。ストレートでもミルクを加えても楽しめる、大切な聖夜にぴったりなクリスマス限定の紅茶です。</p>
+<p class="wg_comment2">※茶袋のデザイン素材が異なる場合がございます</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/10337" target="_blank">
+<img src="img/wg_item/wg03.webp" alt="シュトーレン">
+</a>
+<img src="img/genteixx.webp" class="wg_genteiqq pc">
+<img src="img/genteixx.webp" class="wg_genteiqqq mb">
+<div class="wg_item_com">
+<p class="wg_shop2">パンとエスプレッソと<br>東京＆TOKYO</p>
+<p class="wg_floor">丸ビル B1F／03‐6206‐3555</p>
+<hr class="wg_hr">
+<p class="wg_item">シュトーレン</p>
+<p class="wg_size"><span class="wg_yen">1,800円</span>(税込)</p>
+<p class="wg_comment">人気のベーカリーからはクリスマスに欠かせないシュトーレンが登場。2種のお酒に漬けたドライフルーツをふんだんに練り込まれ仕上げられた本格派。</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/10258/" target="_blank">
+<img src="img/wg_item/wg04.webp" alt="クリスマスおこしBOX（シナモン／チョコレートナッツ）">
+</a>
+<img src="img/gentei.webp" class="wg_gentei2">
+<div class="wg_item_com">
+<p class="wg_shop">OKOSHIYA TOKYO</p>
+<p class="wg_floor">丸ビル B1F／03-6256-0868</p>
+<hr class="wg_hr">
+<p class="wg_item">クリスマスおこしBOX<br>（チョコレートナッツ／シナモン）</p>
+<p class="wg_size"><span class="wg_yen">各540円</span>(税込)</p>
+<p class="wg_comment">濃厚な甘みと落花生の香ばしさが絶妙な「チョコレートナッツ」と、甘さの中にスパイスが広がる「シナモン」のクリスマス限定フレーバー２種。手のひらサイズのキューブボックスに詰め合わせました。</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/20067/" target="_blank">
+<img src="img/wg_item/wg05.webp" alt="プレミアムストロベリーソルベ">
+</a>
+<img src="img/suuryou2.webp" class="wg_gentei1">
+<div class="wg_item_com">
+<p class="wg_shop">GELATO BRAVO 丸ビル店</p>
+<p class="wg_floor">丸ビル B1F／03-6206-3808</p>
+<hr class="wg_hr">
+<p class="wg_item">プレミアムストロベリーソルベ</p>
+<p class="wg_size"><span class="wg_yen">700円</span>(税込)～</p>
+<p class="wg_size pc">※画像はミルクとストロベリーのダブル（900円（税込））</p>
+<p class="wg_sizeww mb">※画像はミルクとストロベリーのダブル（900円（税込））</p>
+<p class="wg_comment">福岡県生まれのブランド苺「福岡 S6 号（あまおう）」をふんだんに使用。豊かな甘み、心地よい酸味、瑞々しい香りを大切に、ジェラート職人が丁寧に仕上げました。ひと口に広がる、まるで苺そのもののような果実感。「想像より、いちご。」プレミアムストロベリーソルベをぜひお楽しみください。</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/10342/" target="_blank">
+<img src="img/wg_item/wg06.webp" alt="蜜芋シュトーレン">
+</a>
+<img src="img/suuryou2.webp" class="wg_gentei1">
+<div class="wg_item_com">
+<p class="wg_shop">慶希処みおや</p>
+<p class="wg_floor">丸ビル B1F／03-6206-3757</p>
+<hr class="wg_hr">
+<p class="wg_item">蜜芋シュトーレン</p>
+<p class="wg_size"><span class="wg_yen">4,700円</span>(税込)</p>
+<p class="wg_comment">しっとりとした蜜芋生地に、ナッツやドライフルーツ、手作りのオレンジピールなど7種の具材を贅沢に閉じ込めた「蜜芋シュトーレン」。※アルコール不使用で、お子さまやお酒が苦手な方も安心です。</p>
+<p class="wg_comment">販売期間 : 12.19(土)～</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/10351/" target="_blank">
+<img src="img/wg_item/wg07.webp" alt="ビスケット缶各種">
+</a>
+<img src="img/gentei.webp" class="wg_gentei2">
+<div class="wg_item_com">
+<p class="wg_shop">BUTTER 美瑛放牧酪農場</p>
+<p class="wg_floor">丸ビル B1F／03-5860-3695</p>
+<hr class="wg_hr">
+<p class="wg_item">ビスケット缶各種</p>
+<p class="wg_size"><span class="wg_yen">4,266円</span>(税込)〜</p>
+<p class="wg_size"><span class="wg_yen2">※缶のサイズや内容により価格が異なります</span></p>
+<p class="wg_comment">自家製バターと美瑛小麦を使用した自慢のビスケットをこだわりの缶にたっぷりと詰めています。クリスマスパーティへの手土産や自分へのごほうびにもぴったりです。</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/10240" target="_blank">
+<img src="img/wg_item/wg08xx.webp" alt="ホワイトカヌレ">
+</a>
+<div class="wg_item_com">
+<p class="wg_shop">立町カヌレ MARUNOUCHI</p>
+<p class="wg_floor">丸ビル B1F／03-6810-2550</p>
+<hr class="wg_hr">
+<p class="wg_item">ホワイトカヌレ</p>
+<p class="wg_size"><span class="wg_yen">各360円</span>(税込)</p>
+<p class="wg_comment">ホワイトチョコを贅沢に使用した、その名も「ホワイトカヌレ」。白く可愛らしい見た目で、クリスマスシーズンにもぴったりです。自分へのご褒美にはもちろん、大切な人へのプチギフトや、パーティーの手土産にもおすすめ。</p>
+<p class="wg_comment">販売期間 : 12.1(火)〜12.31(木)</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/10334/" target="_blank">
+<img src="img/wg_item/wg09xx.webp" alt="【アソート缶】茶菓子・ティーバッグ詰め合わせ">
+</a>
+<div class="wg_item_com">
+<p class="wg_shop">祇園 北川半兵衞 東京丸ビル店</p>
+<p class="wg_floor">丸ビル B1F／03-5860-3733</p>
+<hr class="wg_hr">
+<p class="wg_item">【アソート缶】フィナンシェ・ティーバッグ詰め合わせ</p>
+<p class="wg_item">・抹茶フィナンシェ 1点<br>
+・ほうじ茶フィナンシェ 1点<br>
+・煎茶ティーバッグ(2包入り) 1点<br>
+・ほうじ茶ティーバッグ(2包入り) 1点</p>
+<p class="wg_size"><span class="wg_yen">2,160円</span>(税込)</p>
+<p class="wg_comment">厳選した香り豊かな宇治茶を使用した、フィナンシェとティーバッグの詰め合わせ。抹茶とほうじ茶、2つの味わいのフィナンシェに、煎茶・ほうじ茶のティーバッグを合わせ、彩り豊かなアソート缶に詰め合わせました。ご自宅でのティータイムはもちろん、大切な方への贈り物にもおすすめです。</p>
+<p class="wg_comment2">※画像はイメージです。実際の商品とは一部異なる場合がございます。</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/10346/" target="_blank">
+<img src="img/wg_item/wg14xx.webp" alt="KOMU MONAKA 8pcs">
+</a>
+<img src="img/gentei.webp" class="wg_gentei2">
+<div class="wg_item_com">
+<p class="wg_shop">KOMU 丸ビル店</p>
+<p class="wg_floor">丸ビル B1F／03-6268-0805</p>
+<hr class="wg_hr">
+<p class="wg_item">KOMU MONAKA 8pcs</p>
+<p class="wg_size"><span class="wg_yen">3,240円</span>(税込)</p>
+<p class="wg_comment">個性豊かなあんこと最中種を組み合わせて楽しむ、手作りもなか。定番の北海道産粒餡×香ばしい焦がし種、爽やかなレモンチーズ餡×スパイシーな黒胡椒種、濃厚なチョコレート餡×ほろ苦いカカオニブ種、香り高い珈琲粒餡×珈琲種の4種類を詰め合わせました。伝統の和菓子に新しい発想を掛け合わせた、ギフトにもおすすめの一品です。</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/10348/" target="_blank">
+<img src="img/wg_item/wg15xx.webp" alt="おいなりさん食べ比べセット">
+</a>
+<img src="img/gentei.webp" class="wg_gentei2">
+<div class="wg_item_com">
+<p class="wg_shop">いなり寿し 相模屋</p>
+<p class="wg_floor">丸ビル B1F／03-5860-3223</p>
+<hr class="wg_hr">
+<p class="wg_item">おいなりさん食べ比べセット</p>
+<p class="wg_size"><span class="wg_yen">2,100円</span>(税込)</p>
+<p class="wg_comment">相模屋の定番「特別いなり」と、看板商品「餅いなり」を一度に楽しめる食べ比べセット。ホームパーティーの手土産にはもちろん、大切な方と囲む食卓にもおすすめの一品です。</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/20109/" target="_blank">
+<img src="img/wg_item/wg08.webp" alt="ホリデーモーニング　コーヒー">
+</a>
+<img src="img/suuryou2.webp" class="wg_gentei2 pc">
+<img src="img/suuryou2.webp" class="wg_gentei2xx mb">
+<div class="wg_item_com">
+<p class="wg_shop">Bacha Coffee 新丸ビル</p>
+<p class="wg_floor">新丸ビル 1F／03-6268-0123</p>
+<hr class="wg_hr">
+<p class="wg_item">ホリデーモーニング　コーヒー</p>
+<p class="wg_size"><span class="wg_yen">9,780円</span>(税込)</p>
+<p class="wg_comment">100％アラビカのスペシャルティフレーバーコーヒー。クリーミーなチョコレートととろけるキャラメルの香りがアクセント。モロッコ・マラケシュ発祥のコーヒーブランド。「Bacha Coffee（バシャコーヒー）」の日本2号店。</p>
+<p class="wg_comment2">※在庫状況は店舗へお問い合わせください。</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/4019/" target="_blank">
+<img src="img/wg_item/wg09.webp" alt="シュトーレン">
+</a>
+<img src="img/suuryou2.webp" class="wg_gentei2 pc">
+<img src="img/suuryou2.webp" class="wg_gentei2xx mb">
+<div class="wg_item_com">
+<p class="wg_shop">POINT ET LIGNE</p>
+<p class="wg_floor">新丸ビル B1F／03-5222-7005</p>
+<hr class="wg_hr">
+<p class="wg_item">シュトーレン</p>
+<p class="wg_size"><span class="wg_yen">3,694円</span>(税込)</p>
+<p class="wg_comment">完熟した天然のイチジクや、みずみずしいクランベリーの厳選ドライフルーツと、香ばしくローストしたピーカンナッツやクルミを贅沢に配合した、この季節ならではのシュトーレンです。</p>
+<p class="wg_comment">販売期間：～12.25(金)</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/9704/" target="_blank">
+<img src="img/wg_item/wg10.webp" alt="1段ボックス">
+</a>
+<img src="img/gentei.webp" class="wg_gentei2">
+<div class="wg_item_com">
+<p class="wg_shop">MITAN</p>
+<p class="wg_floor">新丸ビル B1F／03-3212-7305</p>
+<hr class="wg_hr">
+<p class="wg_item">1段ボックス</p>
+<p class="wg_size"><span class="wg_yen">1,600円</span>(税込)</p>
+<p class="wg_comment">当店オリジナルの小さなカヌレ型で焼き上げたフィナンシェ。バターをふんだんに使用した、豊かな香りとコクを楽しめる8種類のフレーバーを詰め合わせました。</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/9675/" target="_blank">
+<img src="img/wg_item/wg11.webp" alt="東京はちみつコンフィチュールギフト">
+</a>
+<div class="wg_item_com">
+<p class="wg_shop">はちみつ専門店 ラベイユ</p>
+<p class="wg_floor">新丸ビル B1F／03-3201-1778</p>
+<hr class="wg_hr">
+<p class="wg_item">東京はちみつコンフィチュールギフト</p>
+<p class="wg_size"><span class="wg_yen">4,968円</span>(税込)</p>
+<p class="wg_comment">東京にあるラベイユ養蜂場で採れたはちみつと、たっぷりのラベイユハニーといちごを贅沢に使用したラベイユ特製のコンフィチュールのギフトセット。</p>
+</div>
+</div>
+
+
+
+<div class="wg_item_box">
+<a href="/tenants/10302/" target="_blank">
+<img src="img/wg_item/wg23.webp" alt="カカオティーとチョコレートのセット">
+</a>
+<img src="img/genteixx.webp" class="wg_genteiqq">
+<div class="wg_item_com">
+<p class="wg_shop">dari K 丸の内オアゾ店</p>
+<p class="wg_floor">丸の内オアゾ 1F／080-3405-6456</p>
+<hr class="wg_hr">
+<p class="wg_item">カカオティーとチョコレートのセット</p>
+<p class="wg_size"><span class="wg_yen">1,980円</span>(税込)</p>
+<p class="wg_comment">dari Kブランドの多彩なチョコレートスイーツを一度に味わえる贅沢なセット。ギフト商品を試してみたい方にもおすすめです。相性の良いカカオティーとともに、チョコレートづくしの優雅なひとときをお楽しみください。</p>
+<p class="wg_comment2">※イートインのみ</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/9111/" target="_blank">
+<img src="img/wg_item/wg17.webp" alt="ブロワイエ・デュ・ポワトゥー">
+</a>
+<img src="img/gentei.webp" class="wg_gentei2">
+<div class="wg_item_com">
+<p class="wg_shop">エシレ・メゾン デュ ブール</p>
+<p class="wg_floor">丸の内ブリックスクエア 1F／03-6269-9840</p>
+<hr class="wg_hr">
+<p class="wg_item">ブロワイエ・デュ・ポワトゥー</p>
+<p class="wg_size"><span class="wg_yen">2,160円</span>(税込)</p>
+<p class="wg_comment">フランスのポワトゥー地方発祥の伝統菓子。フランス語で“ブロワイエ”＝砕くという名のとおり、砕いて皆で分け合って食べることに由来しています。ポプラの木で作られたÉの焼き印が入った円形の木箱付き。</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/9728/" target="_blank">
+<img src="img/wg_item/wg12.webp" alt="ガトーショコラフランボワーズ">
+</a>
+<img src="img/genteixx.webp" class="wg_genteiqq">
+<div class="wg_item_com">
+<p class="wg_shop">CADEAU</p>
+<p class="wg_floor">iiyo!!（イーヨ!!） 1F／03-6269-9520</p>
+<hr class="wg_hr">
+<p class="wg_item">ガトーショコラフランボワーズ</p>
+<p class="wg_size"><span class="wg_yen">4,860円</span>(税込)</p>
+<p class="wg_comment">ヴァローナ社の上質なクーベルチュールと、国産の無塩バターを贅沢に使用したリッチで濃厚なガトーショコラ。甘酸っぱいフランボワーズジャムの酸味がチョコレートの美味しさを引き立てます。</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/20039/" target="_blank">
+<img src="img/wg_item/wg13.webp" alt="シュトーレン">
+</a>
+<img src="img/suuryou2.webp" class="wg_gentei2 pc">
+<img src="img/suuryou2.webp" class="wg_gentei2xxx mb">
+<div class="wg_item_com">
+<p class="wg_shop2">シヅカ洋菓子店 自然菓子研究所<br>丸の内店</p>
+<p class="wg_floor">新国際ビル 1F／03-6268-0009</p>
+<hr class="wg_hr">
+<p class="wg_item">シュトーレン</p>
+<p class="wg_size"><span class="wg_yen">3,888円</span>(税込)</p>
+<p class="wg_comment">北海道産バターを贅沢に使ったしっとりとした生地に、自家製アーモンドプラリネと、赤ワインで漬け込んだ6種のフルーツをたっぷり練り込み、天然酵母でゆっくりと発酵させました。粗さの異なるキビ糖でコーティングし丁寧に仕上げた、特別な日を彩る伝統的なシヅカ洋菓子店のシュトーレンです。</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/10153/" target="_blank">
+<img src="img/wg_item/wg14.webp" alt="12個入りBOX">
+</a>
+<div class="wg_item_com">
+<p class="wg_shop">NUMBER SUGAR</p>
+<p class="wg_floor">新国際ビル 1F／03-6812-2959</p>
+<hr class="wg_hr">
+<p class="wg_item">12個入りBOX</p>
+<p class="wg_size"><span class="wg_yen">1,685円</span>(税込)</p>
+<p class="wg_comment">材料や製法にこだわり、無添加で手作りしている12種類のキャラメルを詰め合わせた人気セット。濃厚な味わいと口溶けなめらかな食感は冬にぴったり。リボンの色は、赤・ゴールド・青・緑・シルバーからセレクト可能です。</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/20104/" target="_blank">
+<img src="img/wg_item/wg15.webp" alt="カレ・ド・サブレ〈冬季限定帯付き〉">
+</a>
+<div class="wg_item_com">
+<p class="wg_shop">imperfect MARUNOUCHI ROASTERY</p>
+<p class="wg_floor">三菱商事ビル 1F／03-5222-6521</p>
+<hr class="wg_hr">
+<p class="wg_item">カレ・ド・サブレ〈冬季限定帯付き〉</p>
+<p class="wg_size"><span class="wg_yen">3,800円</span>(税込)</p>
+<p class="wg_comment">サステナブルなアーモンドプードルを贅沢に使用し、低温でじっくり焼き上げたほろっと食感のサブレ。バターが香るプレーンとコク深い味わいのほろ苦ココアの2種の味が楽しめます。</p>
+<p class="wg_comment">販売期間：11.24(火)～12.25(金)</p>
+</div>
+</div>
+
+<div class="wg_item_box">
+<a href="/tenants/10088/" target="_blank">
+<img src="img/wg_item/wg16.webp" alt="開運kaiun">
+</a>
+<img src="img/suuryou2.webp" class="wg_gentei2 pc">
+<img src="img/suuryou2.webp" class="wg_gentei2xx mb">
+<div class="wg_item_com">
+<p class="wg_shop">umami nuts</p>
+<p class="wg_floor">新東京ビル 1F／03-6273-4900</p>
+<hr class="wg_hr">
+<p class="wg_item">開運kaiun</p>
+<p class="wg_size"><span class="wg_yen">8,888円</span>(税込)</p>
+<p class="wg_comment">ナッツの薫り高いアロマと、黒砂糖の切れの良い甘さで人気の“黒糖とナッツ3種”に、甘酸っぱさが際立つフリーズドライいちごをたっぷり合わせたキャラメリゼ。赤と白の包み紙も縁起が良く、特別なギフトにぴったり。</p>
+</div>
+</div>
+
+
+
+
+
+</div><!-- c_contents END -->
+</div>
+<div class="wg_pad">
+</div>
+</div>
+
+<div id="otherevent">
+</div>
+<div class="other_event">
+<img src="img/other_title.webp" class="other_title">
+
+<div class="other_box">
+<a href="https://tabelog.com/tieup/main/marunouchi-gourmet2627/" target="_blank">
+<img src="img/other1.webp" class="other_img">
+</a>
+<a href="https://artetokyo.jp/ja/" target="_blank">
+<img src="img/other2.webp" class="other_img">
+</a>
+
+</div>
+
+</div>
+
+<a href="/" target="_blank">
+<img src="img/bottom_link2.webp" class="bottom_link2" loading="lazy">
+</a>
+
+</div>
+
+
+<script>
+const menuTrigger = document.getElementById('menu-trigger');
+const dropdownMenu = document.getElementById('dropdown-menu');
+
+function isMobileMenu() {
+  return window.matchMedia('(max-width: 768px)').matches;
+}
+
+function closeDropdownMenu() {
+  dropdownMenu.classList.remove('menu-open');
+  dropdownMenu.classList.add('menu-closed');
+  dropdownMenu.querySelectorAll('.has-submenu.is-open').forEach(function(item) {
+    item.classList.remove('is-open');
+  });
+  dropdownMenu.querySelectorAll('.submenu-toggle').forEach(function(toggle) {
+    toggle.setAttribute('aria-expanded', 'false');
+  });
+}
+
+function openDropdownMenu() {
+  dropdownMenu.classList.add('menu-open');
+  dropdownMenu.classList.remove('menu-closed');
+}
+
+// スマホ：MENUボタンで開閉
+menuTrigger.addEventListener('click', function(event) {
+  if (isMobileMenu()) {
+    event.preventDefault();
+    if (dropdownMenu.classList.contains('menu-open')) {
+      closeDropdownMenu();
+    } else {
+      openDropdownMenu();
+    }
+  }
+});
+
+// GIFT&FOOD：スマホではタップで小メニューを開閉
+document.querySelectorAll('#dropdown-menu .submenu-toggle').forEach(function(toggle) {
+  toggle.addEventListener('click', function(event) {
+    if (!isMobileMenu()) return;
+    event.preventDefault();
+    var parent = toggle.closest('.has-submenu');
+    var willOpen = !parent.classList.contains('is-open');
+    dropdownMenu.querySelectorAll('.has-submenu.is-open').forEach(function(item) {
+      item.classList.remove('is-open');
+      var itemToggle = item.querySelector(':scope > .submenu-toggle');
+      if (itemToggle) itemToggle.setAttribute('aria-expanded', 'false');
+    });
+    if (willOpen) {
+      parent.classList.add('is-open');
+      toggle.setAttribute('aria-expanded', 'true');
+    }
+  });
+});
+
+// 通常項目・小メニュー項目をタップしたらメニューを閉じる
+document.querySelectorAll('#dropdown-menu a:not(.submenu-toggle)').forEach(function(link) {
+  link.addEventListener('click', function() {
+    closeDropdownMenu();
+  });
+});
+
+// スマホ：メニューの外側をタップしたら閉じる
+document.addEventListener('click', function(event) {
+  if (!isMobileMenu()) return;
+  if (!dropdownMenu.contains(event.target) && !menuTrigger.contains(event.target)) {
+    closeDropdownMenu();
+  }
+});
+
+// PC：従来どおりホバーで表示
+menuTrigger.addEventListener('mouseenter', function() {
+  if (!isMobileMenu()) dropdownMenu.classList.remove('menu-closed');
+});
+
+dropdownMenu.addEventListener('mouseenter', function() {
+  if (!isMobileMenu()) dropdownMenu.classList.remove('menu-closed');
+});
+
+// 画面幅がPCサイズに変わった場合に、スマホ用の開閉状態を解除
+window.addEventListener('resize', function() {
+  if (!isMobileMenu()) {
+    dropdownMenu.classList.remove('menu-open', 'menu-closed');
+  } else {
+    closeDropdownMenu();
+  }
+});
+</script>
+
+<script>
+const mapArea = document.querySelector('.map-area');
+document.querySelectorAll('.map-item a').forEach(function(link) {
+  link.addEventListener('click', function() {
+   mapArea.classList.add('popup-dismissed');
+  });
+ });
+
+document.querySelectorAll('.map-item').forEach(function(item) {
+  item.addEventListener('mouseenter', function() {
+    mapArea.classList.remove('popup-dismissed');
+  });
+ });
+</script>
+
+<script src="js/scroll.js"></script>
+<a href="#top" class="back-to-top">
+  <img src="img/back_to_top.webp" alt="TOP" loading="lazy">
+</a>
+<a href="#map" class="back-to-map">
+  <img src="img/back_to_map.webp" alt="TOP" loading="lazy">
+</a>
+<script src="js/mb_map.js"></script>
+
+<script>
+/*
+ * 初回表示ローダー（高速表示＋#ID位置優先）
+ * - #IDがある場合：その手前にあるimgだけ読み込みを待って位置を補正
+ * - #IDがない場合：ファーストビュー付近のimgだけ待つ
+ * - CSS background-imageはレイアウト高さを決めないため待たない
+ * - 既存のimg / CSS background-image自動リトライ処理はそのまま維持
+ * - ページ下部の画像と既存のloading="lazy"は基本的にそのまま
+ */
+(function () {
+  var overlay = document.getElementById('initial-loader');
+  if (!overlay) return;
+
+  var initialHash = window.location.hash;
+  var IMAGE_WAIT_LIMIT = 12000;
+  var FONT_WAIT_LIMIT = 1500;
+
+  function getAnchorTarget() {
+    if (!initialHash || initialHash === '#') return null;
+    var id;
+    try {
+      id = decodeURIComponent(initialHash.slice(1));
+    } catch (e) {
+      id = initialHash.slice(1);
+    }
+    var target = document.getElementById(id);
+    if (!target) {
+      try { target = document.querySelector(initialHash); } catch (e) {}
+    }
+    return target;
+  }
+
+  function restoreInitialAnchor() {
+    var target = getAnchorTarget();
+    if (!target) return;
+
+    var style = getComputedStyle(target);
+    var marginTop = parseFloat(style.scrollMarginTop) || 0;
+    var top = target.getBoundingClientRect().top + window.scrollY - marginTop;
+    window.scrollTo({ top: Math.max(0, top), left: 0, behavior: 'instant' });
+  }
+
+  function waitForLayout() {
+    return new Promise(function (resolve) {
+      requestAnimationFrame(function () {
+        requestAnimationFrame(resolve);
+      });
+    });
+  }
+
+  function waitWithLimit(promise, limit) {
+    return Promise.race([
+      promise,
+      new Promise(function (resolve) { setTimeout(resolve, limit); })
+    ]);
+  }
+
+  function waitForFonts() {
+    if (!document.fonts || !document.fonts.ready) return Promise.resolve();
+    return waitWithLimit(document.fonts.ready.catch(function () {}), FONT_WAIT_LIMIT);
+  }
+
+  function isBeforeTarget(img, target) {
+    if (!target) return false;
+    return !!(target.compareDocumentPosition(img) & Node.DOCUMENT_POSITION_PRECEDING);
+  }
+
+  function getImagesToWait(target) {
+    var all = Array.prototype.slice.call(document.querySelectorAll('img'));
+
+    if (target) {
+      // #IDより前にある画像だけ。後ろの画像は待たない。
+      return all.filter(function (img) {
+        return isBeforeTarget(img, target) && getComputedStyle(img).display !== 'none';
+      });
+    }
+
+    // 通常アクセスではファーストビュー周辺だけを対象にする。
+    var limit = window.innerHeight * 1.5;
+    return all.filter(function (img) {
+      if (getComputedStyle(img).display === 'none') return false;
+      var rect = img.getBoundingClientRect();
+      return rect.top < limit && rect.bottom > 0;
+    });
+  }
+
+  function waitForImageElement(img) {
+    return new Promise(function (resolve) {
+      var finished = false;
+      var timer;
+
+      function finish() {
+        if (finished) return;
+        finished = true;
+        clearTimeout(timer);
+        img.removeEventListener('load', onLoad);
+        img.removeEventListener('error', onError);
+        resolve();
+      }
+
+      function onLoad() {
+        // decode()で描画可能な状態まで確認。非対応・失敗時も先へ進む。
+        if (img.decode) {
+          img.decode().catch(function () {}).then(finish);
+        } else {
+          finish();
+        }
+      }
+
+      function onError() {
+        // 既存のcapture-phaseリトライ処理が動くため、すぐには完了扱いにしない。
+        // リトライ成功を待ちつつ、上限時間で必ずローディングを解除する。
+      }
+
+      var src = img.currentSrc || img.src || img.getAttribute('src');
+      if (!src || /^(data:|blob:)/i.test(src)) {
+        finish();
+        return;
+      }
+
+      // #IDより前のlazy画像は今回だけ先に読み込ませる。
+      img.loading = 'eager';
+      img.addEventListener('load', onLoad);
+      img.addEventListener('error', onError);
+      timer = setTimeout(finish, IMAGE_WAIT_LIMIT);
+
+      if (img.complete) {
+        if (img.naturalWidth > 0) onLoad();
+        // completeかつnaturalWidth=0の場合はリトライを待ち、上限時間で進む。
+      }
+    });
+  }
+
+  function showPage() {
+    document.body.classList.add('page-ready');
+    document.documentElement.classList.remove('initial-loading');
+    overlay.classList.add('is-hiding');
+    setTimeout(function () {
+      if (overlay && overlay.parentNode) overlay.parentNode.removeChild(overlay);
+    }, 850);
+  }
+
+  function start() {
+    var target = getAnchorTarget();
+    var images = getImagesToWait(target);
+
+    // 対象画像の読み込み開始を優先し、CSS背景画像やページ下部は待たない。
+    var imageTasks = images.map(waitForImageElement);
+
+    Promise.all(imageTasks)
+      .then(waitForFonts)
+      .then(waitForLayout)
+      .then(function () {
+        restoreInitialAnchor();
+        return waitForLayout();
+      })
+      .then(function () {
+        showPage();
+
+        // 待ち時間上限を超えて後から読み込まれた画像で位置が動いた場合も補正。
+        if (target && images.length) {
+          var onLateLoad = function () {
+            restoreInitialAnchor();
+          };
+          images.forEach(function (img) {
+            img.addEventListener('load', onLateLoad);
+          });
+          setTimeout(function () {
+            images.forEach(function (img) {
+              img.removeEventListener('load', onLateLoad);
+            });
+          }, 15000);
+        }
+      })
+      .catch(function () {
+        restoreInitialAnchor();
+        showPage();
+      });
+  }
+
+  if (document.readyState === 'complete') {
+    start();
+  } else {
+    window.addEventListener('load', start, { once: true });
+  }
+})();
+</script>
+
+
+</body></html>

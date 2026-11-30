@@ -24,8 +24,10 @@ def main():
             p = t / pathlib.Path(n).relative_to('site/data'); p.parent.mkdir(parents=True, exist_ok=True)
             p.write_bytes(subprocess.check_output(['git', 'show', f'{a.base_ref}:{n}']))
         L.build(t)
-        want = {str(p.relative_to(t)): p.read_bytes() for p in t.rglob('*') if p.is_file()}
-        got = {str(p.relative_to(d)): p.read_bytes() for p in d.rglob('*') if p.is_file()}
+        # Only the event data is pinned. The deploy job overlays app-owned files (prompts, sources) on site/data.
+        event_data = lambda n: n.startswith('2026-') or n in ('manifest.json', 'update_history.json')
+        want = {str(p.relative_to(t)): p.read_bytes() for p in t.rglob('*') if p.is_file() and event_data(str(p.relative_to(t)))}
+        got = {str(p.relative_to(d)): p.read_bytes() for p in d.rglob('*') if p.is_file() and event_data(str(p.relative_to(d)))}
     if set(want) != set(got): errors.append(f'file set differs: {sorted(set(want) ^ set(got))[:10]}')
     bad = [n for n in set(want) & set(got) if want[n] != got[n]]
     if bad: errors.append(f'files differ from pinned rebuild: {sorted(bad)}')

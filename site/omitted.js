@@ -1,12 +1,12 @@
-/* Read-only candidate curation. This script does not alter published event data. */
+/* Read-only list of events we decided not to publish. This script does not alter published event data. */
 (() => {
   'use strict';
-  const path = 'curation/suginami_review_20261022.json';
-  const statuses = ['対象外','掲載候補','ステージング既登録','要確認','前回のみ・再取得要'];
-  const human = {
-    '対象外':'今回見送り','掲載候補':'掲載審査中',
-    'ステージング既登録':'既登録','要確認':'要確認',
-    '前回のみ・再取得要':'再取得待ち'
+  const path = 'curation/omitted_records.json';
+  const labels = {
+    residents: '住民などの限定',
+    closed: '受付終了・定員',
+    audience: '子ども向けと確認できない',
+    unverified: '情報が足りない'
   };
   const el = id => document.getElementById(id);
   const results = el('omittedResults');
@@ -15,60 +15,54 @@
   const search = el('omittedSearch');
   const tabs = [...document.querySelectorAll('#omittedTabs button[data-filter]')];
   let items = [];
-  let current = '対象外';
+  let current = 'all';
   let visibleLimit = 40;
 
-  // Never use untrusted data in innerHTML or arbitrary external hrefs.
+  // Never use untrusted data in innerHTML; only plain https links without credentials.
   function text(tag, value, className) {
     const node = document.createElement(tag);
     if (className) node.className = className;
     node.textContent = String(value == null ? '' : value);
     return node;
   }
-  function safeSourceUrl(value) {
+  function safeUrl(value) {
     if (typeof value !== 'string') return null;
     try {
       const url = new URL(value);
-      return url.protocol === 'https:' &&
-        url.hostname === 'www.city.suginami.tokyo.jp' &&
-        /^\/s\d+\/event\/\d+\.html$/.test(url.pathname) && !url.username && !url.password
-        ? url.href : null;
+      return url.protocol === 'https:' && !url.username && !url.password ? url.href : null;
     } catch (_) { return null; }
+  }
+  function today() {
+    return new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date());
+  }
+  function japanese(iso) {
+    const [y, m, d] = iso.split('-').map(Number);
+    return y + '年' + m + '月' + d + '日';
   }
   function createRow(row) {
     const card = document.createElement('details');
     card.className = 'omit-result';
     const summary = text('summary', '', 'omit-result-summary');
     const head = text('div', '', 'omit-result-head');
-    head.appendChild(text('h3', row.title || '名称未確認'));
-    const tag = text('span', human[row.status] || '判定待ち', 'omit-status-mark');
-    if (row.status === '要確認' || row.status === '前回のみ・再取得要') tag.classList.add('pending');
-    head.appendChild(tag);
+    head.appendChild(text('h3', row.title));
+    head.appendChild(text('span', labels[row.category], 'omit-status-mark'));
     summary.appendChild(head);
-    const reason = String(row.reason || '確認中').replace(/\s+/g, ' ').trim();
-    const preview = Array.from(reason);
-    summary.appendChild(text('p', '理由：' + preview.slice(0, 64).join('') + (preview.length > 64 ? '…' : ''), 'omit-reason-preview'));
+    summary.appendChild(text('p', japanese(row.event_date) + '　' + row.ward, 'omit-reason-preview'));
     card.appendChild(summary);
     const content = text('div', '', 'omit-result-content');
-    const facts = [row.date ? '開催日：' + row.date : null,
-                   row.venue ? '会場：' + row.venue : null,
-                   row.target ? '対象：' + row.target : null].filter(Boolean);
-    if (facts.length) content.appendChild(text('p', facts.join('\n'), 'omit-facts'));
-    const explanation = document.createElement('div');
-    explanation.className = 'omit-reason';
-    explanation.appendChild(text('b', '判定理由：'));
-    explanation.appendChild(document.createTextNode(row.reason || '確認中'));
+    const explanation = text('div', '', 'omit-reason');
+    explanation.appendChild(text('b', '見送った理由：'));
+    explanation.appendChild(document.createTextNode(row.reason));
     content.appendChild(explanation);
+    content.appendChild(text('p', '判断した日：' + japanese(row.decided_on), 'omit-facts'));
     const foot = text('div', '', 'omit-result-footer');
-    const url = safeSourceUrl(row.official_url);
+    const url = safeUrl(row.url);
     if (url) {
-      const a = text('a', '杉並区の公式ページを見る ↗');
+      const a = text('a', '公式・案内ページを見る ↗');
       a.href = url;
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
       foot.appendChild(a);
-    } else {
-      foot.appendChild(text('small', '公式ページのリンク未取得。再確認待ち。'));
     }
     content.appendChild(foot);
     card.appendChild(content);
@@ -76,8 +70,8 @@
   }
   function filtered() {
     const query = search.value.trim().normalize('NFKC').toLocaleLowerCase('ja-JP');
-    return items.filter(row => row.status === current &&
-      (!query || [row.title,row.reason,row.venue,row.date,row.target,row.id]
+    return items.filter(row => (current === 'all' || row.category === current) &&
+      (!query || [row.title, row.reason, row.ward, row.event_date]
         .some(s => String(s || '').normalize('NFKC').toLocaleLowerCase('ja-JP').includes(query))));
   }
   function render() {
@@ -85,13 +79,13 @@
     const fragment = document.createDocumentFragment();
     for (const item of list.slice(0, visibleLimit)) fragment.appendChild(createRow(item));
     results.replaceChildren(fragment);
-    status.textContent = human[current] + '：' + list.length.toLocaleString('ja-JP') +
+    status.textContent = (current === 'all' ? 'すべて' : labels[current]) + '：' + list.length.toLocaleString('ja-JP') +
       '件' + (list.length > visibleLimit ? '（うち' + visibleLimit + '件を表示）' : '');
-    if (list.length === 0) results.appendChild(text('p', '該当する候補はありません。', 'omit-status'));
+    if (list.length === 0) results.appendChild(text('p', '該当する催しはありません。', 'omit-status'));
     more.hidden = list.length <= visibleLimit;
   }
   function setFilter(value) {
-    if (!statuses.includes(value)) return;
+    if (value !== 'all' && !labels[value]) return;
     current = value;
     visibleLimit = 40;
     for (const tab of tabs) {
@@ -110,30 +104,27 @@
       const res = await fetch(path, {cache: 'no-store'});
       if (!res.ok) throw Error('HTTP ' + res.status);
       const data = await res.json();
-      if (data.schema_version !== 1 || !Array.isArray(data.rows) || data.rows.length !== 310 ||
-          !statuses.every(s => Number.isInteger(data.counts?.[s]) &&
-            data.rows.filter(x => x.status === s).length === data.counts[s])) {
-        throw Error('snapshot not reconciled');
-      }
-      const seen = new Set();
+      if (data.schema_version !== 1 || !Array.isArray(data.rows)) throw Error('unknown record format');
       for (const row of data.rows) {
-        if (typeof row.id !== 'string' || seen.has(row.id) || !statuses.includes(row.status))
-          throw Error('invalid or duplicate decision record');
-        seen.add(row.id);
+        if (!labels[row.category] || !/^\d{4}-\d{2}-\d{2}$/.test(row.event_date) ||
+            !/^\d{4}-\d{2}-\d{2}$/.test(row.decided_on)) throw Error('invalid record');
       }
-      items = data.rows;
-      el('rejectedCount').textContent = String(data.counts['対象外']);
-      el('candidateCount').textContent = String(data.counts['掲載候補']);
-      el('existingCount').textContent = String(data.counts['ステージング既登録']);
-      el('pendingCount').textContent = String(data.counts['要確認'] + data.counts['前回のみ・再取得要']);
+      const from = today();
+      items = data.rows.filter(row => row.event_date >= from)
+        .sort((a, b) => a.event_date.localeCompare(b.event_date) || a.title.localeCompare(b.title, 'ja'));
+      el('omittedUpdated').textContent = '最終更新：' + japanese(data.updated_on) + '。これから開催される' + items.length + '件です。';
+      for (const key of Object.keys(labels)) {
+        el(key + 'Count').textContent = String(items.filter(r => r.category === key).length);
+      }
       tabs.forEach(tab => {
         const n = tab.querySelector('span');
-        if (n) n.textContent = String(data.counts[tab.dataset.filter] || 0);
+        const key = tab.dataset.filter;
+        if (n) n.textContent = String(key === 'all' ? items.length : items.filter(r => r.category === key).length);
       });
       render();
     } catch (error) {
-      console.error('Curation audit unavailable', error);
-      status.textContent = '判定一覧を読み込めませんでした。元の掲載データには影響ありません。';
+      console.error('Omitted list unavailable', error);
+      status.textContent = '一覧を読み込めませんでした。掲載中のイベントには影響ありません。';
       more.hidden = true;
     }
   }

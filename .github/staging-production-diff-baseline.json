@@ -7,7 +7,7 @@
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1339,
+  "expected_total_differences_after_governance": 1340,
   "allowed_differences": [
     {
       "path": ".github/data-deploy-trigger.txt",
@@ -11198,6 +11198,14 @@
       "kind": "different",
       "category": "daily_update_20261201",
       "reason": "AI探索先に2サイトを追加（手順書3.62-10、2026-12-01）。ステージングのみ。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "site/audit/pending_issues_catalog.json",
+      "kind": "different",
+      "category": "daily_update_20261201",
+      "reason": "残課題の内容を毎日更新（2026-12-01）。ステージングのみ。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     }

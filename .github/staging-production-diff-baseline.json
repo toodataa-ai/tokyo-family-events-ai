@@ -7,7 +7,7 @@
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1319,
+  "expected_total_differences_after_governance": 1321,
   "allowed_differences": [
     {
       "path": ".github/data-deploy-trigger.txt",
@@ -11035,6 +11035,22 @@
     },
     {
       "path": "research/2026-11-20-thin-wards/urls136.txt",
+      "kind": "staging_only",
+      "category": "daily_update_20261201",
+      "reason": "毎日更新（2026-12-01）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-thin-wards137-20261201.yml",
+      "kind": "staging_only",
+      "category": "daily_update_20261201",
+      "reason": "毎日更新（2026-12-01）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/urls137.txt",
       "kind": "staging_only",
       "category": "daily_update_20261201",
       "reason": "毎日更新（2026-12-01）の読み取り専用取得・データ追加用ファイル。",

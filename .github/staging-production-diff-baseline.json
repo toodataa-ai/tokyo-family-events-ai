@@ -7,7 +7,7 @@
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1340,
+  "expected_total_differences_after_governance": 1335,
   "allowed_differences": [
     {
       "path": ".github/data-deploy-trigger.txt",
@@ -2604,15 +2604,6 @@
       "reason": "残20項目の調査・判定と4評価の再確認を記録。全604個票の開催事実/履歴/取得失敗保持と、検索保存をHTTP成功へ誤変換しないことを検証するmain専用証跡。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
-    },
-    {
-      "path": "site/omitted.html",
-      "kind": "different",
-      "category": "all_remaining_evidence_review",
-      "reason": "利用者指定により全20項目の個別判定・根拠不足による見送り理由を折りたたみ一覧でステージングに提示する。本番の画面は確認後に限定反映。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
     },
     {
       "path": "research/all_remaining_evidence_20261115/publication.json",
@@ -10887,33 +10878,6 @@
       "requires_user_approval_to_release": true
     },
     {
-      "path": "site/omitted.js",
-      "kind": "different",
-      "category": "pending_staging_app",
-      "reason": "掲載見送り一覧を毎日の見送り結果で作り直し（2026-11-30）。本番反映は利用者の「本番OK」待ち。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
-    },
-    {
-      "path": "tests/omitted_page_contract.test.mjs",
-      "kind": "different",
-      "category": "pending_staging_app",
-      "reason": "掲載見送り一覧を毎日の見送り結果で作り直し（2026-11-30）。本番反映は利用者の「本番OK」待ち。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
-    },
-    {
-      "path": "site/curation/omitted_records.json",
-      "kind": "staging_only",
-      "category": "pending_staging_app",
-      "reason": "掲載見送り一覧を毎日の見送り結果で作り直し（2026-11-30）。本番反映は利用者の「本番OK」待ち。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
-    },
-    {
       "path": "research/2026-11-20-thin-wards/urls129.txt",
       "kind": "staging_only",
       "category": "daily_update_20261130",
@@ -11198,14 +11162,6 @@
       "kind": "different",
       "category": "daily_update_20261201",
       "reason": "AI探索先に2サイトを追加（手順書3.62-10、2026-12-01）。ステージングのみ。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "site/audit/pending_issues_catalog.json",
-      "kind": "different",
-      "category": "daily_update_20261201",
-      "reason": "残課題の内容を毎日更新（2026-12-01）。ステージングのみ。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     }

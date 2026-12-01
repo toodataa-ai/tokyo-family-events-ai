@@ -1,15 +1,15 @@
-# User-approved v1.55 (chat 2026-11-30 "残課題は本番OK"): pending issues page content only.
+# User-approved v1.56 (chat 2026-12-02 "本番OK"): omitted-records page and pending issues content only.
 operation=release
 production_ref=production
-production_sha=6c6f13bd460801730d5624015aabef0af7294d7b
-previous_production_sha=657a656c3995c685d8a5324cd1fcb7f264a142a8
-candidate_sha=f167f4ed123449d4be8a54658cb2978291581bd4
-pr=155
-target_public_version=1.55
-previous_public_release=release/2026-11-29-r1105
-release_date_jst=2026-11-30
-expected_data_production_sha=4979e78b372a78ac3dfb9280853dd2d9f727f1eb
-approved_scope=site/audit/pending_issues_catalog.json
+production_sha=cf03884dd75dfc356b5780abb64adc1c0e4394c6
+previous_production_sha=6c6f13bd460801730d5624015aabef0af7294d7b
+candidate_sha=3aeab5181e737ab8d16be5994c01fe324f25dd5c
+pr=156
+target_public_version=1.56
+previous_public_release=release/2026-11-30-r1122
+release_date_jst=2026-12-02
+expected_data_production_sha=e3787f9bb94b555b7fb9d339aa75758d3e6e7e04
+approved_scope=site/omitted.html,site/omitted.js,site/curation/omitted_records.json,site/audit/pending_issues_catalog.json,tests/omitted_page_contract.test.mjs
 event_record_mutation=none
 curation_record_mutation=none
-note=Pending issues content (2026-11-30). Other staging-only pages are not included. No application code or event data changes in this release.
+note=Omitted-records page rebuild (daily list, 2026-12-01 version) and pending issues content. Other staging-only pages are not included. No application code or event data changes in this release.

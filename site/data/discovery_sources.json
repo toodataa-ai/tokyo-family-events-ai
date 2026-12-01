@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-12-01",
   "principle": "候補発見はAI横断探索と明示参照元探索を両方実行する。媒体は候補発見用、公式・主催者情報は掲載確定用。",
   "discovery_strategy": {
     "ai_cross_search": {
@@ -1359,6 +1359,18 @@
         "label": "メルカリ お知らせ（企業の体験イベント）",
         "group": "23区の自治体公式サイト",
         "url": "https://jp-news.mercari.com/"
+      },
+      {
+        "id": "ai_ev_nakazato",
+        "label": "中里郷土の森緑地（練馬区の自然施設）",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://nakazato.ces-net.jp/"
+      },
+      {
+        "id": "ai_ev_kodomo_lib",
+        "label": "国立国会図書館 国際子ども図書館",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://www.kodomo.go.jp/"
       }
     ],
     "group_order": [
@@ -2025,6 +2037,14 @@
       "ai_ev_mercari": {
         "state": "read",
         "note": "HTTP 200・本文約2271文字・日付表記9件"
+      },
+      "ai_ev_nakazato": {
+        "state": "read",
+        "note": "2026-12-01に取得し、本文で開催案内を確認（追加時）"
+      },
+      "ai_ev_kodomo_lib": {
+        "state": "read",
+        "note": "2026-12-01に取得し、本文で開催案内を確認（追加時）"
       }
     }
   }

@@ -39,7 +39,7 @@
 | `chuosen_rr_suginami` | なみじゃない、杉並！中央線あるあるPROJECT（杉並のイベント） | https://www.chuosen-rr.com/event/ |
 | `hachilabo_shibuya` | こども科学センター・ハチラボ（渋谷区文化総合センター大和田） | https://shibu-cul.jp/hachilabo https://shibu-cul.jp/hachilabo/tenji |
 
-## B. AI探索先サイト（132件・AIが候補探しの入口にする）
+## B. AI探索先サイト（134件・AIが候補探しの入口にする）
 
 ### 市部の自治体公式サイト（多摩20市＋浦安市）（21件）
 
@@ -146,7 +146,7 @@
 | `ai_park_shinjuku_chuo` | 新宿中央公園 公式サイト（新宿区） | https://shinjukuchuo-park.jp/ |
 | `ai_park_rikugien_night` | 六義園 夜間特別観賞（文京区） | https://www.tokyo-park.or.jp/special/rikugien_lighting/index.html |
 
-### 動物園・水族館・博物館・美術館・科学館（16件）
+### 動物園・水族館・博物館・美術館・科学館（18件）
 
 | id | 名称 | URL |
 |---|---|---|
@@ -166,6 +166,8 @@
 | `ai_zoo_ueno` | 上野動物園（イベント） | https://www.tokyo-zoo.net/ueno/events/index.html |
 | `ai_zoo_inokashira` | 井の頭自然文化園（イベント） | https://www.tokyo-zoo.net/inokashira/events/index.html |
 | `ai_zoo_kasai` | 葛西臨海水族園（イベント） | https://www.tokyo-zoo.net/kasai/events/index.html |
+| `ai_ev_nakazato` | 中里郷土の森緑地（練馬区の自然施設） | https://nakazato.ces-net.jp/ |
+| `ai_ev_kodomo_lib` | 国立国会図書館 国際子ども図書館 | https://www.kodomo.go.jp/ |
 
 ### テーマパーク・遊園地・大型商業施設（21件）
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-11-30-r1122",
+  "current_public_release": "release/2026-12-02-r1137",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -509,7 +509,16 @@
       "workflow_run_id": 46351324036,
       "public_version": "1.55",
       "note": "ユーザー承認の本番v1.55（PR #155、チャット「残課題は本番OK」）。残課題ページの内容（11/30版）のみ。同日のデータ更新は別ゲート。data-production 4979e78b372a78ac3dfb9280853dd2d9f727f1eb（1,047件）。"
+    },
+    {
+      "release_id": "release/2026-12-02-r1137",
+      "branch": "release/2026-12-02-r1137",
+      "commit_sha": "cf03884dd75dfc356b5780abb64adc1c0e4394c6",
+      "deployed_at": "2026-12-01T22:43:44+00:00",
+      "workflow_run_id": 46762579409,
+      "public_version": "1.56",
+      "note": "ユーザー承認の本番v1.56（PR #156、チャット「本番OK」）。見送り一覧ページ（毎日更新版、12/1時点31件）と残課題ページの内容（12/1版）のみ。イベントデータ・アプリコードの変更なし。data-production e3787f9bb94b555b7fb9d339aa75758d3e6e7e04（1,078件）。"
     }
   ],
-  "current_public_version": "1.55"
+  "current_public_version": "1.56"
 }

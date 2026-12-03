@@ -7,7 +7,7 @@
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1335,
+  "expected_total_differences_after_governance": 1357,
   "allowed_differences": [
     {
       "path": ".github/data-deploy-trigger.txt",
@@ -11209,7 +11209,183 @@
       "path": "site/curation/omitted_records.json",
       "kind": "different",
       "category": "daily_update_20261202",
-      "reason": "見送り記録に江東区大島児童館の子連れ向けでない回を追加（2026-12-02）。ステージングのみ。",
+      "reason": "見送り記録を2026-12-03の分まで追記。ステージングのみ。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l55_chuo.html",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l55_hibiya19.html",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l55_hibiya20.html",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l55_honobono.html",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l55_kiyose.html",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l55_oki.html",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l55_sakusupo.html",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l55_santa.html",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l55_shinden.html",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l55_take.html",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l55_umeda.html",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l55_yuinomori.html",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/urls139.txt",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-thin-wards139-20261203.yml",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/urls140.txt",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-thin-wards140-20261203.yml",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/urls141.txt",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-thin-wards141-20261203.yml",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/urls142.txt",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-thin-wards142-20261203.yml",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tools/lead55_addition_20261121.py",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tools/validate_lead55_addition_20261121.py",
+      "kind": "staging_only",
+      "category": "daily_update_20261203",
+      "reason": "毎日更新（2026-12-03）の読み取り専用取得・データ追加用ファイル。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     }

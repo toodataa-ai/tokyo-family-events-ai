@@ -2,12 +2,12 @@
   "schema_version": 1,
   "purpose": "Intentional differences between main (staging control plane) and production (released app). Unknown differences must never be described as already approved.",
   "audited_at_jst": "2026-11-15T13:28:31.213344+09:00",
-  "baseline_app_release": "release/2026-12-02-r1137",
-  "baseline_production_commit": "cf03884dd75dfc356b5780abb64adc1c0e4394c6",
+  "baseline_app_release": "release/2026-12-03-r1148",
+  "baseline_production_commit": "171860b92b31e136378e3d5863aa911d7029199d",
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1357,
+  "expected_total_differences_after_governance": 1356,
   "allowed_differences": [
     {
       "path": ".github/data-deploy-trigger.txt",
@@ -11202,14 +11202,6 @@
       "kind": "staging_only",
       "category": "daily_update_20261202",
       "reason": "毎日更新（2026-12-02）の読み取り専用取得・データ追加用ファイル。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "site/curation/omitted_records.json",
-      "kind": "different",
-      "category": "daily_update_20261202",
-      "reason": "見送り記録を2026-12-03の分まで追記。ステージングのみ。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     },

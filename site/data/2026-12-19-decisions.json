@@ -4,8 +4,8 @@
   "generated": "2026-11-16",
   "migration_incomplete": false,
   "summary": {
-    "candidate_total": 159,
-    "published": 158,
+    "candidate_total": 162,
+    "published": 161,
     "excluded": 0,
     "duplicate": 1,
     "hard_excluded": 0,
@@ -21684,6 +21684,381 @@
           "channel": "ai_cross",
           "kind": "ai_cross_search",
           "url": "https://www.aqua-park.jp/aqua/littletwinstarsaquarium/index.html"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20261219-ikea-tachikawa-santa",
+      "name": "サンタクロースと一緒に写真を撮ろう！（IKEA立川）",
+      "ward": "立川市",
+      "decision": "published",
+      "family_fit": {
+        "grade": "B",
+        "overall": "B",
+        "rubric_version": "family-fit-v2",
+        "reason": "家族でサンタと記念撮影ができる。サンタクロースと一緒に写真を撮ろう！（IKEA立川）（12/19・20）",
+        "axes": {
+          "child_target": {
+            "grade": "B",
+            "reason": "家族向けの案内"
+          },
+          "interactivity": {
+            "grade": "B",
+            "reason": "一緒に撮影する"
+          },
+          "age_fit": {
+            "grade": "B",
+            "reason": "小さい子も参加しやすい"
+          },
+          "stay_flexibility": {
+            "grade": "B",
+            "reason": "回を選べる"
+          },
+          "burden": {
+            "grade": "B",
+            "reason": "屋内で先着順"
+          },
+          "cost": {
+            "grade": "unknown",
+            "reason": "参加費の記載がない"
+          },
+          "reservation": {
+            "grade": "A",
+            "reason": "事前予約の案内がない"
+          },
+          "family_value": {
+            "grade": "B",
+            "reason": "写真が思い出になる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-05",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "unspecified",
+          "child_activity_confirmed": true,
+          "strengths": [
+            "屋内でサンタと撮影できる"
+          ],
+          "limitations": [
+            "各回の先着の定員がある"
+          ],
+          "grade_comparison": "総合B（12/19・20・サンタクロースと一緒に写真を撮ろう！（IKEA立川））：屋内でサンタと撮影できる。注意点：各回の先着の定員がある。",
+          "unsupported_axes": [
+            "cost"
+          ],
+          "evidence": [
+            {
+              "url": "https://www.ikea.com/jp/ja/stores/tachikawa/",
+              "quote": "ご家族やお友達と一緒にサンタクロースと記念撮影をして",
+              "checked_at": "2026-12-05",
+              "sha256": "fb71df05b24fd8b7045fb899823443a102ceb88518ae455ae79e153369a7e4d8",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-05にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.ikea.com/jp/ja/stores/tachikawa/",
+              "quote": "【場所】IKEA立川1階商品倉庫エリア",
+              "checked_at": "2026-12-05",
+              "sha256": "b69b0b4cd15ec46ac2ca90d056d1e01b6aef88bf98208f1eaed2c5b2cd3587fb",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-05にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed",
+        "child_activity_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "家族でサンタと記念撮影ができる。サンタクロースと一緒に写真を撮ろう！（IKEA立川）（12/19・20）"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.ikea.com/jp/ja/stores/tachikawa/",
+          "basis": "2026-12-05 official individual event page (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://www.ikea.com/jp/ja/stores/tachikawa/"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20261219-granduo-kamata-santa",
+      "name": "サンタクロース撮影会（グランデュオ蒲田）",
+      "ward": "大田区",
+      "decision": "published",
+      "family_fit": {
+        "grade": "B",
+        "overall": "B",
+        "rubric_version": "family-fit-v2",
+        "reason": "駅ビルでサンタと撮影できる。サンタクロース撮影会（グランデュオ蒲田）（12/19・20）",
+        "axes": {
+          "child_target": {
+            "grade": "B",
+            "reason": "年齢の限定の記載がない"
+          },
+          "interactivity": {
+            "grade": "B",
+            "reason": "一緒に撮影する"
+          },
+          "age_fit": {
+            "grade": "B",
+            "reason": "小さい子も参加しやすい"
+          },
+          "stay_flexibility": {
+            "grade": "B",
+            "reason": "回を選べる"
+          },
+          "burden": {
+            "grade": "C",
+            "reason": "整理券が必要"
+          },
+          "cost": {
+            "grade": "B",
+            "reason": "買上げが必要"
+          },
+          "reservation": {
+            "grade": "B",
+            "reason": "当日整理券"
+          },
+          "family_value": {
+            "grade": "B",
+            "reason": "写真が思い出になる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-05",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "unspecified",
+          "child_activity_confirmed": true,
+          "strengths": [
+            "駅直結の屋内でサンタと撮影できる"
+          ],
+          "limitations": [
+            "先着の整理券とレシートが必要"
+          ],
+          "grade_comparison": "総合B（12/19・20・サンタクロース撮影会（グランデュオ蒲田））：駅直結の屋内でサンタと撮影できる。注意点：先着の整理券とレシートが必要。",
+          "unsupported_axes": [],
+          "evidence": [
+            {
+              "url": "https://resemom.jp/release/prtimes/20261124/232451.html",
+              "quote": "一緒に記念撮影ができる撮影会のほか",
+              "checked_at": "2026-12-05",
+              "sha256": "1d801625bfbb2c29bf50a65e18ae662a3ba052b6874f2f91838b60bbe19dccc6",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-05にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://resemom.jp/release/prtimes/20261124/232451.html",
+              "quote": "参加人数：各回先着30組",
+              "checked_at": "2026-12-05",
+              "sha256": "1d7c47f402cf669fa336ce37d061300fcf02f21bb40e59f5ad266ef7b9099c88",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-05にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://resemom.jp/release/prtimes/20261124/232451.html",
+              "quote": "開催場所：3F東西連絡通路",
+              "checked_at": "2026-12-05",
+              "sha256": "8f8414dc5d881c66c66fa1723d019d74d1169005c68c58965ca9279b37505abe",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-05にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed",
+        "child_activity_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "駅ビルでサンタと撮影できる。サンタクロース撮影会（グランデュオ蒲田）（12/19・20）"
+      ],
+      "evidence": [
+        {
+          "url": "https://resemom.jp/release/prtimes/20261124/232451.html",
+          "basis": "2026-12-05 official individual event page (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://resemom.jp/release/prtimes/20261124/232451.html"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20261219-azabudai-xmas-market",
+      "name": "麻布台ヒルズ クリスマスマーケット2026",
+      "ward": "港区",
+      "decision": "published",
+      "family_fit": {
+        "grade": "B",
+        "overall": "B",
+        "rubric_version": "family-fit-v2",
+        "reason": "広場でクリスマスの雰囲気を楽しめる。麻布台ヒルズ クリスマスマーケット2026（12/19・20）",
+        "axes": {
+          "child_target": {
+            "grade": "C",
+            "reason": "子ども向けの記載はない"
+          },
+          "interactivity": {
+            "grade": "C",
+            "reason": "買い物と飲食が中心"
+          },
+          "age_fit": {
+            "grade": "B",
+            "reason": "家族で歩ける"
+          },
+          "stay_flexibility": {
+            "grade": "A",
+            "reason": "自由に回れる"
+          },
+          "burden": {
+            "grade": "B",
+            "reason": "屋外で混雑がありうる"
+          },
+          "cost": {
+            "grade": "B",
+            "reason": "飲食は有料"
+          },
+          "reservation": {
+            "grade": "A",
+            "reason": "予約の記載がない"
+          },
+          "family_value": {
+            "grade": "B",
+            "reason": "季節の雰囲気を味わえる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-05",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "unspecified",
+          "child_activity_confirmed": true,
+          "strengths": [
+            "広場でクリスマス気分を味わえる"
+          ],
+          "limitations": [
+            "子ども向けの体験は確認できない"
+          ],
+          "grade_comparison": "総合B（12/19・20・麻布台ヒルズ クリスマスマーケット2026）：広場でクリスマス気分を味わえる。注意点：子ども向けの体験は確認できない。",
+          "unsupported_axes": [],
+          "evidence": [
+            {
+              "url": "https://www.azabudai-hills.com/sp/christmashills/",
+              "quote": "麻布台ヒルズクリスマスマーケット2026",
+              "checked_at": "2026-12-05",
+              "sha256": "ac18a1875bfd4c0cce0b680392c2385f4ce176979eac89b3e3ffd80a6e8c79bb",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-05にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.azabudai-hills.com/sp/christmashills/",
+              "quote": "物販4店舗と、絶品グルメを堪能できる飲食15店舗",
+              "checked_at": "2026-12-05",
+              "sha256": "53a546fca4326ac71bec6a9d93af753d6ad9bd2ea679923765dd03ca9d7748b2",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-05にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.azabudai-hills.com/sp/christmashills/",
+              "quote": "中央広場(麻布台ヒルズアリーナおよび芝生エリア)",
+              "checked_at": "2026-12-05",
+              "sha256": "c15bd4c2275a5d4b6fdf4fde9a74fc6036e4011573a4f5b9bad0c5328bbb2ee9",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-05にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed",
+        "child_activity_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "広場でクリスマスの雰囲気を楽しめる。麻布台ヒルズ クリスマスマーケット2026（12/19・20）"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.azabudai-hills.com/sp/christmashills/",
+          "basis": "2026-12-05 official individual event page (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://www.azabudai-hills.com/sp/christmashills/"
         }
       ]
     }

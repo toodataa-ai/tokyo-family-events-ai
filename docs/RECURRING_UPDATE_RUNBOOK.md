@@ -303,6 +303,7 @@
 - 本番v1.57（`release/2026-12-03-r1148`、PR #157、利用者の「本番OK」2026-12-03）: 見送り一覧データ（12/3版）のみを反映。以後の追記分の本番反映は、そのつど「本番OK」を待つ。
 
 ## 3.76 第143〜146回の取得と結果（2026-12-04 定期実行）
+- 候補ページの保存名と掲載URLを必ず突き合わせる（canonical一致）。lead57でCoComelonのURLが別イベント（5951）になり、lead58で5952へ訂正した。
 - 事前確認（第143回、309URL）: 取得233、404が62、403が5、接続失敗など9。未記録の新しいリンクがあり、新規候補ありと判断。
 - 第144回（546URL: 新しい候補251と12/5・12/12週の再確認294）: 取得481、403が55、404が7、その他6。再確認は278件を取得、16件は未取得（ためまっぷ403が8、404が4、rise.sc接続失敗3、千住ArtPath403が1）。第145回は詳細、第146回は画像の目視確認。
 - lead56（`verified-lead56-addition-20261121`）で3行事・週末レコード6件を追加。画像は6件すべて設定。保留は `tools/lead56_addition_20261121.py` の HELD と見送り一覧。
@@ -327,6 +328,7 @@
 7. 企業のお知らせサイト（例: メルカリ jp-news）の体験イベント。WebSearchで「東京 期間限定 体験イベント 入場無料」と対象週末の日付を入れて探す。
 
 ## 3.76 利用者指摘の未掲載と毎回の追加確認（2026-12-05）
+- 候補ページの保存名と掲載URLを必ず突き合わせる（canonical一致）。lead57でCoComelonのURLが別イベント（5951）になり、lead58で5952へ訂正した。
 - 原因（確認できた範囲）: 施設の公式イベント一覧（アリオ、東急プラザ、有明ガーデン、カメイドクロック、KITTE、東京ミッドタウン、渋谷キャスト、よみうりランド、アクアパーク品川、むさしのの都立公園、二子玉川ライズ系の単独サイト）が毎回の巡回対象として固定されていなかった。3.58-9は「例」の列挙で、全件訪問の記録を求めていなかった。
 - 毎回、次の一覧を取得し、「訪問した／取得できなかった」を記録する: yomiuriland.com/show/ 、ariake.shopping-sumitomo-rd.com/event/ 、kasai.ario.jp/event/ 、kitasuna.ario.jp/event/ （他の23区内・多摩のアリオも同様）、tokyu-plaza.com/kamata/event/ 、kameidoclock.jp/event/ 、tokyo-midtown.com/jp/event/ 、shibuyacast.jp/event/ 、marunouchi.jp-kitte.jp 、musashinoparks.com/search/ 、kcf.or.jp 各館の event/ 、musashino-kanko.com 、shinagawa-kanko.or.jp/event/ 。
 - rise.sc は取得ワークフローで403。二子玉川は主催者の公式サイトを検索で探す。

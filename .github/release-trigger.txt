@@ -1,15 +1,14 @@
-# User-approved v1.57 (chat 2026-12-03 "本番OK"): omitted-records list update only.
+# User-approved v1.58 (chat 2026-12-05 "本番OK"): check-list search filter only.
 operation=release
 production_ref=production
 production_sha=171860b92b31e136378e3d5863aa911d7029199d
-previous_production_sha=cf03884dd75dfc356b5780abb64adc1c0e4394c6
-candidate_sha=9caa9630c3fade0552495f499e72efc165de3bdc
-pr=157
-target_public_version=1.57
-previous_public_release=release/2026-12-02-r1137
-release_date_jst=2026-12-03
-expected_data_production_sha=71a83836ac79beba8822b69f3297d8c3e6c01dee
-approved_scope=site/curation/omitted_records.json
+previous_production_sha=171860b92b31e136378e3d5863aa911d7029199d
+candidate_sha=e9f19f32e58de5c09d0cec2c924d379db16f3ab9
+pr=160
+target_public_version=1.58
+previous_public_release=release/2026-12-03-r1148
+release_date_jst=2026-12-05
+expected_data_production_sha=f93c278c4e2acd61f9bfdd7ce987b91e54dafaa8
+approved_scope=site/app.js,site/copy.html,site/multi-filter-ui.js,site/search.html,site/curation/check_lists.json,tests/check_lists_filter.test.mjs
 event_record_mutation=none
-curation_record_mutation=omitted_records_list_only
-note=Omitted records list (2026-12-03). No application code or event data changes in this release.
+note=Search filter for competitor and previous-year check events.

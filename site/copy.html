@@ -64,8 +64,8 @@
 <script src="self-usage.js?v=20261028-1" defer></script>
 <script src="usage-metrics.js?v=20261028-today" defer></script>
 <script type="module">
-import {WARDS,defaultDate,saturdayOf,fmtRange,filterEvents,countsByWard,loadManifest,loadWeekend,loadDiscoverySources,escapeHtml,safeHttpUrl,rollingWeekSlots,shortWeekendLabel,holidayPeriodSlots,holidayTabMeta,holidayRangeLabel,eventsOverlappingPeriod,verificationStateMeta,verificationSourceHeading,mergeEventsAcrossWeeks,indoorOutdoorLabel,eventPriceCategory,eventPriceLabel,reservationLabel,reservationCategory,eventDiscoveryProvenance,familyFitAxisRows,heroSeasonForDate} from './app.js?v=20261127-lottery-label-2';
-import {createMultiFilterUI} from './multi-filter-ui.js?v=20261025-date-range-v1';
+import {WARDS,defaultDate,saturdayOf,fmtRange,filterEvents,countsByWard,loadManifest,loadWeekend,loadDiscoverySources,escapeHtml,safeHttpUrl,rollingWeekSlots,shortWeekendLabel,holidayPeriodSlots,holidayTabMeta,holidayRangeLabel,eventsOverlappingPeriod,verificationStateMeta,verificationSourceHeading,mergeEventsAcrossWeeks,indoorOutdoorLabel,eventPriceCategory,eventPriceLabel,reservationLabel,reservationCategory,eventDiscoveryProvenance,familyFitAxisRows,heroSeasonForDate} from './app.js?v=20261205-check-lists';
+import {createMultiFilterUI} from './multi-filter-ui.js?v=20261205-check-lists';
 import {loadChangeData,changeBadge,currentChangeCounts,changeKind} from './recent-event-changes.js?v=20261108-weekly-identity';
 import {groupFestivalDisplayEvents,festivalDisplayChangeKind,festivalMemberSummary,groupedEventChangeCounts} from './festival-display-grouping.js?v=20261027-fest-parent';
 import {COPY_CONTRACT_VERSION,copyFieldList,copyAllText} from './copy-contract.js';
@@ -218,7 +218,8 @@ $('searchInput').addEventListener('input',render);
 (async()=>{try{
   [manifest,registry]=await Promise.all([loadManifest(),loadDiscoverySources()]);
   $('searchInput').value=new URLSearchParams(location.search).get('q')||'';
-  filterUI=createMultiFilterUI({manifest,registry,onChange:render,getData:()=>currentData});
+  const checkListData=await fetch('curation/check_lists.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  filterUI=createMultiFilterUI({manifest,registry,checkListData,onChange:render,getData:()=>currentData});
   applyHeroSeason();
   await loadSelected();
 }catch(e){console.error(e);showMsg('初期データの読み込みに失敗しました。');}})();

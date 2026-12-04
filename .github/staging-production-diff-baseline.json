@@ -11996,6 +11996,22 @@
       "reason": "前年チェック#159の取得・データ追加用ファイル。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
+    },
+    {
+      "path": "site/curation/check_lists.json",
+      "kind": "staging_only",
+      "category": "check_list_filter_20261205",
+      "reason": "検索の競合チェック分・前年チェック分の絞り込み。本番OK待ち。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tests/check_lists_filter.test.mjs",
+      "kind": "staging_only",
+      "category": "check_list_filter_20261205",
+      "reason": "検索の競合チェック分・前年チェック分の絞り込み。本番OK待ち。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
     }
   ],
   "latest_verified_staging_baseline_commit": "3fe5f316dfde618ad02a187f64657b93bb5c5f4f",

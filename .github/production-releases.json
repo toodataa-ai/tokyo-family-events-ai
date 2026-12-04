@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-03-r1148",
+  "current_public_release": "release/2026-12-05-r1173",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -527,7 +527,16 @@
       "workflow_run_id": 47029684913,
       "public_version": "1.57",
       "note": "ユーザー承認の本番v1.57（PR #157、チャット「本番OK」）。見送り一覧データ（12/3版）のみ。イベントデータ・アプリコードの変更なし。data-production 71a83836ac79beba8822b69f3297d8c3e6c01dee（1,093件）。"
+    },
+    {
+      "release_id": "release/2026-12-05-r1173",
+      "branch": "release/2026-12-05-r1173",
+      "commit_sha": "8e67c775423aebcdfb3c79c58bf4fc2f04ec73a3",
+      "deployed_at": "2026-12-04T23:54:42+00:00",
+      "workflow_run_id": 47450286102,
+      "public_version": "1.58",
+      "note": "ユーザー承認の本番v1.58（PR #160、チャット「本番OK」）。検索・コピペ用リストの競合チェック分・前年チェック分の絞り込みのみ。data-production f93c278c4e2acd61f9bfdd7ce987b91e54dafaa8。"
     }
   ],
-  "current_public_version": "1.57"
+  "current_public_version": "1.58"
 }

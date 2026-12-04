@@ -2,8 +2,8 @@
   "schema_version": 1,
   "purpose": "Intentional differences between main (staging control plane) and production (released app). Unknown differences must never be described as already approved.",
   "audited_at_jst": "2026-11-15T13:28:31.213344+09:00",
-  "baseline_app_release": "release/2026-12-03-r1148",
-  "baseline_production_commit": "171860b92b31e136378e3d5863aa911d7029199d",
+  "baseline_app_release": "release/2026-12-05-r1173",
+  "baseline_production_commit": "8e67c775423aebcdfb3c79c58bf4fc2f04ec73a3",
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
@@ -11994,54 +11994,6 @@
       "kind": "staging_only",
       "category": "previous_year_check_20261205",
       "reason": "前年チェック#159の取得・データ追加用ファイル。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "site/curation/check_lists.json",
-      "kind": "staging_only",
-      "category": "check_list_filter_20261205",
-      "reason": "検索の競合チェック分・前年チェック分の絞り込み。本番OK待ち。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "tests/check_lists_filter.test.mjs",
-      "kind": "staging_only",
-      "category": "check_list_filter_20261205",
-      "reason": "検索の競合チェック分・前年チェック分の絞り込み。本番OK待ち。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "site/app.js",
-      "kind": "different",
-      "category": "check_list_filter_20261205",
-      "reason": "検索の競合チェック分・前年チェック分の絞り込み。本番OK待ち。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "site/copy.html",
-      "kind": "different",
-      "category": "check_list_filter_20261205",
-      "reason": "検索の競合チェック分・前年チェック分の絞り込み。本番OK待ち。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "site/multi-filter-ui.js",
-      "kind": "different",
-      "category": "check_list_filter_20261205",
-      "reason": "検索の競合チェック分・前年チェック分の絞り込み。本番OK待ち。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "site/search.html",
-      "kind": "different",
-      "category": "check_list_filter_20261205",
-      "reason": "検索の競合チェック分・前年チェック分の絞り込み。本番OK待ち。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     }

@@ -14,7 +14,7 @@ def main():
     show = lambda f: subprocess.check_output(['git', 'show', f'{a.base_ref}:site/data/{f}'], text=True)
     d = pathlib.Path(a.data_dir)
     for f in L.FILES:
-        assert (d / f).read_text(encoding='utf-8') == show(f).replace(L.OLD, L.NEW), f'{f}: more than the URL changed'
+        assert (d / f).read_text(encoding='utf-8') == L.correct(f, show(f)), f'{f}: more than the URL changed'
     h = json.loads((d / 'update_history.json').read_text(encoding='utf-8')); b = json.loads(show('update_history.json'))
     assert h['history'] == b['history'] + [L.ENTRY] and {k: v for k, v in h.items() if k != 'history'} == {k: v for k, v in b.items() if k != 'history'}
     print('LEAD58 CORRECTION PASS: 1 URL corrected; 0 added, 0 removed.'); return 0

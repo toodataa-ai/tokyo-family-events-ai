@@ -375,6 +375,10 @@ export function eventSearchText(ev){
   ].filter(Boolean).join(' '));
 }
 
+// Events picked up through the competitor / previous-year checks, matched by name.
+export function matchesCheckList(ev,keys,checkLists){
+  return keys.some(key=>(checkLists?.lists?.[key]?.names||[]).includes(ev.name));
+}
 export function filterEvents(events, filters={}){
   const ward = filters.ward || '__all__';
   const q = normalizeText(filters.q || '');
@@ -387,7 +391,9 @@ export function filterEvents(events, filters={}){
   const areaGroup = ['ward','tama'].includes(filters.areaGroup) ? filters.areaGroup : '';
   const wards=selected('wards'),ratings=selected('ratings'),prices=selected('prices'),environments=selected('environments'),
     reservations=selected('reservations'),sourceModes=selected('sourceModes'),periods=selected('periods');
+  const lists=selected('checkLists');
   return (events || []).filter(ev => {
+    if(lists.length && !matchesCheckList(ev,lists,filters.checkListData)) return false;
     if(areaGroup && areaGroupOf(ev.ward)!==areaGroup) return false;
     if(wards.length ? !wards.includes(ev.ward) : (ward!=='__all__' && ev.ward!==ward)) return false;
     if(q && !eventSearchText(ev).includes(q)) return false;
@@ -432,7 +438,7 @@ export function serializeEventFilters(filters){
   }
   // 23区 is the default group and is not serialized, so existing bookmarks stay unchanged.
   if(filters.areaGroup==='tama') p.set('g','tama');
-  const mappings=[['wards','w'],['ratings','star'],['prices','p'],['environments','e'],['reservations','r'],['sourceModes','s']];
+  const mappings=[['wards','w'],['ratings','star'],['prices','p'],['environments','e'],['reservations','r'],['sourceModes','s'],['checkLists','l']];
   for(const [field,key] of mappings){
     if(Array.isArray(filters[field])) filters[field].forEach(value=>p.append(key,String(value)));
   }

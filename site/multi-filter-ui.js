@@ -1,9 +1,10 @@
 import {groupFestivalDisplayEvents} from './festival-display-grouping.js?v=20261027-fest-parent';
-import {WARDS,AREAS,AREA_GROUPS,areaGroupOf,areaDisplayName,saturdayOf,holidayPeriodSlots,holidayTabMeta,filterEvents,countsByWard,escapeHtml,serializeEventFilters} from './app.js';
+import {WARDS,AREAS,AREA_GROUPS,areaGroupOf,areaDisplayName,saturdayOf,holidayPeriodSlots,holidayTabMeta,filterEvents,countsByWard,escapeHtml,serializeEventFilters} from './app.js?v=20261205-check-lists';
 
 // Shared multi-select UI for event search and copy list.
 // Empty selections mean "all". Within a group use OR; across groups use AND.
 const GROUPS=[
+  {key:'checkLists',param:'l',title:'チェックリスト',items:[['competitor','競合チェック分'],['lastyear','前年チェック分']]},
   {key:'sourceModes',param:'s',title:'取得元',items:[['ai_cross','AI探索'],['explicit','固定サイト']]},
   {key:'ratings',param:'star',title:'子連れオススメ度',items:[['3','★★★'],['2','★★'],['1','★'],['0','評価なし']]},
   {key:'prices',param:'p',title:'料金',items:[['free','無料'],['mixed','無料あり'],['paid','有料'],['unknown','料金要確認']]},
@@ -71,7 +72,7 @@ function initialState(params,periods){
   }
   return state;
 }
-export function createMultiFilterUI({manifest,registry,onChange,getData}){
+export function createMultiFilterUI({manifest,registry,checkListData,onChange,getData}){
   const $=id=>document.getElementById(id);
   const periods=holidayPeriodSlots(manifest,manifest.default);
   const params=new URLSearchParams(location.search);
@@ -87,7 +88,7 @@ export function createMultiFilterUI({manifest,registry,onChange,getData}){
     dates:[...state.dates],range:customRange,wards:[...state.wards],areaGroup,
     ratings:[...state.ratings],prices:[...state.prices],
     environments:[...state.environments],reservations:[...state.reservations],
-    sourceModes:[...state.sourceModes],
+    sourceModes:[...state.sourceModes],checkLists:[...state.checkLists],checkListData,
     periods:customRange?[customRange]:state.dates.size
       ?periods.filter(x=>state.dates.has(x.start)).map(x=>({start:x.start,end:x.end}))
       :[currentAndFutureWindow(periods)]

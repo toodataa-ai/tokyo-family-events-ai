@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {filterEvents,serializeEventFilters} from '../site/app.js';
+const data=JSON.parse(fs.readFileSync(new URL('../site/curation/check_lists.json',import.meta.url)));
+const comp=data.lists.competitor.names[0],ly=data.lists.lastyear.names[0];
+const events=[{name:comp,ward:'港区'},{name:ly,ward:'渋谷区'},{name:'対象外の行事',ward:'港区'}];
+const run=checkLists=>filterEvents(events,{checkLists,checkListData:data}).map(e=>e.name);
+assert.deepEqual(run(['competitor']),[comp]);
+assert.deepEqual(run(['lastyear']),[ly]);
+assert.deepEqual(run(['competitor','lastyear']),[comp,ly]);
+assert.equal(run([]).length,3);
+assert.equal(serializeEventFilters({checkLists:['lastyear']}),'l=lastyear');
+console.log('PASS: check list filter');

@@ -1,14 +1,14 @@
-# User-approved v1.58 (chat 2026-12-05 "本番OK"): check-list search filter only.
+# User-approved v1.59 (chat 2026-12-05 "本番OK"): 10 exploration sources and one source group.
 operation=release
 production_ref=production
-production_sha=8e67c775423aebcdfb3c79c58bf4fc2f04ec73a3
-previous_production_sha=171860b92b31e136378e3d5863aa911d7029199d
-candidate_sha=e9f19f32e58de5c09d0cec2c924d379db16f3ab9
-pr=160
-target_public_version=1.58
-previous_public_release=release/2026-12-03-r1148
+production_sha=09b4a55622df4b5f3f0ccfa2a03417bd05b229ab
+previous_production_sha=8e67c775423aebcdfb3c79c58bf4fc2f04ec73a3
+candidate_sha=1b8b47e54c3e3d3851e5aaa9c9c268c694bf88e5
+pr=161
+target_public_version=1.59
+previous_public_release=release/2026-12-05-r1173
 release_date_jst=2026-12-05
 expected_data_production_sha=f93c278c4e2acd61f9bfdd7ce987b91e54dafaa8
-approved_scope=site/app.js,site/copy.html,site/multi-filter-ui.js,site/search.html,site/curation/check_lists.json,tests/check_lists_filter.test.mjs
+approved_scope=site/data/discovery_sources.json,tests/fixed_source_directory.test.mjs
 event_record_mutation=none
-note=Search filter for competitor and previous-year check events.
+note=Add 10 exploration sources and the community group.

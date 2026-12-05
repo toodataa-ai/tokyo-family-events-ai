@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+	<meta charset="UTF-8">
+
+	<!-- Google Tag Manager -->
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-WFRJDJN');</script>
+	<!-- End Google Tag Manager -->
+
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="description" content="現在、緊急メンテナンスのためサービスを一時停止しております。ルミネ・ニュウマン各館は通常どおり営業しております。">
+	<title>サービス一時停止のお知らせ | LUMINE</title>
+	<!-- font -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<!-- css: inlined so the page works standalone, whatever URL it is served from -->
+	<style>
+		*,
+		*::before,
+		*::after {
+			box-sizing: border-box;
+		}
+
+		html {
+			-webkit-text-size-adjust: 100%;
+			text-size-adjust: 100%;
+		}
+
+		body {
+			margin: 0;
+			background: #fff;
+			color: #000;
+			/* Latin glyphs in Inter, Japanese glyphs fall back to Noto Sans JP (as in the design) */
+			font-family: "Inter", "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic Medium", "Meiryo", sans-serif;
+			font-weight: 400;
+			-webkit-font-smoothing: antialiased;
+		}
+
+		h1,
+		h2,
+		h3,
+		h4,
+		p,
+		ul {
+			margin: 0;
+			padding: 0;
+		}
+
+		ul {
+			list-style: none;
+		}
+
+		a {
+			color: inherit;
+		}
+
+		/* ---------- layout ---------- */
+		.mn {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			gap: 48px;
+			max-width: 1160px;
+			margin: 0 auto;
+			padding: 80px 40px 100px;
+		}
+
+		.mn-logo {
+			line-height: 0;
+		}
+
+		.mn-logo__img {
+			display: block;
+			width: 200px;
+			height: auto;
+		}
+
+		.mn-heading {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			gap: 14px;
+			align-self: stretch;
+			text-align: center;
+		}
+
+		.mn-heading::after {
+			content: "";
+			width: 64px;
+			height: 2px;
+			background: #000;
+		}
+
+		.mn-heading__en {
+			font-size: 13px;
+			line-height: 1.2;
+			color: #767676;
+		}
+
+		.mn-heading__title {
+			font-size: 32px;
+			line-height: 45px;
+			font-weight: 700;
+			word-break: keep-all;
+		}
+
+		.mn-lead {
+			font-size: 17px;
+			line-height: 24px;
+			/*text-wrap: pretty;*/
+		}
+
+		.mn-lead p + p {
+			margin-top: 24px;
+		}
+
+		.mn-divider {
+			align-self: stretch;
+			margin: 0;
+			border: 0;
+			border-top: 1px solid #d9d9d9;
+		}
+
+		/* ---------- shop info ---------- */
+		.shop-info-lists {
+			align-self: stretch;
+			display: flex;
+			flex-direction: column;
+			gap: 64px;
+		}
+
+		.shop-info-list {
+			display: grid;
+			grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+			gap: 64px 48px;
+			align-items: start;
+		}
+
+		.shop-info {
+			display: flex;
+			flex-direction: column;
+			gap: 14px;
+			color: #222;
+		}
+
+		.shop-info__name {
+			font-size: 22px;
+			line-height: 1;
+			font-weight: 700;
+		}
+
+		.shop-info__hours {
+			display: flex;
+			flex-direction: column;
+			gap: 10px;
+		}
+
+		.shop-info__hours-title {
+			font-size: 18px;
+			line-height: 1.2;
+			font-weight: 700;
+		}
+
+		.hours-group {
+			display: flex;
+			flex-direction: column;
+			gap: 4px;
+		}
+
+		.hours-group__title {
+			font-size: 15px;
+			line-height: 1.2;
+			font-weight: 600;
+		}
+
+		.hours-group__list {
+			display: flex;
+			flex-direction: column;
+			gap: 4px;
+		}
+
+		.hours-group__subtitle {
+			font-size: 15px;
+			line-height: 1;
+			color: #666;
+		}
+
+		.hours-row {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 4px 16px;
+			font-size: 17px;
+			line-height: 1;
+		}
+
+		.hours-row__label {
+			flex-shrink: 0;
+			min-width: 4.25em;
+		}
+
+		.shop-info__notes {
+			display: flex;
+			flex-direction: column;
+			gap: 2px;
+		}
+
+		.shop-info__note {
+			font-size: 13px;
+			line-height: 1.2;
+			color: #666;
+		}
+
+		/* ---------- contact / sign ---------- */
+		.mn-contact {
+			align-self: stretch;
+			font-size: 17px;
+			line-height: 30px;
+		}
+
+		.mn-contact__name {
+			font-weight: 700;
+			word-break: keep-all;
+		}
+
+		.mn-contact__tel {
+			text-decoration: none;
+		}
+
+		.mn-sign {
+			align-self: stretch;
+			display: flex;
+			flex-direction: column;
+			gap: 2px;
+			line-height: 1.5;
+			text-align: right;
+		}
+
+		.mn-sign__date {
+			font-size: 13px;
+			color: #767676;
+		}
+
+		.mn-sign__company {
+			font-size: 15px;
+			font-weight: 500;
+		}
+
+		/* ---------- SP ---------- */
+		@media (max-width: 767px) {
+			.mn {
+				gap: 32px;
+				padding: 40px 40px 48px;
+			}
+
+			.mn-logo__img {
+				width: 140px;
+			}
+
+			.mn-heading {
+				gap: 10px;
+			}
+
+			.mn-heading::after {
+				width: 40px;
+			}
+
+			.mn-heading__en {
+				font-size: 11px;
+			}
+
+			.mn-heading__title {
+				font-size: 20px;
+				line-height: 28px;
+			}
+
+			.mn-lead {
+				align-self: stretch;
+				font-size: 15px;
+				line-height: 20px;
+			}
+
+			.mn-lead p + p {
+				margin-top: 20px;
+			}
+
+			.shop-info-lists {
+				gap: 40px;
+			}
+
+			.shop-info-list {
+				grid-template-columns: 1fr;
+				gap: 40px;
+			}
+
+			.shop-info {
+				gap: 12px;
+			}
+
+			.shop-info__name {
+				font-size: 18px;
+			}
+
+			.shop-info__hours {
+				gap: 8px;
+			}
+
+			.shop-info__hours-title {
+				font-size: 16px;
+			}
+
+			.hours-group__title,
+			.hours-group__subtitle {
+				font-size: 14px;
+			}
+
+			.hours-row {
+				column-gap: 12px;
+				font-size: 15px;
+			}
+
+			.shop-info__note {
+				font-size: 12px;
+			}
+
+			.mn-contact {
+				font-size: 15px;
+				line-height: 26px;
+			}
+
+			.mn-sign__date {
+				font-size: 11px;
+			}
+
+			.mn-sign__company {
+				font-size: 13px;
+			}
+		}
+	</style>
+</head>
+
+<body>
+	<!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WFRJDJN"
+	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript) -->
+
+	<main class="mn">
+
+		<p class="mn-logo">
+			<svg class="mn-logo__img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1258 550" width="200" height="87" role="img" aria-label="LUMINE NEWoMan"><title>LUMINE NEWoMan</title><g fill="#231815"><svg x="207" y="25" width="866" height="192.6" viewBox="0 0 91.65 20.379"><path fill-rule="evenodd" d="M57.926 12.467c0-1.687 0-3.368.019-5.018.023-2.262.1-5.42.157-7.14a5.685 5.685 0 0 1-1.649.215 5.306 5.306 0 0 1-1.62-.215c.081 1.608.183 4.817.206 7.14.016 1.593.019 3.324.008 5.018-.018 2.75-.126 5.174-.206 7.482a9.989 9.989 0 0 1 1.636-.183 10.535 10.535 0 0 1 1.64.183c-.081-1.974-.184-4.623-.193-7.482M10.652 19.107a2.125 2.125 0 0 1 .152-.8 40.692 40.692 0 0 1-7.5.675A145.591 145.591 0 0 1 3.398.309a7.92 7.92 0 0 1-1.7.176 9.1 9.1 0 0 1-1.7-.176s.226 5.546.226 9.842c0 3.36-.219 9.8-.219 9.8 1.874-.038 3.712-.05 5.324-.05 3.169 0 5.473.05 5.473.05a2.579 2.579 0 0 1-.152-.842M27.047.439a4.967 4.967 0 0 1-1.041-.13c.108 3.106.129 10.349.129 12.365 0 3.5-1.553 6.74-5.787 6.74a5.977 5.977 0 0 1-4.8-2 7.788 7.788 0 0 1-1.27-4.483c-.18-6.645.249-10.1.338-12.617a5.2 5.2 0 0 1-1.538.233 9.7 9.7 0 0 1-1.85-.233c.1 2.152.2 6.071.155 8.929l-.038 3.589a7.219 7.219 0 0 0 2.221 5.159 9.014 9.014 0 0 0 11.6.521 7.417 7.417 0 0 0 2.413-5.631c.133-2.437.114-2.714.153-4.235.056-2.11.2-7.055.3-8.335a3.649 3.649 0 0 1-.989.13M49.414 0h-1.113c-1.962 4.955-5.276 11.409-7.247 15.387-2.336-4.12-5.385-10.309-7.62-15.387H32.2c-.78 6.089-1.679 13.9-2.956 19.95a4.533 4.533 0 0 1 .974-.114 3.023 3.023 0 0 1 .863.114c.361-4.639 1.383-12.284 1.868-15.091 2.477 5.342 5.256 10.54 7.168 14.916h.175c2.257-5.045 5.053-10.836 6.868-14.916.995 4.44 2.291 15.091 2.291 15.091a6.638 6.638 0 0 1 1.6-.2 8.789 8.789 0 0 1 1.7.2C51.79 15.727 50.303 6.313 49.416 0M77.988.455a4.594 4.594 0 0 1-.926-.141c.185 5.192.389 11.417.308 14.98A200.358 200.358 0 0 1 62.707 0h-1.166c.418 6.335.162 15.269-.075 19.95a3.979 3.979 0 0 1 .953-.13 3.769 3.769 0 0 1 .941.13c-.106-2.021-.306-5.941-.379-9.3-.05-1.874-.073-4.052-.032-5.664 5.746 5.6 13.4 13.91 14.512 15.164h1.262c-.165-3.467-.157-7.493-.1-10.9s.144-6.557.283-8.94a4.15 4.15 0 0 1-.919.145M91.54 19.167a3.258 3.258 0 0 1 .086-.778 41.577 41.577 0 0 1-6.583.534c-.1-2.4-.089-5.732-.093-8.861 2.435.015 3.744.162 5.762.286a2.834 2.834 0 0 1-.094-.75 4.4 4.4 0 0 1 .094-.816c-1.783.1-2.875.242-5.757.242-.071-2.38.031-6.013.088-7.754a43.879 43.879 0 0 1 6.607.481 2.549 2.549 0 0 1-.1-.723 3.6 3.6 0 0 1 .1-.754c-1.242.04-3.614.132-4.75.132-3.534 0-4.83-.1-4.83-.1.09 1.346.153 3.449.185 5.813.029 2.206.013 4.872.013 6.909 0 2.368-.1 5.342-.191 6.917 0 0 1.559-.091 4.623-.091 1.489 0 3.264 0 4.927.091a3.487 3.487 0 0 1-.086-.782"/></svg><svg x="56" y="345" width="1168" height="169.7" viewBox="0 0 185.88 27"><path d="M27.389 0h18.995v5.3H33.33v5.422h10.541v5.3H33.33v5.422h13.684v5.3H27.389Zm115.27 6.577a9.28 9.28 0 0 1 .792-.949 9.708 9.708 0 0 1 7.249-2.914c.3 0 .581.011.864.023a9.643 9.643 0 0 1 6.6 2.891 9.355 9.355 0 0 1 2.573 6.994v14.121h-5.786v-2.065a7.032 7.032 0 0 1-5.326 2.27q-.246.008-.506.009a9.155 9.155 0 0 1-4.841-1.143 6.413 6.413 0 0 1-1.219-.953c-.087-.089-.162-.187-.243-.281a7.72 7.72 0 0 1-1.716-5.05c0-.048 0-.093.006-.14a6.423 6.423 0 0 1 5.083-6.359c.179-.048.358-.1.547-.135a12.069 12.069 0 0 1 2.474-.247h5.51c0-2.767-1.4-4.776-3.8-4.81a4.8 4.8 0 0 0-4.354 2.311ZM154.818 16.7h-4.692c-1.69 0-2.781.626-3.168 1.717a2.9 2.9 0 0 0-.16.971 3.248 3.248 0 0 0 .026.389c.164 1.421 1.259 2.345 3.393 2.345 1.641 0 2.694-.19 3.7-1.235a4.461 4.461 0 0 0 .9-2.911Zm28.375-11.07a9.842 9.842 0 0 0-7.382-2.916 11.478 11.478 0 0 0-3.164.424 9.344 9.344 0 0 0-2.707 1.249v-1.4h-5.674v23.756h5.924V15.511c0-.392.011-.763.03-1.122.089-2.155.427-3.939 1.588-5.1a4.055 4.055 0 0 1 2.043-1.114 5.538 5.538 0 0 1 1.118-.124c.234 0 .453.013.661.026a4.257 4.257 0 0 1 2.71 1.212c1.456 1.457 1.619 3.886 1.619 6.8v10.654h5.922V14.834c0-4.283-.545-6.971-2.687-9.2m-159.9 21.109V0h-5.941v14.948L5.3 0H0v26.743h5.941V11.754l12.053 14.99Zm50.271-13.336L68.137 0h-4.056l-5.338 13.407L55.055 0h-6.646l7.137 26.743H60.5l5.589-15.1 5.608 15.1h4.957L83.833 0h-6.711Zm41.238-.069 5.428 13.406h4.056l5.337-13.406 3.688 13.406h6.647L132.824 0h-4.958l-5.589 15.1L116.669 0h-4.957l-7.175 26.743h6.711ZM101.139 5.63c2.142 2.232 2.689 4.921 2.689 9.2 0 4.329-.547 7.017-2.689 9.249A9.837 9.837 0 0 1 93.758 27a9.728 9.728 0 0 1-7.336-2.917c-2.142-2.232-2.689-4.921-2.689-9.249 0-4.283.547-6.971 2.689-9.2a9.728 9.728 0 0 1 7.336-2.916 9.837 9.837 0 0 1 7.382 2.916m-3.235 9.2c0-2.46-.137-4.511-1.366-5.741a3.747 3.747 0 0 0-2.78-1.048 3.637 3.637 0 0 0-2.734 1.048c-1.23 1.23-1.367 3.281-1.367 5.741s.137 4.556 1.367 5.787a3.637 3.637 0 0 0 2.734 1.048 3.747 3.747 0 0 0 2.78-1.048c1.23-1.231 1.366-3.326 1.366-5.787"/></svg></g></svg>
+		</p>
+
+		<div class="mn-heading">
+			<p class="mn-heading__en" lang="en">IMPORTANT NOTICE</p>
+			<h1 class="mn-heading__title">サービス一時停止の<wbr>お知らせ</h1>
+		</div>
+
+		<div class="mn-lead">
+			<p>現在、緊急メンテナンスのためサービスを一時停止しております。</p>
+			<p>ルミネ・ニュウマン各館は通常どおり営業しております。</p>
+			<p>お客さまにはご不便をおかけいたしますが、何卒ご理解賜りますようお願い申し上げます。<br>サービスの再開につきましては、準備が整い次第あらためてお知らせいたします。</p>
+		</div>
+
+		<hr class="mn-divider">
+
+		<!-- shop info START -->
+		<div class="shop-info-lists">
+
+			<!-- LUMINE -->
+			<div class="shop-info-list shop-info-list--lumine">
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">ルミネ新宿</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">平日</span><span class="hours-row__time">11:00 ~ 21:00</span></li>
+								<li class="hours-row"><span class="hours-row__label">土日祝</span><span class="hours-row__time">11:00 ~ 21:00</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--restaurant">
+							<h4 class="hours-group__title">レストラン</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__time">11:00 ~ 22:30</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">ルミネエスト新宿</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">平日</span><span class="hours-row__time">11:00 ~ 21:00</span></li>
+								<li class="hours-row"><span class="hours-row__label">土日祝</span><span class="hours-row__time">10:30 ~ 21:00</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--restaurant">
+							<h4 class="hours-group__title">レストラン</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__time">11:00 ~ 22:00</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">イイトルミネ新宿</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">平日</span><span class="hours-row__time">08:00 ~ 22:00</span></li>
+								<li class="hours-row"><span class="hours-row__label">土日祝</span><span class="hours-row__time">08:00 ~ 22:00</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※エリアオープン 7:00 ～ 23:00</li>
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">ルミネ有楽町</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">平日</span><span class="hours-row__time">11:00 ~ 21:00</span></li>
+								<li class="hours-row"><span class="hours-row__label">土日祝</span><span class="hours-row__time">11:00 ~ 21:00</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--restaurant">
+							<h4 class="hours-group__title">レストラン</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__time">11:00 ~ 21:00</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">ルミネ北千住</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">平日</span><span class="hours-row__time">11:00 ~ 20:30</span></li>
+								<li class="hours-row"><span class="hours-row__label">土日祝</span><span class="hours-row__time">11:00 ~ 20:30</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--restaurant">
+							<h4 class="hours-group__title">レストラン</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">B1/1F 食品</span><span class="hours-row__time">10:00 ～ 20:30</span></li>
+								<li class="hours-row"><span class="hours-row__label">8F レストラン・書籍</span><span class="hours-row__time">11:00 ～ 22:00</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">ルミネ池袋</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">平日</span><span class="hours-row__time">11:00 ~ 21:00</span></li>
+								<li class="hours-row"><span class="hours-row__label">土日祝</span><span class="hours-row__time">11:00 ~ 21:00</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--restaurant">
+							<h4 class="hours-group__title">レストラン</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__time">11:00 ~ 22:00</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">ルミネ立川</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">月～土</span><span class="hours-row__time">10:00 ~ 20:30</span></li>
+								<li class="hours-row"><span class="hours-row__label">日祝</span><span class="hours-row__time">10:00 ~ 20:00</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--restaurant">
+							<h4 class="hours-group__title">レストラン</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__time">11:00 ~ 22:00</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--books">
+							<h4 class="hours-group__title">8F 書籍</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__time">10:00 ~ 22:00</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">ルミネ町田</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">平日</span><span class="hours-row__time">10:30 ~ 20:30</span></li>
+								<li class="hours-row"><span class="hours-row__label">土日祝</span><span class="hours-row__time">10:30 ~ 20:30</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--restaurant">
+							<h4 class="hours-group__title">レストラン</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__time">11:00 ~ 21:30</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">ルミネ荻窪</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">平日</span><span class="hours-row__time">10:00 ~ 20:30</span></li>
+								<li class="hours-row"><span class="hours-row__label">土日祝</span><span class="hours-row__time">10:00 ~ 20:30</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--restaurant">
+							<h4 class="hours-group__title">レストラン</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__time">11:00 ~ 22:00</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※レストランのラストオーダー等、詳細は各ショップへお問い合わせください。</li>
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">ルミネ大宮</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">月～土</span><span class="hours-row__time">10:00 ～ 21:00</span></li>
+								<li class="hours-row"><span class="hours-row__label">日・祝日</span><span class="hours-row__time">10:00 ～ 20:30</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--restaurant">
+							<h4 class="hours-group__title">レストラン</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__time">11:00 ～ 22:00</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">ルミネ川越</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">平日</span><span class="hours-row__time">10:00 ~ 21:00</span></li>
+								<li class="hours-row"><span class="hours-row__label">土日祝</span><span class="hours-row__time">10:00 ~ 20:00</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※4F ブックファースト　全日 10:00 ～ 21:00</li>
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">ルミネ横浜</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">平日</span><span class="hours-row__time">10:00～21:00</span></li>
+								<li class="hours-row"><span class="hours-row__label">土日祝</span><span class="hours-row__time">10:00～20:30</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--restaurant">
+							<h4 class="hours-group__title">レストラン</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__time">11:00～22:30</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※6F　10:30～22:00<br>　7F　11:00～22:30</li>
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">ルミネ藤沢</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-group__subtitle">【3F】</li>
+								<li class="hours-row"><span class="hours-row__label">平日</span><span class="hours-row__time">10:00～21:00</span></li>
+								<li class="hours-row"><span class="hours-row__label">土日祝</span><span class="hours-row__time">10:00～20:30</span></li>
+								<li class="hours-group__subtitle">【4F～6F】</li>
+								<li class="hours-row"><span class="hours-row__label">全日</span><span class="hours-row__time">10:00～20:00</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">大船ルミネウィング</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">平日</span><span class="hours-row__time">10:00～20:30</span></li>
+								<li class="hours-row"><span class="hours-row__label">土日祝</span><span class="hours-row__time">10:00～20:00</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--restaurant">
+							<h4 class="hours-group__title">レストラン</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__time">11:00～21:30</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+			</div>
+			<!-- /LUMINE -->
+
+			<!-- NEWoMan -->
+			<div class="shop-info-list shop-info-list--newoman">
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">ニュウマン新宿</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">月～土</span><span class="hours-row__time">11:00 ～ 20:30</span></li>
+								<li class="hours-row"><span class="hours-row__label">日・祝日</span><span class="hours-row__time">11:00 ～ 20:00</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--ekinaka">
+							<h4 class="hours-group__title">エキナカ</h4>
+							<ul class="hours-group__list">
+								<li class="hours-group__subtitle">（フード）</li>
+								<li class="hours-row"><span class="hours-row__label">月～土</span><span class="hours-row__time">8:00 ～ 21:00</span></li>
+								<li class="hours-row"><span class="hours-row__label">日・祝日</span><span class="hours-row__time">8:00 ～ 20:30</span></li>
+								<li class="hours-group__subtitle">（スイーツ）</li>
+								<li class="hours-row"><span class="hours-row__label">月～土</span><span class="hours-row__time">9:00 ～ 21:00</span></li>
+								<li class="hours-row"><span class="hours-row__label">日・祝日</span><span class="hours-row__time">9:00 ～ 20:30</span></li>
+								<li class="hours-group__subtitle">（エキナカイベントスペース）</li>
+								<li class="hours-row"><span class="hours-row__label">月～土</span><span class="hours-row__time">8:00 ～ 20:30</span></li>
+								<li class="hours-row"><span class="hours-row__label">日・祝日</span><span class="hours-row__time">8:00 ～ 20:00</span></li>
+								<li class="shop-info__note">※出店初日のみ11:00オープン</li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--food-hall">
+							<h4 class="hours-group__title">フードホール</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__time">7:00 ～ 23:00</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--ekisoto">
+							<h4 class="hours-group__title">エキソト</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__time">7:00 ～ 23:00</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">ニュウマン横浜</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__label">平日</span><span class="hours-row__time">11:00 ～ 20:00</span></li>
+								<li class="hours-row"><span class="hours-row__label">土日祝</span><span class="hours-row__time">10:00 ～ 20:00</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--restaurant">
+							<h4 class="hours-group__title">レストラン</h4>
+							<ul class="hours-group__list">
+								<li class="hours-row"><span class="hours-row__time">11:00 ～ 22:00</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※一部営業時間が異なるショップがございます。</li>
+					</ul>
+				</section>
+
+				<section class="shop-info">
+					<h2 class="shop-info__name">ニュウマン高輪</h2>
+					<div class="shop-info__hours">
+						<h3 class="shop-info__hours-title">営業時間</h3>
+						<div class="hours-group hours-group--shopping">
+							<h4 class="hours-group__title">ショッピング</h4>
+							<ul class="hours-group__list">
+								<li class="hours-group__subtitle">South・North 1F～5F</li>
+								<li class="hours-group__subtitle">基準営業時間</li>
+								<li class="hours-row"><span class="hours-row__time">11:00～20:00</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--luftbaum">
+							<h4 class="hours-group__title">LUFTBAUM 28F・29F</h4>
+							<ul class="hours-group__list">
+								<li class="hours-group__subtitle">開放時間</li>
+								<li class="hours-row"><span class="hours-row__time">8：00～24：00</span></li>
+							</ul>
+						</div>
+						<div class="hours-group hours-group--mimure">
+							<h4 class="hours-group__title">MIMURE 2F・3F</h4>
+							<ul class="hours-group__list">
+								<li class="hours-group__subtitle">基準営業時間</li>
+								<li class="hours-row"><span class="hours-row__time">10:00～22:00</span></li>
+							</ul>
+						</div>
+					</div>
+					<ul class="shop-info__notes">
+						<li class="shop-info__note">※LUFTBAUM　28F・29Fの8:00～24:00 はエリアの開放時間になります。</li>
+						<li class="shop-info__note">※各ショップ・エリアの営業時間はそれぞれ異なりますので、詳細をご確認ください。</li>
+					</ul>
+				</section>
+
+			</div>
+			<!-- /NEWoMan -->
+
+		</div>
+		<!-- shop info END -->
+
+		<hr class="mn-divider">
+
+		<div class="mn-contact">
+			<p class="mn-contact__name">ルミネ・ニュウマン<wbr>総合コールセンター</p>
+			<p>代表電話</p>
+			<p><a class="mn-contact__tel" href="tel:0353340550">03-5334-0550</a></p>
+			<p>（受付時間10:00～21:00/年末年始除く）</p>
+		</div>
+
+		<div class="mn-sign">
+			<!-- Notice date: update before publishing -->
+			<p class="mn-sign__date"><time datetime="2026-12-03">2026年12月4日</time></p>
+			<p class="mn-sign__company">株式会社ルミネ</p>
+		</div>
+
+	</main>
+</body>
+
+</html>

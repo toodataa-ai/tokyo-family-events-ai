@@ -2,8 +2,8 @@
   "schema_version": 1,
   "purpose": "Intentional differences between main (staging control plane) and production (released app). Unknown differences must never be described as already approved.",
   "audited_at_jst": "2026-11-15T13:28:31.213344+09:00",
-  "baseline_app_release": "release/2026-12-05-r1173",
-  "baseline_production_commit": "8e67c775423aebcdfb3c79c58bf4fc2f04ec73a3",
+  "baseline_app_release": "release/2026-12-05-r1178",
+  "baseline_production_commit": "09b4a55622df4b5f3f0ccfa2a03417bd05b229ab",
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
@@ -12010,14 +12010,6 @@
       "kind": "staging_only",
       "category": "source_candidates_20261205",
       "reason": "2026-12-05の検索元候補URLの読み取り専用確認（第155回）。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "tests/fixed_source_directory.test.mjs",
-      "kind": "different",
-      "category": "source_candidates_20261205",
-      "reason": "検索元の区分を7つにする検査の変更（2026-12-05「7区分OK」、ステージングのみ）。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     }

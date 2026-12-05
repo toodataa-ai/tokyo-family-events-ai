@@ -39,7 +39,7 @@
 | `chuosen_rr_suginami` | なみじゃない、杉並！中央線あるあるPROJECT（杉並のイベント） | https://www.chuosen-rr.com/event/ |
 | `hachilabo_shibuya` | こども科学センター・ハチラボ（渋谷区文化総合センター大和田） | https://shibu-cul.jp/hachilabo https://shibu-cul.jp/hachilabo/tenji |
 
-## B. AI探索先サイト（134件・AIが候補探しの入口にする）
+## B. AI探索先サイト（143件・AIが候補探しの入口にする）
 
 ### 市部の自治体公式サイト（多摩20市＋浦安市）（21件）
 
@@ -146,7 +146,7 @@
 | `ai_park_shinjuku_chuo` | 新宿中央公園 公式サイト（新宿区） | https://shinjukuchuo-park.jp/ |
 | `ai_park_rikugien_night` | 六義園 夜間特別観賞（文京区） | https://www.tokyo-park.or.jp/special/rikugien_lighting/index.html |
 
-### 動物園・水族館・博物館・美術館・科学館（18件）
+### 動物園・水族館・博物館・美術館・科学館（21件）
 
 | id | 名称 | URL |
 |---|---|---|
@@ -168,8 +168,11 @@
 | `ai_zoo_kasai` | 葛西臨海水族園（イベント） | https://www.tokyo-zoo.net/kasai/events/index.html |
 | `ai_ev_nakazato` | 中里郷土の森緑地（練馬区の自然施設） | https://nakazato.ces-net.jp/ |
 | `ai_ev_kodomo_lib` | 国立国会図書館 国際子ども図書館 | https://www.kodomo.go.jp/ |
+| `ai_ev_play` | PLAY!（立川の美術館とあそび場） | https://play2020.jp/ |
+| `ai_ev_minato_kagaku` | 港区立みなと科学館 | https://minato-kagaku.tokyo/ |
+| `ai_ev_sam` | 杉並アニメーションミュージアム | https://sam.or.jp/ |
 
-### テーマパーク・遊園地・大型商業施設（21件）
+### テーマパーク・遊園地・大型商業施設（26件）
 
 | id | 名称 | URL |
 |---|---|---|
@@ -194,8 +197,13 @@
 | `ai_fac_jtb_europefes` | JTB ヨーロッパフェス（港区） | https://www.jtb.co.jp/kaigai/europe-fes/ |
 | `ai_fac_mamarial` | MAMARIAL fes. 公式サイト（港区） | https://mamarial.com/ |
 | `ai_fac_toray_exhibition` | 東レ100周年企画展（千代田区・東京国際フォーラム） | https://100th.toray/exhibition/ |
+| `ai_ev_ima` | 光が丘IMA | https://www.ima-hikarigaoka.jp/ |
+| `ai_ev_ao` | Ao（アオ）青山 | https://www.ao-aoyama.com/ |
+| `ai_ev_coppice` | コピス吉祥寺 | https://www.coppice.jp/ |
+| `ai_ev_kirarina` | キラリナ京王吉祥寺 | https://www.kirarinakeiokichijoji.jp/ |
+| `ai_ev_midtown` | 東京ミッドタウン | https://www.tokyo-midtown.com/jp/ |
 
-### 東京都・観光財団（5件）
+### 東京都・観光財団（6件）
 
 | id | 名称 | URL |
 |---|---|---|
@@ -204,3 +212,4 @@
 | `ai_metro_metro` | 東京都（報道発表・イベント） | https://www.metro.tokyo.lg.jp/ |
 | `ai_tokyo_keishicho_kanda` | 警視庁 神田警察署（千代田区） | https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/kanda/about_ps/kuruma.html |
 | `ai_tokyo_metro_press` | 東京都の発表（My TOKYO） | https://www.my.metro.tokyo.lg.jp/w/116-20261026-274206117 |
+| `ai_ev_shinagawa_kanko` | しながわ観光協会 | https://shinagawa-kanko.or.jp/ |

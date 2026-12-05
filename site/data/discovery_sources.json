@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-05",
   "principle": "候補発見はAI横断探索と明示参照元探索を両方実行する。媒体は候補発見用、公式・主催者情報は掲載確定用。",
   "discovery_strategy": {
     "ai_cross_search": {
@@ -1371,6 +1371,60 @@
         "label": "国立国会図書館 国際子ども図書館",
         "group": "動物園・水族館・博物館・美術館・科学館",
         "url": "https://www.kodomo.go.jp/"
+      },
+      {
+        "id": "ai_ev_ima",
+        "label": "光が丘IMA",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.ima-hikarigaoka.jp/"
+      },
+      {
+        "id": "ai_ev_ao",
+        "label": "Ao（アオ）青山",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.ao-aoyama.com/"
+      },
+      {
+        "id": "ai_ev_coppice",
+        "label": "コピス吉祥寺",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.coppice.jp/"
+      },
+      {
+        "id": "ai_ev_kirarina",
+        "label": "キラリナ京王吉祥寺",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.kirarinakeiokichijoji.jp/"
+      },
+      {
+        "id": "ai_ev_midtown",
+        "label": "東京ミッドタウン",
+        "group": "テーマパーク・遊園地・大型商業施設",
+        "url": "https://www.tokyo-midtown.com/jp/"
+      },
+      {
+        "id": "ai_ev_play",
+        "label": "PLAY!（立川の美術館とあそび場）",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://play2020.jp/"
+      },
+      {
+        "id": "ai_ev_minato_kagaku",
+        "label": "港区立みなと科学館",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://minato-kagaku.tokyo/"
+      },
+      {
+        "id": "ai_ev_sam",
+        "label": "杉並アニメーションミュージアム",
+        "group": "動物園・水族館・博物館・美術館・科学館",
+        "url": "https://sam.or.jp/"
+      },
+      {
+        "id": "ai_ev_shinagawa_kanko",
+        "label": "しながわ観光協会",
+        "group": "東京都・観光財団",
+        "url": "https://shinagawa-kanko.or.jp/"
       }
     ],
     "group_order": [
@@ -2045,6 +2099,42 @@
       "ai_ev_kodomo_lib": {
         "state": "read",
         "note": "2026-12-01に取得し、本文で開催案内を確認（追加時）"
+      },
+      "ai_ev_ima": {
+        "state": "read",
+        "note": "2026-12-05取得・HTTP 200・本文約1577文字・日付表記24件"
+      },
+      "ai_ev_ao": {
+        "state": "read",
+        "note": "2026-12-05取得・HTTP 200・本文約12006文字・日付表記128件"
+      },
+      "ai_ev_coppice": {
+        "state": "read",
+        "note": "2026-12-05取得・HTTP 200・本文約2391文字・日付表記23件"
+      },
+      "ai_ev_kirarina": {
+        "state": "read",
+        "note": "2026-12-05取得・HTTP 200・本文約2105文字・日付表記26件"
+      },
+      "ai_ev_midtown": {
+        "state": "read",
+        "note": "2026-12-05取得・HTTP 200・本文約11352文字・日付表記162件"
+      },
+      "ai_ev_play": {
+        "state": "no_body",
+        "note": "2026-12-05取得・HTTP 200・本文約66文字・日付表記0件"
+      },
+      "ai_ev_minato_kagaku": {
+        "state": "read",
+        "note": "2026-12-05取得・HTTP 200・本文約3189文字・日付表記25件"
+      },
+      "ai_ev_sam": {
+        "state": "read",
+        "note": "2026-12-05取得・HTTP 200・本文約1429文字・日付表記19件"
+      },
+      "ai_ev_shinagawa_kanko": {
+        "state": "read",
+        "note": "2026-12-05取得・HTTP 200・本文約2384文字・日付表記32件"
       }
     }
   }

@@ -1,14 +1,14 @@
-# User-approved v1.59 (chat 2026-12-05 "本番OK"): 10 exploration sources and one source group.
+# User-approved v1.60 (chat 2026-12-05 "両方本番 OK"): two exploration sources and the omitted list.
 operation=release
 production_ref=production
-production_sha=09b4a55622df4b5f3f0ccfa2a03417bd05b229ab
-previous_production_sha=8e67c775423aebcdfb3c79c58bf4fc2f04ec73a3
-candidate_sha=1b8b47e54c3e3d3851e5aaa9c9c268c694bf88e5
-pr=161
-target_public_version=1.59
-previous_public_release=release/2026-12-05-r1173
+production_sha=ce644348891905752d6d9d7386a3c84133048bf8
+previous_production_sha=09b4a55622df4b5f3f0ccfa2a03417bd05b229ab
+candidate_sha=3758fa83966ab8107b9d42b58f7c81524d05428d
+pr=162
+target_public_version=1.60
+previous_public_release=release/2026-12-05-r1178
 release_date_jst=2026-12-05
-expected_data_production_sha=f93c278c4e2acd61f9bfdd7ce987b91e54dafaa8
-approved_scope=site/data/discovery_sources.json,tests/fixed_source_directory.test.mjs
+expected_data_production_sha=86ba2093ef8e1e36ff9c0ba8a5016535085f0c55
+approved_scope=site/data/discovery_sources.json,site/curation/omitted_records.json
 event_record_mutation=none
-note=Add 10 exploration sources and the community group.
+note=Two exploration sources and latest omitted list.

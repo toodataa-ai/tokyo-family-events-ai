@@ -12252,6 +12252,14 @@
       "reason": "2026-12-05の定期更新（lead61）の取得・データ追加・再確認用ファイル。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
+    },
+    {
+      "path": "site/audit/pending_issues_catalog.json",
+      "kind": "different",
+      "category": "pending_issues_20261205",
+      "reason": "残課題ページの2026-12-05版（ステージングのみ。本番は「本番OK」待ち）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
     }
   ],
   "latest_verified_staging_baseline_commit": "3fe5f316dfde618ad02a187f64657b93bb5c5f4f",

@@ -12012,6 +12012,14 @@
       "reason": "2026-12-05の検索元候補URLの読み取り専用確認（第155回）。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tests/fixed_source_directory.test.mjs",
+      "kind": "different",
+      "category": "source_candidates_20261205",
+      "reason": "検索元の区分を7つにする検査の変更（2026-12-05「7区分OK」、ステージングのみ）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
     }
   ],
   "latest_verified_staging_baseline_commit": "3fe5f316dfde618ad02a187f64657b93bb5c5f4f",

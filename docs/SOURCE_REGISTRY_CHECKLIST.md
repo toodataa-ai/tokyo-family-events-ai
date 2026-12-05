@@ -39,7 +39,7 @@
 | `chuosen_rr_suginami` | なみじゃない、杉並！中央線あるあるPROJECT（杉並のイベント） | https://www.chuosen-rr.com/event/ |
 | `hachilabo_shibuya` | こども科学センター・ハチラボ（渋谷区文化総合センター大和田） | https://shibu-cul.jp/hachilabo https://shibu-cul.jp/hachilabo/tenji |
 
-## B. AI探索先サイト（143件・AIが候補探しの入口にする）
+## B. AI探索先サイト（144件・AIが候補探しの入口にする）
 
 ### 市部の自治体公式サイト（多摩20市＋浦安市）（21件）
 
@@ -213,3 +213,9 @@
 | `ai_tokyo_keishicho_kanda` | 警視庁 神田警察署（千代田区） | https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/kanda/about_ps/kuruma.html |
 | `ai_tokyo_metro_press` | 東京都の発表（My TOKYO） | https://www.my.metro.tokyo.lg.jp/w/116-20261026-274206117 |
 | `ai_ev_shinagawa_kanko` | しながわ観光協会 | https://shinagawa-kanko.or.jp/ |
+
+### 地域の寺社・団体（1件）
+
+| id | 名称 | URL |
+|---|---|---|
+| `ai_ev_ohmiya` | 大宮八幡宮 | https://www.ohmiya-hachimangu.or.jp/ |

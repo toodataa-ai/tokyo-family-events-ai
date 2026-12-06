@@ -2,8 +2,8 @@
   "schema_version": 1,
   "purpose": "Intentional differences between main (staging control plane) and production (released app). Unknown differences must never be described as already approved.",
   "audited_at_jst": "2026-11-15T13:28:31.213344+09:00",
-  "baseline_app_release": "release/2026-12-05-r1191",
-  "baseline_production_commit": "72c99ee45e6e3c6de7df5ab961cdfbc77316f493",
+  "baseline_app_release": "release/2026-12-06-r1206",
+  "baseline_production_commit": "0a875aed26da6826644bc4c9384280da81f99540",
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
@@ -12226,22 +12226,6 @@
       "kind": "staging_only",
       "category": "lead62_20261206",
       "reason": "2026-12-06の定期更新（lead62）の取得・データ追加用ファイル。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "site/curation/omitted_records.json",
-      "kind": "different",
-      "category": "omitted_daily_20261206",
-      "reason": "2026-12-06の見送り一覧の追記。本番反映は本番OK待ち。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "site/audit/pending_issues_catalog.json",
-      "kind": "different",
-      "category": "pending_daily_20261206",
-      "reason": "2026-12-06の残課題カタログの確認日更新。本番反映は本番OK待ち。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     },

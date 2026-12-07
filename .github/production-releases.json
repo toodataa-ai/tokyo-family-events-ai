@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-05-r1173",
+  "current_public_release": "release/2026-12-08-r1217",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -572,7 +572,16 @@
       "workflow_run_id": 47601936598,
       "public_version": "1.62",
       "note": "ユーザー承認の本番v1.62（PR #164、チャットの選択肢ボタン「本番OK」）。見送り一覧データと残課題カタログのみ。data-production 0c8afe139ba368d6caf95533d0475d6d5c315497（1,186件）。"
+    },
+    {
+      "release_id": "release/2026-12-08-r1217",
+      "branch": "release/2026-12-08-r1217",
+      "commit_sha": "bac7bfd052b8726101620be49375fd90dab7f0c3",
+      "deployed_at": "2026-12-07T23:42:44+00:00",
+      "workflow_run_id": 47946810182,
+      "public_version": "1.63",
+      "note": "ユーザー承認の本番v1.63（PR #167、チャット「本番OK」）。チェックリストと見送り一覧データのみ。data-production ab8eb18680b89bf35e07b76fcddab9fbed8e95d9（1,219件）。"
     }
   ],
-  "current_public_version": "1.62"
+  "current_public_version": "1.63"
 }

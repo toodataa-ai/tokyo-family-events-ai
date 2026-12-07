@@ -10,6 +10,14 @@
   "expected_total_differences_after_governance": 1356,
   "allowed_differences": [
     {
+      "path": "site/curation/omitted_records.json",
+      "kind": "different",
+      "category": "daily_20261207",
+      "reason": "2026-12-07の見送り一覧の追記（2件）。本番反映は利用者の「本番OK」を待つ。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
       "path": "research/2026-11-20-thin-wards/pages/l63_snowxmas.html",
       "kind": "staging_only",
       "category": "daily_20261207",

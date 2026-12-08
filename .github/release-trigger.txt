@@ -1,14 +1,14 @@
-# Standing user rule (2026-12-08, scheduled task): omitted list additions go to production without waiting.
+# User approved in chat (2026-12-08): reflect the pending-issues page to production.
 operation=release
 production_ref=production
-production_sha=bea2ed29b7839ac2428a802a40f96cce3d13a011
-previous_production_sha=bac7bfd052b8726101620be49375fd90dab7f0c3
-candidate_sha=c13fecbf35206b90d1f0b6806de9e3bef9843127
-pr=168
-target_public_version=1.64
-previous_public_release=release/2026-12-08-r1217
+production_sha=0b53e23e745610f8b5c5cb21165f1d21fcd1544f
+previous_production_sha=bea2ed29b7839ac2428a802a40f96cce3d13a011
+candidate_sha=f0b061b668afa14aa37d48e3ef9d762e3c26a212
+pr=169
+target_public_version=1.65
+previous_public_release=release/2026-12-08-r1228
 release_date_jst=2026-12-08
-expected_data_production_sha=7720d616f2caef2f3dd195666e0418c38ae8aafd
-approved_scope=site/curation/omitted_records.json
+expected_data_production_sha=6ec5a4f103363ad23c8cbde183c17158aa3bb211
+approved_scope=site/audit/pending_issues_catalog.json
 event_record_mutation=none
-note=Latest omitted list only.
+note=Pending-issues catalog only.

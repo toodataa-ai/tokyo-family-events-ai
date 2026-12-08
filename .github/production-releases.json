@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-08-r1233",
+  "current_public_release": "release/2026-12-08-r1235",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -599,7 +599,16 @@
       "workflow_run_id": 47981936842,
       "public_version": "1.65",
       "note": "利用者承認（2026-12-08「反映する（本番OK）」）による本番v1.65（PR #169）。残課題ページのみ。"
+    },
+    {
+      "release_id": "release/2026-12-08-r1235",
+      "branch": "release/2026-12-08-r1235",
+      "commit_sha": "e5761d0b7196daa8b312143a2b188b51f0cfb7b0",
+      "deployed_at": "2026-12-08T08:03:12+00:00",
+      "workflow_run_id": 48015794439,
+      "public_version": "1.66",
+      "note": "利用者承認（2026-12-08「反映する（本番OK）」）による本番v1.66（PR #170）。残課題ページの文面のみ。"
     }
   ],
-  "current_public_version": "1.65"
+  "current_public_version": "1.66"
 }

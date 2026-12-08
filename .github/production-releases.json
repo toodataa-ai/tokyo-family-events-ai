@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-08-r1228",
+  "current_public_release": "release/2026-12-08-r1233",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -590,7 +590,16 @@
       "workflow_run_id": 47964234991,
       "public_version": "1.64",
       "note": "利用者の常設指定（2026-12-08、定期タスク）による本番v1.64（PR #168）。見送り一覧データのみ。data-production 7720d616f2caef2f3dd195666e0418c38ae8aafd（1,240件）。"
+    },
+    {
+      "release_id": "release/2026-12-08-r1233",
+      "branch": "release/2026-12-08-r1233",
+      "commit_sha": "0b53e23e745610f8b5c5cb21165f1d21fcd1544f",
+      "deployed_at": "2026-12-08T03:51:33+00:00",
+      "workflow_run_id": 47981936842,
+      "public_version": "1.65",
+      "note": "利用者承認（2026-12-08「反映する（本番OK）」）による本番v1.65（PR #169）。残課題ページのみ。"
     }
   ],
-  "current_public_version": "1.64"
+  "current_public_version": "1.65"
 }

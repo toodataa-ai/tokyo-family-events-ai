@@ -1,14 +1,14 @@
-# User-approved v1.63 (chat 2026-12-08 "本番OK"): check lists and omitted list.
+# Standing user rule (2026-12-08, scheduled task): omitted list additions go to production without waiting.
 operation=release
 production_ref=production
-production_sha=bac7bfd052b8726101620be49375fd90dab7f0c3
-previous_production_sha=0a875aed26da6826644bc4c9384280da81f99540
-candidate_sha=9d03b3d19b16be4864174ee5dd1a05fb3a70fe28
-pr=167
-target_public_version=1.63
-previous_public_release=release/2026-12-06-r1206
+production_sha=bea2ed29b7839ac2428a802a40f96cce3d13a011
+previous_production_sha=bac7bfd052b8726101620be49375fd90dab7f0c3
+candidate_sha=c13fecbf35206b90d1f0b6806de9e3bef9843127
+pr=168
+target_public_version=1.64
+previous_public_release=release/2026-12-08-r1217
 release_date_jst=2026-12-08
-expected_data_production_sha=ab8eb18680b89bf35e07b76fcddab9fbed8e95d9
-approved_scope=site/curation/check_lists.json,site/curation/omitted_records.json
+expected_data_production_sha=7720d616f2caef2f3dd195666e0418c38ae8aafd
+approved_scope=site/curation/omitted_records.json
 event_record_mutation=none
-note=Latest check lists and omitted list.
+note=Latest omitted list only.

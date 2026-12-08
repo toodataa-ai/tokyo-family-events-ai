@@ -2,8 +2,8 @@
   "schema_version": 1,
   "purpose": "Intentional differences between main (staging control plane) and production (released app). Unknown differences must never be described as already approved.",
   "audited_at_jst": "2026-11-15T13:28:31.213344+09:00",
-  "baseline_app_release": "release/2026-12-08-r1217",
-  "baseline_production_commit": "bac7bfd052b8726101620be49375fd90dab7f0c3",
+  "baseline_app_release": "release/2026-12-08-r1228",
+  "baseline_production_commit": "bea2ed29b7839ac2428a802a40f96cce3d13a011",
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
@@ -140,14 +140,6 @@
     {
       "path": "research/2026-11-20-thin-wards/pages/l65_xquiz.html",
       "kind": "staging_only",
-      "category": "daily_20261208",
-      "reason": "2026-12-08の定期更新の登録ツール・取得ページ・記録ファイル。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "site/curation/omitted_records.json",
-      "kind": "different",
       "category": "daily_20261208",
       "reason": "2026-12-08の定期更新の登録ツール・取得ページ・記録ファイル。",
       "disposition": "intentional_staging_only",

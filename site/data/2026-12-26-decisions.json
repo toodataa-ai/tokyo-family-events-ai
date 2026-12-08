@@ -4,8 +4,8 @@
   "generated": "2026-11-16",
   "migration_incomplete": false,
   "summary": {
-    "candidate_total": 69,
-    "published": 69,
+    "candidate_total": 76,
+    "published": 76,
     "excluded": 0,
     "duplicate": 0,
     "hard_excluded": 0,
@@ -9187,6 +9187,887 @@
           "channel": "ai_cross",
           "kind": "ai_cross_search",
           "url": "https://prtimes.jp/main/html/rd/p/000001188.000020364.html"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20261227-yomiuriland-aipri-gumi-show",
+      "name": "おねがいアイプリ ショー（よみうりランド・12/27）",
+      "ward": "稲城市",
+      "decision": "published",
+      "family_fit": {
+        "grade": "A",
+        "overall": "A",
+        "rubric_version": "family-fit-v2",
+        "reason": "子ども向けのキッズエリアがあるキャラクターショー。おねがいアイプリ ショー（よみうりランド・12/27）（12/27）",
+        "axes": {
+          "child_target": {
+            "grade": "A",
+            "reason": "子ども向けキャラクターのショー"
+          },
+          "interactivity": {
+            "grade": "B",
+            "reason": "握手会に参加できる"
+          },
+          "age_fit": {
+            "grade": "A",
+            "reason": "小学生以下のキッズエリアがある"
+          },
+          "stay_flexibility": {
+            "grade": "B",
+            "reason": "決まった回を見る"
+          },
+          "burden": {
+            "grade": "B",
+            "reason": "屋外で天候の影響がある"
+          },
+          "cost": {
+            "grade": "C",
+            "reason": "入園料がかかる"
+          },
+          "reservation": {
+            "grade": "A",
+            "reason": "予約は不要"
+          },
+          "family_value": {
+            "grade": "B",
+            "reason": "遊園地と合わせて楽しめる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-08",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "child_program",
+          "child_activity_confirmed": true,
+          "strengths": [
+            "子どもが前方で見られる"
+          ],
+          "limitations": [
+            "入園料がかかり、天候で中止がある"
+          ],
+          "grade_comparison": "総合A（12/27・おねがいアイプリ ショー（よみうりランド・12/27））：子どもが前方で見られる。注意点：入園料がかかり、天候で中止がある。",
+          "unsupported_axes": [],
+          "evidence": [
+            {
+              "url": "https://www.yomiuriland.com/show/aiprigumi/",
+              "quote": "別途、入園料がかかります。",
+              "checked_at": "2026-12-08",
+              "sha256": "20a5a9faf2331bf29af8299670abb7eecd7ef48f585731535b2a606378aefc47",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.yomiuriland.com/show/aiprigumi/",
+              "quote": "お一人で観覧できる小学生以下のお子さまが対象となります。",
+              "checked_at": "2026-12-08",
+              "sha256": "a108404740cdd507715b3a5180133053ffdeae783457573fac618e09762f5aae",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed",
+        "child_activity_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "子ども向けのキッズエリアがあるキャラクターショー。おねがいアイプリ ショー（よみうりランド・12/27）（12/27）"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.yomiuriland.com/show/aiprigumi/",
+          "basis": "2026-12-08 official individual event page (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://www.yomiuriland.com/show/aiprigumi/"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20261226-galaxcity-oekaki-time",
+      "name": "おえかきタイム（ギャラクシティ）",
+      "ward": "足立区",
+      "decision": "published",
+      "family_fit": {
+        "grade": "A",
+        "overall": "A",
+        "rubric_version": "family-fit-v2",
+        "reason": "2歳から床や壁に描ける無料のおえかき。おえかきタイム（ギャラクシティ）（12/26・27）",
+        "axes": {
+          "child_target": {
+            "grade": "A",
+            "reason": "2歳から中学生が対象"
+          },
+          "interactivity": {
+            "grade": "A",
+            "reason": "自由に描ける"
+          },
+          "age_fit": {
+            "grade": "A",
+            "reason": "対象年齢が広い"
+          },
+          "stay_flexibility": {
+            "grade": "B",
+            "reason": "30分の回ごと"
+          },
+          "burden": {
+            "grade": "A",
+            "reason": "屋内"
+          },
+          "cost": {
+            "grade": "A",
+            "reason": "無料"
+          },
+          "reservation": {
+            "grade": "A",
+            "reason": "申込は不要"
+          },
+          "family_value": {
+            "grade": "A",
+            "reason": "小さい子ものびのび遊べる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-08",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "child_program",
+          "child_activity_confirmed": true,
+          "strengths": [
+            "無料で床や壁に描ける"
+          ],
+          "limitations": [
+            "各回20名で、時間は30分"
+          ],
+          "grade_comparison": "総合A（12/26・27・おえかきタイム（ギャラクシティ））：無料で床や壁に描ける。注意点：各回20名で、時間は30分。",
+          "unsupported_axes": [],
+          "evidence": [
+            {
+              "url": "https://www.galaxcity.jp/future-creation-hall/event/20261231-009276.html",
+              "quote": "水性ペンで床やかべに自由におえかきができます。",
+              "checked_at": "2026-12-08",
+              "sha256": "dd99f54f4fe23663af0de2d4a22082398042cedacb9e979e2d811d94ee83ea56",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.galaxcity.jp/future-creation-hall/event/20261231-009276.html",
+              "quote": "12月12日（土）、19日（土）、22日（火）は⑤～⑧回のみ実施",
+              "checked_at": "2026-12-08",
+              "sha256": "b6266a75573f9f3a0a95031794c068689c6932046742b66619ca293d18835136",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.galaxcity.jp/future-creation-hall/event/20261231-009276.html",
+              "quote": "2歳～中学生定員各20名料金無料",
+              "checked_at": "2026-12-08",
+              "sha256": "962caa27660292cc706a1cbbe07f385e7bac12ff8dd6850c4e67ea2a0be3a6c5",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed",
+        "child_activity_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "2歳から床や壁に描ける無料のおえかき。おえかきタイム（ギャラクシティ）（12/26・27）"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.galaxcity.jp/future-creation-hall/event/20261231-009276.html",
+          "basis": "2026-12-08 official individual event page (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://www.galaxcity.jp/future-creation-hall/event/20261231-009276.html"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20261226-galaxcity-holiday-craft",
+      "name": "ギャラクシティの工作教室【休日】（12月）",
+      "ward": "足立区",
+      "decision": "published",
+      "family_fit": {
+        "grade": "B",
+        "overall": "B",
+        "rubric_version": "family-fit-v2",
+        "reason": "予約なしでできる季節の工作。ギャラクシティの工作教室【休日】（12月）（12/26・27）",
+        "axes": {
+          "child_target": {
+            "grade": "B",
+            "reason": "どなたでも参加できる"
+          },
+          "interactivity": {
+            "grade": "A",
+            "reason": "自分で作る"
+          },
+          "age_fit": {
+            "grade": "B",
+            "reason": "未就学児は保護者同伴"
+          },
+          "stay_flexibility": {
+            "grade": "A",
+            "reason": "時間内に随時入れ替え"
+          },
+          "burden": {
+            "grade": "A",
+            "reason": "屋内"
+          },
+          "cost": {
+            "grade": "A",
+            "reason": "無料"
+          },
+          "reservation": {
+            "grade": "A",
+            "reason": "申込は不要"
+          },
+          "family_value": {
+            "grade": "A",
+            "reason": "作品を持ち帰れる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-08",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "unspecified",
+          "child_activity_confirmed": true,
+          "strengths": [
+            "無料で予約なしの工作"
+          ],
+          "limitations": [
+            "混雑時は受付が早く終わることがある"
+          ],
+          "grade_comparison": "総合B（12/26・27・ギャラクシティの工作教室【休日】（12月））：無料で予約なしの工作。注意点：混雑時は受付が早く終わることがある。",
+          "unsupported_axes": [],
+          "evidence": [
+            {
+              "url": "https://www.galaxcity.jp/future-creation-hall/event/20261231-009397.html",
+              "quote": "紙コップや割り箸など身近な材料をつかって季節や行事にちなんだ工作を楽しもう！",
+              "checked_at": "2026-12-08",
+              "sha256": "0322b76af683bfb6860f1fb684efcb0147dc0cb8ac4660960e6dd9df41278e50",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.galaxcity.jp/future-creation-hall/event/20261231-009397.html",
+              "quote": "12日（土）・13日（日）・19日（土）・20日（日）・26日（土）～31日（木）",
+              "checked_at": "2026-12-08",
+              "sha256": "316de20d9ebae960e6b6d34b45b530d199e5e5eee0a6769d079ebf364d1d2cef",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.galaxcity.jp/future-creation-hall/event/20261231-009397.html",
+              "quote": "どなたでも（未就学児は保護者同伴）",
+              "checked_at": "2026-12-08",
+              "sha256": "e7279686c8c5c875dd462626e016e20f1b292cb38bcac63818f5547ac5253a0f",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed",
+        "child_activity_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "予約なしでできる季節の工作。ギャラクシティの工作教室【休日】（12月）（12/26・27）"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.galaxcity.jp/future-creation-hall/event/20261231-009397.html",
+          "basis": "2026-12-08 official individual event page (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://www.galaxcity.jp/future-creation-hall/event/20261231-009397.html"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20261227-galaxcity-inclusive-play",
+      "name": "障がいのある子もない子もみんなであそぼう（ギャラクシティ）",
+      "ward": "足立区",
+      "decision": "published",
+      "family_fit": {
+        "grade": "A",
+        "overall": "A",
+        "rubric_version": "family-fit-v2",
+        "reason": "未就学児が室内遊具で遊べる無料の場。障がいのある子もない子もみんなであそぼう（ギャラクシティ）（12/27）",
+        "axes": {
+          "child_target": {
+            "grade": "A",
+            "reason": "未就学児のための催し"
+          },
+          "interactivity": {
+            "grade": "A",
+            "reason": "遊具で体を動かす"
+          },
+          "age_fit": {
+            "grade": "A",
+            "reason": "未就学児と保護者向け"
+          },
+          "stay_flexibility": {
+            "grade": "B",
+            "reason": "30分の回ごと"
+          },
+          "burden": {
+            "grade": "A",
+            "reason": "屋内"
+          },
+          "cost": {
+            "grade": "A",
+            "reason": "無料"
+          },
+          "reservation": {
+            "grade": "A",
+            "reason": "申込は不要"
+          },
+          "family_value": {
+            "grade": "A",
+            "reason": "周りを気にせず親子で遊べる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-08",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "child_program",
+          "child_activity_confirmed": true,
+          "strengths": [
+            "未就学児が安心して遊べる"
+          ],
+          "limitations": [
+            "各回30分で、混雑時は待つことがある"
+          ],
+          "grade_comparison": "総合A（12/27・障がいのある子もない子もみんなであそぼう（ギャラクシティ））：未就学児が安心して遊べる。注意点：各回30分で、混雑時は待つことがある。",
+          "unsupported_axes": [],
+          "evidence": [
+            {
+              "url": "https://www.galaxcity.jp/future-creation-hall/event/20261227-009356.html",
+              "quote": "室内に設置された遊具で一緒に楽しいひと時を過ごしませんか。",
+              "checked_at": "2026-12-08",
+              "sha256": "f360822fb7abdc81282b178c76880131a8f589e468f307909ac7f5a475fca23e",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.galaxcity.jp/future-creation-hall/event/20261227-009356.html",
+              "quote": "2026年12月27日（日）①10：45～11：15",
+              "checked_at": "2026-12-08",
+              "sha256": "97afd1529bd3dda1475212aff0a5dc14482c31c97853ba455f24eec3d4454aec",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.galaxcity.jp/future-creation-hall/event/20261227-009356.html",
+              "quote": "未就学のお子さまとその保護者定員各20組",
+              "checked_at": "2026-12-08",
+              "sha256": "d2cc7f591f6efedb23bdccfe37f1f42495f53704ac6332f0e86849f83956323a",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed",
+        "child_activity_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "未就学児が室内遊具で遊べる無料の場。障がいのある子もない子もみんなであそぼう（ギャラクシティ）（12/27）"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.galaxcity.jp/future-creation-hall/event/20261227-009356.html",
+          "basis": "2026-12-08 official individual event page (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://www.galaxcity.jp/future-creation-hall/event/20261227-009356.html"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20261226-galaxcity-sound-space-memory",
+      "name": "あの夏の音、宇宙の記憶（ギャラクシティ）",
+      "ward": "足立区",
+      "decision": "published",
+      "family_fit": {
+        "grade": "B",
+        "overall": "B",
+        "rubric_version": "family-fit-v2",
+        "reason": "暗闇で音の物語を体験する無料の催し。あの夏の音、宇宙の記憶（ギャラクシティ）（12/26）",
+        "axes": {
+          "child_target": {
+            "grade": "B",
+            "reason": "小学生以上が対象"
+          },
+          "interactivity": {
+            "grade": "C",
+            "reason": "聴いて楽しむ催し"
+          },
+          "age_fit": {
+            "grade": "B",
+            "reason": "小学生から"
+          },
+          "stay_flexibility": {
+            "grade": "C",
+            "reason": "開演後は入れない"
+          },
+          "burden": {
+            "grade": "B",
+            "reason": "暗闇が苦手な子は注意"
+          },
+          "cost": {
+            "grade": "A",
+            "reason": "無料"
+          },
+          "reservation": {
+            "grade": "C",
+            "reason": "先着の事前申込"
+          },
+          "family_value": {
+            "grade": "B",
+            "reason": "見え方にかかわらず一緒に楽しめる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-08",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "unspecified",
+          "child_activity_confirmed": true,
+          "strengths": [
+            "無料でめずらしい音の体験"
+          ],
+          "limitations": [
+            "事前申込が必要で、映像はない"
+          ],
+          "grade_comparison": "総合B（12/26・あの夏の音、宇宙の記憶（ギャラクシティ））：無料でめずらしい音の体験。注意点：事前申込が必要で、映像はない。",
+          "unsupported_axes": [],
+          "evidence": [
+            {
+              "url": "https://www.galaxcity.jp/future-creation-hall/event/20261226-009319.html",
+              "quote": "暗闇の中で立体的な音と物語を楽しんでいただく音声作品です。",
+              "checked_at": "2026-12-08",
+              "sha256": "7fc8120ac032022c1ca2ae8868ef7e43a5bd672977ace2dd0c1cdfcd18975ea7",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.galaxcity.jp/future-creation-hall/event/20261226-009319.html",
+              "quote": "2026年12月26日（土）13：05～13：55",
+              "checked_at": "2026-12-08",
+              "sha256": "4b1e3e0cf6bb25556565860c9bc51bc927919e739c9fe32dc0d894158941214e",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed",
+        "child_activity_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "暗闇で音の物語を体験する無料の催し。あの夏の音、宇宙の記憶（ギャラクシティ）（12/26）"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.galaxcity.jp/future-creation-hall/event/20261226-009319.html",
+          "basis": "2026-12-08 official individual event page (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://www.galaxcity.jp/future-creation-hall/event/20261226-009319.html"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20261227-tobu-museum-kids-concert",
+      "name": "みんな集まれ！キッズコンサート（東武博物館）",
+      "ward": "墨田区",
+      "decision": "published",
+      "family_fit": {
+        "grade": "A",
+        "overall": "A",
+        "rubric_version": "family-fit-v2",
+        "reason": "電車の前で歌って踊れる子ども向けコンサート。みんな集まれ！キッズコンサート（東武博物館）（12/27）",
+        "axes": {
+          "child_target": {
+            "grade": "A",
+            "reason": "子ども向けの演奏会"
+          },
+          "interactivity": {
+            "grade": "B",
+            "reason": "歌って踊れる"
+          },
+          "age_fit": {
+            "grade": "A",
+            "reason": "小さい子も楽しめる内容"
+          },
+          "stay_flexibility": {
+            "grade": "A",
+            "reason": "約20分で3回"
+          },
+          "burden": {
+            "grade": "A",
+            "reason": "屋内"
+          },
+          "cost": {
+            "grade": "C",
+            "reason": "入館が必要"
+          },
+          "reservation": {
+            "grade": "A",
+            "reason": "予約の記載がない"
+          },
+          "family_value": {
+            "grade": "A",
+            "reason": "電車の見学と合わせて楽しめる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-08",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "child_program",
+          "child_activity_confirmed": true,
+          "strengths": [
+            "短い回で小さい子も見やすい"
+          ],
+          "limitations": [
+            "博物館への入館が必要"
+          ],
+          "grade_comparison": "総合A（12/27・みんな集まれ！キッズコンサート（東武博物館））：短い回で小さい子も見やすい。注意点：博物館への入館が必要。",
+          "unsupported_axes": [],
+          "evidence": [
+            {
+              "url": "https://www.tobu.co.jp/museum/information/2026/20261201.html",
+              "quote": "みんな集まれ！キッズコンサート",
+              "checked_at": "2026-12-08",
+              "sha256": "6f8a0a07ad8c3b5041a3efaa1397dd3255a40ee11f14056270d9073282c2f94b",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.tobu.co.jp/museum/information/2026/20261201.html",
+              "quote": "愉快な奏者たちが楽しい音楽を演奏します",
+              "checked_at": "2026-12-08",
+              "sha256": "28c62f029753654bb6a9bd325aba250b9dc3762d11b817882e04af3e4ec62a5c",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.tobu.co.jp/museum/information/2026/20261201.html",
+              "quote": "歌って、踊って、賑やかに今年を締めくくろう！",
+              "checked_at": "2026-12-08",
+              "sha256": "e8f006293879b272b820ce7ad782de77e4c4cbebde05d7e191380a5ab9eaf223",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed",
+        "child_activity_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "電車の前で歌って踊れる子ども向けコンサート。みんな集まれ！キッズコンサート（東武博物館）（12/27）"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.tobu.co.jp/museum/information/2026/20261201.html",
+          "basis": "2026-12-08 official individual event page (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://www.tobu.co.jp/museum/information/2026/20261201.html"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20261226-shinagawa-shotengai-nazo",
+      "name": "リアル謎解きゲーム in しながわ「探偵しなにゃん ザ・ファーストミッション」",
+      "ward": "品川区",
+      "decision": "published",
+      "family_fit": {
+        "grade": "B",
+        "overall": "B",
+        "rubric_version": "family-fit-v2",
+        "reason": "商店街を歩いて解く無料の謎解き。リアル謎解きゲーム in しながわ「探偵しなにゃん ザ・ファーストミッション」（12/26・27）",
+        "axes": {
+          "child_target": {
+            "grade": "B",
+            "reason": "誰でも参加できる"
+          },
+          "interactivity": {
+            "grade": "A",
+            "reason": "自分で謎を解く"
+          },
+          "age_fit": {
+            "grade": "B",
+            "reason": "幅広い年齢"
+          },
+          "stay_flexibility": {
+            "grade": "A",
+            "reason": "好きな日に回れる"
+          },
+          "burden": {
+            "grade": "B",
+            "reason": "3商店街を歩く"
+          },
+          "cost": {
+            "grade": "A",
+            "reason": "無料"
+          },
+          "reservation": {
+            "grade": "A",
+            "reason": "予約の記載がない"
+          },
+          "family_value": {
+            "grade": "A",
+            "reason": "親子で散歩しながら楽しめる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-08",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "unspecified",
+          "child_activity_confirmed": true,
+          "strengths": [
+            "無料で期間中いつでも回れる"
+          ],
+          "limitations": [
+            "冊子がなくなる場合があり、歩く距離がある"
+          ],
+          "grade_comparison": "総合B（12/26・27・リアル謎解きゲーム in しながわ「探偵しなにゃん ザ・ファーストミッション」）：無料で期間中いつでも回れる。注意点：冊子がなくなる場合があり、歩く距離がある。",
+          "unsupported_axes": [],
+          "evidence": [
+            {
+              "url": "https://shinagawa-kanko.or.jp/event/nazonyan2026/",
+              "quote": "商店街に潜む新たな謎を解き明かしていきます。",
+              "checked_at": "2026-12-08",
+              "sha256": "480ad488368f7517b8dba71893bdcafd58a52f6db1414136a8298a201d00f4a3",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://shinagawa-kanko.or.jp/event/nazonyan2026/",
+              "quote": "誰でも商店街散策をしながら楽しめるイベント",
+              "checked_at": "2026-12-08",
+              "sha256": "efec8f18b5b173d65cf52d71640c10a5a4591c468ebda779652e4e1970687d61",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://shinagawa-kanko.or.jp/event/nazonyan2026/",
+              "quote": "2026年11月14日（土）～2027年1月17日（日）",
+              "checked_at": "2026-12-08",
+              "sha256": "cf4b2d6c99f396c66b2a956a7b70d0bb0411a781f547b74616fabfa3de5f2146",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://shinagawa-kanko.or.jp/event/nazonyan2026/",
+              "quote": "配布冊子は数に限りがあるため",
+              "checked_at": "2026-12-08",
+              "sha256": "ecddd41d6b0476a0cabd71e8126ba4b81689da00ca0e9327587d63d061a8f498",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-08にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed",
+        "child_activity_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "商店街を歩いて解く無料の謎解き。リアル謎解きゲーム in しながわ「探偵しなにゃん ザ・ファーストミッション」（12/26・27）"
+      ],
+      "evidence": [
+        {
+          "url": "https://shinagawa-kanko.or.jp/event/nazonyan2026/",
+          "basis": "2026-12-08 official individual event page (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://shinagawa-kanko.or.jp/event/nazonyan2026/"
         }
       ]
     }

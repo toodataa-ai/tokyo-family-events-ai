@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-09-r1252",
+  "current_public_release": "release/2026-12-10-r1258",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -626,7 +626,16 @@
       "workflow_run_id": 48255535619,
       "public_version": "1.69",
       "note": "利用者承認（2026-12-09 チャット「本番OK」）の本番v1.69（PR #173）。見送り一覧を新しい順に表示。data-production f897b9c0e755a0a757618e94021977c6d88017eb（1,233件）。"
+    },
+    {
+      "release_id": "release/2026-12-10-r1258",
+      "branch": "release/2026-12-10-r1258",
+      "commit_sha": "5fa3af8f4ce4ec9506c7998459944f9d254820eb",
+      "deployed_at": "2026-12-10T00:00:00Z",
+      "workflow_run_id": 48434440432,
+      "public_version": "1.70",
+      "note": "見送り一覧のデータのみ（PR #174）。グルメ方針で掲載に切り替えた4行を外した。data-production a348cdd7bbb9e3243ebec4001c43aedb3b9596c4（1,240件）。"
     }
   ],
-  "current_public_version": "1.69"
+  "current_public_version": "1.70"
 }

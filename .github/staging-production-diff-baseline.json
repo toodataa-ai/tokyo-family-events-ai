@@ -10,6 +10,14 @@
   "expected_total_differences_after_governance": 1356,
   "allowed_differences": [
     {
+      "path": "site/curation/omitted_records.json",
+      "kind": "different",
+      "category": "daily_20261210",
+      "reason": "2026-12-10の見送り一覧の更新（掲載に切り替えた4行を外し、上野タイフェスの理由を更新）。本番へはデータ反映として出す。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": false
+    },
+    {
       "path": "tools/lead67_addition_20261121.py",
       "kind": "staging_only",
       "category": "daily_20261210",

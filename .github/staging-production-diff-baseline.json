@@ -10,6 +10,22 @@
   "expected_total_differences_after_governance": 1356,
   "allowed_differences": [
     {
+      "path": "site/omitted.js",
+      "kind": "different",
+      "category": "feedback_20261209",
+      "reason": "2026-12-09 利用者指定: 見送り一覧を新しいものが上になる順に表示（ステージングで確認後、本番OKで反映）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tests/omitted_page_contract.test.mjs",
+      "kind": "different",
+      "category": "feedback_20261209",
+      "reason": "2026-12-09 利用者指定: 見送り一覧を新しいものが上になる順に表示（ステージングで確認後、本番OKで反映）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
       "path": "research/2026-11-20-thin-wards/urls185.txt",
       "kind": "staging_only",
       "category": "daily_20261209",

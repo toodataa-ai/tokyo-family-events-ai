@@ -1,14 +1,14 @@
-# User standing instruction (2026-12-08) and chat request (2026-12-09): omitted-list additions go to production.
+# User approved in chat (2026-12-09): omitted list shows newest decisions first.
 operation=release
 production_ref=production
-production_sha=c605cab1e9634d5d95be952b09ec163fbdbefa4a
-previous_production_sha=0faeee69880ce104e4df71842cb637d446f3ee71
-candidate_sha=3957e6647a5ac8ad51ee5e70b254927413b3fc47
-pr=172
-target_public_version=1.68
-previous_public_release=release/2026-12-09-r1245
+production_sha=2d4bec0b095b15925c8934994862f2d1bfbb48b8
+previous_production_sha=c605cab1e9634d5d95be952b09ec163fbdbefa4a
+candidate_sha=932bdfa05ff610573d5a28bd2fe86facd6f7c38f
+pr=173
+target_public_version=1.69
+previous_public_release=release/2026-12-09-r1249
 release_date_jst=2026-12-09
 expected_data_production_sha=f897b9c0e755a0a757618e94021977c6d88017eb
-approved_scope=site/curation/omitted_records.json
+approved_scope=site/omitted.js,tests/omitted_page_contract.test.mjs
 event_record_mutation=none
-note=Omitted list only.
+note=Omitted list ordering only.

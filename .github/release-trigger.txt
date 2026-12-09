@@ -1,14 +1,14 @@
-# User approved in chat (2026-12-08): reflect the corrected pending-issues wording to production.
+# User standing instruction (2026-12-08, daily task): omitted-list additions may go to production without a separate OK.
 operation=release
 production_ref=production
-production_sha=e5761d0b7196daa8b312143a2b188b51f0cfb7b0
-previous_production_sha=0b53e23e745610f8b5c5cb21165f1d21fcd1544f
-candidate_sha=e844b1336a6c53d3c207ecfc1e434fc17c528094
-pr=170
-target_public_version=1.66
-previous_public_release=release/2026-12-08-r1233
-release_date_jst=2026-12-08
-expected_data_production_sha=6ec5a4f103363ad23c8cbde183c17158aa3bb211
-approved_scope=site/audit/pending_issues_catalog.json
+production_sha=0faeee69880ce104e4df71842cb637d446f3ee71
+previous_production_sha=e5761d0b7196daa8b312143a2b188b51f0cfb7b0
+candidate_sha=55061b2582ac68fe3d6134b364bbc223a2b569cb
+pr=171
+target_public_version=1.67
+previous_public_release=release/2026-12-08-r1235
+release_date_jst=2026-12-09
+expected_data_production_sha=f897b9c0e755a0a757618e94021977c6d88017eb
+approved_scope=site/curation/omitted_records.json
 event_record_mutation=none
-note=Pending-issues wording only.
+note=Latest omitted list only.

@@ -110,8 +110,10 @@
             !/^\d{4}-\d{2}-\d{2}$/.test(row.decided_on)) throw Error('invalid record');
       }
       const from = today();
-      items = data.rows.filter(row => row.event_date >= from)
-        .sort((a, b) => a.event_date.localeCompare(b.event_date) || a.title.localeCompare(b.title, 'ja'));
+      // 新しく見送ったものを上に（判断した日が新しい順。同じ日はファイルの後ろ＝後から追記した順、その中は開催日順）
+      items = data.rows.map((row, index) => ({row, index})).filter(x => x.row.event_date >= from)
+        .sort((a, b) => b.row.decided_on.localeCompare(a.row.decided_on) || b.index - a.index)
+        .map(x => x.row);
       el('omittedUpdated').textContent = '最終更新：' + japanese(data.updated_on) + '。これから開催される' + items.length + '件です。';
       for (const key of Object.keys(labels)) {
         el(key + 'Count').textContent = String(items.filter(r => r.category === key).length);

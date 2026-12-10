@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-10-r1258",
+  "current_public_release": "release/2026-12-10-r1265",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -635,7 +635,16 @@
       "workflow_run_id": 48434440432,
       "public_version": "1.70",
       "note": "見送り一覧のデータのみ（PR #174）。グルメ方針で掲載に切り替えた4行を外した。data-production a348cdd7bbb9e3243ebec4001c43aedb3b9596c4（1,240件）。"
+    },
+    {
+      "release_id": "release/2026-12-10-r1265",
+      "branch": "release/2026-12-10-r1265",
+      "commit_sha": "dfff434a7bd5ade1ae21f19fc314e8231b23bba0",
+      "deployed_at": "2026-12-10T07:05:00Z",
+      "workflow_run_id": 48492563343,
+      "public_version": "1.71",
+      "note": "利用者承認（2026-12-10 チャット「本番OK」）の本番v1.71（PR #175）。残課題カタログ（12/10版）のみ。data-production c8237ac20c2077313d4760e76783f20685415fa4（1,250件）。"
     }
   ],
-  "current_public_version": "1.70"
+  "current_public_version": "1.71"
 }

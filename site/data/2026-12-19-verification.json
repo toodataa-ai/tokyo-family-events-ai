@@ -60,7 +60,7 @@
     },
     {
       "id": "tamemap-20261219-nakano-family-rhythm",
-      "status": "announced",
+      "status": "verified",
       "source": "https://pc.tamemap.net/1311401/event/160164?locale=ja",
       "source_kind": "organizer_official",
       "verified_on": "2026-11-17",
@@ -74,7 +74,7 @@
         "official_url": "pass"
       },
       "corrections": {},
-      "note": "個別の12月19日開催時刻と予約空席が公式個別ページで未確認。週別全源照合は未完であるため本番manifestには追加していない。",
+      "note": "個別の12月19日開催時刻と予約空席が公式個別ページで未確認。週別全源照合は未完であるため本番manifestには追加していない。 2026-12-11 週送りで全件確認区分へ移るため、公式ページ（research/2026-11-20-thin-wards/pages/に不変保存）で名称・日付・会場を再確認。",
       "evidence": [
         {
           "url": "https://pc.tamemap.net/1311401/event/160164?locale=ja",
@@ -83,8 +83,18 @@
           "sha256": "7d758ff9566a8ca6c9d9d9eb13f54d948d4813c7b1b244e3206526f90c206316",
           "hash_scope": "quoted_text_only_not_HTTP_response_hash",
           "description": "公式または主催者名義の2026年掲載情報を取得。引用文字列だけのUTF-8 SHA-256。月別一覧の日付が必要な候補は別途 indexUrl に保存。"
+        },
+        {
+          "url": "https://nakano-hiromatimirai.resv.jp/reserve/get_timetable_pc.php?view_mode=month&view_list=1&relation_mp=1&cur_year=2026&cur_month=12&cur_day=1&cur_mp_id=0&cur_staff_id=0&pager_current=1",
+          "quote": "2026/12/19(土)9:50-ファミリーリトミック①12月Love’it音楽教室",
+          "checked_at": "2026-12-11",
+          "sha256": "16558bf26ecd908ba57b1506e1901f7c8bde8a1c021cc7f650d42a5ee40c95fd",
+          "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+          "description": "2026-12-11 週送り時の再確認（公式ページをHTTP200で取得し不変保存）。"
         }
-      ]
+      ],
+      "reverified_on": "2026-12-11",
+      "reverification_source": "https://nakano-hiromatimirai.resv.jp/reserve/get_timetable_pc.php?view_mode=month&view_list=1&relation_mp=1&cur_year=2026&cur_month=12&cur_day=1&cur_mp_id=0&cur_staff_id=0&pager_current=1"
     },
     {
       "id": "tamemap-20261220-nakano-forest-choir",
@@ -10289,7 +10299,7 @@
   ],
   "summary": {
     "total": 203,
-    "verified": 202,
-    "announced": 1
+    "verified": 203,
+    "announced": 0
   }
 }

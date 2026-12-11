@@ -1,0 +1,1908 @@
+{
+  "schema_version": 1,
+  "target": {
+    "sat": "2027-01-02",
+    "sun": "2027-01-03"
+  },
+  "horizon_index": 4,
+  "publication_tier": "preview",
+  "mode": "verified_january_rollover_20261211",
+  "prompt": {
+    "version": "v1.15",
+    "path": "prompts/tokyo_family_events_complete_prompt_v1.15.txt",
+    "pointer": "site/data/latest_prompt.json",
+    "resolved": true
+  },
+  "source_data": {
+    "week_file": "2027-01-02.json",
+    "verification_file": "2027-01-02-verification.json",
+    "decision_file": "2027-01-02-decisions.json"
+  },
+  "candidate_evidence": {
+    "source_shards": [
+      "2027-01-02-events-lead70-20261211.json"
+    ],
+    "baseline_data_production_sha": "557d5c2cbea91364fd15be420dff2d2ccec7f69a",
+    "pages_committed_at": "research/2026-11-20-thin-wards/pages/"
+  },
+  "discovery_evidence": {
+    "wards_total": 23,
+    "wards_fully_checked_this_run": 23,
+    "required_sources_total": 25,
+    "required_sources_fully_checked_this_run": 23,
+    "evidence_ref": "rollover_evidence_20261211"
+  },
+  "explicit_source_checks": [],
+  "official_schedule_checks": [],
+  "stages": [
+    {
+      "name": "candidate_shards_prepared",
+      "status": "passed"
+    },
+    {
+      "name": "official_event_subset",
+      "status": "partial"
+    },
+    {
+      "name": "discover_23_wards",
+      "status": "passed"
+    },
+    {
+      "name": "mandatory_explicit_source_crawl",
+      "status": "partial"
+    },
+    {
+      "name": "strict_validation",
+      "status": "pending"
+    },
+    {
+      "name": "deploy",
+      "status": "not_attempted"
+    }
+  ],
+  "summary": {
+    "wards_checked": 23,
+    "candidates": 5,
+    "published": 5,
+    "excluded": 0,
+    "duplicate_removed": 0,
+    "verified": 5,
+    "announced": 0,
+    "thumbnail_count": 0,
+    "source_audit_complete": false,
+    "publication_ready": false
+  },
+  "rollover_evidence_20261211": {
+    "source": {
+      "workflow_run_id": 48772766561,
+      "requests_sha256": "25a6e6b921f346f398db7bdd059421e9f2de9706e7f7dc137446c3e4ddf596fb",
+      "committed_copy": "research/2026-12-11-source-evidence/"
+    },
+    "as_of_jst": "2026-12-07",
+    "base_data_production_sha": "557d5c2cbea91364fd15be420dff2d2ccec7f69a",
+    "request_count": 667,
+    "requests_success": 662,
+    "wards": [
+      {
+        "ward": "千代田区",
+        "query_logs": [
+          {
+            "query": "千代田区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:49+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "1e1e4d3696a8f20f155bc3a001df71699284ea1dc83d05c25258c738df05370f",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "千代田区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:49+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "af53fb6183c1f1d1e669661f8becf7771b9fe663b4535665792cb42ca40562da",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "千代田区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:49+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "4505b46f5e5cfddd42ffb01eea54e6282686b7dd509706d517fcc7e63bdb0ec4",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.chiyoda.lg.jp/",
+            "checked_at": "2026-12-11T20:24:50+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "db4d68ba51b3e21ad3444bd6545c707c09d99c42eb8cfbd67458d2d81b87654b"
+          }
+        ]
+      },
+      {
+        "ward": "中央区",
+        "query_logs": [
+          {
+            "query": "中央区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E4%B8%AD%E5%A4%AE%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:49+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "aa307a8511225d138617f5aab59de82d1c739d5e24ee4b87d5730e2720666860",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "中央区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E4%B8%AD%E5%A4%AE%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:49+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "50cf553df209e19d49035e71f561d4ac7026e5db8af04329ec2c49080e371c51",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "中央区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E4%B8%AD%E5%A4%AE%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:49+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "6bf04b0b9018772b4c93cfb4fd4efef8a0aa031258385a1512b92380ebc2a5c4",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.chuo.lg.jp/",
+            "checked_at": "2026-12-11T20:24:50+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "3e638f1b3e796c54639dbd2651d1984e22a3ae63aeda4785614f5b850b5afb1b"
+          }
+        ]
+      },
+      {
+        "ward": "港区",
+        "query_logs": [
+          {
+            "query": "港区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%B8%AF%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:49+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "a0a0c36e1492c224b19336aa33c43f84d9c7e4197a52f651bab367695e033d91",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "港区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%B8%AF%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:49+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "8a6cba623e063c7c03c799d0e8a42e3d9ff214547260af6d9ed9a8cabc5176a4",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "港区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%B8%AF%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:49+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "0df362b26d7e09e3e19fd1fc78941252c70c1fa273141d19067b9559fb7c40cf",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.minato.tokyo.jp/",
+            "checked_at": "2026-12-11T20:24:49+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "c113a6570eaa9233e778bf9aff251b371a487b3f42591b2bf763b7e8dfc602db"
+          }
+        ]
+      },
+      {
+        "ward": "新宿区",
+        "query_logs": [
+          {
+            "query": "新宿区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%96%B0%E5%AE%BF%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:49+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "3041d6a0d84cc0b7587f77cb6e7e3396b4314cce031304095f2e9cf83bafb2ab",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "新宿区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%96%B0%E5%AE%BF%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:50+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "b7c0691b8d4989218a2c047b578567b324360080f398ac94b8a3c50fd17290d4",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "新宿区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%96%B0%E5%AE%BF%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:50+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "992047d232f76b0fa5fb9bf39a6f3a318681fe7e239ebda164ef6ed7870053b9",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.shinjuku.lg.jp/",
+            "checked_at": "2026-12-11T20:24:50+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "5f612fa3752f856c72f959f192e0a3dfd94c92fde6573bb56f86d6c13973d18d"
+          }
+        ]
+      },
+      {
+        "ward": "文京区",
+        "query_logs": [
+          {
+            "query": "文京区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%96%87%E4%BA%AC%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:50+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "e69d88e319bc661336f964b28f950d474665fd126300b8aa38d239baa24f914b",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "文京区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%96%87%E4%BA%AC%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:50+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "542455f4041edef3382d0c79b209a4d824ebbf8cca06006a2709e59ea2979943",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "文京区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%96%87%E4%BA%AC%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:50+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "d2522d7f080edc793f898e8f41977dae74afbebb554052173fbbab129a60478c",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.bunkyo.lg.jp/",
+            "checked_at": "2026-12-11T20:24:51+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "46336e5f2630c94e7989cf39780cdcf8fb13801a6bff00f726f2f46bb2808af6"
+          }
+        ]
+      },
+      {
+        "ward": "台東区",
+        "query_logs": [
+          {
+            "query": "台東区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%8F%B0%E6%9D%B1%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:50+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "f22cc6b85de5e5b93a49c8e56019f888edbedceece48421e6ca0eb175d8adceb",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "台東区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%8F%B0%E6%9D%B1%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:50+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "06464b21790cb60b192142089c5afc0bb5efcbd2b12f1d4be6cee61690dfd7b5",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "台東区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%8F%B0%E6%9D%B1%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:50+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "64efacef6709428388fbb62f922225d3fc66b4159bd4527fb314cb28662059c2",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.taito.lg.jp/",
+            "checked_at": "2026-12-11T20:24:52+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "43098999108bba600fccce37ac8bcdf8b7f1fb178542f6b537a0ea4bef3e6862"
+          }
+        ]
+      },
+      {
+        "ward": "墨田区",
+        "query_logs": [
+          {
+            "query": "墨田区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%A2%A8%E7%94%B0%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:50+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "f936bb712665757d70d9984583f174bbccc503d1b1a52027d78a32619b3ba83c",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "墨田区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%A2%A8%E7%94%B0%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:50+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "cf62906a45aea4d7cde79930975db41950091c4e7c14033d380aed985fbf3c52",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "墨田区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%A2%A8%E7%94%B0%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:50+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "0ee82bdad17334794b9b788a9ab1167157673b0196b1b01612baaddee88de94c",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.sumida.lg.jp/",
+            "checked_at": "2026-12-11T20:24:52+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "98cb4926f2396b9983d9329b6f5f92d080a7a4493c8590a241650bdfeaea59cb"
+          }
+        ]
+      },
+      {
+        "ward": "江東区",
+        "query_logs": [
+          {
+            "query": "江東区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%B1%9F%E6%9D%B1%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:51+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "26daa26c61b934ef52ef42c0eb134555deabdf538aeaa165ed550cd4fee3a7fc",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "江東区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%B1%9F%E6%9D%B1%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:51+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "62f36112bb6e92cc5777699c64e01637ed7b4ec120c7663745519ef8687ab217",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "江東区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%B1%9F%E6%9D%B1%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:51+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "297ce6b018cd0183acad2993c93614bb9f60e41c771ccd38fae0d22d3b47b827",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.koto.lg.jp/",
+            "checked_at": "2026-12-11T20:24:52+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "5bd60433e1ec34767500f6264d56d75ac1212c978b3d68d91932e17613cef84b"
+          }
+        ]
+      },
+      {
+        "ward": "品川区",
+        "query_logs": [
+          {
+            "query": "品川区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%93%81%E5%B7%9D%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:51+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "109529738542dfbd0f81b95ecfd7517b01dca2ba7e28fefe8426bd0e5859c5df",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "品川区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%93%81%E5%B7%9D%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:51+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "5ea6a4197eca9937a797be43bed3afddb9e6a176399518f2330fc66b23ef21d6",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "品川区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%93%81%E5%B7%9D%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:51+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "8c1d89fd36a27d44e29917ee406139e1db12d90769eae18a72f72c20dbf97120",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.shinagawa.tokyo.jp/",
+            "checked_at": "2026-12-11T20:24:51+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "e96522d8f5ff117c83d80242be3f602df8d2f14bb254d1e9d6ef4345e0e6a54a"
+          }
+        ]
+      },
+      {
+        "ward": "目黒区",
+        "query_logs": [
+          {
+            "query": "目黒区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E7%9B%AE%E9%BB%92%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:51+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "d4c464c5287af922c35f107e22931f393646438f4cb4fc6126278a7b2d63b00b",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "目黒区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E7%9B%AE%E9%BB%92%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:51+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "e5db8ec4acd23342b8fd12e0a10b146054cc895a2c54ea8eddd0cd8fa5808df4",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "目黒区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E7%9B%AE%E9%BB%92%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:51+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "53afc7b428f37b849d2b93b579f9c9d1a32d2b597b13c0f0153616800f779c76",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.meguro.tokyo.jp/",
+            "checked_at": "2026-12-11T20:24:53+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "8bbff66a2211db7ed0668f036ea83b65ad2c976ae8f90218aea10a6e5384b4df"
+          }
+        ]
+      },
+      {
+        "ward": "大田区",
+        "query_logs": [
+          {
+            "query": "大田区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%A4%A7%E7%94%B0%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:52+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "3e763af50723afed57eee597c819597fe66ccc9123083e714b80be25aec83d21",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "大田区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%A4%A7%E7%94%B0%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:52+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "279547ca8a5b41ecd30975728a15cd6670da70355fc759848c19b589cfe7a1f8",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "大田区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%A4%A7%E7%94%B0%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:52+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "b7fa96f14102c2deec01453d21a3b075d76e595ff748aeec2a8818b9ec618601",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.ota.tokyo.jp/",
+            "checked_at": "2026-12-11T20:24:53+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "e3b044bc6237d625e9fcdbc3cff5a52989b380096a27e344072687bcc5edbda4"
+          }
+        ]
+      },
+      {
+        "ward": "世田谷区",
+        "query_logs": [
+          {
+            "query": "世田谷区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:52+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "bca81352bdd92b251449e4b1e4b02511092d30240ee6e4659270ae5a1518505c",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "世田谷区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:52+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "a80458eff54ce7c212cffbd2485c3b1e59653658cef973c6fe11a7e1bef151ad",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "世田谷区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:52+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "b1b6aa731df1b38c0a933c69e02f0370c50ae36b2c0768afe201dd24c773c2ee",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.setagaya.lg.jp/",
+            "checked_at": "2026-12-11T20:24:52+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "f1b5ccac604ae66eeb28cb6bf3a50a044770f35f68ad58a07e53f795ecb7489c"
+          }
+        ]
+      },
+      {
+        "ward": "渋谷区",
+        "query_logs": [
+          {
+            "query": "渋谷区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%B8%8B%E8%B0%B7%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:52+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "29b53c46f7b280d4a0940c7ffa882dc4eba1536cc1fb7c92d9272163f86c5921",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "渋谷区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%B8%8B%E8%B0%B7%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:52+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "ec0b39fc84a3b515349feeb78691549d63c382d72fa1e38aea11ef5a1de6e093",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "渋谷区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%B8%8B%E8%B0%B7%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:52+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "9b585faf199ac770c9aa4a4ad16b5f699a8efdeb1dbbc3684ff3a01908d35c07",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.shibuya.tokyo.jp/",
+            "checked_at": "2026-12-11T20:24:56+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "283d41545581e380c8031c9f577636261c5e3a3f83647aaa06aba8a0ce6abc28"
+          }
+        ]
+      },
+      {
+        "ward": "中野区",
+        "query_logs": [
+          {
+            "query": "中野区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E4%B8%AD%E9%87%8E%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:52+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "0735c3dfc1579ffd362b104f9c9c82e463fe708fdd9f38de7e0f8060751500ae",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "中野区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E4%B8%AD%E9%87%8E%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:52+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "6d057cd551d18084bd94477268487e9bc87b62eb2b6bab101244ba6465b99289",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "中野区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E4%B8%AD%E9%87%8E%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:53+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "f062ba937e8ac37f2a40990f294c17621313783b18203f973af850bcb2ce4359",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.tokyo-nakano.lg.jp/",
+            "checked_at": "2026-12-11T20:24:53+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "e0f3562c2186f21fd3ffc794dcfc1663089dce22d86cee160e85e7784ea98757"
+          }
+        ]
+      },
+      {
+        "ward": "杉並区",
+        "query_logs": [
+          {
+            "query": "杉並区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%9D%89%E4%B8%A6%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:53+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "4f97902b15ecbfe01ee959bdc926ecd94310f05ddde83849eb43ead02ded9fcf",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "杉並区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%9D%89%E4%B8%A6%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:53+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "cc0270078689b8ee16a65d84e953582c21287de459d11c6fa51f9d1d72f6ca5f",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "杉並区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%9D%89%E4%B8%A6%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:53+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "9b3babff730ecb2edb94a36a3ad9d4cff7ef3772b6b03eef915913b667d2b44f",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.suginami.tokyo.jp/",
+            "checked_at": "2026-12-11T20:24:54+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "ff78e6a8cce58147b60d006575e9c4fe01574d0f6ce4758214dd1336d89337a4"
+          }
+        ]
+      },
+      {
+        "ward": "豊島区",
+        "query_logs": [
+          {
+            "query": "豊島区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E8%B1%8A%E5%B3%B6%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:53+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "602e469b5d92a3739c40bcb78987a1b0653d8441dfc000ebd409f8e5b577c6fa",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "豊島区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E8%B1%8A%E5%B3%B6%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:53+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "0305102153f38e0b5100f0ba01b9fda640dfc2ee30bd65b1d371d37ad315b980",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "豊島区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E8%B1%8A%E5%B3%B6%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:53+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "82ae1a8329c9cd83a3cbe7caafbf02c52ad70788205093d06f560ca2ded6370e",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.toshima.lg.jp/",
+            "checked_at": "2026-12-11T20:24:54+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "e8d13a3e8ea2ced666891d7b61f0eb44941b5b15db12c29852d7e5fd1de2d4cb"
+          }
+        ]
+      },
+      {
+        "ward": "北区",
+        "query_logs": [
+          {
+            "query": "北区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:53+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "66f530a281c44d9df702839befcfb4c501e39e7ffe17e1167d248456adcf4156",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "北区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:53+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "4690e2fc35a6c05ce819a4c5f0e95e11d3e38d2d613564f2e2bbc8f77f8d740f",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "北区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E5%8C%97%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:53+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "f5eb52ab2bbecfe3063c2f7d362fb5aa61e587ce4e5007f099dce4e177e2d3b9",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.kita.lg.jp/",
+            "checked_at": "2026-12-11T20:24:54+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "d2a65a7ed77403b80e424e497c7a6cc7ac09d80bb3da26ef34c42235a6e2c4bf"
+          }
+        ]
+      },
+      {
+        "ward": "荒川区",
+        "query_logs": [
+          {
+            "query": "荒川区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E8%8D%92%E5%B7%9D%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:54+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "219a9208cc798a462fe18596bc8ca03faf4a605ea38e6661072e0cab81bb9a93",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "荒川区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E8%8D%92%E5%B7%9D%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:54+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "a1e62c631b2c7402b8ac2e65e1bdc3f1ddcca837d3994ddee2aab66694df55a3",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "荒川区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E8%8D%92%E5%B7%9D%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:54+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "3187df49b66d8374048daae1c802192db4919794b2dde889ee142823ba529410",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.arakawa.tokyo.jp/",
+            "checked_at": "2026-12-11T20:24:54+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "175725df27ba8c1f65144b50e517474a3dc5ca2356a31779e7a4bb4b87a071b0"
+          }
+        ]
+      },
+      {
+        "ward": "板橋区",
+        "query_logs": [
+          {
+            "query": "板橋区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%9D%BF%E6%A9%8B%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:54+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "7b93ed3e10f4f05d10024fdd95c482115955391ce781dae594372cb6be20f9f8",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "板橋区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%9D%BF%E6%A9%8B%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:54+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "8abfa76890a5fe5077158dcdcc7a7b55dd4fcee36e385d5e312e25f979b53eda",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "板橋区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%9D%BF%E6%A9%8B%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:54+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "fcf1f6252068dbcf6e1f3b27420815c980115ecff61057efaa34688fe08c73d9",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.itabashi.tokyo.jp/",
+            "checked_at": "2026-12-11T20:24:54+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "59ebd64ddf997960d7823caea86525d9465dcc87bb6c2acca57e63fa55f334d4"
+          }
+        ]
+      },
+      {
+        "ward": "練馬区",
+        "query_logs": [
+          {
+            "query": "練馬区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E7%B7%B4%E9%A6%AC%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:54+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "1714cf51c5b3926301d6d7956928212efd8eeb14b806475e017c3b429b3a56f2",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "練馬区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E7%B7%B4%E9%A6%AC%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:54+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "0486206ef587645dbbc373c716c7753232869135cfdf112f68ae8294be4afeb0",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "練馬区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E7%B7%B4%E9%A6%AC%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:54+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "c20d9a7fa7de1a2747ead6da1cb1733cdea09bc2797dabd96f9c7c5c639fb3e6",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.nerima.tokyo.jp/",
+            "checked_at": "2026-12-11T20:24:55+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "05f5e14393415ec4325d62af54606d59114f1321ae28a024b4d802b6639f8ee7"
+          }
+        ]
+      },
+      {
+        "ward": "足立区",
+        "query_logs": [
+          {
+            "query": "足立区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E8%B6%B3%E7%AB%8B%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:55+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "412a68b4b3d4462b5b6e7bf7ca70df5fe4eb76ade46f09c105268ce598685ddc",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "足立区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E8%B6%B3%E7%AB%8B%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:55+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "146b4518fbc8adf7e2331717a73e540639b7867eab9a80865553bd55a8d7fda4",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "足立区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E8%B6%B3%E7%AB%8B%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:55+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "0bac1c78923abb48262f69800f4b5ff3c2f35da21b173affb6face503c9aef41",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.adachi.tokyo.jp/",
+            "checked_at": "2026-12-11T20:24:55+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "1628f4519a7de326eafe8497ddc853b9cd8bb3fa32cc8bdc706ea589a8a71ecd"
+          }
+        ]
+      },
+      {
+        "ward": "葛飾区",
+        "query_logs": [
+          {
+            "query": "葛飾区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E8%91%9B%E9%A3%BE%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:55+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "94f97e726d78f14d4e64c96495a0b8b1c9d0c1e1d9cc7fe83278ea4265d5e9d8",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "葛飾区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E8%91%9B%E9%A3%BE%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:55+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "c3a7f73ef7ebe30b5697174856d58167e3b7f9679af1945e2d8a13a5571326aa",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "葛飾区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E8%91%9B%E9%A3%BE%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:55+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "35d5e2cd478c9de7b23789c712b2be46a204226fcd1d96bddc67cd9097745777",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.katsushika.lg.jp/",
+            "checked_at": "2026-12-11T20:24:56+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "bceb5000691245282eee41b7f78adbb1d63943d10ab342070ba59baf9723faf9"
+          }
+        ]
+      },
+      {
+        "ward": "江戸川区",
+        "query_logs": [
+          {
+            "query": "江戸川区 2027年01月02日 子ども 親子 キッズ イベント ワークショップ 体験",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%B1%9F%E6%88%B8%E5%B7%9D%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E5%AD%90%E3%81%A9%E3%82%82%20%E8%A6%AA%E5%AD%90%20%E3%82%AD%E3%83%83%E3%82%BA%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%20%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%20%E4%BD%93%E9%A8%93",
+            "checked_at": "2026-12-11T20:24:55+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "d72f12a5caaa13685c596b9542acbe0495513ac402e27b7410dd146ab1349c4f",
+            "search_results_total": 10,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "江戸川区 2027年01月02日 祭り フェス マルシェ 文化 展示 無料",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%B1%9F%E6%88%B8%E5%B7%9D%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E7%A5%AD%E3%82%8A%20%E3%83%95%E3%82%A7%E3%82%B9%20%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%20%E6%96%87%E5%8C%96%20%E5%B1%95%E7%A4%BA%20%E7%84%A1%E6%96%99",
+            "checked_at": "2026-12-11T20:24:55+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "b3ffaa6974b779310fe530b553366bab2a322e43e183a3cda491d4594e14d1e0",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          },
+          {
+            "query": "江戸川区 2027年01月02日 鉄道 動物 科学 防災 消防 スタンプラリー",
+            "url": "https://www.bing.com/search?format=rss&q=%E6%B1%9F%E6%88%B8%E5%B7%9D%E5%8C%BA%202027%E5%B9%B401%E6%9C%8802%E6%97%A5%20%E9%89%84%E9%81%93%20%E5%8B%95%E7%89%A9%20%E7%A7%91%E5%AD%A6%20%E9%98%B2%E7%81%BD%20%E6%B6%88%E9%98%B2%20%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%83%A9%E3%83%AA%E3%83%BC",
+            "checked_at": "2026-12-11T20:24:55+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "973a53884a81aac5ab1b4d91a9d7e7d4526683335cb0dab2cbfe7b96cc619d45",
+            "search_results_total": 0,
+            "search_results_event_leads": 0
+          }
+        ],
+        "source_checks": [
+          {
+            "url": "https://www.city.edogawa.tokyo.jp/",
+            "checked_at": "2026-12-11T20:24:56+09:00",
+            "status": "checked",
+            "http_status": 200,
+            "sha256": "74c5d567916388c7ec9569fcceb1c7a13907d76468885cd6e2165819aace3e26"
+          }
+        ]
+      }
+    ],
+    "required_sources": [
+      {
+        "source_id": "sumida",
+        "required": true,
+        "url": "https://www.sumidaevent.com/",
+        "checked_at": "2026-12-11T20:24:57+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "ddc037ddacdae8514a80f6028b6a66bbb10e0da5c86080d777b1b453961da501"
+      },
+      {
+        "source_id": "asakusa",
+        "required": true,
+        "url": "https://www.asakusaevent.com/",
+        "checked_at": "2026-12-11T20:24:57+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "ba190668668a90c922da611efe8ba7e64c416ed0c268bd4642a6b15a204bea94"
+      },
+      {
+        "source_id": "ueno",
+        "required": true,
+        "url": "https://www.uenopark.info/",
+        "checked_at": "2026-12-11T20:24:57+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "c0c371541d6de294db7fea4c39c7f431b38d6e7102939b31ac35a0af3f4366ef"
+      },
+      {
+        "source_id": "akihabara",
+        "required": true,
+        "url": "https://www.akihabaraevent.com/",
+        "checked_at": "2026-12-11T20:24:57+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "8b6c95ddbec15a541c2a5da84815de8219925e94f8454e894d9cc8a8e448831c"
+      },
+      {
+        "source_id": "hibiya",
+        "required": true,
+        "url": "https://www.hibiyapark.info/",
+        "checked_at": "2026-12-11T20:24:57+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "dc8b3f34966a8cfb41ee3c35c4de778b7d3c7828a3f4418093584653ec02b1d4"
+      },
+      {
+        "source_id": "ikebukuro",
+        "required": true,
+        "url": "https://www.ikebukuropark.info/",
+        "checked_at": "2026-12-11T20:24:57+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "56882b0dac57a7c30fa00b543a566b839043868365b7b13935d4ac73d597e971"
+      },
+      {
+        "source_id": "shinjuku",
+        "required": true,
+        "url": "https://www.shinjukuevent.com/",
+        "checked_at": "2026-12-11T20:24:58+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "c15632d3059912f1e4dc4225429338199f279b12d1c7855da74819d5d28a03c6"
+      },
+      {
+        "source_id": "nakano",
+        "required": true,
+        "url": "https://www.nakanoevent.com/",
+        "checked_at": "2026-12-11T20:24:58+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "0df1fdb73b3848ac5bcfe6cfabe7ec14e55558400e9bce6f0ff43083e3d6baa1"
+      },
+      {
+        "source_id": "yoyogi",
+        "required": true,
+        "url": "https://www.yoyogikoen.info/",
+        "checked_at": "2026-12-11T20:24:57+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "23b06e0b5b34cfef38acd2e07c8724a9209efec2a171ee434a4c942fe4db6b08"
+      },
+      {
+        "source_id": "shibuya",
+        "required": true,
+        "url": "https://www.miyashitapark.info/",
+        "checked_at": "2026-12-11T20:24:57+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "cd27e17345185a5a8b0f8ebd092c5210ba2f1528179c78f7fe194492b3408718"
+      },
+      {
+        "source_id": "roppongi",
+        "required": true,
+        "url": "https://www.roppongievents.com/",
+        "checked_at": "2026-12-11T20:24:57+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "18de18fb8229dcdbc9ffde97bfe35267ed374258b2046a15990f6711e9f8bd20"
+      },
+      {
+        "source_id": "toyosu",
+        "required": true,
+        "url": "https://www.toyosuevent.com/",
+        "checked_at": "2026-12-11T20:24:57+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "7d9b4f496b599c4ab793783c62dc6ea6fc3c2010e0974cee0517778ccd3e52ca"
+      },
+      {
+        "source_id": "odaiba",
+        "required": true,
+        "url": "https://www.odaibapark.com/",
+        "checked_at": "2026-12-11T20:24:58+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "83472ef578506656ae7a78bac7166157a8e9e4abb16a4f31f08edac8be7cedb7"
+      },
+      {
+        "source_id": "shinagawa",
+        "required": true,
+        "url": "https://www.shinagawaevent.com/",
+        "checked_at": "2026-12-11T20:24:58+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "c1acd2bef660f14749fe77d977e1482947712556736613d19407837e1f6bba44"
+      },
+      {
+        "source_id": "tachikawa",
+        "required": true,
+        "url": "https://www.tachikawaevent.com/",
+        "checked_at": "2026-12-11T20:24:58+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "9313c40cd3f5e49e550eaabef70207380a5bf1e5c36bec0bf0f534ef8e5a2863"
+      },
+      {
+        "source_id": "iterrace",
+        "required": true,
+        "url": "https://www.iterrace.jp/",
+        "checked_at": "2026-12-11T20:24:58+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "932e6d1f0bb933c38aace3d7edefcc21e3c5f1250ff58ed249386a52bbed0bfd"
+      },
+      {
+        "source_id": "nerimakanko",
+        "required": true,
+        "url": "https://www.nerimakanko.jp/event/",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "5d285a19b184fad3c2e489618e56fbc20b1aec75f8538f15e8709f9a713e2314"
+      },
+      {
+        "source_id": "nerimakanko",
+        "required": true,
+        "url": "https://www.nerimakanko.jp/event/search.php?month=2026-12",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "2c017b2d1b061da163db84db495d710b89ef2b17d6a692d010973ccd54c988d3"
+      },
+      {
+        "source_id": "nerimakanko",
+        "required": true,
+        "url": "https://www.nerimakanko.jp/event/search.php?month=2027-01",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "b11a4406edf7305d0ba27469519de63ef59a8a0fde6aa1a9be4de8962eac5c9e"
+      },
+      {
+        "source_id": "suginami_festival",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=2&year=2026&month=12&event_category=5&siteid=1",
+        "checked_at": "2026-12-11T20:24:58+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "473fd96c278906bf9706f8564c14270869df04d7ae31af7856e6e4a716dab9c6"
+      },
+      {
+        "source_id": "suginami_festival",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=2&year=2027&month=01&event_category=5&siteid=1",
+        "checked_at": "2026-12-11T20:24:58+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "5a934ca07c863d427ce50c4d825267239ede04af45d45e9efc495a35247f36ef"
+      },
+      {
+        "source_id": "nerima_district_festivals_2026",
+        "required": true,
+        "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/omatsuri/chikusai/index.html",
+        "checked_at": "2026-12-11T20:24:58+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "2db63ea55ef13cc0daffc8101432614091c95a5fdf02eb2956cde7c6104a505d"
+      },
+      {
+        "source_id": "nakano_official_tourism",
+        "required": true,
+        "url": "https://www.nakano-kanko.com/event/",
+        "checked_at": "2026-12-11T20:24:59+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "06f1de48dc1971910ae3a1c62b73d0afcfdd6ad1814bee2ef69610d5e517b919"
+      },
+      {
+        "source_id": "itabashi_official_festival",
+        "required": true,
+        "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/matsuri/index.html",
+        "checked_at": "2026-12-11T20:24:58+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "e4cc11ed4f8c448500a47089843a72942222bf8cf1f7ee1d04c260716488fe21"
+      },
+      {
+        "source_id": "itabashi_official_festival",
+        "required": true,
+        "url": "https://www.city.itabashi.tokyo.jp/bunka/kanko/matsuri/1006858.html",
+        "checked_at": "2026-12-11T20:24:58+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "cd9619e0ccf459b7633035fece32d8e5111fe75ad06bbd3ad1d737bbf4604344"
+      },
+      {
+        "source_id": "itabashi_tourism_festival",
+        "required": true,
+        "url": "https://itabashi-kanko.jp/pickup/detail?id=1799",
+        "checked_at": "2026-12-11T20:24:59+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "865532423f9703af2cb968845aa2625e33f0f4b6dc5877b8236b8f261d655d39"
+      },
+      {
+        "source_id": "tamemap_nakano",
+        "required": true,
+        "url": "https://pc.tamemap.net/1311401/calendar/2026-12?lat=35.7089745&lng=139.6630981&level=5000&locale=ja",
+        "checked_at": "2026-12-11T20:24:58+09:00",
+        "status": "error",
+        "http_status": 403,
+        "sha256": null,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source_id": "tamemap_nakano",
+        "required": true,
+        "url": "https://pc.tamemap.net/1311401/calendar/2027-01?lat=35.7089745&lng=139.6630981&level=5000&locale=ja",
+        "checked_at": "2026-12-11T20:24:58+09:00",
+        "status": "error",
+        "http_status": 403,
+        "sha256": null,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source_id": "tamemap_nakano",
+        "required": true,
+        "url": "https://pc.tamemap.net/1311401/new_arrival?lat=35.7089745&lng=139.6630981&level=5000&locale=ja",
+        "checked_at": "2026-12-11T20:24:58+09:00",
+        "status": "error",
+        "http_status": 403,
+        "sha256": null,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source_id": "itabashi_times_event",
+        "required": true,
+        "url": "https://itabashi-times.com/category/event",
+        "checked_at": "2026-12-11T20:24:59+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "27ae1ebe29032a0b7ea6e12498019659e7b90b38b14462c8c960aa996b360525"
+      },
+      {
+        "source_id": "itabashi_times_event",
+        "required": true,
+        "url": "https://itabashi-times.com/category/event/page/2",
+        "checked_at": "2026-12-11T20:24:59+09:00",
+        "status": "error",
+        "http_status": 403,
+        "sha256": null,
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=2&year=2026&month=12",
+        "checked_at": "2026-12-11T20:24:59+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "e0ea09eb5f18547156002c430c3544fa1704d4140768bd7b8a1075214c18ae22"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=2&year=2027&month=01",
+        "checked_at": "2026-12-11T20:24:59+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "108b87e28804c1253fbace93e92aa805dc46a9b45cce4137137a154dfebceb5c"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=7&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:24:59+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "eaac749a39d1c2dc064538439dff6dc8ea1722054e17b63020046dbac1c9502a"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=8&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:24:59+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "41b22cc029e738e91e04deb33964bfa2a86053a9f09a624225b1694af429c017"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=9&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:24:59+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "807bc524ca3f6ae9572159f9a9208cc99a35dbaa51bd41cc048066f6f8e61fa3"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=10&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:24:59+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "0ca4588f8d41e8c924c09a891fb08562e43090cf1d49f8fee47e7a9f465d5cde"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=11&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:24:59+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "300eb6946c7b12524d9a763c764c6c6f03eda19ab3baf8b40cb4b5f910ee254a"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=12&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "49ee2ec00717e23dfea5c7c25bbf97b1db6dcb7c1bd02517ffa95d48aee3db3c"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=13&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "6f71064609341b86d32b2ad9d8307fc43c970eee1294fa75f753a8b46399c657"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=14&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:24:59+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "b2d8f7b111c1493de6e2735cd535bb382b838ed0772d4608dd33b7e001fea182"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=15&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "f97f343d9e3cd48fed796c4748a1f5b877c9f975c04b7e80f4ed2524e549c941"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=16&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "22d2971ab8e3fb43e10fc355217d31c72fda46ed8d6a9bf434ec6a74bccef714"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=17&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "9b5b3d74b11e6f63b607f3a16f7e16982f60a3b751a236be24b264dfe80b263d"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=18&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "190788bdafe0192392ab1a935237621cd87f5fb3e8fdf745319204830e7102b9"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=19&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "330a65e91c4e0035e71e3319c4e11582bf8ecd703a3942c642ae79841b2f5b72"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=20&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "429ee458ce66ac9ca4ac98a1bfd18e2a034037efda41308cdc815e38af3f812d"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=21&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "3e68fd18dfd1082f985d4d15c9d68989253defd032dc93e1b9896fbdc6062a6b"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=22&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "1d6df6313b86552c263cdf830aada14791d33fe222ee4d1df3af023114dbe645"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=23&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "f45d007f1d5e695ff7c7c439f82ee211835aaf6d8da3c5b6e584e0c6b3b4789e"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=24&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "445b46968a6c967123dec6c758ef1bf0d15c73519ab3e199303782a09c229fe5"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=25&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "a575ba5cb9fcd19b4ec945c3be08abe3c663f4e4805b7006d97aa9a2a9de964b"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=26&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:01+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "a9ea60ecd02d2b1b77427428ed572b3e8adf2b1471cd5d7afc8ec6866b2a89cd"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=27&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:00+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "bea70d109de2b41884f164fcf8eafec55bfb173223deae723725d54232594c6e"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=28&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:01+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "85a078bb217fa43a4af351f2ec80aa4d89aad7bcfa6296b2cc7ed24f11532b35"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=29&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:01+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "7ed48228cd87c6eb9a177f39647417041d58e9883250e0e6acc81b81c7191f94"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=30&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:01+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "d71b85bf968f574aeb0688b3e6ad143d5985550261f58a5741e954b4d493589d"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=31&month=12&type=3&year=2026",
+        "checked_at": "2026-12-11T20:25:01+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "7123afc08b8300ed251e361754ea2038dac71098e2eff3589264c6b955181c5d"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=1&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:01+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "7fca28f92608aa343f132079f1acdf8d0ebdbe509a4e9a161018ab54b6eb38cc"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=2&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:01+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "2c92ef9aa5cb4476a9970910f1632b523c0a247992c7845ca826a416d22c7593"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=3&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:01+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "40019b082416034e9b30e58fadd9fd760f10d042d9a554695d46c85f85528390"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=4&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:01+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "215f55f44e129fce9c8f220fc9ce139452a293e3f5c0eefbddeb1a4841f8c89e"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=5&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:01+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "a6a655bde84b3e5d8f6c5f8bd716e3f47a1d5351bd29cf979943938c4ff02933"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=6&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:01+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "fe6e3182cb716c49b26bc501af8c58342e70cd82033acc4bbf73838424621dc9"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=7&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:01+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "b285122575086ce9c001ccf29acb6c22e6b7a6af3e0009f3d4f5c4191e7e57d9"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=8&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:01+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "bc15e924b9ac963a512b2df4a7468458a56975fa41cac67ac015839f8946b4b4"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=9&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:02+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "2ced0dcafec308671565462bc2fba7e526fdbfa29d254d24f8e91f6f0adfa0c5"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=10&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:02+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "ddfa104f17ed276d634ef8738d7e7db7a811035ccee760564d547d5f62f7b6e4"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=11&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:02+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "0a1ef260bd47722f1ee1aa5f8082a21195c762f49891d980455d472dc3573642"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=12&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:02+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "18811cfc7922cb0f719791eb4ca2b816bcc43c2ac9675eecd29f7517bd6e30d9"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=13&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:02+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "703c31e9076e82b2055a001bd8e621a129178730cf93c31ae2bdb0a966fd26ad"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=14&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:02+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "5736f43c1e528356993a99d0200632d5a29f35c1c98af5fa04b07445abf18527"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=15&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:02+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "978ccdceafe15485b88ad39705382e8fe77bc8a068a1f101e1ae2ba17512d88c"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=16&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:02+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "409666ef9f593f7738979fce34d4260f538ff3b0388273e4a98a04a5f7db0e35"
+      },
+      {
+        "source_id": "suginami_calendar_all",
+        "required": true,
+        "url": "https://www.city.suginami.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=17&month=1&type=3&year=2027",
+        "checked_at": "2026-12-11T20:25:02+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "02bf6bf37c45021c2d32ba66f56168ac454e925d476d62a6bc890afd25795430"
+      },
+      {
+        "source_id": "nerima_forest_festa_2026",
+        "required": false,
+        "url": "https://www.city.nerima.tokyo.jp/kurashi/shigoto/midori/shokai/nerimanomori.html",
+        "checked_at": "2026-12-11T20:25:02+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "ea325a7667243e305d5095d2ef636a458bb61be42ec77e48058665d75acd64bf"
+      },
+      {
+        "source_id": "shinjuku_sankaku_hiroba",
+        "required": false,
+        "url": "https://www.sumitomo-sankakuhiroba.jp/event/",
+        "checked_at": "2026-12-11T20:25:02+09:00",
+        "status": "error",
+        "http_status": 200,
+        "sha256": "dcb077537e5ad097bf509bea65249aa4a207146a820117646693f88551ace331",
+        "error": "parse: unparsed venue cards: [{'name': '三角広場のクリスマス', 'period': '2026/11/20(金)〜 12/13(日)', 'reason': 'event heading or external detail link missing'}, {'name': '三角広場のクリスマス', 'period': '2026/11/20(金)〜 12/13(日)', 'reason': 'event heading or external detail link missing'}]"
+      },
+      {
+        "source_id": "greensprings_tachikawa",
+        "required": false,
+        "url": "https://greensprings.jp/event/",
+        "checked_at": "2026-12-11T20:25:02+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "70555ba3637244fd2ce6946ea6abbbdc598c6f355477ceee92329a708f4d3030"
+      },
+      {
+        "source_id": "futako_tamagawa_rise",
+        "required": false,
+        "url": "https://www.rise.sc/eventnews/",
+        "checked_at": "2026-12-11T20:25:02+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "62e88ad53d0ef58e0e58ae543def3c7cc71adc1b89b0a1819a1708807549c18f"
+      },
+      {
+        "source_id": "chuosen_rr_suginami",
+        "required": false,
+        "url": "https://www.chuosen-rr.com/event/",
+        "checked_at": "2026-12-11T20:25:02+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "4dd2f2a1a595d297cef43b42d88fb06d6a7d4f0ca336f93eab20712b1d94fb84"
+      },
+      {
+        "source_id": "hachilabo_shibuya",
+        "required": false,
+        "url": "https://shibu-cul.jp/hachilabo",
+        "checked_at": "2026-12-11T20:25:26+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "f677f4452320115cda716c9afea4750d06a21bc58f37fc7ed17c3abf497160ad"
+      },
+      {
+        "source_id": "hachilabo_shibuya",
+        "required": false,
+        "url": "https://shibu-cul.jp/hachilabo/tenji",
+        "checked_at": "2026-12-11T20:25:22+09:00",
+        "status": "checked",
+        "http_status": 200,
+        "sha256": "bce888c75915fb5cddea942feaaea286364d8cfdd50cf61e3bb58cc8804a5840"
+      }
+    ],
+    "known_unresolved_failures": [
+      {
+        "kind": "explicit",
+        "source_id": "tamemap_nakano",
+        "url": "https://pc.tamemap.net/1311401/calendar/2026-12?lat=35.7089745&lng=139.6630981&level=5000&locale=ja",
+        "recorded_as": "error",
+        "never_marked_checked": true
+      },
+      {
+        "kind": "explicit",
+        "source_id": "tamemap_nakano",
+        "url": "https://pc.tamemap.net/1311401/calendar/2027-01?lat=35.7089745&lng=139.6630981&level=5000&locale=ja",
+        "recorded_as": "error",
+        "never_marked_checked": true
+      },
+      {
+        "kind": "explicit",
+        "source_id": "tamemap_nakano",
+        "url": "https://pc.tamemap.net/1311401/new_arrival?lat=35.7089745&lng=139.6630981&level=5000&locale=ja",
+        "recorded_as": "error",
+        "never_marked_checked": true
+      },
+      {
+        "kind": "explicit",
+        "source_id": "itabashi_times_event",
+        "url": "https://itabashi-times.com/category/event/page/2",
+        "recorded_as": "error",
+        "never_marked_checked": true
+      },
+      {
+        "kind": "explicit",
+        "source_id": "shinjuku_sankaku_hiroba",
+        "url": "https://www.sumitomo-sankakuhiroba.jp/event/",
+        "recorded_as": "error",
+        "never_marked_checked": true
+      }
+    ],
+    "unverified_candidate_links": 742,
+    "full_23_ward_25_source_audit_complete": false
+  },
+  "lead70_addition_20261121": {
+    "kind": "january_rollover_individually_verified_official_events",
+    "added_ids": [
+      "verified-20270102-adachi-seibutsuen-imokore",
+      "verified-20270102-adachi-seibutsuen-taberu",
+      "verified-20270102-adachi-seibutsuen-morumoru",
+      "verified-20270103-suginami-imaginus-fuwafuwa-gym-winter",
+      "verified-20270102-jindai-botanical-shinshun-concert"
+    ],
+    "held_not_published": [
+      "arakawa-yacho-20270117",
+      "futakotamagawa-rise-greetings-2027",
+      "hiromachi-mirai-park-january",
+      "minato-ecot-20270116",
+      "minato-ehon-no-mori-20270117",
+      "musashino-mayudama-20270109",
+      "musashino-oyako-skate-20270109",
+      "nakano-kodomo-mirai-kaigi-20270117",
+      "suginami-mayudango-20270111",
+      "suginami-mizudori-20270109"
+    ],
+    "base_data_production_sha": "557d5c2cbea91364fd15be420dff2d2ccec7f69a",
+    "global_source_audit_complete": false
+  }
+}

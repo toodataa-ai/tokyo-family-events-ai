@@ -1,0 +1,2499 @@
+{
+  "schema_version": 1,
+  "kind": "holiday_after_reviewer_packet",
+  "read_only": true,
+  "publication_permitted": false,
+  "as_of_jst": "2026-12-07",
+  "base_data_production_sha": "557d5c2cbea91364fd15be420dff2d2ccec7f69a",
+  "published_history_preserved": true,
+  "published_week_file_changes": 0,
+  "family_fit_review_requirements": {
+    "default_grade_allowed": false,
+    "method": "individual_evidence_review",
+    "required": [
+      "all_eight_axes",
+      "activity_specific_overall_reason",
+      "strengths",
+      "limitations",
+      "grade_comparison",
+      "audience_basis",
+      "primary_excerpt_date_hash"
+    ],
+    "rules": [
+      "Do not average axes or set every event to B; select the overall grade for the actual activity.",
+      "All-ages admission, a minimum age, accompanying children and child performers are different from a child-targeted program.",
+      "Adult participation is not a child activity. Unknown conditions remain unknown and do not automatically cap the overall grade.",
+      "A specific family concert may be A despite being viewing-only; booking does not automatically make a class B.",
+      "Keep event and decision assessments consistent; C/D publication needs a reasoned override."
+    ],
+    "release_check": "python3 tools/validate_family_fit_quality.py --base-ref <immutable-data-production-sha>"
+  },
+  "required_source_failures": [
+    {
+      "id": "tamemap_nakano",
+      "url": "https://pc.tamemap.net/1311401/calendar/2026-12?lat=35.7089745&lng=139.6630981&level=5000&locale=ja",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "tamemap_nakano",
+      "url": "https://pc.tamemap.net/1311401/calendar/2027-01?lat=35.7089745&lng=139.6630981&level=5000&locale=ja",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "tamemap_nakano",
+      "url": "https://pc.tamemap.net/1311401/new_arrival?lat=35.7089745&lng=139.6630981&level=5000&locale=ja",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "itabashi_times_event",
+      "url": "https://itabashi-times.com/category/event/page/2",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "annual_schedule": [
+    {
+      "status": "checked",
+      "source_id": "nerima_district_festivals_2026",
+      "official_row_count": 1,
+      "resolved_pages": [
+        {
+          "fiscal_year": 2026,
+          "resolved_url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/omatsuri/chikusai/20260616103208700.html",
+          "row_count": 1,
+          "checked_at": "2026-12-11T20:25:28+09:00",
+          "sha256": "acee4c42754abe261cd3ddc25e3b6f15e175aa9e247ed5afaaf8ec588cb72810"
+        }
+      ],
+      "candidate_ids": [
+        "nerima-district-6a9530361649"
+      ],
+      "decision_reconciliation": "pending"
+    }
+  ],
+  "wards": {
+    "千代田区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "中央区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "港区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "新宿区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "文京区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "台東区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "墨田区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "江東区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "品川区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "目黒区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "大田区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "世田谷区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "渋谷区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "中野区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "杉並区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "豊島区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "北区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "荒川区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "板橋区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "練馬区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "足立区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "葛飾区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    },
+    "江戸川区": {
+      "total_queries": 24,
+      "successful_queries": 24,
+      "official_home_checked": true,
+      "errors": []
+    }
+  },
+  "weeks": [
+    {
+      "sat": "2026-12-12",
+      "sun": "2026-12-13",
+      "tier": "full",
+      "existing_week": true,
+      "prior_published_count": 243,
+      "carryover_review_count": 0,
+      "carryover_needs_daily_confirmation": false,
+      "protected_prior_event_ids": [
+        "all-reviewed-20261212-art-annex",
+        "all-reviewed-20261212-orsay-exhibition",
+        "all-reviewed-20261212-rose-illumination",
+        "all-reviewed-20261212-rose-training",
+        "all-reviewed-20261212-senju-artpath2026",
+        "all-reviewed-20261212-shibuya-tennis-family",
+        "all-reviewed-20261212-shibuya-tennis-older",
+        "all-reviewed-20261212-sugi-214",
+        "all-reviewed-20261212-sugi-231",
+        "all-reviewed-20261212-sugi-711",
+        "all-reviewed-20261213-rose-adult-concert",
+        "all-reviewed-20261213-rose-family-concert",
+        "all-reviewed-20261213-sugi-230",
+        "all-reviewed-20261213-sugi-470",
+        "all-reviewed-20261213-sugi-506",
+        "all-reviewed-20261213-sugi-536",
+        "all-reviewed-20261213-sugi-640",
+        "all-reviewed-20261213-sugi-641",
+        "all-reviewed-20261213-sugi-676",
+        "all-reviewed-20261213-sugi-772",
+        "announced-20261212-sumida-bion",
+        "evidence2-20261213-minnano-kitchen",
+        "final-20261212-nakano-162738",
+        "final-20261212-nakano-162896",
+        "final-20261212-nakano-163067",
+        "final-20261212-nakano-163377",
+        "final-20261212-park-7419",
+        "final-20261212-park-7421",
+        "final-20261212-park-7436",
+        "final-20261212-suginami-27274",
+        "final-20261212-suginami-28241",
+        "final-20261212-suginami-28456",
+        "final-20261212-suginami-28578",
+        "final-20261213-nakano-142698",
+        "final-20261213-nakano-146912",
+        "final-20261213-nakano-161828",
+        "final-20261213-nakano-163152",
+        "final-20261213-nerima-chicoowa-xmas",
+        "final-20261213-park-7424",
+        "final-20261213-park-7425",
+        "final-20261213-park-7428",
+        "next-primary-20261212-turner-exhibition",
+        "next-primary-20261213-chiyoda-bosai-booths",
+        "next-primary-20261213-nakano-hee-haw-meal",
+        "official-2026-sumida-light-garden",
+        "ongoing-20261128-r16-a998e43102c9",
+        "ongoing-20261128-r16-c2947a676a15",
+        "ongoing-20261128-r16-d1fc65f778d6",
+        "ongoing-20261128-v15-237c930495e3",
+        "ongoing-20261128-v15-5e0e43c28e84",
+        "ongoing-20261128-v15-97ee0aaed408",
+        "ongoing-20261128-v15-d7b35a2aa60b",
+        "primary-20261212-meguro-horse-exhibit",
+        "primary-20261212-meguro-horse-talk",
+        "primary-20261212-taito-noguchi",
+        "primary-20261213-meguro-kyogen",
+        "remaining-20261212-cincinnati-art",
+        "remaining-20261212-kahaku-noguchi-lecture",
+        "v15-0c6fcb6bf768",
+        "v15-7b30b706f728",
+        "v15-8bc88232815c",
+        "v15-974166027816",
+        "v15-ad2f72f74ab7",
+        "verified-20261212-adachi-arakawa-nature-walk-2026",
+        "verified-20261212-adachi-galaxcity-caravan-dec12",
+        "verified-20261212-adachi-galaxcity-kamishibai-dec12",
+        "verified-20261212-adachi-galaxcity-yomikatari-dec12",
+        "verified-20261212-adachi-hikari-saiten",
+        "verified-20261212-adachi-kuwabukuro-donguri",
+        "verified-20261212-adachi-seibutsuen-hotaru",
+        "verified-20261212-adachi-seibutsuen-night",
+        "verified-20261212-andst-holidaymarket",
+        "verified-20261212-ao-no-dokutsu-shibuya",
+        "verified-20261212-aquapark-littletwinstars",
+        "verified-20261212-arakawa-kumanomae-iroiro-zukou",
+        "verified-20261212-arakawa-kumanomae-photo",
+        "verified-20261212-arakawa-yuen-xmas-market",
+        "verified-20261212-ariake-bouquet-ws",
+        "verified-20261212-ario-kameari-kids-park",
+        "verified-20261212-ario-kameari-kodomo-ennichi",
+        "verified-20261212-ario-kameari-skate-rink",
+        "verified-20261212-ario-kasai-laq",
+        "verified-20261212-ario-kasai-maze",
+        "verified-20261212-ario-kasai-smile-train",
+        "verified-20261212-ario-kitasuna-fluid-art",
+        "verified-20261212-ario-kitasuna-precure-live",
+        "verified-20261212-ario-kitasuna-snowdome",
+        "verified-20261212-ario-nishiarai-chibigodzilla-rally",
+        "verified-20261212-azabudai-xmas-market",
+        "verified-20261212-bluefront-xmas",
+        "verified-20261212-chiyoda-minkuru-ehon-exhibit",
+        "verified-20261212-chiyoda-minkuru-stamprally",
+        "verified-20261212-chofu-toy-hospital-2026",
+        "verified-20261212-cinnamoroll-park",
+        "verified-20261212-edogawa-ecocenter-toy-hospital",
+        "verified-20261212-edogawa-first-robot-2026",
+        "verified-20261212-edogawa-fuyusakura",
+        "verified-20261212-edogawa-kamiisshiki-puppet-2026",
+        "verified-20261212-edogawa-kanusura-park",
+        "verified-20261212-edogawa-sound-of-science-2026",
+        "verified-20261212-flatto-nippori-showcase",
+        "verified-20261212-fuchu-playpark",
+        "verified-20261212-fuchu-waiwai-festival",
+        "verified-20261212-furusato-tokyo-oen-sai-shibuya",
+        "verified-20261212-galaxcity-holiday-craft",
+        "verified-20261212-galaxcity-oekaki-time",
+        "verified-20261212-galaxcity-railway-quiz",
+        "verified-20261212-galaxcity-street-piano-december",
+        "verified-20261212-greensprings-bbq-2026",
+        "verified-20261212-hachioji-keihachi-xmas-market-beeswax-wrap",
+        "verified-20261212-heikurashi-caravan",
+        "verified-20261212-hikarigaoka-illumi-stamp",
+        "verified-20261212-hulic-shimurasakaue-ws",
+        "verified-20261212-ikea-shibuya-santa",
+        "verified-20261212-ikea-tachikawa-santa",
+        "verified-20261212-ikebukuro-kotsu-fes",
+        "verified-20261212-itabashi-gurutto-stamprally",
+        "verified-20261212-itabashi-lib-film-hasune",
+        "verified-20261212-itabashi-lib-film-nishidai",
+        "verified-20261212-itabashi-nettaikan-barbapapa",
+        "verified-20261212-itabashi-sci-jiyu-kenkyu-14",
+        "verified-20261212-kidzania-crepe",
+        "verified-20261212-koganei-kankyo-forum",
+        "verified-20261212-komae-iwado-oyako-xmas",
+        "verified-20261212-komae-pokapoka-illumination",
+        "verified-20261212-koto-sazanami",
+        "verified-20261212-lalaport-tachikawa-keyholder",
+        "verified-20261212-lalaport-toyosu-keyholder",
+        "verified-20261212-littlemama-gotanda",
+        "verified-20261212-matsuzawa-hiyoko-2026",
+        "verified-20261212-meguro-karasumori-tudoi-xmas-kazari",
+        "verified-20261212-meguro-komaba-tudoi-athletic-kosaku",
+        "verified-20261212-midtown-christmas-2026",
+        "verified-20261212-midtown-ice-rink",
+        "verified-20261212-minato-plaza-shinmei-festival",
+        "verified-20261212-mitaka-ehonnoie-forest-talk-2026",
+        "verified-20261212-mitaka-ehonnoie-kamishibai-2026",
+        "verified-20261212-mizunokagaku-original_garland",
+        "verified-20261212-musashikoyama-bousai",
+        "verified-20261212-musashino-cleancenter-workshop-2026",
+        "verified-20261212-musashino-illumination",
+        "verified-20261212-nerima-chihiro-ehon-jikan",
+        "verified-20261212-nerima-nakazato-yacho-exhibit",
+        "verified-20261212-nyanko-tokyotower",
+        "verified-20261212-odaiba-bosai-fair",
+        "verified-20261212-odaiba-rainbow-hanabi",
+        "verified-20261212-omiya-hanagasa-33",
+        "verified-20261212-palsystem-edogawa-festa",
+        "verified-20261212-petitbateau-noel",
+        "verified-20261212-playpark-christmas",
+        "verified-20261212-rikkyo-openday",
+        "verified-20261212-sankaku-christmas",
+        "verified-20261212-setagaya-funabashi-dodge",
+        "verified-20261212-setagaya-funabashi-handbell",
+        "verified-20261212-setagaya-funabashi-odekake",
+        "verified-20261212-setagaya-kamikitazawa-xmas",
+        "verified-20261212-setagaya-kamimachi-saturday",
+        "verified-20261212-setagaya-karasuyama-egg-cake-2026",
+        "verified-20261212-setagaya-play-rearcar-shinmachi-2026",
+        "verified-20261212-setagaya-sakuragaoka-honobono",
+        "verified-20261212-setagaya-sakuragaoka-sakuspo",
+        "verified-20261212-setagaya-soshigaya-xmas-tree",
+        "verified-20261212-setagaya-todoroki-papamo-nabe",
+        "verified-20261212-shibuya-cast-pac-holiday-2026",
+        "verified-20261212-shibuya-hachilabo-luminescence-chem-2026",
+        "verified-20261212-shinagawa-intercity-illumination",
+        "verified-20261212-shinagawa-shotengai-nazo",
+        "verified-20261212-shinkiba-creative-hub",
+        "verified-20261212-showakinen-kinomi",
+        "verified-20261212-showakinen-project-wild-dec-2026",
+        "verified-20261212-showakinen-wreath-2026",
+        "verified-20261212-soshigaya-dodge-2026",
+        "verified-20261212-soshigaya-xmas-concert-2026",
+        "verified-20261212-suginami-ojikawa-event-2026",
+        "verified-20261212-sumida-aquarium-penguin-calendar",
+        "verified-20261212-sumida-attaka-gourmet-fes",
+        "verified-20261212-sumida-gosai-tour",
+        "verified-20261212-sunshinecity-ninja",
+        "verified-20261212-tachikawa-kunitachi-ongaku-special-concert",
+        "verified-20261212-tachikawa-recycle-glass",
+        "verified-20261212-taito-kodomo-library-ohanashi",
+        "verified-20261212-takashimaya-shinjuku-santa",
+        "verified-20261212-tama-karakida-puppet",
+        "verified-20261212-teamlab-hamarikyu",
+        "verified-20261212-tenbou-orange-garden",
+        "verified-20261212-timburton-labyrinth",
+        "verified-20261212-tobu-ikebukuro-christmas-market",
+        "verified-20261212-todoroki-greenfriends-2026",
+        "verified-20261212-tsurumaki-dodge-2026",
+        "verified-20261212-tsurumaki-tsurugon-2026",
+        "verified-20261212-twinkle-park-shinjuku",
+        "verified-20261212-wakabayashi-matsubokkuri-tree-2026",
+        "verified-20261212-xmasmarket-shiba",
+        "verified-20261212-xmasmarket-toyosu",
+        "verified-20261212-yl-precure-show",
+        "verified-20261212-yomiuriland-xmas-museum",
+        "verified-20261213-adachi-chuo-lib-eiga",
+        "verified-20261213-adachi-kuwabukuro-donguri",
+        "verified-20261213-adachi-kuwabukuro-kawau-2026",
+        "verified-20261213-adachi-okimoto-lib-eiga",
+        "verified-20261213-adachi-sano-library-tejina",
+        "verified-20261213-adachi-shikahama-ohanashi",
+        "verified-20261213-adachi-shinden-bilingual-storytime",
+        "verified-20261213-adachi-yayoi-lib-xmas-story-2026",
+        "verified-20261213-akishima-oyako-money-course",
+        "verified-20261213-arakawa-gassyotai-workshop",
+        "verified-20261213-ariake-quest",
+        "verified-20261213-ario-kameari-custom-accessory",
+        "verified-20261213-ario-kitasuna-dorami-photo",
+        "verified-20261213-ario-nishiarai-santa",
+        "verified-20261213-edogawa-bunkageijutsusai-ongakusai",
+        "verified-20261213-edogawa-game-sound-2026",
+        "verified-20261213-edogawa-magic-hirai-2026",
+        "verified-20261213-edogawa-shinozaki-fureai-festival",
+        "verified-20261213-galaxcity-keion-winter-live",
+        "verified-20261213-galaxcity-tenmon-magic-1213-2026",
+        "verified-20261213-haba-oyako-skin-lesson",
+        "verified-20261213-itabashi-nettaikan-barbapapa",
+        "verified-20261213-kitasenju-street-piano-2026",
+        "verified-20261213-kiyose-matsubokkuri-2026",
+        "verified-20261213-kokubunji-yugu",
+        "verified-20261213-koto-papa-happy-xmas-tree-art",
+        "verified-20261213-laqua-jumpzone-december",
+        "verified-20261213-meguro-hikaru-bunbun-2026",
+        "verified-20261213-meguro-mukaihara-tudoi-kisetsu-kosaku",
+        "verified-20261213-mitaka-ehonnoie-oyaji-reading-2026",
+        "verified-20261213-mizu-kodomo-library",
+        "verified-20261213-musashi-kokubunji-park-sunday-park-cafe",
+        "verified-20261213-plenus-shimekazari",
+        "verified-20261213-setagaya-futakotamagawa-xmas-concert",
+        "verified-20261213-shibuya-boys-girls-choir",
+        "verified-20261213-shinjuku-hajimete-concert",
+        "verified-20261213-shinjuku-kodomo-matsuri-18",
+        "verified-20261213-shinjuku-sdgs-fes",
+        "verified-20261213-shoin-michiasobi-2026",
+        "verified-20261213-suginami-cesion-christmas",
+        "verified-20261213-sumida-aquarium-penguin-calendar",
+        "verified-20261213-sumida-startbox",
+        "verified-20261213-tama-geminids",
+        "verified-20261213-toshimaen-christmas-market",
+        "verified-20261213-yachou-shioiri-kansatsu",
+        "verified-20261213-yl-anpanman-show",
+        "verified-20261213-yumenoshima-xmas-concert"
+      ],
+      "suggested_discoveries_count": 4,
+      "attached_weekday_holidays": [],
+      "holiday_leads_by_date": {},
+      "undated_supplemental_candidates": [
+        {
+          "candidate_id": "shakyo-93ff2d96a384d7bf",
+          "name": "児童発達支援事業所での12月無料のクリスマスイベント🎄✨",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/event/result/?did=14631",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_events",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/event/index.php"
+          }
+        },
+        {
+          "candidate_id": "shakyo-f8b1c763289ae23d",
+          "name": "「今日も明日も負け犬。」映画上映会＆講演会",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/event/result/?did=14629",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_events",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/event/index.php"
+          }
+        },
+        {
+          "candidate_id": "shakyo-efc5024bbf65aa9e",
+          "name": "中野共立診療所クリスマスコンサート🎅🎄🌟",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/event/result/?did=14628",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_events",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/event/index.php"
+          }
+        },
+        {
+          "candidate_id": "shakyo-7dafe60aac66f996",
+          "name": "弁護士による、高齢者・障がい者のための無料法律相談",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/event/result/?did=14626",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_events",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/event/index.php"
+          }
+        },
+        {
+          "candidate_id": "shakyo-2024496403e24968",
+          "name": "第 57 回「がん 哲学外来⽩鷺メディカル‧カフェ",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/event/result/?did=14625",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_events",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/event/index.php"
+          }
+        },
+        {
+          "candidate_id": "shakyo-afaed66ab7d927c6",
+          "name": "ひきこもり地域家族会「中野わの会」12月家族勉強会",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/event/result/?did=14624",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_events",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/event/index.php"
+          }
+        },
+        {
+          "candidate_id": "shakyo-458de7e787614cf2",
+          "name": "あんしんサポート事業 事業説明会",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/event/result/?did=14623",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_events",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/event/index.php"
+          }
+        },
+        {
+          "candidate_id": "shakyo-4db42c919296c72e",
+          "name": "自閉症のミュージシャン「ノブタク」によるヴァイオリン、フルート、ピアノの演奏とママたちのお話で送るクリスマスコンサート2026🎻🎄✨",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/event/result/?did=14622",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_events",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/event/index.php"
+          }
+        },
+        {
+          "candidate_id": "shakyo-29bd15cdd7e15a60",
+          "name": "親子の絆づくりプログラム「赤ちゃんがきた！」産後サポート講座inかみさぎ幼稚園👶🏻🌟",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/event/result/?did=14619",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_events",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/event/index.php"
+          }
+        },
+        {
+          "candidate_id": "shakyo-71f6d42e119b3d47",
+          "name": "子ども向け和楽器体験＆「互」スペシャルコンサート ～親子で感じて楽しむ和文化体験～",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/event/result/?did=14601",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_events",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/event/index.php"
+          }
+        },
+        {
+          "candidate_id": "shakyo-7efaa7ba860b070e",
+          "name": "えんためこども食堂ひーほー",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/event/result/?did=14575",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_events",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/event/index.php"
+          }
+        },
+        {
+          "candidate_id": "shakyo-7939f0c0f7591e7e",
+          "name": "【2026後期】中野区ファミリー・サポート事業 予約制会員登録会のご案内",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/event/result/?did=14574",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_events",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/event/index.php"
+          }
+        },
+        {
+          "candidate_id": "shakyo-3066bc21bf0bae28",
+          "name": "2026年度 成年後見制度説明会",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/event/result/?did=14460",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_events",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/event/index.php"
+          }
+        },
+        {
+          "candidate_id": "shakyo-d34658ff2974f483",
+          "name": "２０２６年度ほほえみサービス事業 協力会員説明会開催！",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/event/result/?did=14452",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_events",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/event/index.php"
+          }
+        },
+        {
+          "candidate_id": "shakyo-d3d86efa42987847",
+          "name": "【2026前期】中野区ファミリー・サポート事業 予約制登録講習会のお知らせ",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/event/result/?did=14434",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_events",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/event/index.php"
+          }
+        },
+        {
+          "candidate_id": "shakyo-b41898c36137c996",
+          "name": "JEC英会話～ご一緒に英会話を楽しみましょ～う！",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/result/?did=14470",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_community",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/"
+          }
+        },
+        {
+          "candidate_id": "shakyo-5b640257d9aeff2c",
+          "name": "おはなしだいすき",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/result/?did=14385",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_community",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/"
+          }
+        },
+        {
+          "candidate_id": "shakyo-5405a4944e5c26f1",
+          "name": "囲碁交友会",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/result/?did=14382",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_community",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/"
+          }
+        },
+        {
+          "candidate_id": "shakyo-8510b60f5fb2deab",
+          "name": "あらい暮らしの保健室",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/result/?did=14380",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_community",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/"
+          }
+        },
+        {
+          "candidate_id": "shakyo-eb64278756d90b1e",
+          "name": "みんなのキッチン",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/result/?did=14378",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_community",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/"
+          }
+        },
+        {
+          "candidate_id": "shakyo-f7999ae95db89fce",
+          "name": "若年性認知症家族会交流会",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/result/?did=14377",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_community",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/"
+          }
+        },
+        {
+          "candidate_id": "shakyo-0bafa1e9a82c5a69",
+          "name": "まちなかサロン はるさんのおしゃべりサロン",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/result/?did=14373",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_community",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/"
+          }
+        },
+        {
+          "candidate_id": "shakyo-17dcea742efe81ae",
+          "name": "にこにこランチ食堂",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/result/?did=14372",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_community",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/"
+          }
+        },
+        {
+          "candidate_id": "shakyo-df3628497e68daca",
+          "name": "OYAJI合唱団",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/result/?did=14310",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_community",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/"
+          }
+        },
+        {
+          "candidate_id": "shakyo-f858dac9c3ce6549",
+          "name": "中野マンガクラブ マンガワークショップ",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/result/?did=14309",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_community",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/"
+          }
+        },
+        {
+          "candidate_id": "shakyo-baa3dfa8b78acd37",
+          "name": "囲碁・将棋",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/result/?did=14308",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_community",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/"
+          }
+        },
+        {
+          "candidate_id": "shakyo-39ace0ce0991f085",
+          "name": "がん哲学外来 東中野メディカルカフェ",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/result/?did=14306",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_community",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/"
+          }
+        },
+        {
+          "candidate_id": "shakyo-7f337b4764bf5ba3",
+          "name": "おもちゃDAY",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/result/?did=14305",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_community",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/"
+          }
+        },
+        {
+          "candidate_id": "shakyo-705242f959dfcdbe",
+          "name": "おかのうえプレイルーム「プレム」",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/result/?did=14304",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_community",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/"
+          }
+        },
+        {
+          "candidate_id": "shakyo-fe570fa505bc46ee",
+          "name": "ももざくら切手の会",
+          "discovery_url": "https://nakanoshakyo.com/nakanoinfo/result/?did=14303",
+          "ward": "中野区",
+          "status": "unverified",
+          "date_unverified": true,
+          "discovered_via": {
+            "channel": "supplemental_community",
+            "source_id": "nakano_shakyo_community",
+            "ward": "中野区",
+            "search_url": "https://nakanoshakyo.com/nakanoinfo/"
+          }
+        }
+      ],
+      "suggested_discoveries": [
+        {
+          "candidate_id": "nakano-official-4d1f2cd3b288097c",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2026-12-12"
+          ],
+          "date_from_calendar": "2026-12-12",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-bfc62ea2972443b4",
+          "name": "なかの気候区民会議を開催します",
+          "ward": "中野区",
+          "matched_dates": [
+            "2026-12-12"
+          ],
+          "date_from_calendar": "2026-12-12",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kurashi/kankyo/ondankataisaku/kikoukuminkaigi.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-57611014f6392365",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2026-12-13"
+          ],
+          "date_from_calendar": "2026-12-13",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-c235019f979f56a1",
+          "name": "2026年中野若者会議報告会を開催します！",
+          "ward": "中野区",
+          "matched_dates": [
+            "2026-12-13"
+          ],
+          "date_from_calendar": "2026-12-13",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kosodate/wakamonoshien/wakamonokaigi.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html"
+          },
+          "other_discoveries": [
+            {
+              "channel": "supplemental_official",
+              "source_id": "nakano_city_calendar_children",
+              "ward": "中野区",
+              "search_url": "https://www.city.tokyo-nakano.lg.jp/event/kosodate/calendar/list_calendar.html"
+            }
+          ]
+        }
+      ],
+      "review_state": "needs_individual_official_event_checks_and_decisions"
+    },
+    {
+      "sat": "2026-12-19",
+      "sun": "2026-12-20",
+      "tier": "full",
+      "existing_week": true,
+      "prior_published_count": 203,
+      "carryover_review_count": 0,
+      "carryover_needs_daily_confirmation": false,
+      "protected_prior_event_ids": [
+        "confirmed-20261219-nakano-rock-experience",
+        "confirmed-20261220-nakano-ikebana",
+        "tamemap-20261219-nakano-family-rhythm",
+        "tamemap-20261220-nakano-forest-choir",
+        "verified-20261121-bunkyo-dome-cinema-christmas-20261219",
+        "verified-20261121-tachikawa-showakinen-craft-oshogatsu-20261219",
+        "verified-20261219-adachi-galaxcity-babymassage-dec19",
+        "verified-20261219-adachi-galaxcity-dakko-dec19",
+        "verified-20261219-adachi-galaxcity-gokko-dec19",
+        "verified-20261219-adachi-galaxcity-hihai-dec19",
+        "verified-20261219-adachi-galaxcity-hoshi-dec19",
+        "verified-20261219-adachi-galaxcity-oshigoto-dec19",
+        "verified-20261219-adachi-galaxcity-photospot-dec19",
+        "verified-20261219-adachi-galaxcity-present-dec19",
+        "verified-20261219-adachi-galaxcity-santa-dec19",
+        "verified-20261219-adachi-galaxcity-undou-dec19",
+        "verified-20261219-adachi-galaxcity-xmasfes-planet",
+        "verified-20261219-adachi-hikari-saiten",
+        "verified-20261219-adachi-kuwabukuro-donguri",
+        "verified-20261219-adachi-seibutsuen-hotaru",
+        "verified-20261219-adachi-seibutsuen-night",
+        "verified-20261219-adachi-shinden-lib-eiga",
+        "verified-20261219-adachi-takenotsuka-lib-eiga",
+        "verified-20261219-adachi-tdu-recycle",
+        "verified-20261219-adachi-umeda-lib-eiga",
+        "verified-20261219-adachi-yayoi-lib-english-story-2026",
+        "verified-20261219-andst-holidaymarket",
+        "verified-20261219-ao-no-dokutsu-shibuya",
+        "verified-20261219-aquapark-littletwinstars",
+        "verified-20261219-arakawa-kumanomae-iroiro-zukou",
+        "verified-20261219-ariake-bouquet-ws",
+        "verified-20261219-ariake-joycandle-ws",
+        "verified-20261219-ario-kameari-skate-rink",
+        "verified-20261219-ario-kasai-xmas-market",
+        "verified-20261219-ario-kitasuna-capsule-ornament",
+        "verified-20261219-ario-nishiarai-chibigodzilla-rally",
+        "verified-20261219-ario-nishiarai-felt-wreath",
+        "verified-20261219-azabudai-xmas-market",
+        "verified-20261219-bluefront-xmas",
+        "verified-20261219-bunkyo-asobono-santa-greeting",
+        "verified-20261219-bunkyo-upcycle-2026",
+        "verified-20261219-chiyoda-hibiya-park-terrace",
+        "verified-20261219-chiyoda-minkuru-stamprally",
+        "verified-20261219-chofu-family-concert-0sai-classic",
+        "verified-20261219-chuo-bouquet21-xmas-piano",
+        "verified-20261219-cinnamoroll-park",
+        "verified-20261219-daitaminami-nonbiri-2026",
+        "verified-20261219-dcm-diyplace-ebisu",
+        "verified-20261219-edogawa-fuyusakura",
+        "verified-20261219-edogawa-hatsudenki",
+        "verified-20261219-edogawa-kamiisshiki-magic",
+        "verified-20261219-edogawa-kanusura-park",
+        "verified-20261219-edogawa-mirai-shimenawa-oyako",
+        "verified-20261219-edogawa-mirai-xmas-concert-2026",
+        "verified-20261219-fukasawa-xmas-2026",
+        "verified-20261219-furusato-tokyo-oen-sai-shibuya",
+        "verified-20261219-galaxcity-holiday-craft",
+        "verified-20261219-galaxcity-oekaki-time",
+        "verified-20261219-galaxcity-street-piano-december",
+        "verified-20261219-galaxcity-xmas-concert-2026",
+        "verified-20261219-galaxcity-xmas-quiz",
+        "verified-20261219-granduo-kamata-santa",
+        "verified-20261219-hikarigaoka-illumi-stamp",
+        "verified-20261219-hikarigaoka-ima-xmas-2026",
+        "verified-20261219-ikea-tachikawa-santa",
+        "verified-20261219-itabashi-gurutto-stamprally",
+        "verified-20261219-itabashi-nettaikan-barbapapa",
+        "verified-20261219-itabashi-sci-jiyu-kenkyu-14",
+        "verified-20261219-itabashi-science-stargazing",
+        "verified-20261219-kamikitazawa-candle-ws",
+        "verified-20261219-kamimachi-minimesse-2026",
+        "verified-20261219-kamiyouga-stage-2026",
+        "verified-20261219-katsushika-kawajin-shogatsu",
+        "verified-20261219-kidzania-crepe",
+        "verified-20261219-kirarina-santa",
+        "verified-20261219-kokubunji-excavation-tour-2026",
+        "verified-20261219-komae-pokapoka-illumination",
+        "verified-20261219-koto-minamisuna-xmas-concert",
+        "verified-20261219-koto-onagigawa-winter-festival",
+        "verified-20261219-koto-oshima-xmas-party",
+        "verified-20261219-laqua-jumpzone-december",
+        "verified-20261219-matsuzawa-family-concert-2026",
+        "verified-20261219-matsuzawa-xmas-cake-2026",
+        "verified-20261219-meguro-gohongi-tudoi-santa",
+        "verified-20261219-meguro-higashine-xmas",
+        "verified-20261219-meguro-higashiyama-english",
+        "verified-20261219-meguro-kamimeguro-tudoi-rhythmic",
+        "verified-20261219-meguro-marc-snow-christmas",
+        "verified-20261219-meguro-ochiba-taihi-2026",
+        "verified-20261219-meguro-tairamachi-baby-xmas",
+        "verified-20261219-midtown-christmas-2026",
+        "verified-20261219-midtown-ice-rink",
+        "verified-20261219-minato-kagaku-air",
+        "verified-20261219-minato-korekiyo-kadomatsu",
+        "verified-20261219-mitaka-ehonnoie-ohanashi-2026",
+        "verified-20261219-mizunokagaku-kamishibai_drop",
+        "verified-20261219-morishita-jidokan-xmas-photo-2026",
+        "verified-20261219-musashino-illumination",
+        "verified-20261219-musashino-santa-oyako-undokai",
+        "verified-20261219-nerima-nakazato-yacho-exhibit",
+        "verified-20261219-nozawa-dakko-onbu-2026",
+        "verified-20261219-nozawa-zaji-cake-2026",
+        "verified-20261219-nyanko-tokyotower",
+        "verified-20261219-odaiba-rainbow-hanabi",
+        "verified-20261219-ota-kawasaki-robot-prog",
+        "verified-20261219-playpark-christmas",
+        "verified-20261219-puk-takibi",
+        "verified-20261219-sakura-hanamido-some-2026",
+        "verified-20261219-sakuraterrace-ornament",
+        "verified-20261219-seijo-original-candle-2026",
+        "verified-20261219-seijo-teens-dinner-show-2026",
+        "verified-20261219-setagaya-daita-candle",
+        "verified-20261219-setagaya-funabashi-candle",
+        "verified-20261219-setagaya-futakotamagawa-rise-skate-class",
+        "verified-20261219-setagaya-kamikitazawa-densha",
+        "verified-20261219-setagaya-karasuyama-yearend-2026",
+        "verified-20261219-setagaya-kasuya-baton",
+        "verified-20261219-setagaya-kitami-santa",
+        "verified-20261219-setagaya-kyoiku-center-messe-2026",
+        "verified-20261219-setagaya-seijo-sakura-candle",
+        "verified-20261219-setagaya-shinmachi-nenmatsu",
+        "verified-20261219-shibuya-cast-pac-holiday-2026",
+        "verified-20261219-shibuya-funsportnexus",
+        "verified-20261219-shibuya-hachilabo-artemis-moon-2026",
+        "verified-20261219-shibuya-hachilabo-snowman-lamp-2026",
+        "verified-20261219-shikinokaori-garden-illumination",
+        "verified-20261219-shinagawa-intercity-illumination",
+        "verified-20261219-shinagawa-shotengai-nazo",
+        "verified-20261219-shinjuku-ttm-reindeer",
+        "verified-20261219-showakinen-kinomi",
+        "verified-20261219-soshigaya-twins-wreath-2026",
+        "verified-20261219-suginami-28963",
+        "verified-20261219-suginami-29140",
+        "verified-20261219-suginami-29249",
+        "verified-20261219-suisuimaru-kengaku",
+        "verified-20261219-sumida-aquarium-penguin-calendar",
+        "verified-20261219-tachikawa-bosaikan-xmas",
+        "verified-20261219-tachikawa-snowqueen",
+        "verified-20261219-taito-kodomo-library-ohanashi",
+        "verified-20261219-tamagawadai-takkyu-machine-2026",
+        "verified-20261219-teamlab-hamarikyu",
+        "verified-20261219-tenbou-orange-garden",
+        "verified-20261219-timburton-labyrinth",
+        "verified-20261219-tobu-ikebukuro-christmas-market",
+        "verified-20261219-tokyobay-light-wish",
+        "verified-20261219-toshima-hinemos-concert",
+        "verified-20261219-toshino-shougatsu-2026",
+        "verified-20261219-tsurumaki-papamo-winter-2026",
+        "verified-20261219-tsurumaki-teens-party-2026",
+        "verified-20261219-twinkle-park-shinjuku",
+        "verified-20261219-wakabayashi-candle-2026",
+        "verified-20261219-wakabayashi-minimesse-2026",
+        "verified-20261219-xmasmarket-shiba",
+        "verified-20261219-xmasmarket-toyosu",
+        "verified-20261219-yamashigoto-fes",
+        "verified-20261219-yl-rider-myth-show",
+        "verified-20261219-yomiuriland-xmas-museum",
+        "verified-20261220-adachi-cruyff-recreation-2026",
+        "verified-20261220-adachi-galaxcity-oto-dec20",
+        "verified-20261220-adachi-ikou-xmas-ohanashi",
+        "verified-20261220-adachi-kuwabukuro-donguri",
+        "verified-20261220-adachi-rubberband-fishing-2026",
+        "verified-20261220-adachi-seibutsuen-chou-shiiku",
+        "verified-20261220-adachi-ud-play-lecture-2026",
+        "verified-20261220-arakawa-gassyotai-teiki164",
+        "verified-20261220-arakawa-ogu-library-xmas",
+        "verified-20261220-arakawa-pop-2026",
+        "verified-20261220-arakawa-yuinomori-xmas",
+        "verified-20261220-ario-kameari-candy-keyholder",
+        "verified-20261220-ario-kitasuna-kuromi-stage",
+        "verified-20261220-ario-nishiarai-micro-scooter",
+        "verified-20261220-chiyoda-hibiya-park-terrace",
+        "verified-20261220-edogawa-greenpalace-music-lecture",
+        "verified-20261220-itabashi-lib-film-akatsuka",
+        "verified-20261220-itabashi-nettaikan-barbapapa",
+        "verified-20261220-jonanjima-skateboard-class",
+        "verified-20261220-kamiyouga-nichiyou-2026",
+        "verified-20261220-katsushika-kawajin-shogatsu",
+        "verified-20261220-kichijoji-yabu-xana",
+        "verified-20261220-kiyose-komatsu-novel-ws",
+        "verified-20261220-kunitachi-kodomo-daigaku-2026",
+        "verified-20261220-mitaka-ehonnoie-mochi-2026",
+        "verified-20261220-mitaka-happiness-concert-2026",
+        "verified-20261220-mizunokagaku-tubc_free_throw",
+        "verified-20261220-musashi-kokubunji-park-asobun-no-mori-december",
+        "verified-20261220-setagaya-ikejiri-mochitsuki",
+        "verified-20261220-setagaya-kamikitazawa-beans",
+        "verified-20261220-setagaya-kamikitazawa-wakuwaku",
+        "verified-20261220-setagaya-todoroki-jinchi-survival",
+        "verified-20261220-shibuya-funsportnexus",
+        "verified-20261220-shibuya-hachilabo-semiconductor-xmas-2026",
+        "verified-20261220-shinagawa-inline-dec20",
+        "verified-20261220-shinjuku-tsunohazu-xmas-movie-2026",
+        "verified-20261220-shinjuku-ttm-stick",
+        "verified-20261220-suginami-29174",
+        "verified-20261220-sumida-aquarium-penguin-calendar",
+        "verified-20261220-sumida-honjo-santa",
+        "verified-20261220-tamagawadai-ngauge-2026",
+        "verified-20261220-tohaku-canbadge",
+        "verified-20261220-tohaku-papercraft",
+        "verified-20261220-toshima-hinemos-concert",
+        "verified-20261220-toshima-sunshine60-chara-candle",
+        "verified-20261220-yl-ultraman-teo-show-1220"
+      ],
+      "suggested_discoveries_count": 4,
+      "attached_weekday_holidays": [],
+      "holiday_leads_by_date": {},
+      "undated_supplemental_candidates": [],
+      "suggested_discoveries": [
+        {
+          "candidate_id": "nakano-official-60785e2704052861",
+          "name": "中野区子ども相談室「ポカコロ」（なかのくこどもそうだんしつ「ポカコロ」）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2026-12-19"
+          ],
+          "date_from_calendar": "2026-12-19",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kosodate/kosodatesite_ohirune/sodan/kodomosoudan/kodomosoudanshitsu.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html"
+          },
+          "other_discoveries": [
+            {
+              "channel": "supplemental_official",
+              "source_id": "nakano_city_calendar_children",
+              "ward": "中野区",
+              "search_url": "https://www.city.tokyo-nakano.lg.jp/event/kosodate/calendar/list_calendar.html"
+            }
+          ]
+        },
+        {
+          "candidate_id": "nakano-official-78c462b0d561cc83",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2026-12-19"
+          ],
+          "date_from_calendar": "2026-12-19",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-32ee20a3238c80cd",
+          "name": "【参加者募集中】LGBTQ＋おしゃべりサロン",
+          "ward": "中野区",
+          "matched_dates": [
+            "2026-12-19"
+          ],
+          "date_from_calendar": "2026-12-19",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kurashi/soudan/soudan/0686427920240520145035355.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-46728069e57f9c0f",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2026-12-20"
+          ],
+          "date_from_calendar": "2026-12-20",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html"
+          }
+        }
+      ],
+      "review_state": "needs_individual_official_event_checks_and_decisions"
+    },
+    {
+      "sat": "2026-12-26",
+      "sun": "2026-12-27",
+      "tier": "preview",
+      "existing_week": true,
+      "prior_published_count": 87,
+      "carryover_review_count": 0,
+      "carryover_needs_daily_confirmation": false,
+      "protected_prior_event_ids": [
+        "confirmed-20261226-nakano-wagakki",
+        "tamemap-20261226-nakano-tomocchao",
+        "tamemap-20261227-nakano-family-rhythm",
+        "tamemap-20261227-nakano-mama-hot-kitchen",
+        "verified-20261226-akishima-shiki-family-musical-hajimari-no-ki",
+        "verified-20261226-ao-no-dokutsu-shibuya",
+        "verified-20261226-arakawa-kumanomae-iroiro-zukou",
+        "verified-20261226-ariake-joycandle-ws",
+        "verified-20261226-ario-kameari-skate-rink",
+        "verified-20261226-chofu-shimekazari-2026",
+        "verified-20261226-cinnamoroll-park",
+        "verified-20261226-daitaminami-onigiri-2026",
+        "verified-20261226-daitaminami-tonjiru-2026",
+        "verified-20261226-dcm-diyplace-ebisu",
+        "verified-20261226-edogawa-ecocenter-toy-hospital",
+        "verified-20261226-edogawa-kakizome-2026",
+        "verified-20261226-edogawa-kanusura-park",
+        "verified-20261226-funabashi-teens-party-2026",
+        "verified-20261226-furusato-tokyo-oen-sai-shibuya",
+        "verified-20261226-galaxcity-holiday-craft",
+        "verified-20261226-galaxcity-oekaki-time",
+        "verified-20261226-galaxcity-sound-space-memory",
+        "verified-20261226-galaxcity-street-piano-december",
+        "verified-20261226-itabashi-gurutto-stamprally",
+        "verified-20261226-itabashi-lib-film-hikawa",
+        "verified-20261226-itabashi-sci-jiyu-kenkyu-14",
+        "verified-20261226-kamata-osoji-2026",
+        "verified-20261226-kasuya-beigoma-2026",
+        "verified-20261226-kasuya-teens-takopa-2026",
+        "verified-20261226-kasuya-winter-concert-2026",
+        "verified-20261226-komae-pokapoka-illumination",
+        "verified-20261226-laqua-jumpzone-december",
+        "verified-20261226-midtown-ice-rink",
+        "verified-20261226-minato-kagaku-air",
+        "verified-20261226-minato-korekiyo-playpark",
+        "verified-20261226-mitaka-ehonnoie-hoshi-no-ohanashi-december",
+        "verified-20261226-mitsukoshi-cinderella",
+        "verified-20261226-musashino-illumination",
+        "verified-20261226-nerima-chihiro-ehon-jikan",
+        "verified-20261226-nerima-nakazato-yacho-exhibit",
+        "verified-20261226-nerima-oshigoto-nishihonmura",
+        "verified-20261226-nyanko-tokyotower",
+        "verified-20261226-odaiba-rainbow-hanabi",
+        "verified-20261226-play-museum-koguma",
+        "verified-20261226-playpark-kogumachan-asobi",
+        "verified-20261226-puk-takibi",
+        "verified-20261226-puroland-wishmemell-15th-photosession",
+        "verified-20261226-seijo-osoji-tonjiru-2026",
+        "verified-20261226-setagaya-kamimachi-paopao-2026",
+        "verified-20261226-setagaya-sakuragaoka-sakuspo",
+        "verified-20261226-setagaya-shinmachi-rail",
+        "verified-20261226-shibuya-hachilabo-light-planet-2026",
+        "verified-20261226-shinagawa-intercity-illumination",
+        "verified-20261226-shinagawa-shotengai-nazo",
+        "verified-20261226-soshigaya-oosouji-2026",
+        "verified-20261226-soshigaya-teens-bounen-2026",
+        "verified-20261226-soshigaya-wakuwaku-shokudo-2026",
+        "verified-20261226-sumida-aquarium-penguin-calendar",
+        "verified-20261226-tachikawa-nishiki-xmas-eigakai",
+        "verified-20261226-taito-kodomo-library-ohanashi",
+        "verified-20261226-tenbou-orange-garden",
+        "verified-20261226-timburton-labyrinth",
+        "verified-20261226-todoroki-makeup-2026",
+        "verified-20261226-todoroki-todoji-fes-2026",
+        "verified-20261226-tokyobay-light-wish",
+        "verified-20261226-toshima-breaking-class-2026",
+        "verified-20261226-toshima-sunshine60-chara-candle",
+        "verified-20261226-twinkle-park-shinjuku",
+        "verified-20261226-wakabayashi-cookie-2026",
+        "verified-20261226-wakabayashi-teens-okashi-2026",
+        "verified-20261226-yamano-yume-project-2026",
+        "verified-20261226-yl-precure-show",
+        "verified-20261227-adachi-galaxy-astronomy-talk-2026",
+        "verified-20261227-arakawa-sports-center-marutto-kanshasai",
+        "verified-20261227-chofu-toy-hospital-2026",
+        "verified-20261227-fuchunomori-yugu-de-mission",
+        "verified-20261227-galaxcity-inclusive-play",
+        "verified-20261227-kuwabukuro-eto-2026",
+        "verified-20261227-mizunokagaku-clown_rio",
+        "verified-20261227-setagaya-winter-music-ws-2026",
+        "verified-20261227-shibuya-hachilabo-coin-bank-2026",
+        "verified-20261227-shinagawa-inline-dec27",
+        "verified-20261227-sumida-aquarium-penguin-calendar",
+        "verified-20261227-tatsumi-discgolf-lesson",
+        "verified-20261227-tobu-museum-kids-concert",
+        "verified-20261227-uminomori-gakko-newyear-wreath",
+        "verified-20261227-yomiuriland-aipri-gumi-show"
+      ],
+      "suggested_discoveries_count": 7,
+      "attached_weekday_holidays": [
+        "2027-01-01"
+      ],
+      "holiday_leads_by_date": {
+        "2027-01-01": {
+          "candidate_count": 4,
+          "candidate_ids": [
+            "holiday-official-0dfaff138418cb7d",
+            "holiday-official-57c10fc133ec3cc9",
+            "holiday-official-96bde04589a38d12",
+            "nakano-official-0fcc92144b11a25f"
+          ]
+        }
+      },
+      "undated_supplemental_candidates": [],
+      "suggested_discoveries": [
+        {
+          "candidate_id": "holiday-official-57c10fc133ec3cc9",
+          "name": "１月から３月は若者の悪質商法被害防止キャンペーン期間です。 2027年1月1日（金曜日）",
+          "discovery_url": "https://www.city.toshima.lg.jp/124/2610261036.html",
+          "official_url": "https://www.city.toshima.lg.jp/124/2610261036.html",
+          "matched_dates": [
+            "2027-01-01"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-01",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "toshima_daily",
+            "ward": "豊島区",
+            "query": null,
+            "search_url": "https://www.city.toshima.lg.jp/cgi-bin/event_cal/calendar.cgi?day=1&month=1&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-0dfaff138418cb7d",
+          "name": "第40回照姫まつり参加者、出展団体等の募集",
+          "discovery_url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/omatsuri/oshirase/40teruhime.html",
+          "official_url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/omatsuri/oshirase/40teruhime.html",
+          "matched_dates": [
+            "2027-01-01"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-01",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "nerima_monthly",
+            "ward": "練馬区",
+            "query": null,
+            "search_url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/event/calendar/list_calendar202701.html"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-96bde04589a38d12",
+          "name": "「お口とからだの体操でフレイル予防～ねりま お口すっきり体操講習会」",
+          "discovery_url": "https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/kenkodukuri/koenkai/okuchikousyuukai.html",
+          "official_url": "https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/kenkodukuri/koenkai/okuchikousyuukai.html",
+          "matched_dates": [
+            "2027-01-01"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-01",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "nerima_monthly",
+            "ward": "練馬区",
+            "query": null,
+            "search_url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/event/calendar/list_calendar202701.html"
+          },
+          "status": "unverified",
+          "other_discoveries": [
+            {
+              "channel": "ai_cross",
+              "source_id": "nerima_monthly",
+              "ward": "練馬区",
+              "query": null,
+              "search_url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/event/calendar/list_calendar202701.html"
+            }
+          ]
+        },
+        {
+          "candidate_id": "nakano-official-0419229aad53ad3d",
+          "name": "中野区子ども相談室「ポカコロ」（なかのくこどもそうだんしつ「ポカコロ」）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2026-12-26"
+          ],
+          "date_from_calendar": "2026-12-26",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kosodate/kosodatesite_ohirune/sodan/kodomosoudan/kodomosoudanshitsu.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html"
+          },
+          "other_discoveries": [
+            {
+              "channel": "supplemental_official",
+              "source_id": "nakano_city_calendar_children",
+              "ward": "中野区",
+              "search_url": "https://www.city.tokyo-nakano.lg.jp/event/kosodate/calendar/list_calendar.html"
+            }
+          ]
+        },
+        {
+          "candidate_id": "nakano-official-6e37e728addec1a6",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2026-12-26"
+          ],
+          "date_from_calendar": "2026-12-26",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-96293101822dacdf",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2026-12-27"
+          ],
+          "date_from_calendar": "2026-12-27",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-0fcc92144b11a25f",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-01"
+          ],
+          "date_from_calendar": "2027-01-01",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        }
+      ],
+      "review_state": "needs_individual_official_event_checks_and_decisions"
+    },
+    {
+      "sat": "2027-01-02",
+      "sun": "2027-01-03",
+      "tier": "preview",
+      "existing_week": false,
+      "prior_published_count": 0,
+      "carryover_review_count": 14,
+      "carryover_needs_daily_confirmation": true,
+      "protected_prior_event_ids": [
+        "ongoing-20261128-r16-d1fc65f778d6",
+        "ongoing-20261128-v15-5e0e43c28e84",
+        "v15-0c6fcb6bf768",
+        "v15-8bc88232815c",
+        "verified-20261121-inagi-yomiuriland-jewellumination-2026",
+        "verified-20261121-inagi-yomiuriland-kamenrider-ten",
+        "verified-20261121-minato-joypolis-digitareal-illumination-2026",
+        "verified-20261121-setagaya-futakotamagawa-rise-winter-illumination-2026",
+        "verified-20261121-shibuya-hachilabo-space-exhibition-2026",
+        "verified-20261121-tachikawa-greensprings-illumination-2026",
+        "verified-20261121-tama-center-illumination-2026",
+        "verified-20261205-setagaya-futakotamagawa-rise-skate-garden-2026",
+        "verified-20261205-suginami-asagaya-illumination-2026",
+        "verified-20261219-setagaya-futakotamagawa-rise-skate-class"
+      ],
+      "suggested_discoveries_count": 2,
+      "attached_weekday_holidays": [],
+      "holiday_leads_by_date": {},
+      "undated_supplemental_candidates": [],
+      "suggested_discoveries": [
+        {
+          "candidate_id": "nakano-official-ccc5e7f62f18b142",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-02"
+          ],
+          "date_from_calendar": "2027-01-02",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-c870c7f7f6cc359b",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-03"
+          ],
+          "date_from_calendar": "2027-01-03",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        }
+      ],
+      "review_state": "needs_individual_official_event_checks_and_decisions"
+    },
+    {
+      "sat": "2027-01-09",
+      "sun": "2027-01-10",
+      "tier": "announcement",
+      "existing_week": false,
+      "prior_published_count": 0,
+      "carryover_review_count": 14,
+      "carryover_needs_daily_confirmation": true,
+      "protected_prior_event_ids": [
+        "ongoing-20261128-r16-d1fc65f778d6",
+        "ongoing-20261128-v15-5e0e43c28e84",
+        "v15-0c6fcb6bf768",
+        "v15-8bc88232815c",
+        "verified-20261121-inagi-yomiuriland-jewellumination-2026",
+        "verified-20261121-inagi-yomiuriland-kamenrider-ten",
+        "verified-20261121-minato-joypolis-digitareal-illumination-2026",
+        "verified-20261121-setagaya-futakotamagawa-rise-winter-illumination-2026",
+        "verified-20261121-shibuya-hachilabo-space-exhibition-2026",
+        "verified-20261121-tachikawa-greensprings-illumination-2026",
+        "verified-20261121-tama-center-illumination-2026",
+        "verified-20261205-setagaya-futakotamagawa-rise-skate-garden-2026",
+        "verified-20261205-suginami-asagaya-illumination-2026",
+        "verified-20261219-setagaya-futakotamagawa-rise-skate-class"
+      ],
+      "suggested_discoveries_count": 16,
+      "attached_weekday_holidays": [
+        "2027-01-11"
+      ],
+      "holiday_leads_by_date": {
+        "2027-01-11": {
+          "candidate_count": 11,
+          "candidate_ids": [
+            "holiday-official-0e5628f6ec20824e",
+            "holiday-official-168a14cafeaaa787",
+            "holiday-official-2dc83253023f39ee",
+            "holiday-official-37b0099e364c2200",
+            "holiday-official-5a849c7b472cc743",
+            "holiday-official-ab9c1d743eaae8db",
+            "holiday-official-d120e392e10b6939",
+            "holiday-official-e4e061a1d91f105b",
+            "nakano-official-59ed06714476ec94",
+            "nakano-official-a48ba9df9dda5560",
+            "nakano-official-ac0caaa0b1bc7801"
+          ]
+        }
+      },
+      "undated_supplemental_candidates": [],
+      "suggested_discoveries": [
+        {
+          "candidate_id": "holiday-official-d120e392e10b6939",
+          "name": "【上池袋図書館】ホリデー朝イチ映画会『PLAN75』 2027年1月11日（月曜日） 10時 ～ 2027年1月11日（月曜日） 12時",
+          "discovery_url": "https://www.city.toshima.lg.jp/143/2610221743.html",
+          "official_url": "https://www.city.toshima.lg.jp/143/2610221743.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "toshima_daily",
+            "ward": "豊島区",
+            "query": null,
+            "search_url": "https://www.city.toshima.lg.jp/cgi-bin/event_cal/calendar.cgi?day=11&month=1&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-5a849c7b472cc743",
+          "name": "「はたちのつどい」晴れ着スマイルプロジェクト（晴れ着の用意が困難な方） 2027年1月11日（月曜日） ～ 2027年1月11日（月曜日）",
+          "discovery_url": "https://www.city.toshima.lg.jp/133/seijin-shiki/2607090831.html",
+          "official_url": "https://www.city.toshima.lg.jp/133/seijin-shiki/2607090831.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "toshima_daily",
+            "ward": "豊島区",
+            "query": null,
+            "search_url": "https://www.city.toshima.lg.jp/cgi-bin/event_cal/calendar.cgi?day=11&month=1&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-37b0099e364c2200",
+          "name": "車椅子ユーザーの方へ「はたちのつどい」でユニバーサルデザイン着物（上下分かれている）を着てみませんか 2027年1月11日（月曜日） ～ 2027年1月11日（月曜日）",
+          "discovery_url": "https://www.city.toshima.lg.jp/133/seijin-shiki/2607091028.html",
+          "official_url": "https://www.city.toshima.lg.jp/133/seijin-shiki/2607091028.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "toshima_daily",
+            "ward": "豊島区",
+            "query": null,
+            "search_url": "https://www.city.toshima.lg.jp/cgi-bin/event_cal/calendar.cgi?day=11&month=1&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-e4e061a1d91f105b",
+          "name": "中野×杉並×豊島デジタルdeスタンプラリー 2026年11月1日（日曜日） ～ 2027年1月11日（月曜日）",
+          "discovery_url": "https://www.city.toshima.lg.jp/424/2026110120260111stamp.html",
+          "official_url": "https://www.city.toshima.lg.jp/424/2026110120260111stamp.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "toshima_daily",
+            "ward": "豊島区",
+            "query": null,
+            "search_url": "https://www.city.toshima.lg.jp/cgi-bin/event_cal/calendar.cgi?day=11&month=1&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-2dc83253023f39ee",
+          "name": "荒川区×リアル謎解きゲーム「受話器越しの約束」 2026年11月1日（日曜日） ～ 2027年1月11日（月曜日） 23時",
+          "discovery_url": "https://www.city.arakawa.tokyo.jp/a022/kankoleisure/kankou/r8_nazotoki_event.html",
+          "official_url": "https://www.city.arakawa.tokyo.jp/a022/kankoleisure/kankou/r8_nazotoki_event.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "arakawa_daily",
+            "ward": "荒川区",
+            "query": null,
+            "search_url": "https://www.city.arakawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=11&month=1&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-168a14cafeaaa787",
+          "name": "ARAKAWA KIRAKIRA PARADE 1月 2027年1月11日（月曜日） 17時",
+          "discovery_url": "https://www.city.arakawa.tokyo.jp/a038/eventkarenda-/parade1.html",
+          "official_url": "https://www.city.arakawa.tokyo.jp/a038/eventkarenda-/parade1.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "arakawa_daily",
+            "ward": "荒川区",
+            "query": null,
+            "search_url": "https://www.city.arakawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=11&month=1&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-ab9c1d743eaae8db",
+          "name": "一之江抹香亭「お正月をたのしもう！」 2027年1月10日（日曜日） ～ 2027年1月11日（月曜日）",
+          "discovery_url": "https://www.city.edogawa.tokyo.jp/event/makko0110.html",
+          "official_url": "https://www.city.edogawa.tokyo.jp/event/makko0110.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "edogawa_daily",
+            "ward": "江戸川区",
+            "query": null,
+            "search_url": "https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=11&month=1&siteid=6&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-0e5628f6ec20824e",
+          "name": "圓藏亭落語会 初席 2027年1月11日（月曜日） 14時00分 ～ 2027年1月11日（月曜日） 16時00分",
+          "discovery_url": "https://www.city.edogawa.tokyo.jp/event/2701enzo1.html",
+          "official_url": "https://www.city.edogawa.tokyo.jp/event/2701enzo1.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "edogawa_daily",
+            "ward": "江戸川区",
+            "query": null,
+            "search_url": "https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=11&month=1&siteid=6&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "nerima-district-6a9530361649",
+          "ward": "練馬区",
+          "name": "第一地区祭 （豊玉第二小学校）",
+          "date_start": "2027-01-10",
+          "date_end": "2027-01-10",
+          "dates": [
+            "2027-01-10"
+          ],
+          "matched_dates": [
+            "2027-01-10"
+          ],
+          "time": "10時～12時",
+          "venue": "豊玉第二小学校 （豊玉上2-16-1）",
+          "description": "豚汁、昔遊び、ストラックアウト等",
+          "price": null,
+          "official_url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/omatsuri/chikusai/20260616103208700.html",
+          "source": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/omatsuri/chikusai/20260616103208700.html",
+          "discovery_sources": [
+            {
+              "channel": "explicit",
+              "source_id": "nerima_district_festivals_2026",
+              "kind": "official_multi_event_schedule",
+              "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/omatsuri/chikusai/20260616103208700.html"
+            }
+          ],
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "nakano-official-7d6709ffcac42718",
+          "name": "労働者向けセミナー「職場のストレスと上手に向き合うために」を開催します",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-09"
+          ],
+          "date_from_calendar": "2027-01-09",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kusei/danjyo/danjyo/event/20270107rs.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-bb5fa7a62f1aeabb",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-09"
+          ],
+          "date_from_calendar": "2027-01-09",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-4ea196b9c352dc44",
+          "name": "労働者向けセミナー「職場のストレスと上手に向き合うために」を開催します",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-10"
+          ],
+          "date_from_calendar": "2027-01-10",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kusei/danjyo/danjyo/event/20270107rs.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-e8f5a538efd5b3de",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-10"
+          ],
+          "date_from_calendar": "2027-01-10",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-ac0caaa0b1bc7801",
+          "name": "2027年「中野区二十歳（はたち）のつどい」の実施",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_from_calendar": "2027-01-11",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/event/sonota/hatachinotsudoi.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-a48ba9df9dda5560",
+          "name": "労働者向けセミナー「職場のストレスと上手に向き合うために」を開催します",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_from_calendar": "2027-01-11",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kusei/danjyo/danjyo/event/20270107rs.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-59ed06714476ec94",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_from_calendar": "2027-01-11",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        }
+      ],
+      "review_state": "needs_individual_official_event_checks_and_decisions"
+    },
+    {
+      "sat": "2027-01-16",
+      "sun": "2027-01-17",
+      "tier": "announcement",
+      "existing_week": false,
+      "prior_published_count": 0,
+      "carryover_review_count": 11,
+      "carryover_needs_daily_confirmation": true,
+      "protected_prior_event_ids": [
+        "ongoing-20261128-r16-d1fc65f778d6",
+        "v15-0c6fcb6bf768",
+        "v15-8bc88232815c",
+        "verified-20261121-inagi-yomiuriland-jewellumination-2026",
+        "verified-20261121-minato-joypolis-digitareal-illumination-2026",
+        "verified-20261121-setagaya-futakotamagawa-rise-winter-illumination-2026",
+        "verified-20261121-shibuya-hachilabo-space-exhibition-2026",
+        "verified-20261121-tachikawa-greensprings-illumination-2026",
+        "verified-20261205-setagaya-futakotamagawa-rise-skate-garden-2026",
+        "verified-20261205-suginami-asagaya-illumination-2026",
+        "verified-20261219-setagaya-futakotamagawa-rise-skate-class"
+      ],
+      "suggested_discoveries_count": 6,
+      "attached_weekday_holidays": [],
+      "holiday_leads_by_date": {},
+      "undated_supplemental_candidates": [],
+      "suggested_discoveries": [
+        {
+          "candidate_id": "nakano-official-bf40ef5fa8d6f84c",
+          "name": "労働者向けセミナー「職場のストレスと上手に向き合うために」を開催します",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-16"
+          ],
+          "date_from_calendar": "2027-01-16",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kusei/danjyo/danjyo/event/20270107rs.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-eea0ee4976da3987",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-16"
+          ],
+          "date_from_calendar": "2027-01-16",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-a88b3ada93ee9e5d",
+          "name": "「防災フェアなかの」を実施します！",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-16"
+          ],
+          "date_from_calendar": "2027-01-16",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/event/anshin/0686087720240612105522988.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-abaa8959e97982bf",
+          "name": "労働者向けセミナー「職場のストレスと上手に向き合うために」を開催します",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-17"
+          ],
+          "date_from_calendar": "2027-01-17",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kusei/danjyo/danjyo/event/20270107rs.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-777471a5a0cce914",
+          "name": "【未来の中野区を考えよう！】国連を支える世界こども未来会議 in NAKANOを開催します",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-17"
+          ],
+          "date_from_calendar": "2027-01-17",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kosodate/kosodatesite_ohirune/nenreibetsu/kodomo/manabu/20270117.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-7697fc1d9df5e3f5",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-17"
+          ],
+          "date_from_calendar": "2027-01-17",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        }
+      ],
+      "review_state": "needs_individual_official_event_checks_and_decisions"
+    }
+  ],
+  "independent_holiday_reviews": [
+    {
+      "date": "2027-01-01",
+      "name": "元日",
+      "assigned_week_sat": "2026-12-26",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "candidate_id": "holiday-official-57c10fc133ec3cc9",
+          "name": "１月から３月は若者の悪質商法被害防止キャンペーン期間です。 2027年1月1日（金曜日）",
+          "discovery_url": "https://www.city.toshima.lg.jp/124/2610261036.html",
+          "official_url": "https://www.city.toshima.lg.jp/124/2610261036.html",
+          "matched_dates": [
+            "2027-01-01"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-01",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "toshima_daily",
+            "ward": "豊島区",
+            "query": null,
+            "search_url": "https://www.city.toshima.lg.jp/cgi-bin/event_cal/calendar.cgi?day=1&month=1&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-0dfaff138418cb7d",
+          "name": "第40回照姫まつり参加者、出展団体等の募集",
+          "discovery_url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/omatsuri/oshirase/40teruhime.html",
+          "official_url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/omatsuri/oshirase/40teruhime.html",
+          "matched_dates": [
+            "2027-01-01"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-01",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "nerima_monthly",
+            "ward": "練馬区",
+            "query": null,
+            "search_url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/event/calendar/list_calendar202701.html"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-96bde04589a38d12",
+          "name": "「お口とからだの体操でフレイル予防～ねりま お口すっきり体操講習会」",
+          "discovery_url": "https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/kenkodukuri/koenkai/okuchikousyuukai.html",
+          "official_url": "https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/kenkodukuri/koenkai/okuchikousyuukai.html",
+          "matched_dates": [
+            "2027-01-01"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-01",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "nerima_monthly",
+            "ward": "練馬区",
+            "query": null,
+            "search_url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/event/calendar/list_calendar202701.html"
+          },
+          "status": "unverified",
+          "other_discoveries": [
+            {
+              "channel": "ai_cross",
+              "source_id": "nerima_monthly",
+              "ward": "練馬区",
+              "query": null,
+              "search_url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/event/calendar/list_calendar202701.html"
+            }
+          ]
+        },
+        {
+          "candidate_id": "nakano-official-0fcc92144b11a25f",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-01"
+          ],
+          "date_from_calendar": "2027-01-01",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        }
+      ],
+      "review_week_candidate_ids": [
+        "holiday-official-0dfaff138418cb7d",
+        "holiday-official-57c10fc133ec3cc9",
+        "holiday-official-96bde04589a38d12",
+        "nakano-official-0fcc92144b11a25f"
+      ],
+      "candidate_handoff_complete": true,
+      "publication_state": "unreviewed_candidates_not_published",
+      "independent_official_date_and_opening_check": "pending"
+    },
+    {
+      "date": "2027-01-11",
+      "name": "成人の日",
+      "assigned_week_sat": "2027-01-09",
+      "candidate_count": 11,
+      "candidates": [
+        {
+          "candidate_id": "holiday-official-d120e392e10b6939",
+          "name": "【上池袋図書館】ホリデー朝イチ映画会『PLAN75』 2027年1月11日（月曜日） 10時 ～ 2027年1月11日（月曜日） 12時",
+          "discovery_url": "https://www.city.toshima.lg.jp/143/2610221743.html",
+          "official_url": "https://www.city.toshima.lg.jp/143/2610221743.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "toshima_daily",
+            "ward": "豊島区",
+            "query": null,
+            "search_url": "https://www.city.toshima.lg.jp/cgi-bin/event_cal/calendar.cgi?day=11&month=1&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-5a849c7b472cc743",
+          "name": "「はたちのつどい」晴れ着スマイルプロジェクト（晴れ着の用意が困難な方） 2027年1月11日（月曜日） ～ 2027年1月11日（月曜日）",
+          "discovery_url": "https://www.city.toshima.lg.jp/133/seijin-shiki/2607090831.html",
+          "official_url": "https://www.city.toshima.lg.jp/133/seijin-shiki/2607090831.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "toshima_daily",
+            "ward": "豊島区",
+            "query": null,
+            "search_url": "https://www.city.toshima.lg.jp/cgi-bin/event_cal/calendar.cgi?day=11&month=1&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-37b0099e364c2200",
+          "name": "車椅子ユーザーの方へ「はたちのつどい」でユニバーサルデザイン着物（上下分かれている）を着てみませんか 2027年1月11日（月曜日） ～ 2027年1月11日（月曜日）",
+          "discovery_url": "https://www.city.toshima.lg.jp/133/seijin-shiki/2607091028.html",
+          "official_url": "https://www.city.toshima.lg.jp/133/seijin-shiki/2607091028.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "toshima_daily",
+            "ward": "豊島区",
+            "query": null,
+            "search_url": "https://www.city.toshima.lg.jp/cgi-bin/event_cal/calendar.cgi?day=11&month=1&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-e4e061a1d91f105b",
+          "name": "中野×杉並×豊島デジタルdeスタンプラリー 2026年11月1日（日曜日） ～ 2027年1月11日（月曜日）",
+          "discovery_url": "https://www.city.toshima.lg.jp/424/2026110120260111stamp.html",
+          "official_url": "https://www.city.toshima.lg.jp/424/2026110120260111stamp.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "toshima_daily",
+            "ward": "豊島区",
+            "query": null,
+            "search_url": "https://www.city.toshima.lg.jp/cgi-bin/event_cal/calendar.cgi?day=11&month=1&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-2dc83253023f39ee",
+          "name": "荒川区×リアル謎解きゲーム「受話器越しの約束」 2026年11月1日（日曜日） ～ 2027年1月11日（月曜日） 23時",
+          "discovery_url": "https://www.city.arakawa.tokyo.jp/a022/kankoleisure/kankou/r8_nazotoki_event.html",
+          "official_url": "https://www.city.arakawa.tokyo.jp/a022/kankoleisure/kankou/r8_nazotoki_event.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "arakawa_daily",
+            "ward": "荒川区",
+            "query": null,
+            "search_url": "https://www.city.arakawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=11&month=1&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-168a14cafeaaa787",
+          "name": "ARAKAWA KIRAKIRA PARADE 1月 2027年1月11日（月曜日） 17時",
+          "discovery_url": "https://www.city.arakawa.tokyo.jp/a038/eventkarenda-/parade1.html",
+          "official_url": "https://www.city.arakawa.tokyo.jp/a038/eventkarenda-/parade1.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "arakawa_daily",
+            "ward": "荒川区",
+            "query": null,
+            "search_url": "https://www.city.arakawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=11&month=1&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-ab9c1d743eaae8db",
+          "name": "一之江抹香亭「お正月をたのしもう！」 2027年1月10日（日曜日） ～ 2027年1月11日（月曜日）",
+          "discovery_url": "https://www.city.edogawa.tokyo.jp/event/makko0110.html",
+          "official_url": "https://www.city.edogawa.tokyo.jp/event/makko0110.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "edogawa_daily",
+            "ward": "江戸川区",
+            "query": null,
+            "search_url": "https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=11&month=1&siteid=6&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "holiday-official-0e5628f6ec20824e",
+          "name": "圓藏亭落語会 初席 2027年1月11日（月曜日） 14時00分 ～ 2027年1月11日（月曜日） 16時00分",
+          "discovery_url": "https://www.city.edogawa.tokyo.jp/event/2701enzo1.html",
+          "official_url": "https://www.city.edogawa.tokyo.jp/event/2701enzo1.html",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_unverified": true,
+          "calendar_date_hint": "2027-01-11",
+          "source_kind": "official_calendar_candidate_only",
+          "discovered_via": {
+            "channel": "ai_cross",
+            "source_id": "edogawa_daily",
+            "ward": "江戸川区",
+            "query": null,
+            "search_url": "https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?day=11&month=1&siteid=6&type=3&year=2027"
+          },
+          "status": "unverified"
+        },
+        {
+          "candidate_id": "nakano-official-ac0caaa0b1bc7801",
+          "name": "2027年「中野区二十歳（はたち）のつどい」の実施",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_from_calendar": "2027-01-11",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/event/sonota/hatachinotsudoi.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-a48ba9df9dda5560",
+          "name": "労働者向けセミナー「職場のストレスと上手に向き合うために」を開催します",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_from_calendar": "2027-01-11",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kusei/danjyo/danjyo/event/20270107rs.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        },
+        {
+          "candidate_id": "nakano-official-59ed06714476ec94",
+          "name": "南房総訪問特典 ナカペイポイント付与キャンペーン（なかの里・まち連携）",
+          "ward": "中野区",
+          "matched_dates": [
+            "2027-01-11"
+          ],
+          "date_from_calendar": "2027-01-11",
+          "discovery_url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_tateyamanakapei.html",
+          "source_page": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html",
+          "status": "unverified",
+          "calendar_day_needs_detail_confirmation": true,
+          "discovered_via": {
+            "channel": "supplemental_official",
+            "source_id": "nakano_city_calendar_all",
+            "ward": "中野区",
+            "search_url": "https://www.city.tokyo-nakano.lg.jp/event/calendar/list_calendar202701.html"
+          }
+        }
+      ],
+      "review_week_candidate_ids": [
+        "holiday-official-0e5628f6ec20824e",
+        "holiday-official-168a14cafeaaa787",
+        "holiday-official-2dc83253023f39ee",
+        "holiday-official-37b0099e364c2200",
+        "holiday-official-5a849c7b472cc743",
+        "holiday-official-ab9c1d743eaae8db",
+        "holiday-official-d120e392e10b6939",
+        "holiday-official-e4e061a1d91f105b",
+        "nakano-official-59ed06714476ec94",
+        "nakano-official-a48ba9df9dda5560",
+        "nakano-official-ac0caaa0b1bc7801"
+      ],
+      "candidate_handoff_complete": true,
+      "publication_state": "unreviewed_candidates_not_published",
+      "independent_official_date_and_opening_check": "pending"
+    }
+  ],
+  "approval_requirements": [
+    "Reconcile every official schedule row with a published/excluded/duplicate decision",
+    "Verify each new event's date, venue and official evidence for its participation unit",
+    "Independently check both weekday holidays (November 3 and 23)",
+    "Preserve each prior current-week event ID or obtain explicit removal approval",
+    "Produce actual per-week 23-ward and required-source query logs",
+    "Run all released strict validators, protected-event gate and npm test",
+    "Append exact update history and use the unchanged data-only CI path"
+  ],
+  "note": "An old event spanning a target week is a review candidate, NOT proof it runs every holiday."
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-10-r1265",
+  "current_public_release": "release/2026-12-11-r1271",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -644,7 +644,16 @@
       "workflow_run_id": 48492563343,
       "public_version": "1.71",
       "note": "利用者承認（2026-12-10 チャット「本番OK」）の本番v1.71（PR #175）。残課題カタログ（12/10版）のみ。data-production c8237ac20c2077313d4760e76783f20685415fa4（1,250件）。"
+    },
+    {
+      "release_id": "release/2026-12-11-r1271",
+      "branch": "release/2026-12-11-r1271",
+      "commit_sha": "69cf643a2db5f5cec3b99c394920ec291bd94298",
+      "deployed_at": "2026-12-11T00:00:00Z",
+      "workflow_run_id": 48691555206,
+      "public_version": "1.72",
+      "note": "見送り一覧のデータのみ（PR #176）。品川蕪品評会（12/20）を1行追加。data-production 557d5c2cbea91364fd15be420dff2d2ccec7f69a（1,259件）。"
     }
   ],
-  "current_public_version": "1.71"
+  "current_public_version": "1.72"
 }

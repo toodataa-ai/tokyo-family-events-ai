@@ -10,6 +10,14 @@
   "expected_total_differences_after_governance": 1367,
   "allowed_differences": [
     {
+      "path": ".github/workflows/audit-rerun-20261211.yml",
+      "kind": "staging_only",
+      "category": "january_rollover_20261211",
+      "reason": "2026-12-11 1月の週（12/12〜1/16の6週）への窓送りのための読み取り専用の23区証跡収集（11/18と同じ方式）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
       "path": "tools/lead69_addition_20261121.py",
       "kind": "staging_only",
       "category": "daily_20261211",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-11-r1273",
+  "current_public_release": "release/2026-12-11-r1282",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -662,7 +662,16 @@
       "workflow_run_id": 48738713923,
       "public_version": "1.73",
       "note": "利用者承認（2026-12-11 チャット「1,2どちらもよいです」）の本番v1.73（PR #177）。残課題カタログのみ（確認日・延べ1,259件・再確認409件）。data-production 557d5c2cbea91364fd15be420dff2d2ccec7f69a（1,259件）。"
+    },
+    {
+      "release_id": "release/2026-12-11-r1282",
+      "branch": "release/2026-12-11-r1282",
+      "commit_sha": "89de4d4421f54ad0325b822fc2c0acb59d0fc3ca",
+      "deployed_at": "2026-12-11T11:51:00Z",
+      "workflow_run_id": 48776750923,
+      "public_version": "1.74",
+      "note": "利用者の常設許可（2026-12-11 チャット「今後残課題は勝手に本番に反映してよいです」）による本番v1.74（PR #178）。残課題カタログのみ（1月の週の追加・延べ591件・未確認の取得元5件・広町みらい公園の保留）。data-production 20cc18f4853f5e11271d448def6714da33b0633e（表示中6週 591件）。"
     }
   ],
-  "current_public_version": "1.73"
+  "current_public_version": "1.74"
 }

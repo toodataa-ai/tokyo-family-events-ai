@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-11-r1271",
+  "current_public_release": "release/2026-12-11-r1273",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -653,7 +653,16 @@
       "workflow_run_id": 48691555206,
       "public_version": "1.72",
       "note": "見送り一覧のデータのみ（PR #176）。品川蕪品評会（12/20）を1行追加。data-production 557d5c2cbea91364fd15be420dff2d2ccec7f69a（1,259件）。"
+    },
+    {
+      "release_id": "release/2026-12-11-r1273",
+      "branch": "release/2026-12-11-r1273",
+      "commit_sha": "6e2eb9ff6bf5f80255a153d8768e55fa43b0a24d",
+      "deployed_at": "2026-12-11T00:00:00Z",
+      "workflow_run_id": 48738713923,
+      "public_version": "1.73",
+      "note": "利用者承認（2026-12-11 チャット「1,2どちらもよいです」）の本番v1.73（PR #177）。残課題カタログのみ（確認日・延べ1,259件・再確認409件）。data-production 557d5c2cbea91364fd15be420dff2d2ccec7f69a（1,259件）。"
     }
   ],
-  "current_public_version": "1.72"
+  "current_public_version": "1.73"
 }

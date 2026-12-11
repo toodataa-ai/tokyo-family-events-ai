@@ -2,21 +2,13 @@
   "schema_version": 1,
   "purpose": "Intentional differences between main (staging control plane) and production (released app). Unknown differences must never be described as already approved.",
   "audited_at_jst": "2026-11-15T13:28:31.213344+09:00",
-  "baseline_app_release": "release/2026-12-11-r1271",
-  "baseline_production_commit": "69cf643a2db5f5cec3b99c394920ec291bd94298",
+  "baseline_app_release": "release/2026-12-11-r1273",
+  "baseline_production_commit": "6e2eb9ff6bf5f80255a153d8768e55fa43b0a24d",
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
   "expected_total_differences_after_governance": 1367,
   "allowed_differences": [
-    {
-      "path": "site/audit/pending_issues_catalog.json",
-      "kind": "different",
-      "category": "daily_20261211",
-      "reason": "2026-12-11の残課題カタログの確認日・件数（延べ1,259件、再確認409件）の更新。本番は「本番OK」待ち。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
     {
       "path": "tools/lead69_addition_20261121.py",
       "kind": "staging_only",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-11-r1282",
+  "current_public_release": "release/2026-12-12-r1291",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -671,7 +671,16 @@
       "workflow_run_id": 48776750923,
       "public_version": "1.74",
       "note": "利用者の常設許可（2026-12-11 チャット「今後残課題は勝手に本番に反映してよいです」）による本番v1.74（PR #178）。残課題カタログのみ（1月の週の追加・延べ591件・未確認の取得元5件・広町みらい公園の保留）。data-production 20cc18f4853f5e11271d448def6714da33b0633e（表示中6週 591件）。"
+    },
+    {
+      "release_id": "release/2026-12-12-r1291",
+      "branch": "release/2026-12-12-r1291",
+      "commit_sha": "0f30fc9e1a5a74a711d8d1c4aee15072934417f2",
+      "deployed_at": "2026-12-12T02:45:00Z",
+      "workflow_run_id": 48914358428,
+      "public_version": "1.75",
+      "note": "利用者の常設許可（2026-12-08 見送り一覧、2026-12-11 残課題）による本番v1.75（PR #179）。残課題カタログと見送り一覧のみ。data-production b78a8be529ea48b70a985ffa9e84fae1d7e320ef（表示中6週 595件）。"
     }
   ],
-  "current_public_version": "1.74"
+  "current_public_version": "1.75"
 }

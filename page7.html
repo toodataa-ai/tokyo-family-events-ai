@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=0">
+<link href="/cmsdata/css/default.css" rel="stylesheet" type="text/css" media="all">
+<script type="text/javascript" src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+<script type="text/javascript" src="/cmsdata/js/jquery-plugin.js"></script>
+<style>
+.error_messe div.def_view {
+	font-weight:bold;
+	font-size:18px;
+	color:#555;
+}
+.error_messe div.def_view a{
+	text-decoration: underline;
+	display: block;
+	padding:20px 0;
+}
+.error_messe div.dev_kgm{
+	margin:30px auto;
+	background:#fff;
+	padding:40px;
+	text-align:center;
+	width:90%;
+	border-radius:10px;
+	box-sizing: border-box;
+	border:6px solid #ccc;
+}
+body.sp .error_messe div.dev_kgm{
+	padding:20px;
+}
+
+.error_messe div.dev_kgm h2 {
+	font-weight:bold;
+	font-size:25px;
+	margin:0 auto 30px;
+}
+.error_messe div.dev_kgm dl {
+	background:#eee;
+	border-radius: 5px;
+	padding:20px;
+	margin:15px auto;
+}
+.error_messe dl dt,
+.error_messe dl dd{
+	text-align:left;
+	padding:10px 0;
+}
+.noid_link_top {
+	text-align:center;
+}
+.noid_link_top a{
+	display: inline-block;
+	text-align: center;
+	background: #EAEAEA;
+	padding:8px 16px;
+}
+.noid_link_top a .fa{
+	margin:0 0 0 5px;
+}
+.sp.error div.dev_kgm{
+		width:100%;
+		box-sizing: border-box;
+		padding:16px 8px;
+}
+header {
+	border-bottom: 2px solid #565456;
+	}
+
+footer{
+	border-top: 2px solid #565456;
+	text-align: center;
+}
+#contents{
+			padding:0;
+	}
+body.sp header .inner{
+		height:50px;
+		overflow: hidden;
+}
+</style>
+<script>
+//スマートフォン判定
+$(function(){
+if ((
+	navigator.userAgent.indexOf('iPhone') > 0 &&
+	navigator.userAgent.indexOf('iPad') == -1) ||
+	navigator.userAgent.indexOf('iPod') > 0	||
+	navigator.userAgent.indexOf('Android') > 0)	
+	{
+		$('body').removeClass('pc');
+		$('body').addClass('sp');
+		var DIR = "/cmsdata/css/sp_default.css"; 
+       $('head').append('<link rel="stylesheet" href="' + DIR + '" type="text/css" />');
+		
+	} else {
+		$('body').removeClass('sp');
+		$('body').addClass('pc');
+	}
+});
+</script>
+
+</head>
+
+<body id="" class="view">
+<div id="main">
+<header>
+<h1>ＫＩＴＴＥ丸の内</h1>
+<div class="inner">
+<p class="logo"><a href="/"><img src="/cmsdata/img/main_logo.png"></a></p>
+
+</div>
+
+</header>
+
+<div id="contents">
+<div class="inner">
+<div id="contents-main" class="all">
+
+
+
+<script>
+<!--
+var url = String(window.location);
+$(function() {
+if (url.indexOf('/kgm/')!=-1){
+		$('.error_messe').append('<div class="dev_kgm"><h2>更新時にエラーが発生しました。</h2><p>ショップページの更新時にこのページが表示された場合は<br>以下の事が考えられます。</p><dl><dt>・登録（アップロード）した画像のサイズが大きすぎる</dt><dt>・文字情報に絵文字や機種依存文字など登録できない文字が含まれる</dt></dl><p style="font-size:12px;">上記原因の場合、登録内容（文字、画像）を見直すことで、改善されることがあります。</p></div>');
+		$('.default').css('display','none');
+	}else if(url.indexOf('/dev/')!=-1){
+		$('.error_messe').append('<div class="dev_kgm"><h2>更新時にエラーが発生しました。</h2><p>更新時にこのページが表示された場合は<br>以下の事が考えられます。</p><dl><dt>・登録（アップロード）した画像のサイズが大きすぎる</dt><dt>・文字情報に絵文字や機種依存文字など登録できない文字が含まれる</dt></dl><p style="font-size:12px;">上記原因の場合、登録内容（文字、画像）を見直すことで、改善されることがあります。</p></div>');
+		$('.default').css('display','none');
+	}else {
+		$('.error_messe').append('<div class="def_view" style="margin:100px 0;text-align:center;">ファイルが見つからないかアクセスできませんでした<br> <a href="/">トップページへ戻る</a><br></div>');
+		$('.noid_link_top').css('display','none');
+	}
+
+});
+ -->
+</script>
+
+<div class="error_messe"></div>
+
+
+<p class="noid_link_top">
+	<a href="#" onclick="javascript:window.history.back(-1);return false;">前のページへ戻る</a>またはブラウザの戻るボタンなどから前のページへ戻ってください。
+</p>
+
+
+</div><!--//contents-main-->
+</div><!--//inner-->
+</div><!--//contents-->
+
+
+<footer>
+
+	<div class="ad_foot_desc">
+		<address>
+			<strong>【ＫＩＴＴＥ丸の内】</strong>〒100-0005東京都千代田区丸の内二丁目7番2号
+		</address>
+		<div class="copyright">
+			<p>&copy;2020 JP tower KITTE All rights reserved.</p>
+		</div>
+		</div>
+
+</footer>
+</div><!--//main-->
+
+</body>
+</html>

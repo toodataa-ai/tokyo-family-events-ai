@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-13-r1300",
+  "current_public_release": "release/2026-12-13-r1302",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -689,7 +689,16 @@
       "workflow_run_id": 49052650412,
       "public_version": "1.76",
       "note": "利用者の常設許可（2026-12-08 見送り一覧、2026-12-11 残課題）による本番v1.76（PR #180）。残課題カタログと見送り一覧のみ。data-production 5c968086519bcaf25dd517b92fc6ca6928c8cb4c（表示中6週 633件）。"
+    },
+    {
+      "release_id": "release/2026-12-13-r1302",
+      "branch": "release/2026-12-13-r1302",
+      "commit_sha": "5277df380e4e45852a22b722132445755345118c",
+      "deployed_at": "2026-12-13T01:50:32Z",
+      "workflow_run_id": 49053108432,
+      "public_version": "1.77",
+      "note": "利用者の常設許可（2026-12-11 残課題）による本番v1.77（PR #181）。残課題カタログの件数訂正のみ（1月の週の追加 26件→30件）。data-production 5c968086519bcaf25dd517b92fc6ca6928c8cb4c。"
     }
   ],
-  "current_public_version": "1.76"
+  "current_public_version": "1.77"
 }

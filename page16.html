@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+
+<script language="JavaScript"><!--
+
+	var group = "";
+	var domain = location.hostname;
+	var dir = location.pathname.split("/");
+
+	switch (domain){
+		case "www.aqua-park.jp":
+			group = "aqua";
+			break;
+		case "www.uminomori.jp":
+			group = "umino";
+			break;
+		case "www.umigatari.jp":
+			group = "joetsu";
+			break;
+		case "www.yokohama-hakkeijima.jp":
+			group = "company";
+			break;
+		case "www.hakkeijima-partnership.jp":
+			group = "ps";
+			break;
+		default:
+			group = "seapara";
+			break;
+	}
+
+	setTimeout("link()" , 0);
+	function link(){
+		location.href = "https://" + location.hostname + "/errorpage/" + group + "/404.html";
+	}
+
+// --></script>
+
+</head>
+<body>
+
+
+
+
+</body>
+</html>
+
+

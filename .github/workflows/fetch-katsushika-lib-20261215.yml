@@ -1,0 +1,43 @@
+name: Read-only fetch of Katsushika library event details (session links)
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/fetch-katsushika-lib-20261215.yml']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Fetch calendars and follow selected event links in one session
+        shell: bash
+        run: |
+          set -u
+          mkdir -p out; B=https://www.lib.city.katsushika.lg.jp
+          A="Mozilla/5.0 (compatible; family-events-audit)"
+          fetch_month () {  # $1 tag, $2 calendar query, rest = lvDay-X-lvEvent-Y keys
+            tag=$1; q=$2; shift 2; jar=out/jar_$tag.txt
+            curl -sS -L -m 25 -A "$A" -c $jar -b $jar -o out/cal_$tag.html -w "cal_$tag $B/kidseventview$q %{http_code} %{size_download}\n" "$B/kidseventview$q" >> out/STATUS.txt
+            for k in "$@"; do
+              href=$(grep -oE "href=\"\./kidseventview[^\"]*-$k-lnk[^\"]*\"" out/cal_$tag.html | head -1 | sed -E 's/^href="\.\///; s/"$//; s/&amp;/\&/g')
+              if [ -z "$href" ]; then echo "${tag}_$k NOLINK" >> out/STATUS.txt; continue; fi
+              curl -sS -L -m 25 -A "$A" -c $jar -b $jar -o "out/${tag}_$k.html" -w "${tag}_$k $B/$href %{http_code} %{size_download}\n" "$B/$href" >> out/STATUS.txt || echo "${tag}_$k FAIL" >> out/STATUS.txt
+              sleep 1
+            done
+          }
+          fetch_month dec "" lvDay-18-lvEvent-4 lvDay-18-lvEvent-5 lvDay-18-lvEvent-6 lvDay-18-lvEvent-7 lvDay-19-lvEvent-1 lvDay-25-lvEvent-0
+          fetch_month jan "?of=1&type=month" lvDay-8-lvEvent-6 lvDay-9-lvEvent-0 lvDay-15-lvEvent-8 lvDay-22-lvEvent-12 lvDay-22-lvEvent-13
+          rm -f out/jar_*.txt; date -u +%FT%TZ > out/FETCHED_AT.txt
+      - name: Commit raw fetches to a research-only branch
+        shell: bash
+        run: |
+          git init -q repo && cd repo
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan research/katsushika-lib-20261215
+          cp -r ../out/. .
+          git add -A && git commit -qm "research: raw read-only fetches of Katsushika library event details"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push --force origin research/katsushika-lib-20261215

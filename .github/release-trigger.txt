@@ -1,14 +1,14 @@
-# Pending issues catalog only: count correction (standing user permission 2026-12-11).
+# Pending issues catalog and omitted records update (standing user permissions 2026-12-08 / 2026-12-11).
 operation=release
 production_ref=production
-production_sha=5277df380e4e45852a22b722132445755345118c
-previous_production_sha=4551bf4de9435a410a9380f0034f1d98c1d7e7c2
-candidate_sha=c6b8238803d4da4abe8d016d647778328c4c4b01
-pr=181
-target_public_version=1.77
-previous_public_release=release/2026-12-13-r1300
-release_date_jst=2026-12-13
-expected_data_production_sha=5c968086519bcaf25dd517b92fc6ca6928c8cb4c
-approved_scope=site/audit/pending_issues_catalog.json
+production_sha=6b0446706f1ed4dd8b0b0096a1bb0e7907a2be29
+previous_production_sha=5277df380e4e45852a22b722132445755345118c
+candidate_sha=3f2621fa60474f429dabe362f763b5cd986f37cb
+pr=182
+target_public_version=1.78
+previous_public_release=release/2026-12-13-r1302
+release_date_jst=2026-12-14
+expected_data_production_sha=96434e3d6fb8444ead77fbd520e2862b80628494
+approved_scope=site/audit/pending_issues_catalog.json,site/curation/omitted_records.json
 event_record_mutation=none
-note=Pending issues catalog count correction only.
+note=Pending issues catalog and omitted records only.

@@ -32,7 +32,7 @@
     },
     {
       "id": "tamemap-20261227-nakano-family-rhythm",
-      "status": "announced",
+      "status": "verified",
       "source": "https://pc.tamemap.net/1311401/event/160164?locale=ja",
       "source_kind": "organizer_official",
       "verified_on": "2026-11-17",
@@ -46,7 +46,7 @@
         "official_url": "pass"
       },
       "corrections": {},
-      "note": "個別の12月27日開催時刻と予約空席が公式個別ページで未確認。週別全源照合は未完であるため本番manifestには追加していない。",
+      "note": "個別の12月27日開催時刻と予約空席が公式個別ページで未確認。週別全源照合は未完であるため本番manifestには追加していない。 2026-12-14 週送りで全件確認区分へ移るため、公式予約表で12/27の実施を再確認。",
       "evidence": [
         {
           "url": "https://pc.tamemap.net/1311401/event/160164?locale=ja",
@@ -55,40 +55,30 @@
           "sha256": "7d758ff9566a8ca6c9d9d9eb13f54d948d4813c7b1b244e3206526f90c206316",
           "hash_scope": "quoted_text_only_not_HTTP_response_hash",
           "description": "公式または主催者名義の2026年掲載情報を取得。引用文字列だけのUTF-8 SHA-256。月別一覧の日付が必要な候補は別途 indexUrl に保存。"
-        }
-      ]
-    },
-    {
-      "id": "tamemap-20261226-nakano-tomocchao",
-      "status": "announced",
-      "source": "https://pc.tamemap.net/1311401/event/160639?locale=ja",
-      "source_kind": "organizer_official",
-      "verified_on": "2026-11-17",
-      "fields": {
-        "name": "pass",
-        "date": "pass",
-        "venue": "pass",
-        "time": "pass",
-        "price": "pass",
-        "reservation": "unknown",
-        "official_url": "pass"
-      },
-      "corrections": {},
-      "note": "事前予約必須で、12月26日個別の空席・申込期限は未取得。週別全源照合は未完であるため本番manifestには追加していない。",
-      "evidence": [
+        },
         {
-          "url": "https://pc.tamemap.net/1311401/event/160639?locale=ja",
-          "quote": "9/19（土）・10/24（土）・11/28（土）・12/26（土）",
-          "checked_at": "2026-11-17",
-          "sha256": "591e0c20050a767ea138680a086c964a3aa67327e6a565d56f7d395fc66a6924",
+          "url": "https://nakano-hiromatimirai.resv.jp/reserve/get_timetable_pc.php?view_mode=month&view_list=1&relation_mp=1&cur_year=2026&cur_month=12&cur_day=1&cur_mp_id=0&cur_staff_id=0&pager_current=1",
+          "quote": "26/12/27(日)9:50-ファミリーリトミック①12月",
+          "checked_at": "2026-12-14",
+          "sha256": "2dcd3d30f3a9cf6a12192aaab19c5b7d7dc30d38632004bcedb6a988e25f932b",
           "hash_scope": "quoted_text_only_not_HTTP_response_hash",
-          "description": "公式または主催者名義の2026年掲載情報を取得。引用文字列だけのUTF-8 SHA-256。月別一覧の日付が必要な候補は別途 indexUrl に保存。"
+          "description": "2026-12-14 週送り時の再確認（公式ページをHTTP200で取得し不変保存）。"
+        },
+        {
+          "url": "https://nakano-hiromatimirai.resv.jp/reserve/get_timetable_pc.php?view_mode=month&view_list=1&relation_mp=1&cur_year=2026&cur_month=12&cur_day=1&cur_mp_id=0&cur_staff_id=0&pager_current=1",
+          "quote": "26/12/27(日)10:50-ファミリーリトミック②12月",
+          "checked_at": "2026-12-14",
+          "sha256": "e94e020fcbc43d29894f0bd5f9ba7fd30d5982ca685ea46450ec6a57f1d65924",
+          "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+          "description": "2026-12-14 週送り時の再確認（公式ページをHTTP200で取得し不変保存）。"
         }
-      ]
+      ],
+      "reverified_on": "2026-12-14",
+      "reverification_source": "https://nakano-hiromatimirai.resv.jp/reserve/get_timetable_pc.php?view_mode=month&view_list=1&relation_mp=1&cur_year=2026&cur_month=12&cur_day=1&cur_mp_id=0&cur_staff_id=0&pager_current=1"
     },
     {
       "id": "tamemap-20261227-nakano-mama-hot-kitchen",
-      "status": "announced",
+      "status": "verified",
       "source": "https://nakanoshakyo.com/nakanoinfo/result/?did=13971",
       "source_kind": "public_official",
       "verified_on": "2026-11-17",
@@ -102,7 +92,7 @@
         "official_url": "pass"
       },
       "corrections": {},
-      "note": "2026-12-27日付はためまっぷ2026年12月一覧から確認。社協の定期開催案内では第4日曜日・11:30-14:00・18歳以下無料／大人300円。個別当日の時刻・料金例外・申込方法は確認できておらずunknown。公開は全23区・必須参照元監査を経てから。",
+      "note": "2026-12-27日付はためまっぷ2026年12月一覧から確認。社協の定期開催案内では第4日曜日・11:30-14:00・18歳以下無料／大人300円。個別当日の時刻・料金例外・申込方法は確認できておらずunknown。公開は全23区・必須参照元監査を経てから。 2026-12-14 公式の「毎月第4日曜日」の案内（12/27は第4日曜）と以前の掲載情報を根拠に、利用者の承認で確認済み扱いにした。12/27開催を明記した公式ページは確認していない。",
       "evidence": [
         {
           "url": "https://nakanoshakyo.com/nakanoinfo/result/?did=13971",
@@ -127,8 +117,26 @@
           "sha256": "d71c878f3de2e82555cf34fe4b890d0b9ae9313e80008f8ee1b0af14eb44c0a9",
           "hash_scope": "exact_utf8_name_quote_not_entire_calendar_response_hash",
           "note": "ためまっぷ2026年12月の27日行内に掲載されたイベント名の正確な文字列のみのSHA-256。日付は当該月別索引の行・位置から別途確認。"
+        },
+        {
+          "url": "https://nakanoshakyo.com/nakanoinfo/result/?did=13971",
+          "quote": "毎月第4日曜日11:30～14:00（売り切れ終了）",
+          "checked_at": "2026-12-14",
+          "sha256": "d7d6753d22df7371b02164768835b6379232ae939486b723cb07eab0584accb9",
+          "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+          "description": "2026-12-14 週送り時の再確認（公式ページをHTTP200で取得し不変保存）。"
+        },
+        {
+          "url": "https://nakanoshakyo.com/nakanoinfo/result/?did=13971",
+          "quote": "子ども無料（18歳以下、高校3年生まで）、大人300円",
+          "checked_at": "2026-12-14",
+          "sha256": "926bfa6600efe44e93499fe0459c352f836c3c0389001e7727b08386d895179b",
+          "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+          "description": "2026-12-14 週送り時の再確認（公式ページをHTTP200で取得し不変保存）。"
         }
-      ]
+      ],
+      "reverified_on": "2026-12-14",
+      "reverification_source": "https://nakanoshakyo.com/nakanoinfo/result/?did=13971"
     },
     {
       "id": "verified-20261226-nerima-oshigoto-nishihonmura",
@@ -4692,8 +4700,8 @@
     }
   ],
   "summary": {
-    "total": 96,
-    "verified": 93,
-    "announced": 3
+    "total": 95,
+    "verified": 95,
+    "announced": 0
   }
 }

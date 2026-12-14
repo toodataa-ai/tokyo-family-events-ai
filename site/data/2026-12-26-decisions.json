@@ -5,12 +5,14 @@
   "migration_incomplete": false,
   "summary": {
     "candidate_total": 96,
-    "published": 96,
-    "excluded": 0,
+    "published": 95,
+    "excluded": 1,
     "duplicate": 0,
-    "hard_excluded": 0,
+    "hard_excluded": 1,
     "soft_excluded": 0,
-    "reason_counts": {}
+    "reason_counts": {
+      "no_official_basis": 1
+    }
   },
   "decisions": [
     {
@@ -229,12 +231,12 @@
       "candidate_id": "tamemap-20261226-nakano-tomocchao",
       "name": "ともっちゃお！ おやこdeひろば（12月26日）",
       "ward": "中野区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "A",
-        "overall": "A",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "親子でおもちゃと国際交流・アートを楽しめる主催者告知の企画。事前予約必須で、12月26日個別の空席・申込期限は未取得。",
+        "reason": "掲載元のためまっぷが取得できず（HTTP403）、12/26開催を公式に確認し直せるページが他にないため、週送りで全件確認区分になる前に利用者の承認（2026-12-14）で掲載から外した。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -312,24 +314,25 @@
         "child_activity_confirmed"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "no_official_basis"
       ],
-      "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "hard_exclusion": "no_official_basis",
+      "exclusion_type": "hard",
+      "primary_reason_code": "no_official_basis",
       "reason_codes": [
-        "family_value_high"
+        "no_official_basis"
       ],
       "reasons": [
-        "親子でおもちゃと国際交流・アートを楽しめる主催者告知の企画。事前予約必須で、12月26日個別の空席・申込期限は未取得。"
+        "掲載元のためまっぷが取得できず（HTTP403）、12/26開催を公式に確認し直せるページが他にないため、週送りで全件確認区分になる前に利用者の承認（2026-12-14）で掲載から外した。"
       ],
       "evidence": [
         {
           "url": "https://pc.tamemap.net/1311401/event/160639?locale=ja",
-          "basis": "2026-11-17 dated independent official or organizer detail and indexed date; 23 ward completeness not asserted"
+          "kind": "official_event_page",
+          "checked_at": "2026-12-14",
+          "note": "取得はHTTP403。確認できないことの記録であり、中止の確認ではない。"
         }
-      ],
-      "override_reason": ""
+      ]
     },
     {
       "candidate_id": "tamemap-20261227-nakano-mama-hot-kitchen",

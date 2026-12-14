@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="ja">
+<head><title>イベントカレンダー | 国立科学博物館　National Museum of Nature and Science,Tokyo</title>
+  <meta charset="UTF-8">
+  
+  <script>
+    (function () {
+      let storageAvailable = true;
+      try {
+        localStorage.setItem('__test_key', '1');
+        localStorage.removeItem('__test_key');
+      } catch (e) {
+        storageAvailable = false;
+      }
+      if (!storageAvailable) {
+        return;
+      }
+      const currentPath = window.location.pathname;
+      const rootDir = currentPath.split('/').filter(p => p.length > 0)[0];
+      if (rootDir === 'cms' || rootDir === 'staging') {
+        return;
+      }
+      const userAgent = window.navigator.userAgent.toLowerCase();
+      const bots = [
+        'googlebot',
+        'bingbot',
+        'baidu',
+        'yandex',
+        'facebookexternalhit',
+        'twitterbot'
+      ];
+      const isBot = bots.some(bot => userAgent.includes(bot));
+      if (isBot) {
+        return;
+      }
+      if (localStorage.getItem('langRedirected') === 'true') {
+        return;
+      }
+      if (currentPath !== '/' && currentPath !== '/index.html' && currentPath !== '/index.htm') {
+        localStorage.setItem('langRedirected', 'true');
+        return;
+      }
+      const browserLangs = navigator.languages || [navigator.language];
+      let targetPath = null;
+      const langMap = {
+        'ja': '/',
+        'en': '/english/',
+        'zh-CN': '/chinese/',
+        'zh-SG': '/chinese/',
+        'zh-TW': '/chinese-trad/',
+        'zh-HK': '/chinese-trad/',
+        'zh-MO': '/chinese-trad/',
+        'ko': '/korean/'
+      };
+      for (const lang of browserLangs) {
+        const exactMatch = langMap[lang];
+        if (exactMatch) {
+          targetPath = exactMatch;
+          break;
+        }
+        const baseLang = lang.split('-')[0];
+        if (baseLang === 'ja') {
+          targetPath = '/';
+          break;
+        } else if (baseLang === 'en') {
+          targetPath = '/english/';
+          break;
+        } else if (baseLang === 'ko') {
+          targetPath = '/korean/';
+          break;
+        } else if (baseLang === 'zh') {
+          const region = lang.split('-')[1] ? lang.split('-')[1].toUpperCase() : '';
+          if (region === 'CN' || region === 'SG' || lang.includes('Hans')) {
+            targetPath = '/chinese/';
+            break;
+          }
+          else if (region === 'TW' || region === 'HK' || region === 'MO' || lang.includes('Hant')) {
+            targetPath = '/chinese-trad/';
+            break;
+          }
+        }
+      }
+      let finalRedirectPath = targetPath;
+      if (!finalRedirectPath) {
+        finalRedirectPath = '/english/';
+      }
+      if (finalRedirectPath !== currentPath) {
+        if (storageAvailable) {
+          localStorage.setItem('langRedirected', 'true');
+          window.location.replace(finalRedirectPath);
+        }
+      } else {
+        if (storageAvailable) {
+          localStorage.setItem('langRedirected', 'true');
+        }
+      }
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no, address=no, email=no">
+  <meta name="keywords" content="国立科学博物館,National Museum of Nature and Science Tokyo">
+  <meta name="description" content="国立科学博物館(National Museum of Nature and Science,Tokyo)の公式サイトです。利用案内、イベント案内、展示案内、バーチャル・ミュージアム等いろいろな情報をご覧いただけます。">
+  <link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="/web-app-manifest-192x192.png">
+
+  <link rel="canonical" href="https://www.kahaku.go.jp/events/calendar.html">
+<meta property="og:title" content="イベントカレンダー | 国立科学博物館">
+<meta property="og:description" content="国立科学博物館(National Museum of Nature and Science,Tokyo)の公式サイトです。利用案内、イベント案内、展示案内、バーチャル・ミュージアム等いろいろな情報をご覧いただけます。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.kahaku.go.jp/events/calendar.html">
+<meta property="og:image" content="https://www.kahaku.go.jp/ogp.png">
+<meta property="og:site_name" content="国立科学博物館">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:domain" content="www.kahaku.go.jp">
+<meta name="twitter:title" content="イベントカレンダー | 国立科学博物館">
+<meta name="twitter:image" content="https://www.kahaku.go.jp/ogp.png">
+<meta itemprop="image" content="https://www.kahaku.go.jp/ogp.png"> 
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.css" integrity="sha512-N2IsWuKsBYYiHNYdaEuK4eaRJ0onfUG+cdZilndYaMEhUGQq/McsFU75q3N+jbJUNXm6O+K52DRrK+bSpBGj0w==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <script type="text/javascript">document.write('<link data-devline="774" rel="stylesheet" href="/libraries/css/basic/common.css?var=' + (new Date()).getDate() + '" type="text/css" media="all" />')</script>
+  <script type="text/javascript">document.write('<link data-devline="774" rel="stylesheet" href="/libraries/css/basic/additional.css?var=' + (new Date()).getDate() + '" type="text/css" media="all" />')</script>
+  <script type="text/javascript">document.write('<link data-devline="774" rel="stylesheet" href="/libraries/css/basic/blocks.css?var=' + (new Date()).getDate() + '" type="text/css" media="all" />')</script>
+  <script type="text/javascript">document.write('<link data-devline="774" rel="stylesheet" href="/libraries/css/basic/add.css?var=' + (new Date()).getDate() + '" type="text/css" media="all" />')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c&amp;family=Noto+Sans+JP:wght@100..900&amp;family=Noto+Serif+JP:wght@200..900&amp;family=Shippori+Mincho+B1&amp;family=Yusei+Magic&amp;family=Zen+Maru+Gothic:wght@300;400;500;700;900&amp;family=Barlow:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-42E2799KX2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-42E2799KX2');
+</script>
+
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ty54kzylk3");
+</script>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://matomo.kahaku.go.jp/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+  <link rel="stylesheet" href="https://morisawafonts.net/c/01K7K85CQRJ1Q4QZWM43CBBTN8/mf.css">
+  <link rel="stylesheet" href="/json/calendar/cp_calendar.css" media="all">
+<script src="/json/calendar/CpCalendarPlugin.js"></script>
+<script type="text/javascript" src="https://www.kahaku.go.jp/json/air_query/air_query.js"></script><link id="_CP_CUSTOM_BLOCK" rel="stylesheet" href="/libraries/css/_cp-custom-blocks/custom-blocks.css" type="text/css" media="all"></head><body class="lo-index page-calendar" data-content-id="8245">
+
+  
+  <base-header folder-active="[3281, 1]" page-active="8245"></base-header>
+  <main class="lo-globalContainer">
+    <nav class="lo-breads" aria-label="パンくずリスト">
+      <div class="lo-breads__inner">
+        <ul class="lo-breads__list" cp-type="cp-topic-path">
+          <li class="lo-breads__item root1" cp-topic-repeat="start" cp-topic-class-suffix="directory-name,level"><a cp-topic-href="url" cp-topic-text="folder-name" href="/">国立科学博物館</a></li><li class="lo-breads__item events2" cp-topic-repeat="start" cp-topic-class-suffix="directory-name,level"><a cp-topic-href="url" cp-topic-text="folder-name" href="/events/">イベント</a></li>
+          <li class="lo-breads__item " cp-topic-class-suffix="directory-name,level"><span>イベントカレンダー</span></li>
+        </ul>
+      </div>
+    </nav>
+    <h1 class="lo-ttl">
+      <div class="lo-ttl__inner">イベントカレンダー</div>
+    </h1>
+    <div class="lo-contents" data-area="content"><nav class="lo-lnavSp" id="lo-lnavSp" aria-label="スマートフォン表示時ローカルナビゲーション"></nav>
+  <div class="ob-gakushuEventHeading " data-style-code="8245-bedb7911-f1a1-4a30-8fb9-7fcf9fd49905">
+   <h2 class="ob-gakushuEventHeading__heading cp-h2-text">
+    <div class="cp-inner">
+     イベントカレンダー
+    </div></h2>
+   <div class="ob-gakushuEventHeading__link">
+    <div class="cp-inner">
+     <a data-site="1" href="/events/index.html">イベント一覧</a>
+    </div>
+   </div>
+  </div>
+ <div class="cp-basic-block cp-basic-block__calendar " data-calendar-column-display="1" data-calendar-display-count="including-current" data-calendar-display-format="month-detail" data-calendar-id="3" data-calendar-layouts="event" data-calendar-months-count="3" data-calendar-specify-column-display="1" data-calendar-specify-end-month="12" data-calendar-specify-end-year="2027" data-calendar-specify-start-month="1" data-calendar-specify-start-year="2026" data-style-code="8245-c9b79c18-c7fb-4c30-8967-e8c8abfbc7ba"><div id="calendar-container-3-fece1196" class="cp-calendar-v3-container"></div>
+<script defer>
+  (function() {
+    var config = {
+  apiUrl: '/json/calendar/calendar00000003.json',
+  calendarId: '3',
+  displayFormat: 'month-detail',
+  displayCount: 'including-current',
+  monthsCount: 3,
+  columnDisplay: 1,
+  detailDir: 'event',
+  linkUrl: '/',
+  linkType: 'production',
+};
+    var eventName = 'calendarLoaded3';
+    var containerId = 'calendar-container-3-fece1196';
+    var calendarId = '3';
+    
+    // グローバルカレンダー管理オブジェクト
+    if (!window.cpCalendarInstances) {
+      window.cpCalendarInstances = {};
+    }
+    
+    // 既存のカレンダーインスタンスをクリーンアップ
+    function cleanupExistingCalendar() {
+      if (window.cpCalendarInstances[containerId]) {
+        var existingInstance = window.cpCalendarInstances[containerId];
+        if (existingInstance.plugin && typeof existingInstance.plugin.destroy === 'function') {
+          try {
+            existingInstance.plugin.destroy();
+          } catch (e) {
+            console.warn('カレンダーの破棄中にエラーが発生しました:', e);
+          }
+        }
+        if (existingInstance.timeoutId) {
+          clearTimeout(existingInstance.timeoutId);
+        }
+        delete window.cpCalendarInstances[containerId];
+      }
+      
+      // コンテナをクリア
+      var container = document.getElementById(containerId);
+      if (container) {
+        container.innerHTML = '';
+      }
+    }
+    
+    // グローバルイベント発火関数
+    function fireCalendarEvent(plugin, status) {
+      var event = new CustomEvent(eventName, {
+        detail: {
+          calendarId: calendarId,
+          containerId: containerId,
+          plugin: plugin,
+          status: status,
+          timestamp: new Date().toISOString()
+        }
+      });
+      document.dispatchEvent(event);
+      
+    }
+    
+    // カレンダープラグインの読み込みを待つ
+    function initCalendar() {
+      // 既存のインスタンスをクリーンアップ
+      cleanupExistingCalendar();
+      
+      if (typeof CpCalendarPlugin !== 'undefined') {
+        try {
+          var plugin = new CpCalendarPlugin(config);
+          
+          // インスタンスを管理オブジェクトに登録
+          window.cpCalendarInstances[containerId] = {
+            plugin: plugin,
+            calendarId: calendarId,
+            config: config,
+            initialized: true
+          };
+          
+          // カレンダー開始イベントを発火
+          fireCalendarEvent(plugin, 'loading');
+          
+          plugin.render('#' + containerId)
+            .then(function() {
+              //console.log('カレンダー ' + calendarId + ' が表示されました');
+              
+              // カレンダー完了イベントを発火
+              fireCalendarEvent(plugin, 'loaded');
+            })
+            .catch(function(error) {
+              console.error('カレンダー ' + calendarId + ' の表示に失敗しました:', error);
+              
+              // カレンダーエラーイベントを発火
+              fireCalendarEvent(plugin, 'error');
+              
+              // エラー時はインスタンスをクリーンアップ
+              delete window.cpCalendarInstances[containerId];
+            });
+        } catch (error) {
+          console.error('カレンダープラグインの初期化に失敗しました:', error);
+          
+          // 初期化エラーイベントを発火
+          fireCalendarEvent(null, 'init_error');
+        }
+      } else {
+        // プラグインがまだ読み込まれていない場合は少し待って再試行
+        var timeoutId = setTimeout(initCalendar, 100);
+        
+        // タイムアウトIDを管理オブジェクトに保存
+        window.cpCalendarInstances[containerId] = {
+          timeoutId: timeoutId,
+          calendarId: calendarId,
+          config: config,
+          initialized: false
+        };
+      }
+    }
+    
+    // DOMContentLoadedイベントまたは即座に実行
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initCalendar);
+    } else {
+      initCalendar();
+    }
+  })();
+</script></div>
+</div>
+  </main>
+  <base-footer folder-active="[3281, 1]" page-active="8245"></base-footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.8.4/axios.min.js" integrity="sha512-2A1+/TAny5loNGk3RBbk11FwoKXYOMfAK6R7r4CpQH7Luz4pezqEGcfphoNzB7SM4dixUoJsKkBsB6kg+dNE2g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.js" integrity="sha512-h5Vv+n+z0eRnlJoUlWMZ4PLQv4JfaCVtgU9TtRjNYuNltS5QCqi4D4eZn4UkzZZuG2p4VBz3YIlsB7A2NVrbww==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script type="text/javascript">document.write('<script data-devline="721" src="/libraries/js/basic/plugins.js?var=' + (new Date()).getDate() + '"><\/script>')</script>
+  <script type="text/javascript">document.write('<script data-devline="721" src="/libraries/js/basic/components.js?var=' + (new Date()).getDate() + '"><\/script>')</script>
+  <script type="text/javascript">document.write('<script data-devline="721" src="/libraries/js/basic/common.js?var=' + (new Date()).getDate() + '"><\/script>')</script>
+  <script type="text/javascript">document.write('<script data-devline="721" src="/libraries/js/basic/add.js?var=' + (new Date()).getDate() + '"><\/script>')</script>
+  
+<script>
+var globalMakeEvent = function(eventName) {
+  var globalUserAgent = window.navigator.userAgent.toLowerCase();
+  var globalIsIE = false;
+  if(globalUserAgent.indexOf('msie') != -1 || globalUserAgent.indexOf('trident') != -1) {
+     globalIsIE = true;
+  }
+  if(globalIsIE) {
+    var evt = document.createEvent('Event');
+    evt.initEvent(eventName, true, false);
+    return evt;
+  }
+  return new Event(eventName);
+};
+var globalFireEvent = function(dom, eventObj) {
+  dom.dispatchEvent(eventObj);
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/riot@3.13/riot+compiler.min.js"></script>
+<script src="https://www.promisejs.org/polyfills/promise-7.0.4.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.19.2/axios.min.js"></script>
+<script type="text/javascript">document.write('<script data-devline="638" src="/libraries/component/base/header.js?var=' + (new Date()).getDate() + '" type="riot/tag"><\/script>')</script><script type="text/javascript">document.write('<script data-devline="638" src="/libraries/component/base/footer.js?var=' + (new Date()).getDate() + '" type="riot/tag"><\/script>')</script><script id="riotMount">riot.mount('*')</script><style id="pcStyle"></style><style media="screen and (max-width: 1023px)" id="spStyle"></style><script id="_CP_RECOMMEND_JS">var cpRecommends = [];
+var isNews = false;
+async function cpRecommendFetchJson(url) {
+    try {
+        const response = await fetch(url);
+        if (!response.ok) throw new Error('Network response was not ok');
+        return await response.json();
+    } catch (error) {
+        console.error('Fetch error:', error);
+        return null;
+    }
+}
+
+function cpRecommendZeroPad(number, length) {
+    return String(number).padStart(length, '0');
+}
+
+async function generateUniqueRecommendationHtml() {
+    const container = document.querySelectorAll('.cp-recommend-links__wrap');
+
+    if (container.length === 0) {
+        return;
+    }
+
+    let htmlContent = [];
+
+    for (const recommend of cpRecommends) {
+        let html = '';
+        let targetType = recommend.targetType == '1' ? '_blank' : '';
+
+        if (recommend.linkType === "0") {
+            if (recommend.innerLinkContentsId !== 0) {
+                const contents = await cpRecommendFetchJson(`${recommend.siteUrl}contents_flat.json`);
+                if (contents) {
+                    const matchedContent = contents.find(content => content.cmsContentsId === recommend.innerLinkContentsId);
+                    if (matchedContent) {
+                        const { thumbnailFileName, thumbnailAltText } = matchedContent;
+                        let thumbHtml = "";
+                        if(thumbnailFileName != null) {
+                          thumbHtml = `<span class="cp-recommend-links__thumb"><img alt="${thumbnailAltText}" src="${recommend.siteUrl}albums/thumbnails/${thumbnailFileName}" /></span>`;
+                        } else {
+                          thumbHtml = `<span class="cp-recommend-links__thumb is-no-img"></span>`;
+                        }
+                        let host = URL.canParse(recommend.siteUrl) ? new URL(recommend.siteUrl).host : "";
+                        html = `<div class="cp-recommend-links__item is-content"><a target="${targetType}" href="${recommend.linkUrl}">${thumbHtml}<span class="cp-recommend-links__title"><span class="cp-recommend-links__title-inner">${recommend.linkName}</span><span class="cp-recommend-links__host">${host}</span></span></a></div>`;
+                    }
+                }
+            }
+            if (recommend.innerLinkNewsId !== 0) {
+                const paddedNewsId = `nid${cpRecommendZeroPad(recommend.innerLinkNewsId, 8)}`;
+                const news = await cpRecommendFetchJson(`${recommend.siteUrl}json/${paddedNewsId}.json`);
+                if (news && news.cms_news_id === recommend.innerLinkNewsId) {
+                    const { title,thumbnail_file_name, thumbnail_alt_text } = news;
+                    let thumbHtml = "";
+                    let newsTitle = title;
+                    if(thumbnail_file_name != null) {
+                      thumbHtml = `<span class="cp-recommend-links__thumb"><img alt="${thumbnail_alt_text}" src="${recommend.siteUrl}${recommend.newsImgPath}${thumbnail_file_name}" /></span>`;
+                    } else {
+                      thumbHtml = `<span class="cp-recommend-links__thumb is-no-img"></span>`;
+                    }
+                    let host = URL.canParse(recommend.siteUrl) ? new URL(recommend.siteUrl).host : "";
+                    html = `<div class="cp-recommend-links__item is-news"><a target="${targetType}" href="${recommend.linkUrl}">${thumbHtml}<span class="cp-recommend-links__title"><span class="cp-recommend-links__title-inner">${newsTitle}</span><span class="cp-recommend-links__host">${host}</span></span></a></div>`;
+                }
+            }
+        }
+
+        else if (recommend.linkType === "1") {
+            let host = URL.canParse(recommend.linkUrl) ? new URL(recommend.linkUrl).host : "";
+            html = `<div class="cp-recommend-links__item is-outer-link"><a target="${targetType}" href="${recommend.linkUrl}"><span class="cp-recommend-links__title"><span class="cp-recommend-links__title-inner">${recommend.linkName}</span><span class="cp-recommend-links__host">${host}</span></span></a></div>`;
+        }
+
+        else if (recommend.linkType === "2") {
+            try {
+                const response = await fetch(recommend.linkUrl, { method: 'HEAD' });
+                if (response.status === 200) {
+                    let host = URL.canParse(recommend.linkUrl) ? new URL(recommend.linkUrl).host : "";
+                    html = `<div class="cp-recommend-links__item is-attachment"><a target="${targetType}" href="${recommend.linkUrl}"><span class="cp-recommend-links__title"><span class="cp-recommend-links__title-inner">${recommend.linkName}</span><span class="cp-recommend-links__host">${host}</span></span></a></div>`;
+                }
+            } catch (error) {
+                console.error('Error fetching external URL:', error);
+            }
+        }
+
+        if (html) {
+            htmlContent.push(html);
+        }
+    }
+
+    container.forEach((wrap, index) => {
+        wrap.innerHTML = htmlContent.join('');
+    });
+}
+generateUniqueRecommendationHtml();
+</script><script id="_CP_RELATE_JS">async function cpRelateLinksFetchJson(url) {
+    try {
+        const response = await fetch(url);
+        if (!response.ok) throw new Error('Network response was not ok');
+        return await response.json();
+    } catch (error) {
+        console.error('Fetch error:', error);
+        return null;
+    }
+}
+async function generateUniqueRelateLinksHtml() {
+  const container = document.querySelectorAll('.cp-relate-links__wrap');
+  if(container.length == 0){
+    return;
+  }
+  const contentsId = 8245;
+  const parentContentsId = 3281;
+  const url = "https://www.kahaku.go.jp/";
+  const contents = await cpRelateLinksFetchJson(`${url}contents_flat.json`);
+  if (contents) {
+    const matchedContents = contents.filter(content => content.parentContentsId === parentContentsId && content.cmsContentsId != contentsId);
+    if(matchedContents && matchedContents.length > 0) {
+      let htmlContent = [];
+      matchedContents.forEach((content, index) => {
+        let html = '';
+        let { cmsContentsId, name, dirpath, filename, targetType, thumbnailFileName, thumbnailAltText, contentsType } = content;
+        if(contentsType == "0") {
+          const matchedChildContents = contents.filter(sub => sub.parentContentsId === cmsContentsId && sub.contentsType != "0");
+          if(matchedChildContents) {
+              cmsContentsId = matchedChildContents[0].cmsContentsId,
+              name = matchedChildContents[0].name,
+              dirpath = matchedChildContents[0].dirpath,
+              filename = matchedChildContents[0].filename,
+              targetType = matchedChildContents[0].targetType,
+              thumbnailFileName = matchedChildContents[0].thumbnailFileName,
+              thumbnailAltText = matchedChildContents[0].thumbnailAltText,
+              contentsType = matchedChildContents[0].contentsType;
+          }
+        }
+        let thumbHtml = "";
+        let thisFileName = filename ? filename : "";
+        let thisUrl = url + dirpath.replace('/root/','') + thisFileName;
+        let thisTargetType = targetType != null && targetType == "1" ? "_blank" : "";
+        if(thumbnailFileName != null) {
+          thumbHtml = `<span class="cp-relate-links__thumb"><img alt="${thumbnailAltText}" src="${url}albums/thumbnails/${thumbnailFileName}" /></span>`;
+        } else {
+          thumbHtml = `<span class="cp-relate-links__thumb is-no-img"></span>`;
+        }
+        html = `<div class="cp-relate-links__item" data-id="${cmsContentsId}" data-dir="${dirpath.replace('/root','')}" data-filename="${filename}" data-contents-type="${contentsType}"><a target="${thisTargetType}" href="${thisUrl}">${thumbHtml}<span class="cp-relate-links__title"><span class="cp-relate-links__title-inner">${name}</span></span></a></div>`;
+        if (html) {
+            htmlContent.push(html);
+        }
+      });
+      container.forEach((wrap, index) => {
+          wrap.innerHTML = htmlContent.join('');
+      });
+    }
+  }
+}
+generateUniqueRelateLinksHtml();
+</script></body>
+</html>

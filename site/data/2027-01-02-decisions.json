@@ -4,8 +4,8 @@
   "generated": "2026-12-11",
   "migration_incomplete": false,
   "summary": {
-    "candidate_total": 31,
-    "published": 31,
+    "candidate_total": 32,
+    "published": 32,
     "excluded": 0,
     "duplicate": 0,
     "hard_excluded": 0,
@@ -4061,6 +4061,135 @@
           "channel": "ai_cross",
           "kind": "ai_cross_search",
           "url": "https://www.museum.city.katsushika.lg.jp/planetarium/"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20270102-edohaku-newyear-free",
+      "name": "江戸東京博物館 お正月開館（常設展示室 観覧無料）",
+      "ward": "墨田区",
+      "decision": "published",
+      "family_fit": {
+        "grade": "B",
+        "overall": "B",
+        "rubric_version": "family-fit-v2",
+        "reason": "正月に無料で江戸と東京の歴史展示を見られる。江戸東京博物館 お正月開館（常設展示室 観覧無料）（1/2・3）",
+        "axes": {
+          "child_target": {
+            "grade": "C",
+            "reason": "子ども向け企画ではない一般の展示"
+          },
+          "interactivity": {
+            "grade": "unknown",
+            "reason": "体験内容の記載はない"
+          },
+          "age_fit": {
+            "grade": "B",
+            "reason": "年齢制限はない"
+          },
+          "stay_flexibility": {
+            "grade": "A",
+            "reason": "自由に見学できる"
+          },
+          "burden": {
+            "grade": "B",
+            "reason": "正月の混雑の可能性"
+          },
+          "cost": {
+            "grade": "A",
+            "reason": "常設展は無料"
+          },
+          "reservation": {
+            "grade": "A",
+            "reason": "申込不要"
+          },
+          "family_value": {
+            "grade": "B",
+            "reason": "家族で歴史に触れられる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-15",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "all_ages",
+          "child_activity_confirmed": true,
+          "strengths": [
+            "正月の2日間、常設展示室を無料で見られる"
+          ],
+          "limitations": [
+            "子ども向けの企画ではなく、正月で混雑の可能性"
+          ],
+          "grade_comparison": "総合B（1/2・3・江戸東京博物館 お正月開館（常設展示室 観覧無料））：正月の2日間、常設展示室を無料で見られる。注意点：子ども向けの企画ではなく、正月で混雑の可能性。",
+          "unsupported_axes": [
+            "interactivity"
+          ],
+          "evidence": [
+            {
+              "url": "https://www.edo-tokyo-museum.or.jp/news/news-new-year-2026-2027.html",
+              "quote": "また、2027年1月2日（土）・3日（日）は、お正月開館いたします。",
+              "checked_at": "2026-12-15",
+              "sha256": "17bf8dad3c9fe11e1e60cd185c57bb4bd140ea1f2a0549d017925f8b30467cb2",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-15にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.edo-tokyo-museum.or.jp/news/news-new-year-2026-2027.html",
+              "quote": "お正月開館の2日間は、常設展示室の観覧料が無料となります。",
+              "checked_at": "2026-12-15",
+              "sha256": "78d5638daaca6474cced318369167e719cf716ba5e1b4ad915e6a357f636c25c",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-15にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.edo-tokyo-museum.or.jp/news/news-new-year-2026-2027.html",
+              "quote": "江戸東京博物館は、2026年12月25日（金）から2027年1月1日（金・祝）まで、全館休館いたします。",
+              "checked_at": "2026-12-15",
+              "sha256": "4df6313a1e0fd3a1d4891af20ce724f559dc0d4e2c93047ac3c298442b327107",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-15にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed",
+        "child_activity_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "正月に無料で江戸と東京の歴史展示を見られる。江戸東京博物館 お正月開館（常設展示室 観覧無料）（1/2・3）"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.edo-tokyo-museum.or.jp/news/news-new-year-2026-2027.html",
+          "basis": "2026-12-15 official individual event page (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://www.edo-tokyo-museum.or.jp/news/news-new-year-2026-2027.html"
         }
       ]
     }

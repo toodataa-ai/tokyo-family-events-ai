@@ -1,0 +1,210 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="Content-Style-Type" content="text/css" />
+<meta http-equiv="Content-Script-Type" content="text/javascript" />
+<meta http-equiv="Content-Language" content="ja" />
+<meta name="Description" content="東急シアターオーブのラインナップ、公演情報、公演日程、料金、チケット情報をご案内いたします。渋谷駅直結、宙空に浮かぶ大劇場、東急シアターオーブ。" />
+<meta name="Keywords"　content="ラインナップ,公演情報,公演日程,料金,チケット情報,東急,劇場,シアターオーブ,オーブ,theatre orb,orb" />
+<meta name="copyright" content="TOKYU BUNKAMURA, INC. ALL RIGHTS RESERVED." />
+<title>ラインナップ | 東急シアターオーブ｜TOKYU THEATRE Orb</title>
+<link rel="shortcut icon" href="../images/favicon.ico" />
+<link href="/css/import.css" rel="stylesheet" type="text/css" media="all" />
+<link href="/css/lineup.css" rel="stylesheet" type="text/css" media="all" />
+<link href="css/style.css" rel="stylesheet" type="text/css" media="all" />
+<script type="text/javascript" src="/js/jquery.js"></script>
+<script type="text/javascript" src="/js/jquery-ui-1.7.custom.min.js"></script>
+<script type="text/javascript" src="/js/jquery.dwImageProtector.js"></script>
+<script type="text/javascript" src="/js/base.js"></script>
+<script type="text/javascript" src="/js/lineup_link.js"></script>
+<script type="text/javascript" src="/js/todays.js"></script>
+<script type="text/javascript"><!--
+$(document).ready(function(){
+	$('.eventLineUp').todayLineup({
+		type: 'lineup',
+		mode: 'all',
+		message:'<li class="none">今後の公演は未定です。</li>'
+	});
+
+});
+</script>
+</head>
+
+<body>
+
+<div id="Lineup">
+
+<div id="headNBox">
+<div id="headNBoxIn">
+<h1><a href="/" class="transparent"><span>東急シアターオーブ</span></a></h1>
+<div id="language">
+<ul class="navi-language">
+<li><span>Japanese</span></li>
+<li><a href="/english/" data-ga="navi_en" data-ga_category="hnavi" >English</a></li>
+</ul>
+</div>
+</div>
+</div>
+
+<div id="NAVIBOX" class="transparent">
+<ul>
+<li class="btn01"><a href="/" data-ga="navi_top" data-ga_category="hnavi"><span>ホーム</span></a></li>
+<li class="btn02"><a href="/lineup/" data-ga="navi_lineup" data-ga_category="hnavi"><span>公演ラインナップ</span></a>
+<ul class="sunNavi">
+<li><a href="/lineup/calendar/" data-ga="navi_calendar" data-ga_category="hnavi">カレンダー</a></li>
+<li><a href="/lineup/archive/" data-ga="navi_archive" data-ga_category="hnavi">過去の公演</a></li>
+</ul>
+</li>
+<li class="btn03"><a href="/guide/" data-ga="navi_guide" data-ga_category="hnavi"><span>劇場案内</span></a></li>
+<li class="btn04"><a href="/seating/" data-ga="navi_seating" data-ga_category="hnavi"><span>座席表</span></a></li>
+<li class="btn05"><a href="/closeup/" data-ga="navi_closeup" data-ga_category="hnavi"><span>クローズアップ</span></a></li>
+<li class="btn06"><a href="/access/" data-ga="navi_access" data-ga_category="hnavi"><span>アクセス</span></a></li>
+<li class="btn07"><a href="/faq/" data-ga="navi_faq" data-ga_category="hnavi"><span>よくあるご質問</span></a></li>
+<li class="btn08"><a href="https://my.bunkamura.co.jp/" target="_blank" data-ga="navi_ticket" data-ga_category="hnavi"><span>チケット購入</span></a></li>
+</ul>
+</div>
+
+<div id="container">
+<div id="containerBack">
+<div id="containerBox">
+<div id="containerBoxBack" class="transparent">
+<div id="contents">
+
+<div id="SideNavi" class="LeftBox transparent">
+
+
+<a data-ga="ticket" data-ga_category="banner" href="https://my.bunkamura.co.jp/" target="_blank"><img src="/banner/online.jpg" alt="MY Bunkamuraチケット" /></a>
+
+<ul class="" id="bnr_mybunkamura"><li><a data-ga='mybunkamura1' href="https://my.bunkamura.co.jp/ticket/ProgramDetail/index/5734?ugad=GJirYSOQ" target="_blank" class="bnr_MYBunkamura" id="bnr_MYBunkamura_pc1"><img src="/banner/bnr_online1.jpg?20261210105830" alt="MY Bunkamura" /></a></li></ul>
+
+<!-- <a href="https://www.bunkamura.co.jp/sp/holidays25_26/" data-ga="bnr_holidays25_26" data-ga_category="banner" target="_blank"><img src="/banner/bnr_sp_holidays25_26.jpg" alt="MY Bunkamura HAPPYホリデー！" loading="lazy"></a> -->
+
+<a data-ga="twitter" data-ga_category="banner" href="https://twitter.com/theatre_orb" target="_blank" id="bnrTW"><img src="/banner/bnr_twitter.gif" alt="X（旧Twitter）東急シアターオーブ公式" /></a>
+
+<a data-ga="fb" data-ga_category="banner" href="https://www.facebook.com/theatreorb" target="_blank" id="bnrFB"><img src="/banner/bnr_fb.gif" alt="facebook" /></a>
+
+<a data-ga="bunkamura" data-ga_category="banner" href="https://www.bunkamura.co.jp/" target="_blank"><img src="/s/banner/bnr_bunkamura.jpg" alt="Bunkamura" /></a>
+
+<a data-ga="noh" data-ga_category="banner" href="https://www.ceruleantower-noh.com/" target="_blank"><img src="/s/banner/bnr_noh.jpg" alt="セルリアンタワー能楽堂" /></a>
+
+<a data-ga="streaming" data-ga_category="banner" href="https://www.bunkamura.co.jp/streaming/" target="_blank"><img src="/banner/bnr_streaming.png" alt="Bunkamura STREAMING（ストリーミング）" /></a>
+
+<a data-ga="hikarie" data-ga_category="banner" href="https://www.hikarie.jp/" target="_blank"><img src="/banner/bnr_hikarie.jpg" alt="渋谷ヒカリエ" /></a>
+
+<a data-ga="ticket_coupon" data-ga_category="banner" href="https://www.hikarie.jp/special/?cd=000018" target="_blank"><img src="/banner/bnr_ticketoku.jpg" alt="チケ得 優待情報" /></a>
+
+<!-- <a data-ga="PGF" data-ga_category="banner" href="https://www.pgf-life.co.jp/" target="_blank"><img src="/banner/bnr_pgf2.gif" alt="" /></a> -->
+
+<!-- <a data-ga="IHI" data-ga_category="banner" href="https://www.ihi.co.jp/" target="_blank"><img src="/banner/bnr_ihi_w2.png" alt="株式会社IHI" /></a> -->
+
+
+
+
+
+</div>
+
+<div class="Mwide RightBox">
+<div class="titleBox">
+<h2 class="LeftBox transparent"><span>公演ラインナップ</span></h2>
+
+<br class="clear" />
+</div>
+<div id="contentsIn" class="transparent">
+
+<div class="LineBox" id="TopLineup">
+<h3 class="title02"><span>公演ラインナップ</span></h3>
+
+<ul class="eventLineUp list2">
+</ul>
+
+</div>
+
+<div class="pageTop"><ul><li><a href="#headNBox" class="transparent"><span>ページトップへ</span></a></li></ul></div>
+<br class="clear" />
+
+</div>
+</div>
+<!--コンテンツ-->
+<br class="clear" />
+</div>
+</div>
+</div>
+</div>
+</div>
+<!--コンテンツ背景-->
+
+<div id="futterNavi">
+<ul class="WfnaviFi">
+<li><a href="/">ホーム</a></li>
+<li><a href="/lineup/">公演ラインナップ</a></li>
+<li><a href="/guide/">劇場案内</a></li>
+<li><a href="/seating/">座席表</a></li>
+<li><a href="/closeup/">クローズアップ</a></li>
+<li><a href="/access/">アクセス</a></li>
+<li class="Linenone"><a href="/faq/">よくあるご質問</a></li>
+</ul>
+<ul class="WfnaviSe">
+<li><a href="http://www.bunkamura.co.jp/mybunkamura/" target="_blank">メールマガジン登録</a></li>
+<li><a href="http://www.bunkamura.co.jp/ticketguide/" target="_blank">チケット販売</a></li>
+<li><a href="https://twitter.com/theatre_orb" target="_blank">X（旧Twitter）</a></li>
+<li><a href="https://www.facebook.com/theatreorb" target="_blank">facebook</a></li>
+<li><a href="https://www.bunkamura.co.jp/company/policy/" target="_blank">ポリシー <i class="fa fa-external-link" aria-hidden="true"></i></a></li>
+<li><a href="https://www.bunkamura.co.jp/company/policy/customer_harassment.html" target="_blank">カスタマーハラスメントに対する方針 <i class="fa fa-external-link" aria-hidden="true"></i></a></li>
+<li><a href="https://www.bunkamura.co.jp/company/web_accessibility.html" target="_blank">ウェブアクセシビリティ <i class="fa fa-external-link" aria-hidden="true"></i></a></li>
+<li class="Linenone"><a href="https://www.bunkamura.co.jp/company/" target="_blank">コーポレートサイト <i class="fa fa-external-link" aria-hidden="true"></i></a></li>
+</ul>
+</div>
+<div id="futter">
+<address>
+Copyright &copy;
+<script type="text/javascript">
+var startYear = 2010;thisDate = new Date();thisYear = thisDate.getFullYear();if(startYear!=thisYear)
+{document.write(startYear+"-"+thisYear);}else{document.write(startYear);}</script>
+TOKYU BUNKAMURA, INC. ALL RIGHTS RESERVED.
+</address>
+</div>
+
+
+<script>
+// Define dataLayer and the gtag function.
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+// Default analytics_storage to 'denied/granted'.
+gtag('consent', 'default', {
+  'analytics_storage': 'denied'
+});
+dataLayer.push({
+  'event': 'default_consent'
+});
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-K6S8H33');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K6S8H33"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+<div id="analytics"></div>
+<!-- <script src="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.js" data-cfasync="false"></script> -->
+<script src="/js/cookieconsent.min.js" data-cfasync="false"></script>
+<script defer src="/js/cookie_consent.js?230328" ></script>
+
+<script>
+// let style = '<link href="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css" rel="stylesheet" type="text/css" media="screen">';
+let style = '<link href="/css/cookieconsent.min.css" rel="stylesheet" type="text/css" media="screen">';
+document.querySelector('head').insertAdjacentHTML('beforeend', style);
+</script>
+<?php include($_SERVER['DOCUMENT_ROOT'].'/parts/analytics.html'); ?>
+
+</noscript>
+</body>
+</html>

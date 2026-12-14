@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>国立科学博物館　National Museum of Nature and Science,Tokyo</title>
+  <script>
+    (function () {
+      let storageAvailable = true;
+      try {
+        localStorage.setItem('__test_key', '1');
+        localStorage.removeItem('__test_key');
+      } catch (e) {
+        storageAvailable = false;
+      }
+      if (!storageAvailable) {
+        return;
+      }
+      const currentPath = window.location.pathname;
+      const rootDir = currentPath.split('/').filter(p => p.length > 0)[0];
+      if (rootDir === 'cms' || rootDir === 'staging') {
+        return;
+      }
+      const userAgent = window.navigator.userAgent.toLowerCase();
+      const bots = [
+        'googlebot',
+        'bingbot',
+        'baidu',
+        'yandex',
+        'facebookexternalhit',
+        'twitterbot'
+      ];
+      const isBot = bots.some(bot => userAgent.includes(bot));
+      if (isBot) {
+        return;
+      }
+      if (localStorage.getItem('langRedirected') === 'true') {
+        return;
+      }
+      if (currentPath !== '/' && currentPath !== '/index.html' && currentPath !== '/index.htm') {
+        localStorage.setItem('langRedirected', 'true');
+        return;
+      }
+      const browserLangs = navigator.languages || [navigator.language];
+      let targetPath = null;
+      const langMap = {
+        'ja': '/',
+        'en': '/english/',
+        'zh-CN': '/chinese/',
+        'zh-SG': '/chinese/',
+        'zh-TW': '/chinese-trad/',
+        'zh-HK': '/chinese-trad/',
+        'zh-MO': '/chinese-trad/',
+        'ko': '/korean/'
+      };
+      for (const lang of browserLangs) {
+        const exactMatch = langMap[lang];
+        if (exactMatch) {
+          targetPath = exactMatch;
+          break;
+        }
+        const baseLang = lang.split('-')[0];
+        if (baseLang === 'ja') {
+          targetPath = '/';
+          break;
+        } else if (baseLang === 'en') {
+          targetPath = '/english/';
+          break;
+        } else if (baseLang === 'ko') {
+          targetPath = '/korean/';
+          break;
+        } else if (baseLang === 'zh') {
+          const region = lang.split('-')[1] ? lang.split('-')[1].toUpperCase() : '';
+          if (region === 'CN' || region === 'SG' || lang.includes('Hans')) {
+            targetPath = '/chinese/';
+            break;
+          }
+          else if (region === 'TW' || region === 'HK' || region === 'MO' || lang.includes('Hant')) {
+            targetPath = '/chinese-trad/';
+            break;
+          }
+        }
+      }
+      let finalRedirectPath = targetPath;
+      if (!finalRedirectPath) {
+        finalRedirectPath = '/english/';
+      }
+      if (finalRedirectPath !== currentPath) {
+        if (storageAvailable) {
+          localStorage.setItem('langRedirected', 'true');
+          window.location.replace(finalRedirectPath);
+        }
+      } else {
+        if (storageAvailable) {
+          localStorage.setItem('langRedirected', 'true');
+        }
+      }
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no, address=no, email=no">
+  <meta name="keywords" content="国立科学博物館,National Museum of Nature and Science Tokyo">
+  <meta name="description" content="国立科学博物館(National Museum of Nature and Science,Tokyo)の公式サイトです。利用案内、イベント案内、展示案内、バーチャル・ミュージアム等いろいろな情報をご覧いただけます。">
+  <link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="/web-app-manifest-192x192.png">
+
+  <link rel="canonical" href="https://www.kahaku.go.jp/">
+<meta property="og:title" content="HOME | 国立科学博物館">
+<meta property="og:description" content="国立科学博物館(National Museum of Nature and Science,Tokyo)の公式サイトです。利用案内、イベント案内、展示案内、バーチャル・ミュージアム等いろいろな情報をご覧いただけます。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.kahaku.go.jp/">
+<meta property="og:image" content="https://www.kahaku.go.jp/ogp.png">
+<meta property="og:site_name" content="国立科学博物館">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:domain" content="www.kahaku.go.jp">
+<meta name="twitter:title" content="HOME | 国立科学博物館">
+<meta name="twitter:image" content="https://www.kahaku.go.jp/ogp.png">
+<meta itemprop="image" content="https://www.kahaku.go.jp/ogp.png"> 
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.css" integrity="sha512-N2IsWuKsBYYiHNYdaEuK4eaRJ0onfUG+cdZilndYaMEhUGQq/McsFU75q3N+jbJUNXm6O+K52DRrK+bSpBGj0w==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <script type="text/javascript">document.write('<link data-devline="774" rel="stylesheet" href="/libraries/css/basic/common.css?var=' + (new Date()).getDate() + '" type="text/css" media="all" />')</script>
+  <script type="text/javascript">document.write('<link data-devline="774" rel="stylesheet" href="/libraries/css/basic/additional.css?var=' + (new Date()).getDate() + '" type="text/css" media="all" />')</script>
+  <script type="text/javascript">document.write('<link data-devline="774" rel="stylesheet" href="/libraries/css/basic/blocks.css?var=' + (new Date()).getDate() + '" type="text/css" media="all" />')</script>
+  <script type="text/javascript">document.write('<link data-devline="774" rel="stylesheet" href="/libraries/css/basic/add.css?var=' + (new Date()).getDate() + '" type="text/css" media="all" />')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c&amp;family=Noto+Sans+JP:wght@100..900&amp;family=Noto+Serif+JP:wght@200..900&amp;family=Shippori+Mincho+B1&amp;family=Yusei+Magic&amp;family=Zen+Maru+Gothic:wght@300;400;500;700;900&amp;family=Barlow:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-42E2799KX2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-42E2799KX2');
+</script>
+
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ty54kzylk3");
+</script>
+
+<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://matomo.kahaku.go.jp/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+  <link rel="stylesheet" href="https://morisawafonts.net/c/01K7K85CQRJ1Q4QZWM43CBBTN8/mf.css">
+  <link rel="stylesheet" href="/json/calendar/cp_calendar.css" media="all">
+<script src="/json/calendar/CpCalendarPlugin.js"></script>
+<script type="text/javascript" src="https://www.kahaku.go.jp/json/air_query/air_query.js"></script><link id="_CP_CUSTOM_BLOCK" rel="stylesheet" href="/libraries/css/_cp-custom-blocks/custom-blocks.css" type="text/css" media="all"></head><body class="lo-top page-index" data-content-id="907">
+
+  
+  <base-header folder-active="[1]" page-active="907"></base-header>
+  <main class="lo-globalContainer">
+    <nav class="lo-breads" aria-label="パンくずリスト">
+      <div class="lo-breads__inner">
+        <ul class="lo-breads__list" cp-type="cp-topic-path">
+          <li class="lo-breads__item root1" cp-topic-repeat="start" cp-topic-class-suffix="directory-name,level"><a cp-topic-href="url" cp-topic-text="folder-name" href="/">国立科学博物館</a></li>
+          <li class="lo-breads__item " cp-topic-class-suffix="directory-name,level"><span>HOME</span></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="lo-contents" data-area="content"><div class="ob-topMv">
+  <div class="ob-topMv__video"><div class="cp-inner"><span class="fr-video fr-deletable fr-draggable"><video class="fr-draggable" controls="" src="/albums/907/abm00015248.mp4"><br></video></span><br></div></div>
+  <button class="ob-topMv__btn" contenteditable="false" type="button" aria-label="動画を一時停止" data-playing="true"></button>
+  <div class="ob-topPopup"><div class="cp-basic-block cp-basic-block__calendar " data-calendar-column-display="1" data-calendar-display-count="single" data-calendar-display-format="day-detail" data-calendar-id="2" data-calendar-layouts="event" data-calendar-months-count="3" data-calendar-specify-column-display="1" data-calendar-specify-end-month="12" data-calendar-specify-end-year="2026" data-calendar-specify-start-month="1" data-calendar-specify-start-year="2025" data-style-code="907-9323ea8a-3543-46ee-80c1-513a22999777"><div id="calendar-container-2-8553df20" class="cp-calendar-v3-container"></div>
+<script defer>
+  (function() {
+    var config = {
+  apiUrl: '/json/calendar/calendar00000002.json',
+  calendarId: '2',
+  displayFormat: 'day-detail',
+  displayCount: 'single',
+  monthsCount: 3,
+  columnDisplay: 1,
+  detailDir: 'event',
+  linkUrl: '/',
+  linkType: 'production',
+};
+    var eventName = 'calendarLoaded2';
+    var containerId = 'calendar-container-2-8553df20';
+    var calendarId = '2';
+    
+    // グローバルカレンダー管理オブジェクト
+    if (!window.cpCalendarInstances) {
+      window.cpCalendarInstances = {};
+    }
+    
+    // 既存のカレンダーインスタンスをクリーンアップ
+    function cleanupExistingCalendar() {
+      if (window.cpCalendarInstances[containerId]) {
+        var existingInstance = window.cpCalendarInstances[containerId];
+        if (existingInstance.plugin && typeof existingInstance.plugin.destroy === 'function') {
+          try {
+            existingInstance.plugin.destroy();
+          } catch (e) {
+            console.warn('カレンダーの破棄中にエラーが発生しました:', e);
+          }
+        }
+        if (existingInstance.timeoutId) {
+          clearTimeout(existingInstance.timeoutId);
+        }
+        delete window.cpCalendarInstances[containerId];
+      }
+      
+      // コンテナをクリア
+      var container = document.getElementById(containerId);
+      if (container) {
+        container.innerHTML = '';
+      }
+    }
+    
+    // グローバルイベント発火関数
+    function fireCalendarEvent(plugin, status) {
+      var event = new CustomEvent(eventName, {
+        detail: {
+          calendarId: calendarId,
+          containerId: containerId,
+          plugin: plugin,
+          status: status,
+          timestamp: new Date().toISOString()
+        }
+      });
+      document.dispatchEvent(event);
+      
+    }
+    
+    // カレンダープラグインの読み込みを待つ
+    function initCalendar() {
+      // 既存のインスタンスをクリーンアップ
+      cleanupExistingCalendar();
+      
+      if (typeof CpCalendarPlugin !== 'undefined') {
+        try {
+          var plugin = new CpCalendarPlugin(config);
+          
+          // インスタンスを管理オブジェクトに登録
+          window.cpCalendarInstances[containerId] = {
+            plugin: plugin,
+            calendarId: calendarId,
+            config: config,
+            initialized: true
+          };
+          
+          // カレンダー開始イベントを発火
+          fireCalendarEvent(plugin, 'loading');
+          
+          plugin.render('#' + containerId)
+            .then(function() {
+              //console.log('カレンダー ' + calendarId + ' が表示されました');
+              
+              // カレンダー完了イベントを発火
+              fireCalendarEvent(plugin, 'loaded');
+            })
+            .catch(function(error) {
+              console.error('カレンダー ' + calendarId + ' の表示に失敗しました:', error);
+              
+              // カレンダーエラーイベントを発火
+              fireCalendarEvent(plugin, 'error');
+              
+              // エラー時はインスタンスをクリーンアップ
+              delete window.cpCalendarInstances[containerId];
+            });
+        } catch (error) {
+          console.error('カレンダープラグインの初期化に失敗しました:', error);
+          
+          // 初期化エラーイベントを発火
+          fireCalendarEvent(null, 'init_error');
+        }
+      } else {
+        // プラグインがまだ読み込まれていない場合は少し待って再試行
+        var timeoutId = setTimeout(initCalendar, 100);
+        
+        // タイムアウトIDを管理オブジェクトに保存
+        window.cpCalendarInstances[containerId] = {
+          timeoutId: timeoutId,
+          calendarId: calendarId,
+          config: config,
+          initialized: false
+        };
+      }
+    }
+    
+    // DOMContentLoadedイベントまたは即座に実行
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initCalendar);
+    } else {
+      initCalendar();
+    }
+  })();
+</script></div><button type="button" class="ob-topPopup__close" aria-label="ポップアップを閉じる"></button>
+<div class="ob-topInformation">
+  <div class="ob-topInformation__top">
+    <div class="ob-topInformation__today">
+      <div class="ob-topInformation__year" id="is-year"> </div>
+      <h2 class="ob-topInformation__date"><span id="is-month"> </span>/<span id="is-day"> </span></h2>
+      <div class="ob-topInformation__weather" id="is-weather"> </div>
+    </div>
+    <div class="ob-topInformation__calender"><div class="cp-inner"><a data-site="1" href="/riyou/nyukan-annai/calendar.html" target=""> </a></div></div>
+    <div class="ob-topInformation__openingHours"><div class="cp-inner">開館時間9:00 - 17:00</div></div>
+  </div>
+  <h3 class="ob-topInformation__middle">混雑状況</h3>
+  <div class="ob-topInformation__bottom">
+    <div class="ob-topInformation__link"><div class="cp-inner"><a data-id="" data-type="" href="https://app.konnavi.jp/live/46" target="_blank">企画展示室<span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></div>
+    <div class="ob-topInformation__link"><div class="cp-inner"><a data-id="" data-type="" href="https://app.konnavi.jp/live/46" target="_blank">シアター３６〇<span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></div>
+    <div class="ob-topInformation__link"><div class="cp-inner"><a data-id="" data-type="" href="https://app.konnavi.jp/live/46" target="_blank">レストラン「ムーセイオン」<span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></div>
+  </div>
+</div>
+<div class="ob-topImportant newsBlock">
+<div class="ob-topImportant__headingWrapper">
+  <h3 class="ob-topImportant__heading"><div class="cp-inner">イベント</div></h3>
+  <div class="ob-topImportant__link"><div class="cp-inner"><a data-anchor="" data-link-type="outerlink" data-outer-link="https://www.kahaku.go.jp/events/calendar.html?venue_or=%E4%B8%8A%E9%87%8E%E6%9C%AC%E9%A4%A8&amp;venue_or=%E6%97%A5%E6%9C%AC%E9%A4%A82%E9%9A%8E%20%E8%AC%9B%E5%A0%82&amp;venue_or=%E6%97%A5%E6%9C%AC%E9%A4%A81%E9%9A%8E%20%E4%B8%AD%E5%A4%AE%E3%83%9B%E3%83%BC%E3%83%AB%E5%9C%B0%E7%90%83%E9%A4%A81%E9%9A%8E%E3%80%80%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9&amp;venue_or=%E5%9C%B0%E7%90%83%E9%A4%A82%E9%9A%8E&amp;venue_or=%E5%9C%B0%E7%90%83%E9%A4%A83%E9%9A%8E%20%E8%AC%9B%E7%BE%A9%E5%AE%A4&amp;venue_or=%E5%9C%B0%E7%90%83%E9%A4%A83%E9%9A%8E%20%E5%AE%9F%E9%A8%93%E5%AE%9F%E7%BF%92%E5%AE%A4" data-site="1" href="https://www.kahaku.go.jp/events/calendar.html?venue_or=%E4%B8%8A%E9%87%8E%E6%9C%AC%E9%A4%A8&amp;venue_or=%E6%97%A5%E6%9C%AC%E9%A4%A82%E9%9A%8E%20%E8%AC%9B%E5%A0%82&amp;venue_or=%E6%97%A5%E6%9C%AC%E9%A4%A81%E9%9A%8E%20%E4%B8%AD%E5%A4%AE%E3%83%9B%E3%83%BC%E3%83%AB%E5%9C%B0%E7%90%83%E9%A4%A81%E9%9A%8E%E3%80%80%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9&amp;venue_or=%E5%9C%B0%E7%90%83%E9%A4%A82%E9%9A%8E&amp;venue_or=%E5%9C%B0%E7%90%83%E9%A4%A83%E9%9A%8E%20%E8%AC%9B%E7%BE%A9%E5%AE%A4&amp;venue_or=%E5%9C%B0%E7%90%83%E9%A4%A83%E9%9A%8E%20%E5%AE%9F%E9%A8%93%E5%AE%9F%E7%BF%92%E5%AE%A4">イベントカレンダー</a></div></div>
+</div><div class="cp-basic-block cp-basic-block__news is-event cp-inner " data-style-code="907-c706927c-1fdb-4e26-8cca-0a016a5ff921"><div id="news00000067" class="cp-basic-block__news-inner"></div>
+<script defer>
+ var func = null;
+ var arg = {
+   "target": "#news00000067",
+   "cache_id": "news00000067",
+   "setting_file": "nbb00000067.json",
+   "block_file": "nabi00204958.json",
+   "count": "-1",
+   "access_url": location.href.replace(location.search,""),
+   "date_filter": "before_date,between_date",
+   "not_ues_cache": "true",
+   "not_use_url_query": "true",
+ };
+ if(typeof cpNewsArg !== 'undefined') {
+   arg = Object.assign({},cpNewsArg,arg);
+   if(typeof cpNewsArgResetAfterLoad !== 'undefined' && cpNewsArgResetAfterLoad === true ) { cpNewsArg = null; }
+ }
+ if(typeof cpNewsFunc !== 'undefined') {
+   func = cpNewsFunc;
+   if(typeof cpNewsFuncResetAfterLoad !== 'undefined' && cpNewsFuncResetAfterLoad === true ) { cpNewsFunc = null; }
+ }
+ let news00000067 = new AirQueryJs(arg,func);
+</script></div><div class="ob-topImportant__control " data-style-code="907-4e03b730-0fb6-4140-b1bd-766a6fde6c9b">
+  <div class="ob-topImportant__index"> </div>
+  <div class="ob-topImportant__btn ob-topImportant__btn--top"> </div>
+  <div class="ob-topImportant__btn ob-topImportant__btn--bottom"> </div>
+</div>
+</div></div></div><div class="ob-topMenu " data-style-code="907-b1803114-293f-4050-897c-18f520528688">
+  <div class="cp-inner">
+    <ul>
+      <li><a data-site="1" href="#anchor01">お知らせ</a></li><li><a data-site="1" href="#anchor02">利用案内</a></li><li><a data-site="1" href="#anchor03">特別展・企画展</a></li><li><a data-site="1" href="#anchor04">常設展</a></li><li><a data-site="1" href="#anchor05">科博で学ぶ</a></li><li><a data-site="1" href="#anchor06">研究と標本・資料</a></li>
+  </ul>
+  </div>
+</div><section class="ob-topBg ob-topBg--news" id="news"><div class="ob-topBg__inner"><div class="ob-topHeadingWrapper " data-style-code="907-a04b02c0-3eea-403e-b5ab-018c7c266304">
+  <h2 class="ob-topHeading2">
+    <div class="ob-topHeading2__main"><div class="cp-inner"><span data-type="cp-anchor" id="anchor01"></span>お知らせ</div></div>
+  </h2>
+  <div class="ob-informationTtlWrapper__link"><div class="cp-inner"><a data-id="" data-site="1" data-type="" href="/info/index.html" target="">お知らせ一覧</a></div></div>
+</div><div class="cp-basic-block cp-basic-block__news cp-inner " data-style-code="907-845e05d9-8336-4106-ba7e-db6c1069ff81"><div id="news00000003" class="cp-basic-block__news-inner"></div>
+<script defer>
+ var func = null;
+ var arg = {
+   "target": "#news00000003",
+   "cache_id": "news00000003",
+   "setting_file": "nbb00000003.json",
+   "block_file": "nabi00002413.json",
+   "count": "5",
+   "access_url": location.href.replace(location.search,""),
+   "not_ues_cache": "true",
+   "not_use_url_query": "true",
+ };
+ if(typeof cpNewsArg !== 'undefined') {
+   arg = Object.assign({},cpNewsArg,arg);
+   if(typeof cpNewsArgResetAfterLoad !== 'undefined' && cpNewsArgResetAfterLoad === true ) { cpNewsArg = null; }
+ }
+ if(typeof cpNewsFunc !== 'undefined') {
+   func = cpNewsFunc;
+   if(typeof cpNewsFuncResetAfterLoad !== 'undefined' && cpNewsFuncResetAfterLoad === true ) { cpNewsFunc = null; }
+ }
+ let news00000003 = new AirQueryJs(arg,func);
+</script></div><div class="cp-basic-block cp-basic-block__news cp-inner " data-style-code="907-b943f596-3e7b-49d3-a1d6-6f1fca2196be"><div id="news00000040" class="cp-basic-block__news-inner"></div>
+<script defer>
+ var func = null;
+ var arg = {
+   "target": "#news00000040",
+   "cache_id": "news00000040",
+   "setting_file": "nbb00000040.json",
+   "block_file": "nabi00002414.json",
+   "count": "3",
+   "access_url": location.href.replace(location.search,""),
+   "category__in": ["info_notice","info_exhibition","info_partnership","info_support","info_tbg","info_tsukuba","info_ins","info_sts","info_press","info_saiyo","info_volunteer","info_learning","info_saiyo_ins","info_saiyo_tbg","info_saiyo_ueno","info_saiyo_sts","info_saiyo_uenochiku","info_saiyo_tsukubachiku","info_150",],
+   "not_ues_cache": "true",
+   "not_use_url_query": "true",
+ };
+ if(typeof cpNewsArg !== 'undefined') {
+   arg = Object.assign({},cpNewsArg,arg);
+   if(typeof cpNewsArgResetAfterLoad !== 'undefined' && cpNewsArgResetAfterLoad === true ) { cpNewsArg = null; }
+ }
+ if(typeof cpNewsFunc !== 'undefined') {
+   func = cpNewsFunc;
+   if(typeof cpNewsFuncResetAfterLoad !== 'undefined' && cpNewsFuncResetAfterLoad === true ) { cpNewsFunc = null; }
+ }
+ let news00000040 = new AirQueryJs(arg,func);
+</script></div></div></section><section class="ob-topBg ob-topBg--guide" id="guide"><div class="ob-topBg__inner"><h2 class="ob-topHeading2 " data-style-code="907-63ef415e-8d41-4c1c-98f5-d61506d354f7">
+  <div class="ob-topHeading2__main"><div class="cp-inner"><span data-type="cp-anchor" id="anchor02"></span>利用案内</div></div>
+</h2><ul class="ob-topGuide " data-style-code="907-e8dc2418-d123-414e-be74-dba7b1f3b14a">
+  <li class="ob-topGuide__item"><a data-site="1" href="/riyou/access.html">
+    <div class="ob-topGuide__txt"><div class="cp-inner">交通アクセス</div></div>
+    <div class="ob-topGuide__img"><svg role="presentation" xmlns="http://www.w3.org/2000/svg" width="47.422" height="59.277" viewBox="0 0 47.422 59.277"><path d="M23.711,29.639a5.94,5.94,0,0,0,5.928-5.928,5.94,5.94,0,0,0-5.928-5.928,5.94,5.94,0,0,0-5.928,5.928,5.94,5.94,0,0,0,5.928,5.928m0,21.784q9.038-8.3,13.412-15.08T41.494,24.3a17.892,17.892,0,0,0-5.151-13.225A17.167,17.167,0,0,0,23.711,5.928a17.167,17.167,0,0,0-12.632,5.151A17.892,17.892,0,0,0,5.928,24.3q0,5.259,4.372,12.039t13.412,15.08m0,7.854Q11.783,49.128,5.892,40.418T0,24.3Q0,13.189,7.152,6.595A23.683,23.683,0,0,1,23.711,0,23.683,23.683,0,0,1,40.27,6.595q7.153,6.593,7.152,17.709,0,7.411-5.892,16.115T23.711,59.278" fill="#ff2f10"/></svg></div>
+  </a></li>
+  <li class="ob-topGuide__item"><a data-site="1" href="/riyou/nyukan-annai/index.html#fee">
+    <div class="ob-topGuide__txt"><div class="cp-inner">入館料・<br class="is-sp">チケット購入</div></div>
+    <div class="ob-topGuide__img"><svg role="presentation" xmlns="http://www.w3.org/2000/svg" width="62.065" height="47.206" viewBox="0 0 62.065 47.206"><path d="M61.372,225.416v-1.025l.07,1.027.943.01a.907.907,0,0,0,.734-.3,1.025,1.025,0,0,0,.3-.728V216.78a8.33,8.33,0,0,0-8.33-8.33H9.687a8.33,8.33,0,0,0-8.33,8.33v7.611a1.025,1.025,0,0,0,1.025,1.025h.932a6.62,6.62,0,1,1,0,13.241H2.382a1.025,1.025,0,0,0-1.025,1.025v7.644a8.33,8.33,0,0,0,8.33,8.33h45.4a8.33,8.33,0,0,0,8.33-8.33v-7.654a1.024,1.024,0,0,0-.3-.728.951.951,0,0,0-.732-.3l-1.014.01a6.62,6.62,0,1,1,0-13.241m-12.585,6.621A12.593,12.593,0,0,0,57.458,244v3.326a2.369,2.369,0,0,1-2.367,2.367H47.913v-.1a4.006,4.006,0,1,0-8.013,0l-30.213.1a2.369,2.369,0,0,1-2.367-2.367v-3.359a12.621,12.621,0,0,0,4.892-3.031,12.589,12.589,0,0,0,0-17.8,12.645,12.645,0,0,0-4.892-3.031V216.78a2.369,2.369,0,0,1,2.367-2.367H39.9v.25a4.006,4.006,0,1,0,8.013,0v-.25h7.179a2.369,2.369,0,0,1,2.367,2.367v3.3a12.593,12.593,0,0,0-8.671,11.962" transform="translate(-1.357 -208.45)" fill="#ff2f10"/><path d="M23.122,218.353a1.958,1.958,0,0,0-1.957,1.957v2.859a1.957,1.957,0,1,0,3.914,0V220.31a1.96,1.96,0,0,0-1.957-1.957" transform="translate(19.427 -198.059)" fill="#ff2f10"/><path d="M23.122,222.963a1.958,1.958,0,0,0-1.957,1.957v2.859a1.957,1.957,0,1,0,3.914,0V224.92a1.959,1.959,0,0,0-1.957-1.957" transform="translate(19.427 -193.221)" fill="#ff2f10"/><path d="M23.122,213.743a1.958,1.958,0,0,0-1.957,1.957v2.859a1.957,1.957,0,1,0,3.914,0V215.7a1.959,1.959,0,0,0-1.957-1.957" transform="translate(19.427 -202.896)" fill="#ff2f10"/></svg></div>
+  </a></li>
+  <li class="ob-topGuide__item"><a data-site="1" href="/riyou/kannai-guide/index.html">
+    <div class="ob-topGuide__txt"><div class="cp-inner">館内ガイド</div></div>
+    <div class="ob-topGuide__img"><svg role="presentation" xmlns="http://www.w3.org/2000/svg" width="61.479" height="63.694" viewBox="0 0 61.479 63.694"><path d="M57.275,15.81H51.724c.01.281.02.562.02.844a20.508,20.508,0,0,1-1.08,5.968h4.084A2.147,2.147,0,0,1,56.9,24.77v13L45.789,33.98l.484-1.535c-.777,1.4-1.5,2.592-2.041,3.463q-.618.987-1.252,1.935L56.9,42.589V54.737a2.147,2.147,0,0,1-2.148,2.146H14.558l6.72-19.425c-.334-.508-.668-1.023-1-1.545-.553-.885-1.289-2.1-2.08-3.521l-2,5.773L7.584,35.221V25.766L16.3,28.74a48.033,48.033,0,0,1-2.32-5.611L12.5,22.622H13.82a20.415,20.415,0,0,1-1.086-5.968c0-.283.01-.564.02-.844H7.2a5.716,5.716,0,0,0-5.138,3.252A5.629,5.629,0,0,0,1.5,21.514V57.991a5.72,5.72,0,0,0,5.7,5.7H57.275a5.719,5.719,0,0,0,5.7-5.7V21.514a5.72,5.72,0,0,0-5.7-5.7M7.584,54.737V40.043l7.129,2.433L9.73,56.883a2.146,2.146,0,0,1-2.146-2.146m27.756,6.6h-6.2a1.425,1.425,0,1,1,0-2.851h6.2a1.425,1.425,0,1,1,0,2.851M15.585,16.655c0,9.2,13.415,28.584,16.655,28.584,3.326,0,16.655-19.384,16.655-28.584a16.655,16.655,0,1,0-33.309,0M32.239,5.367A11.287,11.287,0,1,1,20.952,16.655,11.287,11.287,0,0,1,32.239,5.367" transform="translate(-1.5)" fill="#ff2f10"/></svg></div>
+  </a></li>
+  <li class="ob-topGuide__item"><a data-site="1" href="/riyou/kannai-guide/floormap.html">
+    <div class="ob-topGuide__txt"><div class="cp-inner">フロアマップ</div></div>
+    <div class="ob-topGuide__img"><svg role="presentation" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="60.116" height="63.08" viewBox="0 0 60.116 63.08">
+<defs>
+  <clipPath id="a">
+    <rect width="60.116" height="63.08" fill="#ff2f10"/>
+  </clipPath>
+</defs>
+<g transform="translate(0 0)" clip-path="url(#a)">
+  <path d="M20.817,2.651a6.95,6.95,0,1,0,6.95,6.95,6.954,6.954,0,0,0-6.95-6.95M23.491,9.6a2.676,2.676,0,1,1-2.674-2.675A2.68,2.68,0,0,1,23.491,9.6" transform="translate(22.28 4.259)" fill="#ff2f10"/>
+  <path d="M57.449,25.7H54.29a2.665,2.665,0,0,0,0,5.331h.5V42.263H31.862V31.036h.167A2.668,2.668,0,0,0,34.7,28.372a2.612,2.612,0,0,0-.2-.957c2.807,4.963,5.8,9.314,6.4,10.184a2.675,2.675,0,0,0,4.377,0c1.194-1.718,11.673-16.944,11.673-23.739a13.86,13.86,0,1,0-27.72,0c0,3.274,2.435,8.5,5.088,13.234a2.637,2.637,0,0,0-2.3-1.389H2.667A2.668,2.668,0,0,0,0,28.372V60.416A2.668,2.668,0,0,0,2.667,63.08H57.449a2.666,2.666,0,0,0,2.667-2.664V28.372A2.667,2.667,0,0,0,57.449,25.7M34.57,13.86a8.528,8.528,0,1,1,17.056,0c0,3.18-4.546,11.295-8.532,17.431-3.98-6.136-8.524-14.254-8.524-17.431M54.785,57.749H45.761V47.594h9.024Zm-14.355,0H31.862V47.594H40.43Zm-13.9,0H17.843V47.594h8.688Zm0-15.487H17.843V31.036h8.688ZM12.512,57.749H5.333V47.594h7.179Zm0-15.487H5.333V31.036h7.179Z" transform="translate(0 -0.001)" fill="#ff2f10"/>
+</g>
+</svg></div>
+  </a></li>
+  <li class="ob-topGuide__item"><a data-site="1" href="/riyou/kannai-guide/accessibility.html">
+    <div class="ob-topGuide__txt"><div class="cp-inner">バリアフリー<br class="is-sp">情報</div></div>
+    <div class="ob-topGuide__img"><svg role="presentation" xmlns="http://www.w3.org/2000/svg" width="42.809" height="57.38" viewBox="0 0 42.809 57.38"><path d="M24.148,167.637A12.845,12.845,0,0,1,11.3,154.79a12.634,12.634,0,0,1,3.949-9.218l-1.781-5.293c0-.023-.023-.045-.023-.068a18.087,18.087,0,1,0,23.639,27.221l-1.826-6.275a12.73,12.73,0,0,1-11.111,6.48" transform="translate(-6.055 -115.505)" fill="#ff2f10"/><path d="M43.207,173.413l-5.064-17.608a3.557,3.557,0,0,0-3.418-2.572h0l-6.982.01L26.7,148.037h8.388a2.884,2.884,0,1,0,0-5.769H25.54l-.23-1.141a7.4,7.4,0,0,0-4.285-5.474,7.042,7.042,0,0,0-9.367,8.74l4.523,13.542a3.567,3.567,0,0,0,3.381,2.432l12.488-.016,4.385,15.263a3.554,3.554,0,0,0,5.076,2.16,3.737,3.737,0,0,0,1.695-4.361" transform="translate(-0.555 -120.848)" fill="#ff2f10"/><path d="M17.215,140.744a6.294,6.294,0,1,0-6.293-6.3,6.294,6.294,0,0,0,6.293,6.3" transform="translate(-0.948 -128.155)" fill="#ff2f10"/></svg></div>
+  </a></li>
+  <li class="ob-topGuide__item"><a data-site="1" href="/events/index.html">
+    <div class="ob-topGuide__txt"><div class="cp-inner">イベント日程</div></div>
+    <div class="ob-topGuide__img"><svg role="presentation" xmlns="http://www.w3.org/2000/svg" width="53.272" height="59.201" viewBox="0 0 53.272 59.201"><path d="M9.421,224.251a5.714,5.714,0,0,1-4.181-1.738,5.715,5.715,0,0,1-1.738-4.17V176.9a5.712,5.712,0,0,1,1.738-4.185,5.706,5.706,0,0,1,4.181-1.738H12.38v-5.914H18.3v5.918H41.976v-5.918h5.918v5.918h2.961a5.933,5.933,0,0,1,5.918,5.918v41.445a5.931,5.931,0,0,1-5.918,5.918Zm0-5.918H50.855V188.739H9.421Zm0-35.521H50.855V176.9H9.421Zm20.718,17.772a2.912,2.912,0,1,1,2.107-.852,2.863,2.863,0,0,1-2.107.852m-11.837,0a2.959,2.959,0,1,1,2.135-.881,2.959,2.959,0,0,1-2.135.881m23.675,0a2.912,2.912,0,1,1,2.107-.852,2.856,2.856,0,0,1-2.109.852M30.139,212.414a2.912,2.912,0,1,1,2.107-.852,2.855,2.855,0,0,1-2.107.852m-11.837,0a2.959,2.959,0,1,1,2.135-.881,2.958,2.958,0,0,1-2.135.881m23.675,0a2.912,2.912,0,1,1,2.107-.852,2.852,2.852,0,0,1-2.107.852" transform="translate(-3.502 -165.061)" fill="#ff2f10"/></svg></div>
+  </a></li>
+  <li class="ob-topGuide__item"><a data-site="1" href="/riyou/kannai-guide/shop.html">
+    <div class="ob-topGuide__txt"><div class="cp-inner">ミュージアム<br class="is-sp">ショップ</div></div>
+    <div class="ob-topGuide__img"><svg role="presentation" xmlns="http://www.w3.org/2000/svg" width="67.113" height="58.246" viewBox="0 0 67.113 58.246"><path d="M64.133,289.012h-.057q-1.641.015-3.281.047c-1.488.027-2.974.053-4.463.053a2.515,2.515,0,0,0-.281,0,3.134,3.134,0,0,0-3.385,2.824c-.15.771-.322,1.539-.492,2.305-.207.93-.414,1.857-.584,2.793-.164.908-.332,1.154-1.355,1.141-5.74-.063-11.48-.051-17.222-.045l-12.171,0q-8.337-.006-16.685,0c-1.633,0-2.861.18-3.541,1.039-.715.9-.523,2.262-.209,3.6q1.309,5.561,2.652,11.118Q4.49,319.841,5.9,325.8a3.7,3.7,0,0,0,4.043,3.2h.086c6.461-.074,12.925-.094,19.386-.113l6.6-.025c2.482-.012,4.955-.037,7.613-.018.084,0,.215,0,.34,0a17.521,17.521,0,0,1-.824,3.472,1.869,1.869,0,0,1-.643,0,1.85,1.85,0,0,0-.562-.037q-9.111.031-18.222.045l-9.113.021c-1.9,0-3.744.113-5.373,1.375a7.543,7.543,0,0,0-2.156,9.583,7.366,7.366,0,0,0,8.951,3.513c3.551-1.273,5.316-4.535,4.607-8.519a2.615,2.615,0,0,1-.08-.693,1.313,1.313,0,0,1,.68-.076c4.672.109,9.494.123,14.747.051a4.31,4.31,0,0,1,1.451.127s.092.228-.242,1.029a3.461,3.461,0,0,0-.09,1.715,7.67,7.67,0,0,0,6.267,6.71,7.426,7.426,0,0,0,5.959-12.929c-.76-.674-.926-1.039-.773-1.695q4.205-17.854,8.38-35.715l.41-1.75c.15-.646.309-.826,1.072-.768,1.443.1,2.9.084,4.312.064l1.471-.014a3.261,3.261,0,0,0,2.447-.789,2.478,2.478,0,0,0,.586-1.92c-.059-.988-.541-2.635-3.1-2.635m-19.61,48.6a2.076,2.076,0,0,1,2.066,2.164,2.013,2.013,0,0,1-.566,1.5,2.156,2.156,0,0,1-1.492.611,2.052,2.052,0,0,1-2.15-2.111,2.091,2.091,0,0,1,2.1-2.16Zm-6.41-26.973c.283-2.191.523-4.392.713-6.539a.833.833,0,0,1,.094-.4s.086-.068.451-.047c1.225.047,2.453.039,3.683.029l1.5-.008,1.238,0c1.244,0,2.488.008,3.734,0h.043a2.8,2.8,0,0,0,.414,0,1.535,1.535,0,0,1-.061.381c-.539,2.043-.984,4.107-1.428,6.22-.168.8-.387,1.012-1.172.969-1.371-.039-2.805-.061-4.369-.061-1.316,0-2.724.016-4.26.045a1.924,1.924,0,0,1-.576-.057,1.078,1.078,0,0,1-.006-.527m-1.4,10.868a8.978,8.978,0,0,0,.2-2.359c0-1.068,0-2.076.549-2.449.613-.414,1.816-.287,2.974-.168a16.663,16.663,0,0,0,1.789.129l.762-.1v-.1l.539,0c1.033.006,2.068.008,3.1-.012h.057a2.336,2.336,0,0,0,.275.006,1.247,1.247,0,0,1-.045.326c-.51,2.125-1.018,4.244-1.469,6.378-.078.357-.086.447-.74.453-2.549-.031-5.1-.031-7.648.018a1.3,1.3,0,0,1-.457-.045h0a1,1,0,0,1-.006-.461,6.783,6.783,0,0,0,.045-.793,3.731,3.731,0,0,1,.074-.828m-12.57-4.75c.246-.262,1.435-.268,2.935-.277H28.2a6.829,6.829,0,0,0,1.586-.107c.848-.121,1.723-.25,2.123.141s.244,1.152-.029,2.281a9.785,9.785,0,0,0-.305,1.715c-.166,3.08-.166,3.08-3.326,3.092-3.945,0-3.951.012-4.191-3.945-.088-1.478-.158-2.644.084-2.9m-1.473-13.247,6.81.072c1.18.016,2.359.031,3.533-.037a2.232,2.232,0,0,1,.562.033v0a1.106,1.106,0,0,1,.008.518q-.424,3.351-.756,6.714c-.037.393-.066.412-.467.414q-2.352-.012-4.705-.012-2.038,0-4.078.008c-.334-.008-.393,0-.445-.463-.262-2.363-.537-4.728-.85-7.087-.008-.062-.012-.113-.016-.141a3.611,3.611,0,0,1,.406-.016m-16.452-.041c1.187.029,2.367.022,3.553.016l.664,0,2.271.018c1.23.01,2.459.021,3.687-.029.514-.008.607.021.668.615.225,2.115.486,4.232.787,6.336a1.571,1.571,0,0,1,.014.746s-.131.1-.662.076c-1.281-.049-2.572-.068-3.857-.068-1.541,0-3.078.027-4.586.051l-.2,0c-.607,0-.666-.1-.756-.474-.512-2.135-1.053-4.265-1.592-6.394l-.178-.707c-.023-.08-.033-.143-.043-.182a1.692,1.692,0,0,1,.23-.008m3.433,12.96c.959.07,1.922.051,2.859.037.4-.008.8-.014,1.207-.014h.768v0c.125,0,.252.006.377.008a24.049,24.049,0,0,0,2.74-.045c.547-.051.742.033.809.09s.174.215.215.721c.156,1.939.42,3.84.7,5.783a3.722,3.722,0,0,1,.041.578,1.143,1.143,0,0,1-.5.047c-2.392-.076-4.847-.076-7.3,0-.58.023-.746-.068-.9-.762-.434-1.988-.869-3.933-1.4-5.837-.1-.369-.117-.551-.146-.59a1.789,1.789,0,0,1,.531-.014m6,23.282a2.328,2.328,0,0,1-.674,1.662,2.105,2.105,0,0,1-1.346.594,2.393,2.393,0,0,1-2.223-2.148,2.349,2.349,0,0,1,1.879-2.25,2.257,2.257,0,0,1,1.68.639,2.12,2.12,0,0,1,.684,1.5" transform="translate(-0.125 -289.012)" fill="#ff2f10"/></svg></div>
+  </a></li>
+  <li class="ob-topGuide__item"><a data-site="1" href="/riyou/kannai-guide/restaurant.html">
+    <div class="ob-topGuide__txt"><div class="cp-inner">レストラン・<br class="is-sp">休憩所</div></div>
+    <div class="ob-topGuide__img"><svg role="presentation" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="62.561" height="50.236" viewBox="0 0 62.561 50.236"><defs&gt;<clipPath id="a"&gt;<rect width="62.561" height="50.237" fill="#ff2f10"/></clipPath&gt;</defs&gt;<g transform="translate(0 0)" clip-path="url(#a)"><path d="M8.824,50.032a3.3,3.3,0,0,0,1.183-.133,2.6,2.6,0,0,0,1.762-2.424l0-23.666.008-1.567c.01-.081.016-.175.029-.24a2.238,2.238,0,0,0,.089-.253,2.213,2.213,0,0,1,.167-.253c.12-.13.25-.242.381-.362s.242-.214.36-.331a11.374,11.374,0,0,0,2.479-4.184,15.71,15.71,0,0,0,.842-5.14v0c0-.357-.018-.714-.042-1.066A16.043,16.043,0,0,0,15.6,7.392a11.9,11.9,0,0,0-2.6-5.036A7.1,7.1,0,0,0,9.507.174a6.1,6.1,0,0,0-4.192.49A8.187,8.187,0,0,0,2.2,3.557,12.712,12.712,0,0,0,.4,7.884,15.783,15.783,0,0,0,1.58,18.345a10.985,10.985,0,0,0,1.337,2,7.846,7.846,0,0,0,.717.759l.143.125c.073.065.149.128.227.209.026.023.05.05.063.05h0c.023.044.05.086.115.185l.1.211a1.289,1.289,0,0,1,.039.143l.029,25.009v.188A2.752,2.752,0,0,0,5.1,49.279a3.824,3.824,0,0,0,2.964.759ZM3.884,16.166a12.61,12.61,0,0,1-.636-2.19c-.036-.177-.068-.362-.094-.542l-.044-.282v-.01L3.1,13c-.047-.422-.07-.847-.076-1.267-.008-.4,0-.8.026-1.2.01-.182.026-.362.044-.542l.029-.248a.835.835,0,0,0,.016-.133l.008-.065a13.586,13.586,0,0,1,.5-2.1c.052-.167.109-.328.169-.487l.125-.315c.133-.292.276-.587.435-.873.151-.268.315-.532.487-.777l.141-.193c.1-.12.2-.242.308-.36A5.557,5.557,0,0,1,5.9,3.86l.136-.112c.115-.081.229-.159.339-.229s.211-.12.318-.175l.149-.081a5.2,5.2,0,0,1,.686-.209l.125-.023a3.371,3.371,0,0,1,.764,0l.1.008v.008a3.649,3.649,0,0,1,.691.2L9.34,3.3a3.9,3.9,0,0,1,.355.193c.1.057.2.123.315.206l.146.107a6.953,6.953,0,0,1,.618.589c.016.021.036.042.055.063l-.021.023.3.331A1,1,0,0,1,11.2,4.9a9.051,9.051,0,0,1,.514.808c.159.279.3.571.422.824l.05.12a1.421,1.421,0,0,0,.068.162c.065.172.128.347.188.519A13.244,13.244,0,0,1,12.95,9.4l.018.117.013,0a.493.493,0,0,0,.008.13l.065.646c.031.4.044.787.047,1.178,0,.428-.018.858-.057,1.288-.01.133-.026.271-.042.4l-.086.579a12.779,12.779,0,0,1-.532,2l-.047.143.4.235-.425-.167-.109.279a2.744,2.744,0,0,0-.162.341c-.023.06-.047.117-.073.169a8.663,8.663,0,0,1-.511.907c-.026.042-.055.086-.086.13l-.01-.005-.331.474a6.652,6.652,0,0,1-.628.67,6.118,6.118,0,0,0-.925,1A4.067,4.067,0,0,0,8.868,21.3a5.137,5.137,0,0,0-.117,1.048L8.754,46v1.009l-1.382,0,0-23.742a9.7,9.7,0,0,0-.076-1.71,4.233,4.233,0,0,0-1.455-2.518,6.906,6.906,0,0,1-.646-.649l-.141-.162c-.008-.016-.068-.1-.13-.177l-.164-.237a9.654,9.654,0,0,1-.521-.881c-.076-.143-.146-.289-.209-.42l-.1-.229Z" transform="translate(0 0.001)" fill="#ff2f10"/><path d="M34.242,3.925c.005-.764.013-1.528-.008-2.286l-.508.01.508-.05A1.444,1.444,0,0,0,33.76.557a1.869,1.869,0,0,0-1.3-.521l-.068,0A1.7,1.7,0,0,0,30.6,1.6V17.2l-3.673,4.111a1.682,1.682,0,0,0-.49,1.121v.159c-.005.328-.005.662,0,1l0,23.468h-1.04l0-24.644a1.8,1.8,0,0,0,0-.266,2.339,2.339,0,0,0-.813-1.408l-3.313-3.644V1.6A1.445,1.445,0,0,0,20.794.557,1.869,1.869,0,0,0,19.5.036l-.068,0a1.709,1.709,0,0,0-1.8,1.561l0,15.849,0,.193a1.682,1.682,0,0,0,.576,1.144l3.553,3.921-.008,23.547c-.005.777-.013,1.554.008,2.364a1.708,1.708,0,0,0,1.822,1.561h4.676a1.706,1.706,0,0,0,1.819-1.561V32.977l.01-8.175c.005-.633.013-1.267,0-1.9l3.188-3.574.182-.193a2.239,2.239,0,0,0,.782-1.468c.008-.268.005-.54,0-.808l0-.386Z" transform="translate(28.314 0.058)" fill="#ff2f10"/><path d="M20.893,15.339l.06,0a1.492,1.492,0,0,0,.712-.216,1.475,1.475,0,0,0,.779-1.29V1.573a1.542,1.542,0,0,0-.485-1.1,1.216,1.216,0,0,0-1.045-.4,1.531,1.531,0,0,0-1.488,1.5V13.829a1.541,1.541,0,0,0,.485,1.1,1.421,1.421,0,0,0,.983.407" transform="translate(31.211 0.085)" fill="#ff2f10"/><path d="M22.429,15.339l.063,0a1.528,1.528,0,0,0,1.488-1.507V1.573a1.542,1.542,0,0,0-.485-1.1,1.2,1.2,0,0,0-1.045-.4,1.531,1.531,0,0,0-1.488,1.5V13.829a1.537,1.537,0,0,0,.485,1.1,1.421,1.421,0,0,0,.983.407" transform="translate(33.678 0.085)" fill="#ff2f10"/><path d="M33.954,12.057l-.008-.276V8.906a15.837,15.837,0,1,0,4.035,10.531,16.172,16.172,0,0,0-.125-1.892l-2.826-3.115a3.57,3.57,0,0,1-1.077-2.372M22.112,30.09A10.655,10.655,0,1,1,32.768,19.437,10.664,10.664,0,0,1,22.112,30.09" transform="translate(10.034 5.731)" fill="#ff2f10"/><path d="M7.5,10.011c.026.378.047.782.047,1.183,0,.089-.021.167-.021.255A19.39,19.39,0,0,1,33.455,9.43V3.205a24.587,24.587,0,0,0-26.9,2.138c.143.417.289.834.4,1.275A17.81,17.81,0,0,1,7.5,10.011" transform="translate(10.53 0.283)" fill="#ff2f10"/><path d="M23.687,25.252A19.508,19.508,0,0,1,5.265,12.08l0,10.088a24.6,24.6,0,0,0,34.38,2.422V16.918a19.474,19.474,0,0,1-15.961,8.334" transform="translate(8.459 19.409)" fill="#ff2f10"/></g&gt;</svg></div>
+  </a></li>
+  <li class="ob-topGuide__item"><a data-site="1" href="/riyou/kannai-guide/wi-fi.html">
+    <div class="ob-topGuide__txt"><div class="cp-inner">Wi-Fi接続<br class="is-sp">スポット</div></div>
+    <div class="ob-topGuide__img"><svg role="presentation" xmlns="http://www.w3.org/2000/svg" width="52.133" height="41.403" viewBox="0 0 52.133 41.403"><g transform="translate(0 0)"><path d="M25.905,4.9a35.367,35.367,0,0,1,18.555,5.12,34.547,34.547,0,0,1,6.848,5.425,2.621,2.621,0,0,1-3.459,3.936c-1.142-.983-2.218-2.041-3.4-2.969a28.985,28.985,0,0,0-11.915-5.555,30.22,30.22,0,0,0-9.15-.571A29.715,29.715,0,0,0,9.147,15.325a30.949,30.949,0,0,0-4.494,3.717,3.387,3.387,0,0,1-1.2.787A2.545,2.545,0,0,1,.417,18.786,2.632,2.632,0,0,1,.8,15.47,35.164,35.164,0,0,1,18.179,5.776,36.165,36.165,0,0,1,25.905,4.9" transform="translate(0 -4.895)" fill="#ff2f10"/><path d="M22.265,8.67a25.768,25.768,0,0,1,15.76,5.518,20.4,20.4,0,0,1,3.352,3.217A2.6,2.6,0,0,1,37.6,20.94c-.691-.618-1.316-1.306-2.01-1.919A19.746,19.746,0,0,0,25.367,14.2,20.444,20.444,0,0,0,7.123,20.58a2.632,2.632,0,1,1-3.934-3.49,25.531,25.531,0,0,1,10.453-6.939A26.691,26.691,0,0,1,22.265,8.67" transform="translate(3.908 1.17)" fill="#ff2f10"/><path d="M31.546,20.609a2.665,2.665,0,0,1-1.731,2.445,2.535,2.535,0,0,1-2.953-.847,11.541,11.541,0,0,0-3.524-3.149A10.516,10.516,0,0,0,9.9,21.782a5.862,5.862,0,0,1-.837.92,2.613,2.613,0,0,1-3.052.063,2.679,2.679,0,0,1-1.035-2.847,4.528,4.528,0,0,1,1.043-1.7,15.569,15.569,0,0,1,9.426-5.505,15.462,15.462,0,0,1,11.7,2.539,15.8,15.8,0,0,1,3.824,3.707,2.953,2.953,0,0,1,.573,1.653" transform="translate(7.859 7.252)" fill="#ff2f10"/><path d="M13.648,16.239A5.916,5.916,0,1,1,7.733,22.12a5.9,5.9,0,0,1,5.915-5.881" transform="translate(12.425 13.332)" fill="#ff2f10"/<</g></svg></div>
+  </a></li>
+  <li class="ob-topGuide__item"><a data-site="1" href="/toiawase/index.html">
+    <div class="ob-topGuide__txt"><div class="cp-inner">お問い合わせ</div></div>
+    <div class="ob-topGuide__img"><svg role="presentation" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="61.479" height="61.082" viewBox="0 0 61.479 61.082"><defs><clipPath id="a"><rect width="61.479" height="61.082" fill="#ff2f10"/></clipPath></defs><g transform="translate(0 0)" clip-path="url(#a)"><path d="M20.688,56A7.64,7.64,0,0,1,14.765,60.9a43.561,43.561,0,0,1-8.613-.072A8.089,8.089,0,0,1,.1,54.114,21.148,21.148,0,0,1,.01,51.142V10.107A29.78,29.78,0,0,1,.082,6.793,7.833,7.833,0,0,1,6.88.086a53,53,0,0,1,8.043.141,7.675,7.675,0,0,1,5.9,5.08H51.612a24.192,24.192,0,0,1,3.8.086,7.15,7.15,0,0,1,6.056,7.343l0,32.664c0,3.205.309,6-2.174,8.476-1.949,1.941-3.9,2.121-6.5,2.125l-3.164,0ZM7.783,5.307C4.668,6.022,5.32,8.982,5.32,11.392l0,37c0,2.18-.721,6.55,2.324,7.058a52.573,52.573,0,0,0,5.978.066c2.978-1.242,2.426-3.838,2.422-6.5V10.547c0-1.824.393-4.142-1.736-4.97-1.871-.728-4.91.074-6.527-.271m13.773,5.427V50.462H51.6c1.23,0,2.74.311,3.73-.553.879-.957.707-2.06.7-3.273l0-31.682c0-1.385.387-3.107-.941-4-.635-.426-4-.221-4.828-.221Z" transform="translate(0 0)" fill="#ff2f10"/><path d="M17.72,12.655l0,2.814a5,5,0,0,1-.457,2.849,2.7,2.7,0,0,1-4.845-.937,65.12,65.12,0,0,1-.029-7.98,2.712,2.712,0,0,1,2.365-2.273c1.6-.1,3.246,0,4.853,0l14.939,0c4.8,0,4.73.437,4.707,4.72l0,3.826c0,1.125.045,2.269-.822,3.121a2.624,2.624,0,0,1-3.76-.086c-.8-.832-.719-1.889-.7-2.955v-3.1Z" transform="translate(12.892 7.434)" fill="#ff2f10"/><path d="M18.822,20.349a21.639,21.639,0,0,1-3.109-.041c-2.529-.574-3.238-5.181,1.088-5.195l1.617-.006a3.4,3.4,0,0,1,2.719.779c1.687,1.7.568,4.494-2.316,4.463" transform="translate(14.36 15.851)" fill="#ff2f10"/><path d="M26.031,20.363c-1.83-.1-5.068.6-5.693-1.826a2.73,2.73,0,0,1,1.965-3.41c1.1-.012,3.765-.166,4.631.318a2.692,2.692,0,0,1-.9,4.918" transform="translate(21.24 15.837)" fill="#ff2f10"/><path d="M18.972,25.521a18.418,18.418,0,0,1-3.451-.1,2.678,2.678,0,0,1,1.066-5.207c1.391.01,3.4-.34,4.459.695a2.681,2.681,0,0,1-2.074,4.609" transform="translate(14.382 21.162)" fill="#ff2f10"/><path d="M25.664,25.518c-1.416-.115-3.226.336-4.439-.592A2.648,2.648,0,0,1,22.7,20.215c1.193-.047,3.5-.178,4.4.449,1.965,1.361,1.242,4.367-1.441,4.855" transform="translate(21.203 21.164)" fill="#ff2f10"/></g></svg></div>
+  </a></li>
+</ul></div></section><section class="ob-topBg ob-topBg--exposition" id="exposition"><div class="ob-topBg__inner"><div class="ob-topExpositionCalender"><h2 class="ob-topHeading2 " data-style-code="907-5a17476d-f0e4-4ca6-b375-eb91cc3ce5c2">
+  <div class="ob-topHeading2__sub"><div class="cp-inner"><span data-type="cp-anchor" id="anchor03"></span>展示中・展示予定の展示紹介</div></div>
+  <div class="ob-topHeading2__main"><div class="cp-inner">特別展・企画展</div></div>
+</h2><div class="ob-topExpositionCalender__link " data-style-code="907-28e7e0e4-27b6-4f41-a1fa-46820ed9b1c0"><div class="cp-inner"><a data-site="1" href="/tenji/exhibitions.html">展示一覧</a></div></div></div><div class="cp-basic-block cp-basic-block__news is-event cp-inner " data-style-code="907-e22e66a2-de4e-4a6f-b863-d97b16bc2f09"><div id="news00000002" class="cp-basic-block__news-inner"></div>
+<script defer>
+ var func = null;
+ var arg = {
+   "target": "#news00000002",
+   "cache_id": "news00000002",
+   "setting_file": "nbb00000002.json",
+   "block_file": "nabi00208236.json",
+   "count": "10",
+   "access_url": location.href.replace(location.search,""),
+   "category__in": ["tenji_tokubetsu","tenji_kikaku","tenji_mini",],
+   "date_filter": "before_date,between_date",
+   "not_ues_cache": "true",
+   "not_use_url_query": "true",
+ };
+ if(typeof cpNewsArg !== 'undefined') {
+   arg = Object.assign({},cpNewsArg,arg);
+   if(typeof cpNewsArgResetAfterLoad !== 'undefined' && cpNewsArgResetAfterLoad === true ) { cpNewsArg = null; }
+ }
+ if(typeof cpNewsFunc !== 'undefined') {
+   func = cpNewsFunc;
+   if(typeof cpNewsFuncResetAfterLoad !== 'undefined' && cpNewsFuncResetAfterLoad === true ) { cpNewsFunc = null; }
+ }
+ let news00000002 = new AirQueryJs(arg,func);
+</script></div></div></section><section class="ob-topBg ob-topBg--permanent" id="permanent"><div class="ob-topBg__inner"><h2 class="ob-topHeading2 " data-style-code="907-7b1f37a4-ca76-42c1-bbe4-233239aaee94">
+  <div class="ob-topHeading2__sub"><div class="cp-inner"><span data-type="cp-anchor" id="anchor04"></span>上野本館でいつでもご覧いただけます！</div></div>
+  <div class="ob-topHeading2__main"><div class="cp-inner">常設展示</div></div>
+  <div class="ob-topPermanentFlowImg ob-topPermanentFlowImg--1"><div class="cp-inner"><img src="/albums/907/abm00000077.svg" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+</h2><div class="ob-topPermanentGrid ob-topPermanentGrid--japan">
+<div class="ob-topPermanentFlowImg ob-topPermanentFlowImg--2"><div class="cp-inner"><img src="/albums/907/abm00000076.svg" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+<div class="ob-topPermanentFlowImg ob-topPermanentFlowImg--3"><div class="cp-inner"><img src="/albums/907/abm00000072.svg" loading="lazy" data-no-resize="true" class="is-alt-original"></div></div>
+<div class="ob-topPermanentFlowImg ob-topPermanentFlowImg--4"><div class="cp-inner"><img src="/albums/907/abm00000075.svg" loading="lazy" data-no-resize="true" class="is-alt-original"></div></div>
+<div class="ob-topPermanentFlowImg ob-topPermanentFlowImg--5"><div class="cp-inner"><img src="/albums/907/abm00000069.svg" loading="lazy" data-no-resize="true" class="is-alt-original"></div></div>
+<div class="ob-topPermanentFlowImg ob-topPermanentFlowImg--6"><div class="cp-inner"><img src="/albums/907/abm00000070.svg" loading="lazy" data-no-resize="true" class="is-alt-original"></div></div>
+<div class="ob-topPermanentGrid__item " data-style-code="907-861fcc8c-c712-42cc-96c4-40e0002cddbe">
+  <h3 class="ob-topHeading3"><div class="cp-inner">日本館</div></h3>
+  <div class="ob-topLead ob-topLead--permanent"><div class="cp-inner"><p class="cp-paragraph" style="">「日本列島の自然と私たち」をテーマとする日本館では、日本列島の自然と生い立ち、日本人の形成過程、そして日本人と自然のかかわりの歴史を展示しています。</p></div></div>
+  <div class="ob-topBtn"><div class="cp-inner"><a data-site="1" href="/tenji/index.html#japan">日本館を見る</a></div></div>
+</div><div class="ob-topPermanentGrid__item"><div class="ob-topPermanentSlider ob-topPermanentSlider--japan"><ul class="ob-topPermanentSlider__inner swiper-wrapper" role="list"><li class="ob-topPermanentSlider__item swiper-slide " data-style-code="907-a08bd7ec-87ad-4ee1-aecf-0cd921964a51"><div class="cp-inner"><img src="/albums/907/abm00000048.webp" loading="lazy" data-no-resize="true" class="is-alt-original"></div></li><li class="ob-topPermanentSlider__item swiper-slide " data-style-code="907-463d9290-347c-4b97-b857-1c99a3dce13a"><div class="cp-inner"><img src="/albums/907/abm00000050.webp" loading="lazy" class="is-alt-original" data-no-resize="true"></div></li><li class="ob-topPermanentSlider__item swiper-slide " data-style-code="907-9108d123-6517-4bfb-9e3f-ec3d54531ca7"><div class="cp-inner"><img src="/albums/907/abm00000051.webp" loading="lazy" class="is-alt-original" data-no-resize="true"></div></li><li class="ob-topPermanentSlider__item swiper-slide " data-style-code="907-d70eaee9-64cb-4680-a087-9af613eb34a6"><div class="cp-inner"><img src="/albums/907/abm00000053.webp" loading="lazy" class="is-alt-original" data-no-resize="true"></div></li><li class="ob-topPermanentSlider__item swiper-slide " data-style-code="907-ccde4b45-daee-427e-be1e-05e4ee390b41"><div class="cp-inner"><img src="/albums/907/abm00000052.webp" loading="lazy" class="is-alt-original" data-no-resize="true"></div></li><li class="ob-topPermanentSlider__item swiper-slide " data-style-code="907-05c54483-e840-4a93-b578-24e8fa3f7dc0"><div class="cp-inner"><img src="/albums/907/abm00000054.webp" loading="lazy" class="is-alt-original" data-no-resize="true"></div></li></ul>
+<ul class="ob-topPermanentSlider__pagination"> </ul>
+</div></div></div><div class="ob-topPermanentGrid ob-topPermanentGrid--earth"><div class="ob-topPermanentGrid__item"><div class="ob-topPermanentSlider ob-topPermanentSlider--earth"><ul class="ob-topPermanentSlider__inner swiper-wrapper" role="list"><li class="ob-topPermanentSlider__item swiper-slide " data-style-code="907-87d4bca8-5774-4c07-a125-6f5c4d0d1297"><div class="cp-inner"><img src="/albums/907/abm00000040.webp" loading="lazy" class="is-alt-original" data-no-resize="true"></div></li><li class="ob-topPermanentSlider__item swiper-slide " data-style-code="907-b7449d66-7792-4dda-a07b-e5d71422d334"><div class="cp-inner"><img loading="lazy" class="fr-fic is-alt-original" src="/albums/907/abm00000039.webp" alt="" data-no-resize="true"></div></li><li class="ob-topPermanentSlider__item swiper-slide " data-style-code="907-e49bfc79-9667-4183-b768-f89abb50d19e"><div class="cp-inner"><img src="/albums/907/abm00000041.webp" loading="lazy" class="is-alt-original" data-no-resize="true"></div></li><li class="ob-topPermanentSlider__item swiper-slide " data-style-code="907-f2fce0fa-d24c-4a9e-9202-7058bcd3c1dc"><div class="cp-inner"><img src="/albums/907/abm00000042.webp" loading="lazy" class="is-alt-original" data-no-resize="true"></div></li><li class="ob-topPermanentSlider__item swiper-slide " data-style-code="907-769115b5-e9c8-4979-b835-8826aaabe863"><div class="cp-inner"><img src="/albums/907/abm00000043.webp" loading="lazy" class="is-alt-original" data-no-resize="true"></div></li><li class="ob-topPermanentSlider__item swiper-slide " data-style-code="907-8dadb3cb-6dd9-44e4-ad19-5c93fbb524c2"><div class="cp-inner"><img src="/albums/907/abm00000044.webp" loading="lazy" class="is-alt-original" data-no-resize="true"></div></li></ul>
+<ul class="ob-topPermanentSlider__pagination"> </ul>
+</div></div><div class="ob-topPermanentGrid__item " data-style-code="907-a44ee1de-f0d8-4602-8fc8-3eaf1aef083f">
+  <h3 class="ob-topHeading3"><div class="cp-inner">地球館</div></h3>
+  <div class="ob-topLead ob-topLead--permanent"><div class="cp-inner"><p class="cp-paragraph" style="">「地球生命史と人類」をテーマとする地球館では、地球の多様な生き物が、お互いに深く関わり合って生きている姿、地球環境の変動の中で生命が誕生と絶滅を繰り返しながら進化してきた道のり、そして、人類の知恵の歴史を展示しています。</p></div></div>
+  <div class="ob-topBtn"><div class="cp-inner"><a data-site="1" href="/tenji/index.html#global">地球館を見る</a></div></div>
+</div><div class="ob-topPermanentFlowImg ob-topPermanentFlowImg--7 " data-style-code="907-b02a4ddf-ef33-4428-9d6b-6dd91b2d9244"><div class="cp-inner"><img src="/albums/907/abm00000066.svg" loading="lazy" data-no-resize="true" class="is-alt-original"></div></div>
+</div><ul class="ob-topPermanentLink" role="list"><li class="ob-topPermanentLink__item " data-style-code="907-655e69c0-bf0f-4681-963f-b00a27bed4a3">
+  <a data-site="1" href="/tenji/index.html#outdoor">
+    <div class="ob-topPermanentLink__ttl"><div class="cp-inner">屋外展示</div></div>
+    <div class="ob-topPermanentLink__img"><div class="cp-inner"><img loading="lazy" class="fr-fic" src="/albums/907/abm00000030.webp" alt="屋外にはロケット用ランチャやシロナガスクジラなどの展示があります"></div></div>
+  </a>
+</li><li class="ob-topPermanentLink__item " data-style-code="907-6fc11806-a7bc-4728-9f39-a6f1db1f25dd">
+  <a data-site="1" href="/tenji/wagon.html">
+    <div class="ob-topPermanentLink__ttl"><div class="cp-inner">かはくの モノ語りワゴン</div></div>
+    <div class="ob-topPermanentLink__img"><div class="cp-inner"><img loading="lazy" class="fr-fic" src="/albums/907/abm00000264.webp" alt="かはくの モノ語りワゴン" data-no-resize="true"></div></div>
+  </a>
+</li><li class="ob-topPermanentLink__item " data-style-code="907-555c0b17-a07c-4b6a-8e85-7fa36a91b05b">
+  <a data-link-type="outerlink" data-outer-link="https://www.kahaku.go.jp/learning/compass/" href="https://www.kahaku.go.jp/learning/compass/" target="_blank">
+    <div class="ob-topPermanentLink__ttl"><div class="cp-inner">親と子のたんけんひろばコンパス</div></div>
+    <div class="ob-topPermanentLink__img"><div class="cp-inner"><img src="/albums/907/abm00010900.webp" loading="lazy" data-no-resize="true" alt="たんけんひろばコンパス"></div></div>
+  <span class="visually-hidden">（リンクを新しいタブで開きます）</span></a>
+</li><li class="ob-topPermanentLink__item " data-style-code="907-821afb1f-aed1-4eaf-81bc-4f9335f5458a">
+  <a data-link-type="outerlink" data-outer-link="https://www.kahaku.go.jp/VR/" data-site="1" href="https://www.kahaku.go.jp/VR/" target="_blank">
+    <div class="ob-topPermanentLink__ttl"><div class="cp-inner">かはくVR</div></div>
+    <div class="ob-topPermanentLink__img"><div class="cp-inner"><img src="/albums/907/abm00000022.webp" loading="lazy" alt="ご自宅でも国立科学博物館のコンテンツをお楽しみいただけます"></div></div>
+  <span class="visually-hidden">（リンクを新しいタブで開きます）</span></a>
+</li></ul></div></section><section class="ob-topBg ob-topBg--learn" id="learn"><div class="ob-topBg__inner"><h2 class="ob-topHeading2 " data-style-code="907-77681e08-6269-4d77-920d-93bbefe8ecb9">
+  <div class="ob-topHeading2__sub"><div class="cp-inner"><span data-type="cp-anchor" id="anchor05"></span>子どもから大人まで科博の学び</div></div>
+  <div class="ob-topHeading2__main"><div class="cp-inner">学習</div></div>
+</h2><div class="ob-topLearn">
+  <ul class="ob-topLearn__tabList">
+    <li class="ob-topLearn__tab is-active" id="topLearnTab1" role="tab" aria-selected="true" aria-controls="topLearnPanel1" tabindex="0">
+    <div class="cp-inner">幼児・小学生</div>
+    </li>
+    <li class="ob-topLearn__tab" id="topLearnTab2" role="tab" aria-selected="false" aria-controls="topLearnPanel2" tabindex="0">
+    <div class="cp-inner">中学生・高校生</div>
+    </li>
+    <li class="ob-topLearn__tab" id="topLearnTab3" role="tab" aria-selected="false" aria-controls="topLearnPanel3" tabindex="0">
+    <div class="cp-inner">大学生・大学院生</div>
+    </li>
+    <li class="ob-topLearn__tab" id="topLearnTab4" role="tab" aria-selected="false" aria-controls="topLearnPanel4" tabindex="0">
+    <div class="cp-inner">すべての方</div>
+    </li>
+    <li class="ob-topLearn__tab" id="topLearnTab5" role="tab" aria-selected="false" aria-controls="topLearnPanel5" tabindex="0">
+    <div class="cp-inner">学校・博物館関係者</div>
+    </li>
+    <li class="ob-topLearn__tab" id="topLearnTab6" role="tab" aria-selected="false" aria-controls="topLearnPanel6" tabindex="0">
+    <div class="cp-inner">デジタルコンテンツ等</div>
+    </li>
+  </ul>
+<div class="ob-topLearn__contents"><div class="ob-topLearnItem is-active" id="topLearnPanel1" role="tabpanel" aria-labelledby="topLearnTab1" tabindex="0">
+  <h3 class="ob-topHeading3"><div class="cp-inner">幼児・小学生向け</div></h3>
+  <div class="ob-topLearnItem__top">
+    <div class="ob-topLearnItem__illust ob-topLearnItem__illust--absolute"><div class="cp-inner"><img src="/albums/907/abm00008303.svg" loading="lazy" class="is-alt-original" data-no-resize="true"></div></div>
+    <div class="ob-topLearnItem__txtWrapper">
+      <div class="ob-topLearnItem__lead ob-topLead"><div class="cp-inner"><p class="cp-paragraph" style="">保護者と子どもで博物館を楽しめる展示室や、お家で楽しめるコンテンツを発信しています。</p></div></div>
+      
+    </div>
+  </div><ul class="ob-topLearnItem__middle" role="list" contenteditable="false"><li class="ob-topLearnItem__link " data-style-code="907-ecadc132-21eb-49fc-b7ba-79a76d9ec0d4">
+  <a data-link-type="outerlink" data-outer-link="https://www.kahaku.go.jp/learning/compass/" data-site="1" href="https://www.kahaku.go.jp/learning/compass/" target="_blank">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">親と子のたんけんひろば
+<br>コンパス</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00008299.webp" loading="lazy" data-no-resize="true" class="is-alt-original" alt=""></div></div>
+  <span class="visually-hidden">（リンクを新しいタブで開きます）</span></a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-adbe30dd-ca35-4c04-97fd-b83d73928c36">
+  <a data-site="1" href="/gakushu/shougakusei/enjoy.html#anchor01">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">かはくたんけん隊</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010860.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-4e8cd469-2390-4881-82ee-154e4f1b749d">
+  <a data-site="1" href="/tenji/wagon.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">かはくのモノ語りワゴン</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010861.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-92ae3289-5c1e-43a6-b58a-1e00e41a23b9">
+  <a data-site="1" href="/gakushu/event/tatsujin.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">博物館の達人（小学生）</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010862.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-090d6c12-81a2-4694-925b-ebea64598bd5">
+  <a data-site="1" href="/gakushu/shougakusei/homestudy/index.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">おうちで！かはく・たんけん教室</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010865.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li></ul><ul class="ob-topLearnItem__bottom " data-style-code="907-000c24fd-8379-4ffc-a7fa-8650ed852d52">
+  <li class="ob-topBtn"><div class="cp-inner"><a data-site="1" href="/gakushu/shougakusei/index.html">学習一覧を見る</a></div></li>
+  <li class="ob-topBtn"><div class="cp-inner"><a data-site="1" href="/gakushu/event/index.html">学習イベント一覧</a></div></li>
+</ul>
+</div><div class="ob-topLearnItem" id="topLearnPanel2" role="tabpanel" aria-labelledby="topLearnTab2" tabindex="0">
+  <h3 class="ob-topHeading3"><div class="cp-inner">中学生・高校生向け</div></h3>
+  <div class="ob-topLearnItem__top">
+    <div class="ob-topLearnItem__illust ob-topLearnItem__illust--absolute"><div class="cp-inner"><img src="/albums/907/abm00006128.svg" loading="lazy" class="is-alt-original" data-no-resize="true"></div></div>
+    <div class="ob-topLearnItem__txtWrapper">
+      <div class="ob-topLearnItem__lead ob-topLead"><div class="cp-inner"><p class="cp-paragraph" style="">中学生・高校生向けに楽しみながら学習できるイベントやコンテンツを多数紹介しています。</p></div></div>
+      
+    </div>
+  </div><ul class="ob-topLearnItem__middle" role="list" contenteditable="false"><li class="ob-topLearnItem__link " data-style-code="907-e8bc378a-eb5a-4750-9246-60b2cd8b2aa1">
+  <a data-site="1" href="/tenji/wagon.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">かはくのモノ語りワゴン</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010861.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-823c3df5-5be6-4cd3-8891-540cb15e70a8">
+  <a data-site="1" href="/gakushu/event/tatsujin.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">博物館の達人（中学生）</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010862.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-cdece14a-cc6f-48bc-9aa1-f590d72b522a">
+  <a data-site="1" href="/gakushu/event/kokosei_osha.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">高校生のためのおしゃべりミュージアム</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00018091.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li></ul><ul class="ob-topLearnItem__bottom " data-style-code="907-b639e33a-e00a-4f61-a5d3-66d3636ee5fe">
+  <li class="ob-topBtn"><div class="cp-inner"><a data-site="1" href="/gakushu/chuko/index.html">学習一覧を見る</a></div></li>
+  <li class="ob-topBtn"><div class="cp-inner"><a data-site="1" href="/gakushu/event/index.html">学習イベント一覧</a></div></li>
+</ul>
+</div><div class="ob-topLearnItem" id="topLearnPanel3" role="tabpanel" aria-labelledby="topLearnTab3" tabindex="0">
+  <h3 class="ob-topHeading3"><div class="cp-inner">大学生・大学院生向け</div></h3>
+  <div class="ob-topLearnItem__top">
+    <div class="ob-topLearnItem__illust ob-topLearnItem__illust--absolute"><div class="cp-inner"><img src="/albums/907/abm00000501.svg" loading="lazy" class="is-alt-original" data-no-resize="true"></div></div>
+    <div class="ob-topLearnItem__txtWrapper">
+      <div class="ob-topLearnItem__lead ob-topLead"><div class="cp-inner"><p class="cp-paragraph" style="">「大学パートナシップ」で大学等と連携し、講座など様々な活動を展開しています。</p></div></div>
+      
+    </div>
+  </div><ul class="ob-topLearnItem__middle" role="list" contenteditable="false"><li class="ob-topLearnItem__link " data-style-code="907-b668c0c0-ab53-40b4-8ee9-b2577296011b">
+  <a data-site="1" href="/gakushu/daigaku/index.html#daigaku">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">大学パートナーシップ</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010867.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-d51053e1-c943-4791-8598-39a784e35e7d">
+  <a data-site="1" href="/gakushu/daigaku/partnership/sc_koza.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">サイエンスコミュニケータ養成実践講座</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00008290.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-78cce183-1c11-4b39-8645-d20fb158ed78">
+  <a data-site="1" href="/gakushu/daigaku/partnership/shizen_koza.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">大学生のための自然史講座</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010869.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-c6262f0b-a105-44f3-bd61-a5e2ed241ed2">
+  <a data-site="1" href="/gakushu/daigaku/partnership/kagaku_koza.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">大学生のための
+<br>科学技術史講座</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010870.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-804043f0-f48f-47bb-bb6d-2522a293b030">
+  <a data-site="1" href="/gakushu/daigaku/partnership/jisshu.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">博物館実習</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010871.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-4fdb9181-315b-416f-97f0-0dee0426e7e1">
+  <a data-site="1" href="/gakushu/daigaku/partnership/kengaku.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">見学ガイダンス</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010872.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li></ul><ul class="ob-topLearnItem__bottom " data-style-code="907-1df9def4-1c7f-4725-aa04-b3e310b2eb68">
+  <li class="ob-topBtn"><div class="cp-inner"><a data-site="1" href="/gakushu/daigaku/index.html">学習一覧を見る</a></div></li>
+  <li class="ob-topBtn"><div class="cp-inner"><a data-site="1" href="/gakushu/event/index.html">学習イベント一覧</a></div></li>
+</ul>
+</div><div class="ob-topLearnItem" id="topLearnPanel4" role="tabpanel" aria-labelledby="topLearnTab4" tabindex="0">
+  <h3 class="ob-topHeading3"><div class="cp-inner">すべての方向け</div></h3>
+  <div class="ob-topLearnItem__top">
+    <div class="ob-topLearnItem__illust ob-topLearnItem__illust--absolute"><div class="cp-inner"><img src="/albums/907/abm00008891.svg" loading="lazy" class="is-alt-original" data-no-resize="true"></div></div>
+    <div class="ob-topLearnItem__txtWrapper">
+      <div class="ob-topLearnItem__lead ob-topLead"><div class="cp-inner"><p class="cp-paragraph" style="">幅広い年齢層の方が楽しみながら学習できるイベントをご用意しています。</p></div></div>
+      
+    </div>
+  </div><ul class="ob-topLearnItem__middle" role="list" contenteditable="false"><li class="ob-topLearnItem__link " data-style-code="907-8e209e26-98a1-4357-9716-bdc4294807ed">
+  <a data-site="1" href="/gakushu/event/d_talk.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">ディスカバリートーク</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010864.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-f589ce3d-f347-4168-8bd9-5e6bcef888bd">
+  <a data-site="1" href="/tenji/wagon.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">かはくモノ語りワゴン</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010861.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-0ff5aa64-58ea-44f3-99e2-5fadf29584f2">
+  <a data-site="1" href="/gakushu/digital/index.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">デジタルコンテンツ</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010873.svg" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-0974046f-2fbe-476f-a951-fa75ebc43637">
+  <a data-site="1" href="/gakushu/daigaku/partnership/sc_online.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">科博サイエンスコミュニケーション・オンラインセミナー</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00019522.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li></ul><ul class="ob-topLearnItem__bottom " data-style-code="907-caceb020-1f1b-4626-b1e7-fff850ad5cce">
+  <li class="ob-topBtn"><div class="cp-inner"><a data-site="1" href="/gakushu/subete/index.html">学習一覧を見る</a></div></li>
+  <li class="ob-topBtn"><div class="cp-inner"><a data-site="1" href="/gakushu/event/index.html">学習イベント一覧</a></div></li>
+</ul>
+</div><div class="ob-topLearnItem" id="topLearnPanel5" role="tabpanel" aria-labelledby="topLearnTab5" tabindex="0">
+  <h3 class="ob-topHeading3"><div class="cp-inner">学校・博物館関係者向け</div></h3>
+  <div class="ob-topLearnItem__top">
+    <div class="ob-topLearnItem__illust ob-topLearnItem__illust--absolute"><div class="cp-inner"><img src="/albums/907/abm00000500.svg" loading="lazy" class="is-alt-original" data-no-resize="true"></div></div>
+    <div class="ob-topLearnItem__txtWrapper">
+      <div class="ob-topLearnItem__lead ob-topLead"><div class="cp-inner"><p class="cp-paragraph" style="">教員の方には標本や資料を活⽤しながら体験的な学習をするプログラムや学習指導⽤のワークシートなど、学芸員の方には専⾨研修やオンライン研修をご用意しています。</p></div></div>
+      <div class="ob-topLearnItem__more ob-informationTtlWrapper__link"><div class="cp-inner"><a data-site="1" href="/gakushu/gakko/index.html">もっと見る</a></div></div>
+    </div>
+  </div><ul class="ob-topLearnItem__middle" role="list" contenteditable="false"><li class="ob-topLearnItem__link " data-style-code="907-2519fbdb-7752-4b11-a6cd-46470986f239">
+  <a data-site="1" href="/riyou/dantai/gakko.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">学校利用の手引き</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010875.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-4c457f78-68c3-4568-a27e-9e07f882364e">
+  <a data-site="1" href="/gakushu/gakko/program/index.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">かはくスクールプログラム</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010880.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-5d2aea15-f6a5-49e7-b15c-c368e1f0e8aa">
+  <a data-site="1" href="/gakushu/gakko/worksheet.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">ワークシート</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010876.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-572ba43f-80b4-48d8-b790-a7ff1adf6c49">
+  <a data-site="1" href="/gakushu/gakko/mdayt/index.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">教員のための博物館の日</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010877.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-219ac52c-9a2e-4eef-8571-1a534917cd31">
+  <a data-site="1" href="/gakushu/gakko/gakugeiin.html#advanced">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">学芸員専門研修アドバンスト・コース</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010878.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-a2ccdba2-bdd9-403b-b7b7-4c81d2874579">
+  <a data-site="1" href="/gakushu/gakko/gakugeiin.html#online">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">オンライン学芸員専門研修</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010879.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li></ul></div><div class="ob-topLearnItem" id="topLearnPanel6" role="tabpanel" aria-labelledby="topLearnTab6" tabindex="0">
+  <h3 class="ob-topHeading3"><div class="cp-inner">デジタルコンテンツ等</div></h3>
+  <div class="ob-topLearnItem__top">
+    <div class="ob-topLearnItem__illust ob-topLearnItem__illust--absolute"><div class="cp-inner"><img src="/albums/907/abm00008893.svg" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+    <div class="ob-topLearnItem__txtWrapper">
+      <div class="ob-topLearnItem__lead ob-topLead"><div class="cp-inner"><p class="cp-paragraph" style="">国立科学博物館の展示室や筑波実験植物園、自然観察会等を仮想的に体験できる学習コンテンツや図鑑などを紹介しています。</p></div></div>
+      <div class="ob-topLearnItem__more ob-informationTtlWrapper__link"><div class="cp-inner"><a data-site="1" href="/gakushu/digital/index.html">もっと見る</a></div></div>
+    </div>
+  </div><ul class="ob-topLearnItem__middle" role="list" contenteditable="false"><li class="ob-topLearnItem__link " data-style-code="907-a2470223-dcfa-4d2e-b15f-5dea3a3b0c6f">
+  <a data-link-type="outerlink" data-outer-link="https://www.kahaku.go.jp/VR/" data-site="1" href="https://www.kahaku.go.jp/VR/" target="_blank">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">かはくVR</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010881.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  <span class="visually-hidden">（リンクを新しいタブで開きます）</span></a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-ed492a2f-0bcf-4970-a4e9-bbb36df903db">
+  <a data-link-type="outerlink" data-outer-link="https://www.youtube.com/@museum_kahaku" data-site="1" href="https://www.youtube.com/@museum_kahaku" target="_blank">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">かはくチャンネル</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010882.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  <span class="visually-hidden">（リンクを新しいタブで開きます）</span></a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-4c76dd3e-16cc-4371-962d-7139ce95873e">
+  <a data-site="1" href="/gakushu/shougakusei/homestudy/index.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">おうちで！かはく・たんけん教室</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010865.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-cc606b2f-0215-4df8-939b-e1ff37efe6c5">
+  <a data-link-type="outerlink" data-outer-link="https://www.kahaku.go.jp/3dmuseum/alpineplants/" href="https://www.kahaku.go.jp/3dmuseum/alpineplants/" target="_blank">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">バーチャル企画展「高山植物」</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010883.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  <span class="visually-hidden">（リンクを新しいタブで開きます）</span></a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-8f9ab9ac-8398-45fa-a00d-076b6e7e3174">
+  <a data-link-type="outerlink" data-outer-link="https://www.kahaku.go.jp/3dmuseum/compass-VR/" href="https://www.kahaku.go.jp/3dmuseum/compass-VR/" target="_blank">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">たんけんひろばコンパスVR</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00008291.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  <span class="visually-hidden">（リンクを新しいタブで開きます）</span></a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-b8d3499c-a6b7-49a5-94f4-d254fa703712">
+  <a data-site="1" href="/kahakuscope/index.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">かはくスコープ</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00010886.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li><li class="ob-topLearnItem__link " data-style-code="907-aecf1431-a52a-45cb-a40c-dcd8ac25f7da">
+  <a data-site="1" href="/gakushu/digital/kaihatsu.html">
+    <div class="ob-topLearnItem__txt"><div class="cp-inner">学習プログラム研究開発</div></div>
+    <div class="ob-topLearnItem__tmb"><div class="cp-inner"><img src="/albums/907/abm00016391.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+  </a>
+</li></ul></div></div></div></div></section><section class="ob-topBg ob-topBg--research" id="research"><div class="ob-topBg__inner"><div class="ob-topResearch " data-style-code="907-d9bd7c38-3438-4db1-9add-4e2c1f2e175a">
+  <div class="ob-topResearch__top">
+    <div class="ob-topResearch__Wrapper">
+      <h2 class="ob-topHeading2">
+        <div class="ob-topHeading2__sub"><div class="cp-inner"><span data-type="cp-anchor" id="anchor06"></span>国立の唯一の総合科学博物館として</div></div>
+        <div class="ob-topHeading2__main"><div class="cp-inner">研究と標本・資料</div></div>
+      </h2>
+      <div class="ob-topLead"><div class="cp-inner"><p class="cp-paragraph" style="">地球と生命の歴史、生物と地球環境の多様性を解明し、科学技術の発展過程を明らかにしていきます。</p></div></div>
+    </div>
+    <div class="ob-topResearch__illust"><div class="cp-inner"><img src="/albums/907/abm00006133.svg" loading="lazy" data-no-resize="true" alt="MV-学校・博物館関係者向け"></div></div>
+  </div>
+  <ul class="ob-topResearch__middle">
+    <li class="ob-topResearch__link"><div class="cp-inner"><a data-site="1" href="/kenkyu/katsudo/index.html">研究活動</a></div></li>
+    <li class="ob-topResearch__link"><div class="cp-inner"><a data-site="1" href="/kenkyu/shisetsu/index.html">研究施設</a></div></li>
+    <li class="ob-topResearch__link"><div class="cp-inner"><a data-site="1" href="/kenkyu/kenkyubu/index.html">研究部紹介</a></div></li>
+    <li class="ob-topResearch__link"><div class="cp-inner"><a data-site="1" href="/kenkyu/kenkyusya/index.html">研究者紹介</a></div></li>
+    <li class="ob-topResearch__link"><div class="cp-inner"><a data-site="1" href="/kenkyu/data.html">標本・資料データベース</a></div></li>
+    <li class="ob-topResearch__link"><div class="cp-inner"><a data-site="1" href="/kenkyu/gakujutsu/index.html">学術出版物</a></div></li>
+  </ul>
+  <ul class="ob-topResearch__bottom">
+    <li class="ob-topBtn"><div class="cp-inner"><a data-site="1" href="/kahakuscope/column.html">研究室コラム</a></div></li>
+    
+  </ul>
+</div></div></section><section class="ob-topBg ob-topBg--other" id="other"><div class="ob-topBg__inner"><div class="ob-top2col"><div class="ob-top2col__item " data-style-code="907-d9fd1e4b-6cac-46c4-85b9-387334816f43">
+  <h4 class="ob-top2col__top"><div class="cp-inner"><a data-id="" data-site="3" data-type="" href="https://tbg.kahaku.go.jp/index.html" target="">筑波実験植物園</a></div></h4>
+  <div class="ob-top2col__bottom">
+    <div class="ob-top2col__img"><div class="cp-inner"><img src="/albums/907/abm00008322.webp" data-no-resize="true" loading="lazy" class="is-alt-original" alt=""></div></div>
+    <div class="ob-top2col__txt"><div class="cp-inner"><p class="cp-paragraph" style="">自然の景観と植物多様性を凝縮した約14万㎡の園内には、中部日本等の植物が屋外に植栽され、世界の熱帯や乾燥地、熱帯降雨林などの代表な植物を植栽しています。</p></div></div>
+  </div>
+</div><div class="ob-top2col__item " data-style-code="907-c149aec0-0d4c-47fc-9be6-8c0a554d7b47">
+  <h4 class="ob-top2col__top"><div class="cp-inner"><a data-id="" data-site="4" data-type="" href="https://ins.kahaku.go.jp/index.html" target="">附属自然教育園</a></div></h4>
+  <div class="ob-top2col__bottom">
+    <div class="ob-top2col__img"><div class="cp-inner"><img src="/albums/907/abm00008323.webp" loading="lazy" data-no-resize="true" alt="" class="is-alt-original"></div></div>
+    <div class="ob-top2col__txt"><div class="cp-inner"><p class="cp-paragraph" style="">大都市「東京」の中心部にあって今なお豊かな自然が残る、都会の中のオアシスともいえる貴重な森林緑地です。自然に親しみ、四季折々に変化する生物の姿や風景を楽しむことができます。</p></div></div>
+  </div>
+</div></div><h4 class="ob-topSponserHeadingLarge " data-style-code="907-7f0540ed-9e8f-4fc9-82e0-4b55cec8f936"><div class="cp-inner">賛助会員・寄付会員</div></h4><h5 class="ob-topSponserHeadingSmall " data-style-code="907-518e0ee6-c126-42f9-968f-bb68024aebd1"><div class="cp-inner">プラチナ会員</div></h5><ul class="ob-topSponser" role="list"><li class="ob-topSponser__item " data-style-code="907-9121ab18-4617-490a-b98a-6532a9cddb26"><div class="cp-inner"><a class="img-wrap-link" data-id="" data-type="" href="https://www.docomo.ne.jp/" target="_blank"><img src="/albums/907/abm00008308.webp" data-no-resize="true" loading="lazy" alt="NTT docomo"><span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></li></ul><h5 class="ob-topSponserHeadingSmall " data-style-code="907-b49b660f-99d4-4751-ad7f-a3ded9880e73"><div class="cp-inner">ゴールド会員</div></h5><ul class="ob-topSponser" role="list"><li class="ob-topSponser__item " data-style-code="907-7d061809-35da-47c6-b124-2385ad6bff0c"><div class="cp-inner"><a class="img-wrap-link" data-id="" data-type="" href="http://www.seiyoken.co.jp/" target="_blank"><img src="/albums/907/abm00008317.webp" data-no-resize="true" loading="lazy" alt="上野精養軒"><span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></li><li class="ob-topSponser__item " data-style-code="907-f632bad0-802f-48e3-b073-6a37eec83dd6"><div class="cp-inner"><a class="img-wrap-link" data-id="" data-type="" href="http://www.colorata.co.jp/" target="_blank"><img src="/albums/907/abm00008310.webp" data-no-resize="true" loading="lazy" alt="カロラータ株式会社"><span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></li><li class="ob-topSponser__item " data-style-code="907-c956e47e-8cd9-4bab-821e-e04b9f597f6d"><div class="cp-inner"><a class="img-wrap-link" data-id="" data-type="" href="https://www.ikari.co.jp/" target="_blank"><img src="/albums/907/abm00008318.webp" data-no-resize="true" loading="lazy" alt="イカリ消毒株式会社"><span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></li><li class="ob-topSponser__item " data-style-code="907-25e2a042-d3de-41b9-be6c-56cc4b6541d0"><div class="cp-inner"><a class="img-wrap-link" data-id="" data-type="" href="http://www.asahi.com/" target="_blank"><img src="/albums/907/abm00008321.webp" data-no-resize="true" loading="lazy" alt="朝日新聞"><span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></li><li class="ob-topSponser__item " data-style-code="907-17be80b1-3a26-4869-9a18-1a3c06793f30"><div class="cp-inner"><a class="img-wrap-link" data-id="" data-type="" href="http://www.zenkashin.org/" target="_blank"><img src="/albums/907/abm00008315.webp" data-no-resize="true" loading="lazy" alt="一般財団法人全国科学博物館振興財団"><span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></li><li class="ob-topSponser__item " data-style-code="907-1eed33a4-025c-41dc-b37b-dbcbe1ef74c1"><div class="cp-inner"><a class="img-wrap-link" data-id="" data-type="" href="http://www.nichinoken.co.jp/" target="_blank"><img src="/albums/907/abm00008319.webp" data-no-resize="true" loading="lazy" alt="日能研"><span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></li><li class="ob-topSponser__item " data-style-code="907-67e20a71-9f32-450e-88c8-41641a3aac25"><div class="cp-inner"><a class="img-wrap-link" data-id="" data-type="" href="https://www.toray-eng.co.jp/" target="_blank"><img src="/albums/907/abm00008309.webp" data-no-resize="true" loading="lazy" alt="TORAY 東レエンジニアリング株式会社"><span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></li><li class="ob-topSponser__item " data-style-code="907-8cc18580-6bd9-43cc-b212-108fc49b286d"><div class="cp-inner"><a class="img-wrap-link" data-id="" data-type="" href="https://www.shimadzu.co.jp/" target="_blank"><img src="/albums/907/abm00008311.webp" data-no-resize="true" loading="lazy" alt="SHIMADZU Excellence in Sience"><span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></li><li class="ob-topSponser__item " data-style-code="907-e04238c5-c2f7-41d7-8c50-8a7d581b721e"><div class="cp-inner"><a class="img-wrap-link" data-id="" data-type="" href="https://www.jtsnet.co.jp/" target="_blank"><img src="/albums/907/abm00008312.webp" data-no-resize="true" loading="lazy" alt="ジャパンテクニカルソフトウェア"><span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></li><li class="ob-topSponser__item " data-style-code="907-7b7808ed-5b7e-429a-9366-3cddf9f701d3"><div class="cp-inner"><a class="img-wrap-link" data-id="" data-type="" href="https://senmonkyouiku.co.jp/" target="_blank"><img src="/albums/907/abm00008316.webp" data-no-resize="true" loading="lazy" alt="専門教育出版"><span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></li><li class="ob-topSponser__item " data-style-code="907-c7b81b3f-e0f4-48c5-82bf-41478f994bd3"><div class="cp-inner"><a class="img-wrap-link" data-link-type="outerlink" data-outer-link="https://www.8080.co.jp/" href="https://www.8080.co.jp/" target="_blank"><img src="/albums/907/abm00022128.webp" data-no-resize="true" loading="lazy" alt="ハチオウ"><span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></li><li class="ob-topSponser__item " data-style-code="907-f2cc6e79-d4c4-44db-81e0-ec79e86a778b"><div class="cp-inner"><a class="img-wrap-link" data-link-type="outerlink" data-outer-link="https://www.unisis.co.jp/" href="https://www.unisis.co.jp/" target="_blank"><img src="/albums/907/abm00024102.webp" data-no-resize="true" loading="lazy" alt="株式会社ユニシス_リサイズ"><span class="visually-hidden">（リンクを新しいタブで開きます）</span></a></div></li></ul></div></section></div>
+  </main>
+  <base-footer folder-active="[1]" page-active="907"></base-footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.8.4/axios.min.js" integrity="sha512-2A1+/TAny5loNGk3RBbk11FwoKXYOMfAK6R7r4CpQH7Luz4pezqEGcfphoNzB7SM4dixUoJsKkBsB6kg+dNE2g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.js" integrity="sha512-h5Vv+n+z0eRnlJoUlWMZ4PLQv4JfaCVtgU9TtRjNYuNltS5QCqi4D4eZn4UkzZZuG2p4VBz3YIlsB7A2NVrbww==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script type="text/javascript">document.write('<script data-devline="721" src="/libraries/js/basic/plugins.js?var=' + (new Date()).getDate() + '"><\/script>')</script>
+  <script type="text/javascript">document.write('<script data-devline="721" src="/libraries/js/basic/components.js?var=' + (new Date()).getDate() + '"><\/script>')</script>
+  <script type="text/javascript">document.write('<script data-devline="721" src="/libraries/js/basic/common.js?var=' + (new Date()).getDate() + '"><\/script>')</script>
+  <script type="text/javascript">document.write('<script data-devline="721" src="/libraries/js/basic/add.js?var=' + (new Date()).getDate() + '"><\/script>')</script>
+  <script type="text/javascript">document.write('<script data-devline="721" src="/libraries/js/kahaku/utility.js?var=' + (new Date()).getDate() + '"><\/script>')</script>
+  
+<script>
+var globalMakeEvent = function(eventName) {
+  var globalUserAgent = window.navigator.userAgent.toLowerCase();
+  var globalIsIE = false;
+  if(globalUserAgent.indexOf('msie') != -1 || globalUserAgent.indexOf('trident') != -1) {
+     globalIsIE = true;
+  }
+  if(globalIsIE) {
+    var evt = document.createEvent('Event');
+    evt.initEvent(eventName, true, false);
+    return evt;
+  }
+  return new Event(eventName);
+};
+var globalFireEvent = function(dom, eventObj) {
+  dom.dispatchEvent(eventObj);
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/riot@3.13/riot+compiler.min.js" integrity="sha384-mXjekGys9jzj1A5SIL5joBJGTizblwWQoSktP3YyJfaLOz+a/XQBVDQCHjQVNb2h" crossorigin="anonymous"></script>
+<script src="https://www.promisejs.org/polyfills/promise-7.0.4.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.19.2/axios.min.js" integrity="sha384-3zW4Ss6nBzDaj/vvjP2Qwu5xaWAzOgTSccYj0DfBO/5tDzQksJa+tWrYMlYPM00u" crossorigin="anonymous"></script>
+<script type="text/javascript">document.write('<script data-devline="638" src="/libraries/component/base/header.js?var=' + (new Date()).getDate() + '" type="riot/tag"><\/script>')</script><script type="text/javascript">document.write('<script data-devline="638" src="/libraries/component/base/footer.js?var=' + (new Date()).getDate() + '" type="riot/tag"><\/script>')</script><script id="riotMount">riot.mount('*')</script><style id="pcStyle"></style><style media="screen and (max-width: 1023px)" id="spStyle"></style><script id="_CP_RECOMMEND_JS">var cpRecommends = [];
+var isNews = false;
+async function cpRecommendFetchJson(url) {
+    try {
+        const response = await fetch(url);
+        if (!response.ok) throw new Error('Network response was not ok');
+        return await response.json();
+    } catch (error) {
+        console.error('Fetch error:', error);
+        return null;
+    }
+}
+
+function cpRecommendZeroPad(number, length) {
+    return String(number).padStart(length, '0');
+}
+
+async function generateUniqueRecommendationHtml() {
+    const container = document.querySelectorAll('.cp-recommend-links__wrap');
+
+    if (container.length === 0) {
+        return;
+    }
+
+    let htmlContent = [];
+
+    for (const recommend of cpRecommends) {
+        let html = '';
+        let targetType = recommend.targetType == '1' ? '_blank' : '';
+
+        if (recommend.linkType === "0") {
+            if (recommend.innerLinkContentsId !== 0) {
+                const contents = await cpRecommendFetchJson(`${recommend.siteUrl}contents_flat.json`);
+                if (contents) {
+                    const matchedContent = contents.find(content => content.cmsContentsId === recommend.innerLinkContentsId);
+                    if (matchedContent) {
+                        const { thumbnailFileName, thumbnailAltText } = matchedContent;
+                        let thumbHtml = "";
+                        if(thumbnailFileName != null) {
+                          thumbHtml = `<span class="cp-recommend-links__thumb"><img alt="${thumbnailAltText}" src="${recommend.siteUrl}albums/thumbnails/${thumbnailFileName}" /></span>`;
+                        } else {
+                          thumbHtml = `<span class="cp-recommend-links__thumb is-no-img"></span>`;
+                        }
+                        let host = URL.canParse(recommend.siteUrl) ? new URL(recommend.siteUrl).host : "";
+                        html = `<div class="cp-recommend-links__item is-content"><a target="${targetType}" href="${recommend.linkUrl}">${thumbHtml}<span class="cp-recommend-links__title"><span class="cp-recommend-links__title-inner">${recommend.linkName}</span><span class="cp-recommend-links__host">${host}</span></span></a></div>`;
+                    }
+                }
+            }
+            if (recommend.innerLinkNewsId !== 0) {
+                const paddedNewsId = `nid${cpRecommendZeroPad(recommend.innerLinkNewsId, 8)}`;
+                const news = await cpRecommendFetchJson(`${recommend.siteUrl}json/${paddedNewsId}.json`);
+                if (news && news.cms_news_id === recommend.innerLinkNewsId) {
+                    const { title,thumbnail_file_name, thumbnail_alt_text } = news;
+                    let thumbHtml = "";
+                    let newsTitle = title;
+                    if(thumbnail_file_name != null) {
+                      thumbHtml = `<span class="cp-recommend-links__thumb"><img alt="${thumbnail_alt_text}" src="${recommend.siteUrl}${recommend.newsImgPath}${thumbnail_file_name}" /></span>`;
+                    } else {
+                      thumbHtml = `<span class="cp-recommend-links__thumb is-no-img"></span>`;
+                    }
+                    let host = URL.canParse(recommend.siteUrl) ? new URL(recommend.siteUrl).host : "";
+                    html = `<div class="cp-recommend-links__item is-news"><a target="${targetType}" href="${recommend.linkUrl}">${thumbHtml}<span class="cp-recommend-links__title"><span class="cp-recommend-links__title-inner">${newsTitle}</span><span class="cp-recommend-links__host">${host}</span></span></a></div>`;
+                }
+            }
+        }
+
+        else if (recommend.linkType === "1") {
+            let host = URL.canParse(recommend.linkUrl) ? new URL(recommend.linkUrl).host : "";
+            html = `<div class="cp-recommend-links__item is-outer-link"><a target="${targetType}" href="${recommend.linkUrl}"><span class="cp-recommend-links__title"><span class="cp-recommend-links__title-inner">${recommend.linkName}</span><span class="cp-recommend-links__host">${host}</span></span></a></div>`;
+        }
+
+        else if (recommend.linkType === "2") {
+            try {
+                const response = await fetch(recommend.linkUrl, { method: 'HEAD' });
+                if (response.status === 200) {
+                    let host = URL.canParse(recommend.linkUrl) ? new URL(recommend.linkUrl).host : "";
+                    html = `<div class="cp-recommend-links__item is-attachment"><a target="${targetType}" href="${recommend.linkUrl}"><span class="cp-recommend-links__title"><span class="cp-recommend-links__title-inner">${recommend.linkName}</span><span class="cp-recommend-links__host">${host}</span></span></a></div>`;
+                }
+            } catch (error) {
+                console.error('Error fetching external URL:', error);
+            }
+        }
+
+        if (html) {
+            htmlContent.push(html);
+        }
+    }
+
+    container.forEach((wrap, index) => {
+        wrap.innerHTML = htmlContent.join('');
+    });
+}
+generateUniqueRecommendationHtml();
+</script><script id="_CP_RELATE_JS">async function cpRelateLinksFetchJson(url) {
+    try {
+        const response = await fetch(url);
+        if (!response.ok) throw new Error('Network response was not ok');
+        return await response.json();
+    } catch (error) {
+        console.error('Fetch error:', error);
+        return null;
+    }
+}
+async function generateUniqueRelateLinksHtml() {
+  const container = document.querySelectorAll('.cp-relate-links__wrap');
+  if(container.length == 0){
+    return;
+  }
+  const contentsId = 907;
+  const parentContentsId = 1;
+  const url = "https://www.kahaku.go.jp/";
+  const contents = await cpRelateLinksFetchJson(`${url}contents_flat.json`);
+  if (contents) {
+    const matchedContents = contents.filter(content => content.parentContentsId === parentContentsId && content.cmsContentsId != contentsId);
+    if(matchedContents && matchedContents.length > 0) {
+      let htmlContent = [];
+      matchedContents.forEach((content, index) => {
+        let html = '';
+        let { cmsContentsId, name, dirpath, filename, targetType, thumbnailFileName, thumbnailAltText, contentsType } = content;
+        if(contentsType == "0") {
+          const matchedChildContents = contents.filter(sub => sub.parentContentsId === cmsContentsId && sub.contentsType != "0");
+          if(matchedChildContents) {
+              cmsContentsId = matchedChildContents[0].cmsContentsId,
+              name = matchedChildContents[0].name,
+              dirpath = matchedChildContents[0].dirpath,
+              filename = matchedChildContents[0].filename,
+              targetType = matchedChildContents[0].targetType,
+              thumbnailFileName = matchedChildContents[0].thumbnailFileName,
+              thumbnailAltText = matchedChildContents[0].thumbnailAltText,
+              contentsType = matchedChildContents[0].contentsType;
+          }
+        }
+        let thumbHtml = "";
+        let thisFileName = filename ? filename : "";
+        let thisUrl = url + dirpath.replace('/root/','') + thisFileName;
+        let thisTargetType = targetType != null && targetType == "1" ? "_blank" : "";
+        if(thumbnailFileName != null) {
+          thumbHtml = `<span class="cp-relate-links__thumb"><img alt="${thumbnailAltText}" src="${url}albums/thumbnails/${thumbnailFileName}" /></span>`;
+        } else {
+          thumbHtml = `<span class="cp-relate-links__thumb is-no-img"></span>`;
+        }
+        html = `<div class="cp-relate-links__item" data-id="${cmsContentsId}" data-dir="${dirpath.replace('/root','')}" data-filename="${filename}" data-contents-type="${contentsType}"><a target="${thisTargetType}" href="${thisUrl}">${thumbHtml}<span class="cp-relate-links__title"><span class="cp-relate-links__title-inner">${name}</span></span></a></div>`;
+        if (html) {
+            htmlContent.push(html);
+        }
+      });
+      container.forEach((wrap, index) => {
+          wrap.innerHTML = htmlContent.join('');
+      });
+    }
+  }
+}
+generateUniqueRelateLinksHtml();
+</script></body>
+</html>

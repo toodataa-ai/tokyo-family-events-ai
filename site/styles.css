@@ -854,3 +854,13 @@ body[data-season="winter"] .site-hero{background-position:center 47%}
 .visit-failed{background:#fdeaea;color:#a12727;border-color:#f0bcbc}
 .visit-none{background:#f0f2f5;color:#5c6672;border-color:#dde1e6}
 @media (prefers-color-scheme:dark){.visit-read{background:#16301f;color:#8fd3a6;border-color:#2c5a3b}.visit-nobody{background:#38290b;color:#f0c36b;border-color:#6b5217}.visit-failed{background:#3a1717;color:#f19a9a;border-color:#6e2c2c}.visit-none{background:#23282e;color:#a7b0ba;border-color:#3a424b}}
+/* 近所の小さな催しをたたむ（2026-12-15） */
+.grid>.local-fold{grid-column:1/-1;margin-top:10px;background:#f8fafc;border:1px dashed #b8c3cf;border-radius:12px;padding:0}
+.local-fold-summary{cursor:pointer;list-style:none;padding:13px 14px;display:flex;flex-direction:column;gap:3px}
+.local-fold-summary::-webkit-details-marker{display:none}
+.local-fold-title{font-weight:700;color:var(--navy);font-size:14px}
+.local-fold-title::before{content:"＋ ";}
+.local-fold[open] .local-fold-title::before{content:"− ";}
+.local-fold-note{font-size:11.5px;color:var(--sub)}
+.local-fold-list{display:grid;grid-template-columns:1fr;gap:8px;padding:0 10px 12px}
+.local-fold .when-open{display:none}.local-fold[open] .when-open{display:inline}.local-fold[open] .when-closed{display:none}

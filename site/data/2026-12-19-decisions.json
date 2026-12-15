@@ -4,13 +4,15 @@
   "generated": "2026-11-16",
   "migration_incomplete": false,
   "summary": {
-    "candidate_total": 249,
-    "published": 246,
-    "excluded": 0,
+    "candidate_total": 251,
+    "published": 247,
+    "excluded": 1,
     "duplicate": 3,
     "hard_excluded": 0,
-    "soft_excluded": 0,
-    "reason_counts": {}
+    "soft_excluded": 1,
+    "reason_counts": {
+      "reservation_unavailable": 1
+    }
   },
   "decisions": [
     {
@@ -17677,12 +17679,12 @@
       "candidate_id": "verified-20261219-tachikawa-bosaikan-xmas",
       "name": "立川防災館 クリスマスコンサート＆サンタクロースイベント",
       "ward": "立川市",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "B",
-        "overall": "B",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "家族単位で申し込む音楽演奏とサンタのゲームがある防災館のクリスマス行事（12/19）",
+        "reason": "公式ページで12/19のクリスマスコンサート＆サンタクロースイベントは「予約が定員となりましたので受付を終了」と確認したため取り下げた（利用者指定の受付終了の取り下げ）。",
         "axes": {
           "child_target": {
             "grade": "B",
@@ -17709,8 +17711,8 @@
             "reason": "金額の記載がない"
           },
           "reservation": {
-            "grade": "B",
-            "reason": "要予約で定員あり"
+            "grade": "D",
+            "reason": "予約は定員で受付終了（公式ページ、2026-12-15確認）。"
           },
           "family_value": {
             "grade": "A",
@@ -17793,24 +17795,24 @@
         "child_activity_confirmed"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "reservation_unavailable"
       ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "family_value_high"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "家族単位で申し込む音楽演奏とサンタのゲームがある防災館のクリスマス行事（12/19）"
+        "公式ページで12/19のクリスマスコンサート＆サンタクロースイベントは「予約が定員となりましたので受付を終了」と確認したため取り下げた（利用者指定の受付終了の取り下げ）。"
       ],
       "evidence": [
         {
-          "url": "https://www.tfd.metro.tokyo.lg.jp/taiken/tachikawa/",
-          "basis": "2026-11-30 official individual event page (HTTP200); 23 ward completeness not asserted"
+          "url": "https://www.tfd.metro.tokyo.lg.jp/taiken/tachikawa/20240201_00012.html",
+          "kind": "official_event_page",
+          "checked_at": "2026-12-15"
         }
       ],
-      "override_reason": "",
       "discovery_sources": [
         {
           "channel": "ai_cross",
@@ -33282,6 +33284,300 @@
           "channel": "ai_cross",
           "kind": "ai_cross_search",
           "url": "https://yomiuriland.co.jp/news/wp-content/uploads/2026/11/20261105_release.pdf"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20261219-shirotan-nonbiri-exhibition",
+      "name": "TVアニメ『しろたん』放送記念 のんびりふわふわ展（東京スカイツリータウン）",
+      "ward": "墨田区",
+      "decision": "published",
+      "family_fit": {
+        "grade": "B",
+        "overall": "B",
+        "rubric_version": "family-fit-v2",
+        "reason": "キャラクターの世界を親子で楽しめる展示。TVアニメ『しろたん』放送記念 のんびりふわふわ展（東京スカイツリータウン）（12/19・20）",
+        "axes": {
+          "child_target": {
+            "grade": "B",
+            "reason": "子ども限定ではないキャラクター展"
+          },
+          "interactivity": {
+            "grade": "B",
+            "reason": "展示を見て写真を撮る"
+          },
+          "age_fit": {
+            "grade": "A",
+            "reason": "年齢制限の記載はない"
+          },
+          "stay_flexibility": {
+            "grade": "A",
+            "reason": "自分のペースで見られる"
+          },
+          "burden": {
+            "grade": "A",
+            "reason": "屋内・駅直結の施設"
+          },
+          "cost": {
+            "grade": "B",
+            "reason": "大人1,500円、小学生以下無料"
+          },
+          "reservation": {
+            "grade": "A",
+            "reason": "予約の記載はない"
+          },
+          "family_value": {
+            "grade": "A",
+            "reason": "買い物や水族館と合わせて楽しめる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-15",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "all_ages",
+          "child_activity_confirmed": true,
+          "strengths": [
+            "小学生以下は無料で屋内で楽しめる"
+          ],
+          "limitations": [
+            "開場時間は公式サイトに記載がなく、来場前の確認が必要"
+          ],
+          "grade_comparison": "総合B（12/19・20・TVアニメ『しろたん』放送記念 のんびりふわふわ展（東京スカイツリータウン））：小学生以下は無料で屋内で楽しめる。注意点：開場時間は公式サイトに記載がなく、来場前の確認が必要。",
+          "unsupported_axes": [],
+          "evidence": [
+            {
+              "url": "https://sirotan-nonbiri-fuwafuwa.com/",
+              "quote": "会期2026年12月19日(土)-2027年1月19日(火)",
+              "checked_at": "2026-12-15",
+              "sha256": "169d1850c896527248018d82c002b19c24fb1f21bbd26340a9c4e88e9cbf1991",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-15にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://sirotan-nonbiri-fuwafuwa.com/",
+              "quote": "会場東京スカイツリータワーヤード1FSKYTREESPACE",
+              "checked_at": "2026-12-15",
+              "sha256": "a164bcd3930e7fca10f8fc22cce19c34c1306f6496ab4190626e46710a89427e",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-15にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://sirotan-nonbiri-fuwafuwa.com/",
+              "quote": "フォトスポットで記念写真をどうぞ！",
+              "checked_at": "2026-12-15",
+              "sha256": "36ec62719f544f2906d030dd05f7aea60c4aa114fab73bef13f847f4dffc175c",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-15にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://sirotan-nonbiri-fuwafuwa.com/tickets.html",
+              "quote": "一般チケット¥1,500（税込）",
+              "checked_at": "2026-12-15",
+              "sha256": "02ea03c506373058a68236887cf4e1de33082c8799b273e2899efadde8b63f9c",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-15にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。"
+            },
+            {
+              "url": "https://sirotan-nonbiri-fuwafuwa.com/tickets.html",
+              "quote": "【入場特典】空色しろたん小学生以下無料",
+              "checked_at": "2026-12-15",
+              "sha256": "0dd16da51069a8aac2c1acdc7f2c770b26b6b868e7197c79d3e81b35d552a2fe",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-15にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed",
+        "child_activity_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "キャラクターの世界を親子で楽しめる展示。TVアニメ『しろたん』放送記念 のんびりふわふわ展（東京スカイツリータウン）（12/19・20）"
+      ],
+      "evidence": [
+        {
+          "url": "https://sirotan-nonbiri-fuwafuwa.com/",
+          "basis": "2026-12-15 official page or organizer-issued press release (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://sirotan-nonbiri-fuwafuwa.com/"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20261219-sumida-aquarium-kurage-dive",
+      "name": "すみだ水族館 冬季限定イベント「Let's KURAGE DIVE!」",
+      "ward": "墨田区",
+      "decision": "published",
+      "family_fit": {
+        "grade": "B",
+        "overall": "B",
+        "rubric_version": "family-fit-v2",
+        "reason": "光と音のクラゲ展示を親子で楽しめる。すみだ水族館 冬季限定イベント「Let's KURAGE DIVE!」（12/19・20）",
+        "axes": {
+          "child_target": {
+            "grade": "B",
+            "reason": "子ども限定ではない水族館の企画"
+          },
+          "interactivity": {
+            "grade": "B",
+            "reason": "見て学べるハンズオン展示がある"
+          },
+          "age_fit": {
+            "grade": "A",
+            "reason": "年齢制限の記載はない"
+          },
+          "stay_flexibility": {
+            "grade": "A",
+            "reason": "営業時間内は自分のペースで見られる"
+          },
+          "burden": {
+            "grade": "A",
+            "reason": "屋内で雨や寒さに左右されない"
+          },
+          "cost": {
+            "grade": "B",
+            "reason": "中・小学生1,400円、幼児900円"
+          },
+          "reservation": {
+            "grade": "A",
+            "reason": "予約の記載はない"
+          },
+          "family_value": {
+            "grade": "A",
+            "reason": "生きものと光の演出を一度に楽しめる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-15",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "all_ages",
+          "child_activity_confirmed": true,
+          "strengths": [
+            "屋内で寒い日も楽しめ、体験型の展示がある"
+          ],
+          "limitations": [
+            "入場料がかかり、営業時間は日により異なる"
+          ],
+          "grade_comparison": "総合B（12/19・20・すみだ水族館 冬季限定イベント「Let's KURAGE DIVE!」）：屋内で寒い日も楽しめ、体験型の展示がある。注意点：入場料がかかり、営業時間は日により異なる。",
+          "unsupported_axes": [],
+          "evidence": [
+            {
+              "url": "https://www.sumida-aquarium.com/news/s_20261214/",
+              "quote": "期間：2026年12月18日（金）～2027年2月24日（水）",
+              "checked_at": "2026-12-15",
+              "sha256": "b0cb1002ae22e982eb01530edf42311c87e069575000696f8a11126dcf3b82de",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-15にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.sumida-aquarium.com/news/s_20261214/",
+              "quote": "高さ約2mの大型クラゲモニュメント",
+              "checked_at": "2026-12-15",
+              "sha256": "1194f5d407812a51ba548ca261efdd908b4491220e9997bfae39c140c626c551",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-15にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.sumida-aquarium.com/news/s_20261214/",
+              "quote": "約5,000枚の鏡で囲まれた全長約50mのスロープ「万華鏡トンネル」",
+              "checked_at": "2026-12-15",
+              "sha256": "9377477439a37278ef81e709af32a54f920f1acca2c79831b7c94e259a571276",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-15にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://www.sumida-aquarium.com/about/price/",
+              "quote": "大人2,700円6,000円",
+              "checked_at": "2026-12-15",
+              "sha256": "1932be75f1c1a29a8f86310743311369b293a785b98559bf436fbe50427465d1",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-15にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。"
+            },
+            {
+              "url": "https://www.sumida-aquarium.com/about/price/",
+              "quote": "中・小学生1,400円3,100円",
+              "checked_at": "2026-12-15",
+              "sha256": "46c17aa218590f9ca6121ebbcc695acd2accff831fb5f848f1b5acb1ad1d53f9",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-15にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。"
+            },
+            {
+              "url": "https://www.sumida-aquarium.com/about/price/",
+              "quote": "幼児（3歳以上）900円2,000円",
+              "checked_at": "2026-12-15",
+              "sha256": "1817d93a4d4337d2c72d8dde7fb46a6afb0355383ff5d2a08adb8a4630e723ba",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-15にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed",
+        "child_activity_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "光と音のクラゲ展示を親子で楽しめる。すみだ水族館 冬季限定イベント「Let's KURAGE DIVE!」（12/19・20）"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.sumida-aquarium.com/news/s_20261214/",
+          "basis": "2026-12-15 official page or organizer-issued press release (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://www.sumida-aquarium.com/news/s_20261214/"
         }
       ]
     }

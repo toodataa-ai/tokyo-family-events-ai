@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ja">
+	<head>
+		<meta charset="utf-8"/>
+		<meta content="width=device-width, initial-scale=1" name="viewport"/>
+		<script>
+			(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+			new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+			j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+			'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+			})(window,document,'script','dataLayer','GTM-N3JGJ95');
+		</script>
+		<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script> -->
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/scrollify/1.0.21/jquery.scrollify.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+		<script src="/jewellumination/js/script.js"></script>
+		<script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js"></script>
+		<script src="//cdn.jsdelivr.net/npm/gsap@3.7.0/dist/ScrollTrigger.min.js"></script>
+		<script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollToPlugin3.min.js"></script>
+		<link href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" rel="stylesheet"/>
+		<link href="/jewellumination/css/style.css" rel="stylesheet"/>
+		<link href="/jewellumination/css/style_add.css" rel="stylesheet"/>
+		<title>噴水ショー | ジュエルミネーション | よみうりランド</title>
+	</head>
+	<body id="top">
+		<div class="jw-layout">
+			<div class="jw-layout__movie">
+				<video autoplay="" loop="" muted="" playsinline="" poster="/jewellumination/images/common/bg-image.jpg">
+					<source src="/jewellumination/images/common/bg.mp4" type="video/mp4"/>
+				</video>
+			</div>
+
+			<nav class="jw-layout__nav">
+				<div class="jw-navigation">
+					<div class="jw-navigation__header">
+						<a class="jw-navigation__logo" href="/jewellumination/">
+							<img alt="" src="/jewellumination/images/common/logo.png"/>
+						</a>
+						<!--チケットボタン追加　sp　2023.11.20-->
+						<a class="btn_ticket middle" href="https://land-ticket.yomiuriland.com/ticket">
+							<img alt="" src="/jewellumination/images/common/btn_ticket.png"/>
+						</a>
+						<a class="btn_ticket sp" href="https://land-ticket.yomiuriland.com/ticket">
+							<img alt="" src="/jewellumination/images/common/btn_ticket_sp.png"/>
+						</a>
+						<button :aria-expanded="menuIsOpen" class="jw-navigation__button" type="button">
+							<span class="jw-navigation__buttonLine">
+							</span>
+							<span class="jw-navigation__buttonLine">
+							</span>
+						</button>
+					</div>
+					<div :class="menuIsOpen ? '--isOpen' : ''" class="jw-navigation__navigation">
+						<ul class="jw-navigation__listMain">
+							<li class="jw-navigation__listMainItem">
+								<a class="jw-navigation__listLink" href="https://www.yomiuriland.com/charge/">
+									<div class="jw-navigation__listIcon"><img alt="" src="/jewellumination/images/common/menuIcon/charge.svg"/></div>
+									<span class="jw-navigation__listText">料金・チケット</span>
+									<div class="jw-navigation__listArrow"><img alt="" src="/jewellumination/images/common/arrow.svg"/></div>
+								</a>
+							</li>
+							<li class="jw-navigation__listMainItem">
+								<a class="jw-navigation__listLink" href="https://www.yomiuriland.com/information/">
+									<div class="jw-navigation__listIcon"><img alt="" src="/jewellumination/images/common/menuIcon/information.svg"/></div>
+									<span class="jw-navigation__listText">営業時間・カレンダー</span>
+									<div class="jw-navigation__listArrow"><img alt="" src="/jewellumination/images/common/arrow.svg"/></div>
+								</a>
+							</li>
+							<li class="jw-navigation__listMainItem">
+								<a class="jw-navigation__listLink" href="/jewellumination/area/">
+									<div class="jw-navigation__listIcon"><img alt="" src="/jewellumination/images/common/menuIcon/jewell1.svg"/></div>
+									<span class="jw-navigation__listText">スペシャルスポット</span>
+									<div class="jw-navigation__listArrow"><img alt="" src="/jewellumination/images/common/arrow.svg"/></div>
+								</a>
+							</li>
+							<li class="jw-navigation__listMainItem">
+								<a class="jw-navigation__listLink" href="/jewellumination/enjoy/">
+									<div class="jw-navigation__listIcon"><img alt="" src="/jewellumination/images/common/menuIcon/wheel.svg"/></div>
+									<span class="jw-navigation__listText">楽しみ方</span>
+									<div class="jw-navigation__listArrow"><img alt="" src="/jewellumination/images/common/arrow.svg"/></div>
+								</a>
+							</li>
+							<li class="jw-navigation__listMainItem">
+								<a class="jw-navigation__listLink --isCurrent" href="/jewellumination/fountain/">
+									<div class="jw-navigation__listIcon"><img alt="" src="/jewellumination/images/common/menuIcon/fountain.svg"/></div>
+									<span class="jw-navigation__listText">噴水ショー</span>
+									<div class="jw-navigation__listArrow"><img alt="" src="/jewellumination/images/common/arrow.svg"/></div>
+								</a>
+							</li>
+							<li class="jw-navigation__listMainItem">
+								<a class="jw-navigation__listLink" href="/jewellumination/event/">
+									<div class="jw-navigation__listIcon"><img alt="" src="/jewellumination/images/common/menuIcon/baloon.svg"/></div>
+									<span class="jw-navigation__listText">イベント</span>
+									<div class="jw-navigation__listArrow"><img alt="" src="/jewellumination/images/common/arrow.svg"/></div>
+								</a>
+							</li>
+							<li class="jw-navigation__listMainItem">
+								<a class="jw-navigation__listLink" href="/jewellumination/food/">
+									<div class="jw-navigation__listIcon"><img alt="" src="/jewellumination/images/common/menuIcon/drink.svg"/></div>
+									<span class="jw-navigation__listText">フード・グッズ</span>
+									<div class="jw-navigation__listArrow"><img alt="" src="/jewellumination/images/common/arrow.svg"/></div>
+								</a>
+							</li>
+							<li class="jw-navigation__listMainItem">
+								<a class="jw-navigation__listLink" href="/jewellumination/think_about/">
+									<div class="jw-navigation__listIcon"><img alt="" src="/jewellumination/images/common/menuIcon/jewell2.svg"/></div>
+									<span class="jw-navigation__listText">ジュエルミネーションとは</span>
+									<div class="jw-navigation__listArrow"><img alt="" src="/jewellumination/images/common/arrow.svg"/></div>
+								</a>
+							</li>
+							<li class="jw-navigation__listMainItem">
+								<a class="jw-navigation__listLink" href="/jewellumination/motoko_ishii/">
+									<div class="jw-navigation__listIcon"><img alt="" src="/jewellumination/images/common/menuIcon/jewell3.svg"/></div>
+									<span class="jw-navigation__listText">照明デザイナー石井幹子</span>
+									<div class="jw-navigation__listArrow"><img alt="" src="/jewellumination/images/common/arrow.svg"/></div>
+								</a>
+							</li>
+						</ul>
+						<ul class="jw-navigation__listSub">
+							<li class="jw-navigation__listSubItem">
+								<a class="jw-navigation__listLink" href="https://platinumaps.jp/d/yomiuriland?gm=148&amp;floor=G&amp;mt=21" rel="noopener noreferrer" target="_blank">
+									<span class="jw-navigation__listText">園内マップ</span>
+									<div class="jw-navigation__listArrow"><img alt="" src="/jewellumination/images/common/arrow.svg"/></div>
+								</a>
+							</li>
+							<li class="jw-navigation__listSubItem">
+								<a class="jw-navigation__listLink" href="https://yldfaq.yomiuri.co.jp/">
+									<span class="jw-navigation__listText">よくある質問</span>
+									<div class="jw-navigation__listArrow"><img alt="" src="/jewellumination/images/common/arrow.svg"/></div>
+								</a>
+							</li>
+						</ul>
+						<!--チケットボタン追加　サイド　2023.11.20-->
+						<div class="jw-navigation__banner pc">
+							<a href="https://land-ticket.yomiuriland.com/ticket" target="_blank">
+								<img alt="" src="/jewellumination/images/common/btn_ticket.png" width="95%"/>
+							</a>
+						</div>
+						<div class="jw-navigation__banner">
+							<a href="/yomilanclub/" target="_blank">
+								<img alt="" src="/jewellumination/images/common/banner.png"/>
+							</a>
+						</div>
+						<div class="jw-navigation__languageSwitch" id="target">
+							<select class="jw-navigation__languageSwitchSelect">
+								<option>Languages（言語切替）</option>
+								<option value="ja">日本語</option>
+								<option value="en">English</option>
+								<option value="tw">繁體</option>
+								<option value="cn">简体</option>
+								<option value="ko">한국어</option>
+							</select>
+						</div>
+					</div>
+				</div>
+			</nav>
+
+			<button class="jw-layout__navButton">
+				<span>
+				</span>
+				<span>
+				</span>
+			</button>
+
+			<main class="jw-layout__main">
+				<h1 class="jw-pageTitle">
+					<p class="jw-pageTitle__main">FOUNTAIN SHOW</p>
+					<p class="jw-pageTitle__sub">噴水ショー</p>
+				</h1>
+				<div class="jw-lead">
+					<p>波のプールでは17:00から15分間隔で、3つの噴水ショーを開催。</p>
+					<p>よみうりランドでしか見られない、大迫力の噴水ショーをお楽しみください。</p>
+					<p>※天候状況によって一部内容を変更する場合があります。</p>
+					<!--
+						<p>2025-2026シーズンの開催は終了しました。たくさんのご来園、誠にありがとうございました。</p>
+					-->
+				</div>
+				<div class="jw-image --wide u-mt5"><img alt="" src="/jewellumination/images/fountain/main.webp"/></div>
+				
+					<div class="jw-fountainInfo u-mt7 u-fade" id="fountain0">
+						<div class="jw-fountainInfo__title">
+							<h2>1,200発の花火＆噴水コラボショー</h2>
+						</div>
+						<div class="jw-fountainInfo__texts">
+							<p>5日間限定で、花火と大迫力噴水ショー「ラ・フォンテーヌ」のコラボレーションショーを開催！</p>
+							<p>今年は1日約1,200発、5日間で6,000発の花火が打ちあがります！壮大な音楽に合わせて花火が打ち上げられる、豪華絢爛な噴水ショーです。</p>
+							<p>
+								※花火＆噴水コラボショー開催日のパノラマドライビングのご利用については
+								<a href="https://www.yomiuriland.com/topic/panorama_ticket2026/">こちら</a>
+								をご確認ください。
+							</p>
+							<div class="jw-fountainInfo__info">
+								<dl class="jw-info">
+									<dt>開催日</dt>
+									<dd>
+										1/16(土)、23(土)、30(土)
+										<br>
+										2/6(土)、13(土)
+										<br>
+										※2/6(土)以外の日程については、荒天・強風の場合は翌日に延期、翌日も荒天の場合は中止
+										<br>
+										※2/6(土)が荒天・強風の場合は2/11(木祝)に延期、 2/11(木祝)も荒天の場合は中止
+									</dd>
+									<dt>時間</dt>
+									<dd>19:15～</dd>
+									<dt>場所</dt>
+									<dd>波のプール</dd>
+								</dl>
+							</div>
+						</div>
+						<div class="jw-fountainInfo__image"><img alt="" src="/jewellumination/images/fountain/funsuihanabi2026_bnr.jpg"/></div>
+					</div>
+				
+				<div class="jw-fountainInfo u-mt7 u-fade" id="fountain1">
+					<div class="jw-fountainInfo__title">
+						<h2>ラ・フォンテーヌ</h2>
+					</div>
+					<div class="jw-fountainInfo__texts">
+						
+							<p>【11/21(土)～12/25(金)限定！クリスマスバージョン登場！】</p>
+						
+						<p>毎年大人気の噴水ショーを今年も圧倒的なスケールで開催します。</p>
+						<p>高さ15ｍの巨大リングのウォータースクリーン映像や、226本の噴水、レーザーと炎による演出が見どころ。</p>
+						<p>国内屈指の大迫力噴水ショーをお楽しみください。</p>
+						<div class="jw-fountainInfo__info">
+							<dl class="jw-info">
+								<dt>時間</dt>
+								<dd>
+									17:00／17:30／18:00／18:30／19:15／20:00／20:30(※1)／21:00(※2)
+									<br>
+									(※1)20:30閉園の日のみ(※2)21:00閉園の日のみ
+									
+										<br>
+										【11/21(土)～12/25(金)】
+										<br>
+										17:00／17:15★／17:30／18:00★／18:30／19:00★／19:15／20:00★／20:30／20:45★(※)／21:00(※)
+										<br>
+										<br>
+										★はクリスマスバージョン
+										(※)21:00閉園の日のみ
+									
+								</dd>
+								<dt>場所</dt>
+								<dd>波のプール</dd>
+							</dl>
+						</div>
+					</div>
+					<div class="jw-fountainInfo__image"><img alt="" src="/jewellumination/images/fountain/1_2026.jpg"/></div>
+				</div>
+				<div class="jw-fountainInfo u-mt7 u-fade" id="fountain2">
+					<div class="jw-fountainInfo__title">
+						<h2>Growing Light</h2>
+					</div>
+					<div class="jw-fountainInfo__texts">
+						<p>今シーズンのサブテーマ"Growing Light"を掲げ、 水と光と音が融合したダイナミックな演出で、生命力あふれる”成長する光”を象徴的に表現します。</p>
+						<p>Produced by 石井リーサ明理</p>
+						<div class="jw-fountainInfo__info">
+							<dl class="jw-info">
+								<dt>時間</dt>
+								<dd>
+									17:15／17:45／18:15／19:00／19:30／20:15(※1)／20:45(※2)
+									<br>
+									(※1)20:30閉園の日のみ(※2)21:00閉園の日のみ
+									
+										<br>
+										【11/21(土)～12/25(金)】
+										<br>
+										17:45／18:15／19:30／20:15
+										<br>
+									
+								</dd>
+								<dt>場所</dt>
+								<dd>波のプール</dd>
+							</dl>
+						</div>
+					</div>
+					<div class="jw-fountainInfo__image"><img alt="" src="/jewellumination/images/fountain/2_2026.webp"/></div>
+				</div>
+				<div class="jw-fountainInfo u-mt7 u-fade" id="fountain3">
+					<div class="jw-fountainInfo__title">
+						<h2>シルエット</h2>
+					</div>
+					<div class="jw-fountainInfo__texts">
+						<p>スタイリッシュな音楽とダイナミックな光の動きとともにダンサーが踊るステージショー！</p>
+						<p>光と影をいかした、ここでしか見られない特別なショーは1日2回限定です。お見逃しなく。</p>
+						<div class="jw-fountainInfo__info">
+							<dl class="jw-info">
+								<dt>時間</dt>
+								<dd>
+									18:45／19:45
+									<span>
+										<br>
+										※雨天中止
+									</span>
+									<span>
+										<br>
+										※予告なく中止となる場合がございます
+									</span>
+								</dd>
+								<dt>場所</dt>
+								<dd>波のプール</dd>
+							</dl>
+						</div>
+					</div>
+					<div class="jw-fountainInfo__image"><img alt="" src="/jewellumination/images/fountain/3_2026.webp"/></div>
+				</div>
+				<div class="jw-layoutSingle u-mt8">
+					<div class="jw-text">
+						<!--<p>※画像は昨年の様子およびイメージです。</p>-->
+					</div>
+				</div>
+				<ul class="jw-breadcrumbs u-mt10">
+					<li class="jw-breadcrumbs__item">
+						<a href="/">トップページ</a>
+					</li>
+					<li class="jw-breadcrumbs__item">
+						<a href="/jewellumination/">ジュエルミネーション</a>
+					</li>
+					<li class="jw-breadcrumbs__item">
+						<p>噴水ショー</p>
+					</li>
+				</ul>
+				<div class="jw-instagramTile">
+					<div class="jw-instagramTile__images"><img class="jw-instagramTile__image" onerror="this.style.display='none'"/></div>
+					<div class="jw-instagramTile__elements">
+						<p class="jw-instagramTile__text">#ジュエルミネーションをチェック!</p>
+						<a class="jw-instagramTile__button" href="https://www.instagram.com/yomiuriland/" rel="noopener noreferrer" target="_blank">
+							<img src="/jewellumination/images/top/instagram.png"/>
+							<span>公式Instagram</span>
+						</a>
+					</div>
+				</div>
+				<div class="jw-snsLinks">
+					<div class="jw-snsLinks__item --facebook">
+						<a class="jw-snsLinks__button" href="https://www.facebook.com/yomiuriland/" rel="noopener noreferrer" target="_blank">
+							<img src="/jewellumination/images/top/facebook.png"/>
+							<span>公式Facebook</span>
+						</a>
+					</div>
+					<div class="jw-snsLinks__item --twitter">
+						<a class="jw-snsLinks__button" href="https://x.com/yomiuriland_com" rel="noopener noreferrer" target="_blank">
+							<img src="/jewellumination/images/top/x.png"/>
+							<span>公式X</span>
+						</a>
+					</div>
+					<div class="jw-snsLinks__item --tiktok">
+						<a class="jw-snsLinks__button" href="https://www.tiktok.com/@yomiuriland_com" rel="noopener noreferrer" target="_blank">
+							<img src="/jewellumination/images/top/tiktok.png"/>
+							<span>公式TikTok</span>
+						</a>
+					</div>
+				</div>
+
+				<footer class="jw-footer">
+
+					<nav class="jw-footer__navigation">
+						<div class="jw-footer__navigationColumn">
+							<h1 class="jw-footer__navigationTitle">ご利用ガイド</h1>
+							<ul class="jw-footer__navigationList">
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/charge/">料金・チケット</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/information/">営業時間・カレンダー</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/traffic/">交通アクセス</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/restaurant_shop/">レストラン・ショップ</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/topic/">お知らせ</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="https://www.yomiuriland.com/sp/organization/">団体のお客様</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="https://platinumaps.jp/d/yomiuriland?gm=148&amp;floor=G&amp;mt=21" target="_blank">園内マップ</a></li>
+							</ul>
+						</div>
+						<div class="jw-footer__navigationColumn">
+							<h1 class="jw-footer__navigationTitle">ジュエルミネーションを楽しむ</h1>
+							<ul class="jw-footer__navigationList">
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/jewellumination/area/">スペシャルスポット</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/jewellumination/enjoy/friend/">非日常を大満喫</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/jewellumination/enjoy/family/">こどもと一緒に</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/jewellumination/enjoy/attraction/">イルミ映えアトラクション</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/jewellumination/fountain/">噴水ショー</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/jewellumination/event/">イベント</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/jewellumination/think_about/">ジュエルミネーションとは</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/jewellumination/motoko_ishii/">照明デザイナー石井幹子</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/jewellumination/news/">お知らせ</a></li>
+							</ul>
+						</div>
+						<div class="jw-footer__navigationColumn">
+							<h1 class="jw-footer__navigationTitle">サービス・施設</h1>
+							<ul class="jw-footer__navigationList">
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="https://yomiuriland.com/yomilanclub/" target="_blank">よみランCLUB</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="https://www.yomiuriland.com/sp/bbq_juju/" target="_blank">バーベキューパークJU-JU</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="https://yland.store.yomiuri.co.jp/shop/yomilanmall" target="_blank">よみランモール</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/page/rental/">貸し会場のご案内</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/page/stay/">近隣宿泊施設のご案内</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/page/institution/">園内外施設のご案内</a></li>
+							</ul>
+						</div>
+						<div class="jw-footer__navigationColumn">
+							<h1 class="jw-footer__navigationTitle">お問い合わせ・その他</h1>
+							<ul class="jw-footer__navigationList">
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/contact/">お問い合わせ</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="https://yldfaq.yomiuri.co.jp/">よくある質問</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/page/arbeit/">スタッフ募集</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/page/yakkan/">遊園地利用約款</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/page/attraction_precaution/">アトラクション利用時の注意事項</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/page/policy/">サイト利用規約</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/page/site_map/">サイトマップ</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="/page/use/">ご利用条件</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="https://yomiuriland.co.jp/company/" target="_blank">企業情報</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="https://yomiuriland.co.jp/recruit/" target="_blank">採用情報</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="https://yomiuriland.co.jp/privacy-policy/" target="_blank">個人情報の取り扱い</a></li>
+								<li class="jw-footer__navigationItem"><a class="jw-footer__navigationLink" href="https://yomiuriland.co.jp/news/category/news-release/" target="_blank">ニュースリリース</a></li>
+							</ul>
+						</div>
+					</nav>
+
+					<div class="jw-footer__bottom">
+						<div class="jw-footer__illust"><img alt="" src="/jewellumination/images/common/footer-illust.png"/></div>
+						<div class="jw-footer__columns">
+							<div class="jw-footer__column">
+								<p class="jw-footer__text">遊園地よみうりランド</p>
+								<p class="jw-footer__address">〒206-8725 東京都稲城市矢野口4015-1</p>
+							</div>
+							<div class="jw-footer__column">
+								<a href="/">
+									<img alt="よみうりランド" src="/jewellumination/images/common/logo-alt.svg"/>
+								</a>
+							</div>
+							<div class="jw-footer__column">
+								<div class="jw-footer__snsLinks">
+									<p class="jw-footer__text">SNSで最新情報をゲット!</p>
+									<ul class="jw-footer__snsLists">
+										<li class="jw-footer__snsItem"><a class="jw-footer__snsLink" href="https://www.facebook.com/yomiuriland/" rel="noopener noreferrer" target="_blank" title="Facebook"><img alt="facebook" src="/jewellumination/images/common/facebook.svg"/></a></li>
+										<li class="jw-footer__snsItem"><a class="jw-footer__snsLink" href="https://www.instagram.com/yomiuriland/" rel="noopener noreferrer" target="_blank" title="Instagram"><img alt="instagram" src="/jewellumination/images/common/instagram.svg"/></a></li>
+										<li class="jw-footer__snsItem"><a class="jw-footer__snsLink" href="https://x.com/yomiuriland_com" rel="noopener noreferrer" target="_blank" title="x"><img alt="x" src="/jewellumination/images/common/x.svg"/></a></li>
+										<li class="jw-footer__snsItem"><a class="jw-footer__snsLink" href="https://www.tiktok.com/@yomiuriland_com" rel="noopener noreferrer" target="_blank" title="TikTok"><img alt="tiktok" src="/jewellumination/images/common/tiktok.svg"/></a></li>
+										<li class="jw-footer__snsItem"><a class="jw-footer__snsLink" href="https://www.youtube.com/channel/UCnh1cU6x1taj19yBsY72NKQ" rel="noopener noreferrer" target="_blank" title="Youtube"><img alt="youtube" src="/jewellumination/images/common/youtube.svg"/></a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<p class="jw-footer__copyright">Copyright（c） YOMIURI LAND All Rights Reserved.</p>
+					</div>
+				</footer>
+
+			</main>
+
+			<a class="jw-layout__goTop" href="#top">
+				<img alt="TOP" src="/jewellumination/images/common/goTop.svg"/>
+			</a>
+		</div>
+	</body>
+</html>

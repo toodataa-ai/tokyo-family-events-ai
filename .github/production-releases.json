@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-15-r1364",
+  "current_public_release": "release/2026-12-15-r1371",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -725,7 +725,16 @@
       "workflow_run_id": 49441135013,
       "public_version": "1.80",
       "note": "利用者の常設許可による本番v1.80（PR #184）。残課題カタログと見送り一覧のみ。data-production 9a50afbce031a35aeae505f7db8287bf2f951bac（12/19〜1/23の6週、延べ539件）。"
+    },
+    {
+      "release_id": "release/2026-12-15-r1371",
+      "branch": "release/2026-12-15-r1371",
+      "commit_sha": "b41161b3a7403c2b79dfe15c3ad198f971b62125",
+      "deployed_at": "2026-12-15T14:51:08Z",
+      "workflow_run_id": 49567798206,
+      "public_version": "1.81",
+      "note": "利用者の2026-12-08の承認による本番v1.81（PR #187）。チェックリストと見送り一覧のみ。data-production 8f75dbb37388ed5ecacadf8438f8daa10b67aff3（lead83で12件追加）。一時的なPages配信エラーで1回目は失敗し、トリガーにコメント行を足した再実行で成功。"
     }
   ],
-  "current_public_version": "1.80"
+  "current_public_version": "1.81"
 }

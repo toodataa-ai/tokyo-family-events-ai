@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-16-r1382",
+  "current_public_release": "release/2026-12-16-r1387",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -743,7 +743,16 @@
       "workflow_run_id": 49694204019,
       "public_version": "1.82",
       "note": "利用者の2026-12-08・12-11の承認による本番v1.82（PR #188）。見送り一覧（みなと科学館の抽選終了2件）と残課題カタログのみ。data-production 51ce7594d109bb3a21c7b30887ee9adda6a5c972（lead85でVketReal 1件追加、655件）。"
+    },
+    {
+      "release_id": "release/2026-12-16-r1387",
+      "branch": "release/2026-12-16-r1387",
+      "commit_sha": "09734ce85fd36eef407fee2678f1301e81a14908",
+      "deployed_at": "2026-12-16T03:10:33Z",
+      "workflow_run_id": 49707441410,
+      "public_version": "1.83",
+      "note": "利用者の2026-12-08の承認による本番v1.83（PR #189）。チェックリスト（#185の追加63件・#186の追加3件）と見送り一覧（申込締切後1件）のみ。data-production 86a7f9c30a96d6bde1118441cb19b1de5fc08cb5（lead86まで、663件）。"
     }
   ],
-  "current_public_version": "1.82"
+  "current_public_version": "1.83"
 }

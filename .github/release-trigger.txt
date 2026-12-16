@@ -1,15 +1,14 @@
-# Checklists and omitted records update (standing user permission 2026-12-08).
+# Omitted records and pending issues catalog update (standing user permission 2026-12-08 and 2026-12-11).
 operation=release
 production_ref=production
-production_sha=b41161b3a7403c2b79dfe15c3ad198f971b62125
-previous_production_sha=20006677f272597b278d90a5c261daad0ad175c6
-candidate_sha=51a0600a9fc95e576a5fe41d590731f45e7fa448
-pr=187
-target_public_version=1.81
-previous_public_release=release/2026-12-15-r1364
-release_date_jst=2026-12-15
-expected_data_production_sha=8f75dbb37388ed5ecacadf8438f8daa10b67aff3
-approved_scope=site/curation/check_lists.json,site/curation/omitted_records.json
+production_sha=6572c1ced80cc1556f4258f0d0a577dded755d9a
+previous_production_sha=b41161b3a7403c2b79dfe15c3ad198f971b62125
+candidate_sha=88cdb724a443ebc503319a93a10b9d6b41a2b8d5
+pr=188
+target_public_version=1.82
+previous_public_release=release/2026-12-15-r1371
+release_date_jst=2026-12-16
+expected_data_production_sha=51ce7594d109bb3a21c7b30887ee9adda6a5c972
+approved_scope=site/curation/omitted_records.json,site/audit/pending_issues_catalog.json
 event_record_mutation=none
-note=Check lists and omitted records only.
-# retry after transient Pages artifact error (run 49565120108)
+note=Omitted records and pending issues catalog only.

@@ -4,8 +4,8 @@
   "generated": "2026-12-11",
   "migration_incomplete": false,
   "summary": {
-    "candidate_total": 67,
-    "published": 67,
+    "candidate_total": 68,
+    "published": 68,
     "excluded": 0,
     "duplicate": 0,
     "hard_excluded": 0,
@@ -8916,6 +8916,137 @@
           "channel": "ai_cross",
           "kind": "ai_cross_search",
           "url": "https://prtimes.jp/main/html/rd/p/000000049.000156996.html"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20270109-ichigoland-ishii-strawberry-2026",
+      "name": "いちご狩り（いちごランド以志井農園・三鷹）",
+      "ward": "三鷹市",
+      "decision": "published",
+      "family_fit": {
+        "grade": "B",
+        "overall": "B",
+        "rubric_version": "family-fit-v2",
+        "reason": "前年チェック#186で挙がった三鷹の農園のいちご狩りが今季も開園している。いちご狩り（いちごランド以志井農園・三鷹）（1/9・10）",
+        "axes": {
+          "child_target": {
+            "grade": "unknown",
+            "reason": "子ども向けかどうかは確認していない（利用者指定）"
+          },
+          "interactivity": {
+            "grade": "A",
+            "reason": "自分でいちごを摘める"
+          },
+          "age_fit": {
+            "grade": "unknown",
+            "reason": "対象年齢は確認していない"
+          },
+          "stay_flexibility": {
+            "grade": "B",
+            "reason": "受付時間内で楽しめる"
+          },
+          "burden": {
+            "grade": "B",
+            "reason": "農園のハウス"
+          },
+          "cost": {
+            "grade": "unknown",
+            "reason": "料金はページに記載なし"
+          },
+          "reservation": {
+            "grade": "unknown",
+            "reason": "予約の要否は記載なし"
+          },
+          "family_value": {
+            "grade": "A",
+            "reason": "旬のいちごを味わえる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-16",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "unspecified",
+          "child_activity_confirmed": false,
+          "strengths": [
+            "自分で摘む体験ができ、食べ放題もある"
+          ],
+          "limitations": [
+            "開園日が生育で変わり、出かける前にSNSの確認が必要"
+          ],
+          "grade_comparison": "総合B（1/9・10・いちご狩り（いちごランド以志井農園・三鷹））：自分で摘む体験ができ、食べ放題もある。注意点：開園日が生育で変わり、出かける前にSNSの確認が必要。",
+          "unsupported_axes": [
+            "child_target",
+            "age_fit",
+            "cost",
+            "reservation"
+          ],
+          "evidence": [
+            {
+              "url": "https://ichigoland-ishiinouen.tokyo/",
+              "quote": "当園は「いちごの制限時間食べ放題」と",
+              "checked_at": "2026-12-16",
+              "sha256": "c93203650fe9d1fa3344b3ec8a7bfe9c2bf4ab6f4c48386acd61472bb21014eb",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-16にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://ichigoland-ishiinouen.tokyo/",
+              "quote": "ただし、営業日や開園時間は、いちごの生育状況によって変更いたします。",
+              "checked_at": "2026-12-16",
+              "sha256": "f371d7003083b614ec7f8aaf0cf77a62aff9ecdbd5daa05c2933fd6070f33027",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-16にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://ichigoland-ishiinouen.tokyo/",
+              "quote": "12/12(土)🌥️ 本日《🍓いちご狩り》開園します。",
+              "checked_at": "2026-12-16",
+              "sha256": "a8c47dfd5b38656e59b64381bbef4cb3364108ca352dba94c3f77226ace94021",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-16にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "前年チェック#186で挙がった三鷹の農園のいちご狩りが今季も開園している。いちご狩り（いちごランド以志井農園・三鷹）（1/9・10）"
+      ],
+      "evidence": [
+        {
+          "url": "https://ichigoland-ishiinouen.tokyo/",
+          "basis": "2026-12-16 official page or organizer-issued press release (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://ichigoland-ishiinouen.tokyo/"
         }
       ]
     }

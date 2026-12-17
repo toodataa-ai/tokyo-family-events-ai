@@ -5,13 +5,14 @@
   "migration_incomplete": false,
   "summary": {
     "candidate_total": 131,
-    "published": 130,
-    "excluded": 1,
+    "published": 129,
+    "excluded": 2,
     "duplicate": 0,
     "hard_excluded": 1,
-    "soft_excluded": 0,
+    "soft_excluded": 1,
     "reason_counts": {
-      "no_official_basis": 1
+      "no_official_basis": 1,
+      "reservation_unavailable": 1
     }
   },
   "decisions": [
@@ -3616,12 +3617,12 @@
       "candidate_id": "verified-20261226-kasuya-winter-concert-2026",
       "name": "粕谷児童館 ウィンターホリデーコンサート（東京交響楽団メンバー）",
       "ward": "世田谷区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "A",
-        "overall": "A",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "12/26(土)開催。乳幼児からプロの演奏を無料で聴ける。先着50組で12/8から申込。",
+        "reason": "公式ページで12/26のコンサートが「定員に達したため受付を終了しました」と表示されたため取り下げた（利用者指定の受付終了の取り下げ）。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -3648,8 +3649,8 @@
             "reason": "公式ページで参加費は無料"
           },
           "reservation": {
-            "grade": "B",
-            "reason": "事前の申込やチケットが必要"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-12-17確認）。"
           },
           "family_value": {
             "grade": "A",
@@ -3730,24 +3731,24 @@
         "official_date_confirmed"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "reservation_unavailable"
       ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "family_value_high"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "12/26(土)開催。乳幼児からプロの演奏を無料で聴ける。先着50組で12/8から申込。"
+        "公式ページで12/26のコンサートが「定員に達したため受付を終了しました」と表示されたため取り下げた（利用者指定の受付終了の取り下げ）。"
       ],
       "evidence": [
         {
           "url": "https://www.city.setagaya.lg.jp/03085/36964.html",
-          "basis": "2026-11-26 official individual event page (HTTP200); 23 ward completeness not asserted"
+          "kind": "official_event_page",
+          "checked_at": "2026-12-17"
         }
       ],
-      "override_reason": "",
       "discovery_sources": [
         {
           "channel": "ai_cross",

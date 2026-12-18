@@ -1,0 +1,2038 @@
+<!DOCTYPE html><html lang="ja"><head>
+<meta charset="UTF-8">
+<script>document.documentElement.classList.add("initial-loading");</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TMCLVVN');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5V7WDH5');</script>
+<!-- End Google Tag Manager -->
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="MARUNOUCHI BRIGHT HOLIDAY">
+<link rel="stylesheet" href="reset.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style_pc.css">
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+
+<script>
+ (function() {
+   const redirectMap = {
+    "#jewelry": "jewelry.html",
+    "#jewelry_gift": "jewelry.html",
+    "#winteritems": "winteritems.html",
+    "#winteritems_gift": "winteritems.html",
+    "#dinner": "dinner.html",
+    "#dinner_gift": "dinner.html",
+    "#sweets": "sweets.html",
+    "#cake_gift": "sweets.html",
+    "#wintergifts": "wintergifts.html",
+    "#food_gift": "wintergifts.html"
+   };
+
+function checkRedirect() {
+    const destination = redirectMap[location.hash];
+      if (destination) {
+        location.replace(destination);
+       }
+}
+
+// 初回アクセス時
+   checkRedirect();
+
+// ページ内リンクをクリックした場合
+    window.addEventListener("hashchange", checkRedirect);
+})();
+</script>
+
+<style>
+/* 初回アクセス時：全画像の読み込みと初期アンカー移動が終わるまで表示を隠す */
+html.initial-loading body > :not(#initial-loader) {
+  opacity: 0;
+  visibility: hidden;
+}
+body > :not(#initial-loader) {
+  transition: opacity 0.85s ease;
+}
+#initial-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  background: #000;
+  color: #fff;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.75s ease, visibility 0.75s ease;
+  font-family: Arial, sans-serif;
+}
+#initial-loader .loader-spinner {
+  width: 46px;
+  height: 46px;
+  border: 4px solid rgba(255,255,255,.22);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: initialLoaderSpin .8s linear infinite;
+}
+#initial-loader .loader-label {
+  font-size: 12px;
+  letter-spacing: .18em;
+}
+#initial-loader.is-hiding {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+@keyframes initialLoaderSpin {
+  to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #initial-loader .loader-spinner { animation-duration: 1.8s; }
+  body > :not(#initial-loader), #initial-loader { transition-duration: .01ms; }
+}
+</style>
+
+<title>MARUNOUCHI BRIGHT HOLIDAY</title>
+<script>
+/* 画像の503など一時的な読み込み失敗に備えた自動リトライ */
+(function () {
+  var MAX_RETRIES = 3;
+  var RETRY_DELAYS = [1000, 2000, 4000];
+
+  // capture=true で、ページ内のimgの読み込みエラーをまとめて検知
+  window.addEventListener('error', function (event) {
+    var img = event.target;
+    if (!img || img.tagName !== 'IMG') return;
+
+    var retryCount = Number(img.dataset.retryCount || 0);
+    if (retryCount >= MAX_RETRIES) return;
+
+    var originalSrc = img.dataset.retryOriginal || img.getAttribute('src');
+    if (!originalSrc || /^(data:|blob:)/i.test(originalSrc)) return;
+
+    img.dataset.retryOriginal = originalSrc;
+    img.dataset.retryCount = String(retryCount + 1);
+
+    window.setTimeout(function () {
+      // 既に別の画像へ差し替えられていないことを確認
+      if (!img.isConnected || img.dataset.retryOriginal !== originalSrc) return;
+
+      try {
+        var retryUrl = new URL(originalSrc, document.baseURI);
+        retryUrl.searchParams.set('_img_retry', Date.now() + '-' + (retryCount + 1));
+        img.src = retryUrl.toString();
+      } catch (error) {
+        // URLを生成できない場合は元の指定で再試行
+        img.src = originalSrc;
+      }
+    }, RETRY_DELAYS[retryCount]);
+  }, true);
+})();
+</script>
+
+
+<script>
+/* CSS background-image の一時的な読み込み失敗に備えた自動リトライ */
+(function () {
+  var MAX_RETRIES = 3;
+  var RETRY_DELAYS = [1000, 2000, 4000];
+  var checked = Object.create(null);
+
+  function getBackgroundUrls(value) {
+    var found = [];
+    var re = /url\(\s*(['"]?)(.*?)\1\s*\)/g;
+    var match;
+    while ((match = re.exec(value || "")) !== null) {
+      try {
+        var url = new URL(match[2], document.baseURI);
+        if (url.protocol === "http:" || url.protocol === "https:") {
+          found.push({ absolute: url.href, token: match[0] });
+        }
+      } catch (e) {}
+    }
+    return found;
+  }
+
+  function applyRecoveredBackground(originalUrl, recoveredUrl) {
+    document.querySelectorAll("*").forEach(function (el) {
+      var computed = window.getComputedStyle(el).backgroundImage;
+      var urls = getBackgroundUrls(computed);
+      if (!urls.some(function (item) { return item.absolute === originalUrl; })) return;
+
+      var replacement = computed.replace(/url\(\s*(['"]?)(.*?)\1\s*\)/g, function (whole, quote, rawUrl) {
+        try {
+          var absolute = new URL(rawUrl, document.baseURI).href;
+          return absolute === originalUrl ? 'url("' + recoveredUrl + '")' : whole;
+        } catch (e) {
+          return whole;
+        }
+      });
+      el.style.backgroundImage = replacement;
+    });
+  }
+
+  function retryBackground(url, attempt) {
+    var image = new Image();
+    var retryUrl;
+
+    try {
+      var parsed = new URL(url, document.baseURI);
+      parsed.searchParams.set("_bg_retry", Date.now() + "-" + (attempt + 1));
+      retryUrl = parsed.href;
+    } catch (e) {
+      return;
+    }
+
+    image.onload = function () {
+      applyRecoveredBackground(url, retryUrl);
+    };
+
+    image.onerror = function () {
+      if (attempt >= MAX_RETRIES - 1) return;
+      window.setTimeout(function () {
+        retryBackground(url, attempt + 1);
+      }, RETRY_DELAYS[attempt]);
+    };
+
+    image.src = retryUrl;
+  }
+
+  function scanBackgrounds() {
+    document.querySelectorAll("*").forEach(function (el) {
+      var value = window.getComputedStyle(el).backgroundImage;
+      getBackgroundUrls(value).forEach(function (item) {
+        if (checked[item.absolute]) return;
+        checked[item.absolute] = true;
+
+        // 通常の読み込みが成功していれば何もしない。失敗時のみ再試行。
+        var test = new Image();
+        test.onerror = function () {
+          retryBackground(item.absolute, 0);
+        };
+        test.src = item.absolute;
+      });
+    });
+  }
+
+  function start() {
+    scanBackgrounds();
+    window.addEventListener("resize", scanBackgrounds, { passive: true });
+
+    // 後から追加される要素の背景画像も確認
+    if (window.MutationObserver) {
+      var observer = new MutationObserver(function () {
+        scanBackgrounds();
+      });
+      observer.observe(document.documentElement, {
+        childList: true,
+        subtree: true
+      });
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start);
+  } else {
+    start();
+  }
+})();
+</script>
+
+
+
+<script src="https://j.wovn.io/1" data-wovnio="key=kfPrYJ&amp;defaultLang=ja&amp;currentLang=ja&amp;urlPattern=path&amp;backend=true&amp;langParamName=wovn&amp;backendVersion=WOVN.proxy_0.29.2" async=""></script><link hreflang="ja" href="https://www.marunouchi.com/lp/brightholiday2026/" rel="alternate"><link hreflang="en" href="https://www.marunouchi.com/en/lp/brightholiday2026/" rel="alternate"><link hreflang="zh-Hans" href="https://www.marunouchi.com/zh-CHS/lp/brightholiday2026/" rel="alternate"><link hreflang="zh-Hant" href="https://www.marunouchi.com/zh-CHT/lp/brightholiday2026/" rel="alternate"><link hreflang="ko" href="https://www.marunouchi.com/ko/lp/brightholiday2026/" rel="alternate"><link hreflang="x-default" href="https://www.marunouchi.com/lp/brightholiday2026/" rel="alternate" data-wovn="true"></head>
+<body>
+<div id="initial-loader" role="status" aria-live="polite">
+  <div class="loader-spinner" aria-hidden="true"></div>
+  <div class="loader-label">(LOADING...)</div>
+</div>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TMCLVVN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5V7WDH5"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+
+<div id="page-transition">
+</div>
+
+<div id="top">
+</div>
+
+<div class="header">
+
+  <div id="menu-trigger" class="">
+    <img src="img/menu_btn.webp" class="menu_btn" alt="MENU" loading="eager" fetchpriority="high">
+  </div>
+
+  <a href="#top" class="header-main-logo">
+    <img src="img/header_logo.webp" class="header_logo" alt="" loading="eager" fetchpriority="high">
+  </a>
+
+  <!-- ドロップダウンメニュー PC -->
+  <nav id="dropdown-menu" class="dropdown-menu">
+
+    <ul class="menu-column menu-left">
+      <li><img src="img/menu_btn.webp" class="menu_btn2" alt="MENU" loading="eager" fetchpriority="high"></li>
+      <li><hr class="menu_hr2"></li>
+      <li><a href="#map">MARUNOUCHI BRIGHT<br>HOLIDAY TOWN</a></li>
+      <li><hr class="menu_hr"></li>
+       <li class="has-submenu pc">
+         <a href="#link_eve_top" class="submenu-toggle" aria-haspopup="true" aria-expanded="false">CHRISTMAS<br>SPECIAL EVENT</a>
+         <ul class="menu-submenu">
+           <li><a href="#link_ex">MARUNOUCHI<br>STREET PARK</a></li>
+           <li><hr class="menu_hr"></li>
+           <li><a href="#link_ex2">MARUNOUCHI<br>STREET TERRACE</a></li>
+           <li><hr class="menu_hr"></li>
+           <li><a href="#link_estar">MARUNOUCHI<br>ILLUMINATION</a></li>
+         </ul>
+       </li>
+        <li class="has-submenu mb">
+         <a href="" class="submenu-toggle" aria-haspopup="true" aria-expanded="false">CHRISTMAS<br>SPECIAL EVENT</a>
+         <ul class="menu-submenu">
+           <li><a href="#link_eve_top">CHRISTMAS<br>SPECIAL EVENT</a></li>
+           <li><hr class="menu_hr"></li>
+           <li><a href="#mb_link_ex">MARUNOUCHI<br>STREET PARK</a></li>
+           <li><hr class="menu_hr"></li>
+           <li><a href="#mb_link_ex2">MARUNOUCHI<br>STREET TERRACE</a></li>
+           <li><hr class="menu_hr"></li>
+           <li><a href="#mb_link_estar">MARUNOUCHI<br>ILLUMINATION</a></li>
+         </ul>       
+         </li>
+      <!--
+      <li><a href="#link_eve_top">CHRISTMAS<br>SPECIAL EVENT</a></li>
+      <-->
+      <li><hr class="menu_hr"></li>
+      <li><a href="#stamp_rally">STAMP RALLY</a></li>
+      <li><hr class="menu_hr"></li>
+      <li><a href="#link3">CAMPAIGN</a></li>
+      <li><hr class="menu_hr"></li>
+      <li><a href="#link4">POP UP STORE</a></li>
+      <li><hr class="menu_hr"></li>
+      <li><a href="#workshop">WORKSHOP</a></li>
+      <li><hr class="menu_hr"></li>
+      
+      <li class="has-submenu special-goods-menu">
+     <a class="submenu-toggle no-click" aria-haspopup="true" aria-expanded="false">SPECIAL GOODS&amp;MENU</a>
+       <ul class="menu-submenu">
+           <li><a href="#collaboration_goods">SPECIAL GOODS</a></li>
+           <li><hr class="menu_hr"></li>
+           <li><a href="#collaboration_menu">SPECIAL MENU</a></li>
+       </ul>
+     </li>
+      <li><hr class="menu_hr"></li>
+      <li><a href="#link7">Harry Potter INFORMATION</a></li>
+       <li><hr class="menu_hr"></li>
+       <li class="has-submenu">
+      <a class="submenu-toggle no-click" aria-haspopup="true" aria-expanded="false">GIFT&amp;FOOD</a>
+         <ul class="menu-submenu">
+           <li><a href="#jewelry">JEWELRY</a></li>
+           <li><hr class="menu_hr"></li>
+           <li><a href="#winteritems">WINTER ITEMS</a></li>
+           <li><hr class="menu_hr"></li>
+           <li><a href="#dinner">CHRISTMAS DINNER</a></li>
+           <li><hr class="menu_hr"></li>
+           <li><a href="#sweets">CHRISTMAS SWEETS</a></li>
+           <li><hr class="menu_hr"></li>
+           <li><a href="#wintergifts">WINTER GIFTS</a></li>
+         </ul>
+       </li>
+       <li><hr class="menu_hr"></li>
+       <li><a href="#otherevent">OTHER EVENT</a></li>
+       <li><hr class="menu_hr"></li>
+    </ul>
+  </nav>
+</div>
+
+
+<script>
+document.querySelectorAll('.no-click').forEach(link => {
+   link.addEventListener('click', function(e) {
+     e.preventDefault();
+   });
+});
+</script>
+
+<div class="pc_new_menu_fixed">
+<div class="pc_new_top_menu pc">
+<a href="#map">
+<img src="img/pc_topm1.webp" class="topm1" loading="lazy">
+</a>
+<p>|</p>
+
+<div class="pc_topm8_wrap">
+<a href="#link_eve_top">
+<img src="img/pc_topm2.webp" class="topm8" loading="lazy">
+</a>
+<div class="topmx_dropdown">
+<hr class="l_menu_hr">
+<a href="#link_ex">
+<img src="img/topm_ex1.webp" alt="" loading="lazy">
+</a>
+<hr class="l_menu_hr">
+<a href="#link_ex2">
+<img src="img/topm_ex2.webp" alt="" loading="lazy">
+</a>
+<hr class="l_menu_hr">
+<a href="#link_estar">
+<img src="img/topm_ex3.webp" alt="" loading="lazy">
+</a>
+<hr class="l_menu_hr">
+</div>
+</div>
+<!--
+<a href="#link_eve_top">
+<img src="img/pc_topm2.webp" class="topm2" loading="lazy">
+</a>
+-->
+<p>|</p>
+<a href="#stamp_rally">
+<img src="img/pc_topm3.webp" class="topm3" loading="lazy">
+</a>
+<p>|</p>
+<a href="#link3">
+<img src="img/pc_topm4.webp" class="topm4" loading="lazy">
+</a>
+<p>|</p>
+<a href="#link4">
+<img src="img/pc_topm5.webp" class="topm5" loading="lazy">
+</a>
+<p>|</p>
+<a href="#workshop">
+<img src="img/pc_topmxx.webp" class="topm5" loading="lazy">
+</a>
+<p>|</p>
+
+<div class="pc_topm8_wrap">
+<img src="img/pc_topm6.webp" class="topm6" loading="lazy">
+<div class="topmx_dropdown">
+<hr class="l_menu_hr">
+<a href="#collaboration_goods">
+<img src="img/menuzz1.webp" alt="" loading="lazy">
+</a>
+<hr class="l_menu_hr">
+<a href="#collaboration_menu">
+<img src="img/menuzz2.webp" alt="" loading="lazy">
+</a>
+<hr class="l_menu_hr">
+</div>
+</div>
+
+<p>|</p>
+<a href="#link7">
+<img src="img/pc_topm7.webp" class="topm7" loading="lazy">
+</a>
+
+<p>|</p>
+<div class="pc_topm8_wrap">
+<img src="img/pc_topm8.webp" class="topm8" loading="lazy">
+<div class="topmx_dropdown">
+<hr class="l_menu_hr">
+<a href="#jewelry">
+<img src="img/topmx1.webp" alt="" loading="lazy">
+</a>
+<hr class="l_menu_hr">
+<a href="#winteritems">
+<img src="img/topmx2.webp" alt="" loading="lazy">
+</a>
+<hr class="l_menu_hr">
+<a href="#dinner">
+<img src="img/topmx3.webp" alt="" loading="lazy">
+</a>
+<hr class="l_menu_hr">
+<a href="#sweets">
+<img src="img/topmx4.webp" alt="" loading="lazy">
+</a>
+<hr class="l_menu_hr">
+<a href="#wintergifts">
+<img src="img/topmx5.webp" alt="" loading="lazy">
+</a>
+<hr class="l_menu_hr">
+</div>
+</div>
+<p>|</p>
+<a href="#otherevent">
+<img src="img/pc_topm9.webp" class="topm9" loading="lazy">
+</a>
+</div>
+</div>
+
+
+<img src="img/top_img.webp" class="top_img pc" alt="" loading="eager" fetchpriority="high">
+<img src="img/mb_top.webp" class="top_img mb" alt="" loading="eager" fetchpriority="high">
+
+<div class="state pc">
+<img src="img/pc_state.webp" class="">
+</div>
+
+<div class="state mb">
+<img src="img/mb_state.webp" class="">
+</div>
+
+<div id="map">
+</div>
+
+<!-- PC MAP  -->
+    
+<div class="pc_map_area pc">
+
+  <div class="pc_map_bg">
+      <!-- 背景地図 -->
+    <img src="img/map.webp" class="pc_map_image" alt="" loading="lazy">
+  <img src="img/pc_map_title.webp" class="pc_map_logo" alt="" loading="lazy">
+    <!-- 地図上のリンク付きPNG -->
+   <a href="#link1" class="pc_map_item item1">
+      <img src="img/map_icon1.webp" alt="" loading="lazy">
+   </a>
+   <a href="#link1" class="pc_map_item item2">
+      <img src="img/map_icon2.webp" alt="" loading="lazy">
+    </a>
+
+    <a href="#link_e7" class="pc_map_item item3">
+      <img src="img/map_icon3.webp" alt="" loading="lazy">
+    </a>
+
+    <a href="#link_e3" class="pc_map_item item4">
+      <img src="img/map_icon4.webp" alt="" loading="lazy">
+    </a>
+    
+    <a href="#link_ex" class="pc_map_item item5">
+      <img src="img/map_icon5.webp" alt="" loading="lazy">
+    </a>
+    
+    <a href="#link_e9" class="pc_map_item item6">
+      <img src="img/map_icon6.webp" alt="" loading="lazy">
+    </a>
+    
+    <a href="#link_estar" class="pc_map_item item7">
+      <img src="img/map_icon7.webp" alt="" loading="lazy">
+    </a>
+    
+    <a href="#link_estar2" class="pc_map_item item8">
+      <img src="img/map_icon8.webp" alt="" loading="lazy">
+    </a>
+    
+    <a href="#link_eslit" class="pc_map_item item9">
+      <img src="img/map_icon9.webp" alt="" loading="lazy">
+    </a>
+    
+    <a href="#link_eotemachi" class="pc_map_item item10">
+      <img src="img/map_icon10.webp" alt="" loading="lazy">
+    </a>
+    
+    <a href="#link_eat" class="pc_map_item item11">
+      <img src="img/map_icon11.webp" alt="" loading="lazy">
+    </a>
+    <a href="#link_ex2" class="pc_map_item item12">
+      <img src="img/map_icon12.webp" alt="" loading="lazy">
+    </a>
+ <img src="img/map_left_item.webp" class="pc_map_attention" alt="" loading="lazy">
+</div>
+</div><!-- PC MAP AREA END -->
+
+
+
+<!-- MB MAP  -->
+<div class="map_area mb">
+<img src="img/mb_map_title.webp" class="map_title" alt="タイトル" loading="lazy">
+ <div class="map_view">
+   <div class="map_content">
+<!-- 地図本体 -->
+  <img src="img/mb_map.webp" class="map_bg" alt="地図" loading="lazy">
+<!-- 地図上のリンク付きPNG -->
+  <a href="#link1" class="map_item item1">
+  <img src="img/pop1.webp" alt="スポット1" loading="lazy">
+  </a>
+  <a href="#mb_link2" class="map_item item2">
+  <img src="img/pop2.webp" alt="スポット2" loading="lazy">
+  </a>
+   <a href="#link_e7" class="map_item item3">
+  <img src="img/pop3.webp" alt="スポット3" loading="lazy">
+  </a>
+    <a href="#mb_link4" class="map_item item4">
+  <img src="img/pop4.webp" alt="スポット4" loading="lazy">
+  </a>
+  <a href="#mb_link_ex" class="map_item item5">
+  <img src="img/pop5.webp" alt="スポット5" loading="lazy">
+  </a>
+   <a href="#mb_link6" class="map_item item6">
+  <img src="img/pop6.webp" alt="スポット6" loading="lazy">
+  </a>
+   <a href="#mb_link_ex2" class="map_item item7">
+  <img src="img/pop7.webp" alt="スポット7" loading="lazy">
+  </a>
+  <a href="#mb_link8" class="map_item item8">
+  <img src="img/pop8.webp" alt="スポット8" loading="lazy">
+  </a>
+  <a href="#link_eslit" class="map_item item9">
+  <img src="img/pop9.webp" alt="スポット9" loading="lazy">
+  </a>
+  <a href="#link_eotemachi" class="map_item item10">
+  <img src="img/pop10.webp" alt="スポット10" loading="lazy">
+  </a>
+  <a href="#link_eat" class="map_item item11">
+  <img src="img/pop11.webp" alt="スポット11" loading="lazy">
+  </a>
+  <a href="#mb_link_estar" class="map_item item12">
+  <img src="img/map_icon12.webp" alt="スポット11" loading="lazy">
+  </a>
+</div>
+</div>
+<button class="map_btn map_prev" aria-label="左へ移動">◀</button>
+<button class="map_btn map_next" aria-label="右へ移動">▶</button>
+</div>
+<!-- MB MAP AREA END -->
+
+
+<div class="top_content2">
+<p class="under_map">※本画像はイメージです。実際の位置関係とは異なる場合があります。詳しい位置は<a href="./MARUNOUCHI_BRIGHT_HOLIDAY_MAP.pdf" class="map_under2" target="_blank" rel="noopener noreferrer">MARUNOUCHI BRIGHT HOLIDAY MAP(PDF)</a>を御確認ください。</p>
+
+<div class="pc">
+<div class="top2_img1">
+<div class="t2d1">
+<p>丸の内に広がる様々な“魔法の雪” スポット。この冬の丸の内でしか楽しめない「ハリー・ポッター」の魔法の世界に浸りながら、特別な景色をまわって魔法のような瞬間を撮影しましょう！</p>
+</div>
+<div class="t2d2">
+<p>シャンパンゴールド色に灯った全長約1.2kmにもわたる街路樹は歩くだけで心がときめく丸の内の冬の風物詩。特別な夜を灯す、冬散歩をお楽しみください。</p>
+</div>
+<div class="t2d3">
+<p>ホリデー気分を高めるクリスマスマーケットが今年も丸の内に登場！イルミネーションに包まれた丸の内でクリスマス雑貨やフード・ドリンクを楽しみながら、この季節ならではの特別なひとときをお過ごしください。</p>
+</div>
+</div>
+</div>
+
+<div class="mb_content1 mb">
+<img src="img/mb_top3_1.webp" alt="" loading="lazy">
+<div class="mb_content1_in">
+<div class="mb_content1_in_in">
+<img src="img/mb_top3_img1.webp" alt="" loading="lazy">
+<p class="mb_t1_com">丸の内に広がる様々な“魔法の雪”スポット。この冬の丸の内でしか楽しめない「ハリー・ポッター」の魔法の世界に浸りながら、特別な景色をまわって魔法のような瞬間を撮影しましょう！</p>
+</div>
+<div class="mb_content1_in_in">
+<img src="img/mb_top3_img2.webp" alt="" loading="lazy">
+<p class="mb_t1_com">シャンパンゴールド色に灯った全長約1.2kmにもわたる街路樹は歩くだけで心がときめく丸の内の冬の風物詩。特別な夜を灯す、冬散歩をお楽しみください。</p>
+</div>
+<div class="mb_content1_in_in">
+<img src="img/mb_top3_img3.webp" alt="" loading="lazy">
+<p class="mb_t1_com2">ホリデー気分を高めるクリスマスマーケットが今年も丸の内に登場！イルミネーションに包まれた丸の内でクリスマス雑貨やフード・ドリンクを楽しみながら、この季節ならではの特別なひとときをお過ごしください。</p>
+</div>
+
+</div>
+</div>
+
+
+
+<div id="link_eve_top">
+</div>
+<div class="top2_waku">
+<img src="img/mb_event_title.webp" class="mb_event_title mb" alt="" loading="lazy">
+
+<img src="img/e_map.webp" class="e_map">
+<p class="under_m"><a href="MARUNOUCHI_BRIGHT_HOLIDAY_MAP.pdf" class="map_under" target="_blank" rel="noopener noreferrer">MARUNOUCHI BRIGHT HOLIDAY MAP(PDF)はこちら</a></p>
+<div class="top2_waku_in">
+<div id="link1">
+</div>
+<div class="e1_left">
+<img src="img/event1.webp" alt="" loading="lazy">
+<div class="e_comment">
+<p>作中に登場する４寮のエレメントが広がる空間を無数のきらめく雪が包み込み、訪れた皆さまをホグワーツの世界へ誘うクリスマスツリー。「ハリー・ポッター」の印象的な音楽に合わせ、空間に浮かぶ“魔法の雪”がきらめきながら舞い踊るライティングショーでは、幻想的な演出を通して、「ハリー・ポッター」の魔法の世界観に包まれる特別なクリスマス体験をお届けします。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 6:00～24:30</p>
+<p class="e_jikan2">ライティングショー各日17:00～21:00(15分毎に実施）<br class="mb">演出時間3分程度</p>
+</div>
+</div>
+<div class="e1_right">
+<div id="mb_link2">
+</div>
+<img src="img/event2.webp" class="event_pad" alt="" loading="lazy">
+<div class="e_comment">
+<p>ホグワーツから届いた手紙で彩られたクリスマスツリーが出現。“魔法の雪”が上からゆっくりと降り積もるように光が移ろい、ツリーがきらめく雪化粧に包まれていきます。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11.27(金)～11.30(月)11:00～23:00</p>
+<p class="e_jikan3">12.1(火)～12.25(金)11:00～24:00</p>
+<p class="e_jikan_new">※本装飾拠点には、HBOオリジナル新シリーズ「ハリー・ポッターと賢者の石」のアートを使用しています。</p>
+</div>
+</div>
+</div>
+
+<div class="top2_waku_in2">
+<div id="link_estar2">
+</div>
+<div id="link_eat">
+</div>
+<div class="e1_left">
+<img src="img/event3.webp" alt="" loading="lazy">
+<div class="e_comment">
+<p>クリスマスを迎えたグリフィンドールの談話室をイメージした空間。暖炉上に飾られた絵画をフラッシュ撮影すると、そこに“魔法の雪”が出現。 ハリー・ポッターグッズを扱う期間限定のポップアップストアも併設しております。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11:00～21:00（日・祝は20:00まで）</p>
+</div>
+</div>
+<div class="e1_right">
+<div id="mb_link8">
+</div>
+<img src="img/event4.webp" class="event_pad" alt="" loading="lazy">
+<div class="e_comment">
+<p>フレッドとジョージの遊び心あふれる「ウィーズリー・ウィザード・ウィーズ」のフォトスポットが登場。ギフトボックスから飛び出したような、思わず笑顔があふれる写真が撮影できます。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11:00～22:00</p>
+</div>
+</div>
+</div>
+
+<div class="top2_waku_in2">
+<div class="e1_left">
+<div id="link_eotemachi">
+</div>
+<div id="link_e3">
+</div>
+<img src="img/event5.webp" alt="" loading="lazy">
+<div class="e_comment">
+<p>ホグワーツの4寮のエンブレムを背景に、フォトスポットとして写真撮影をお楽しみいただけます。日没以降は、4寮のエンブレムが色鮮やかな光となって足元に浮かび上がり、まるで魔法にかけられたように踊り出し、次々と舞い踊る光がまちを彩ります。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11:00～24:00 ※光の演出は16:00〜を予定しております。</p>
+<p class="e_jikan_new">※本装飾拠点には、HBOオリジナル新シリーズ「ハリー・ポッターと賢者の石」のアートを使用しています。</p>
+</div>
+</div>
+<div class="e1_right">
+<div id="mb_link4">
+</div>
+<img src="img/event6.webp" class="event_pad" alt="" loading="lazy">
+<div class="e_comment">
+<p>きらきらと輝く“魔法の雪”が舞い、幻想的な雪景色に包まれる静寂の森。守護霊がそっと姿を現し、やがて静かに消えていきます。神秘的で美しい世界をお楽しみください。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11:00～21:00（日・祝は20:00まで）</p>
+</div>
+</div>
+</div>
+
+<div class="top2_waku_in2">
+<div id="link_e7">
+</div>
+<div id="link_e9">
+</div>
+<div class="e1_left">
+<img src="img/event7.webp" alt="" loading="lazy">
+<div class="e_comment">
+<p>きらめく“魔法の雪”が降り注ぐ幻想的な冬景色。その雪の中を金のスニッチが駆け巡り、輝く光の軌跡によってクリスマスツリーが浮かび上がります。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11:00～23:00</p>
+</div>
+</div>
+<div class="e1_right">
+<div id="mb_link6">
+</div>
+<img src="img/event8.webp" class="event_pad" alt="" loading="lazy">
+<div class="e_comment">
+<p>「ハニーデュークス」の魔法のお菓子に彩られた、ファンタジックなクリスマス。イルミネーションで輝く丸の内仲通りを、お菓子と“魔法の雪”が彩ります。お菓子のパッケージの中に入り込んだような、ユニークな写真を撮影できるフォトスポットも登場します。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11:00～22:00</p>
+</div>
+</div>
+</div>
+
+<div class="top2_waku_in2">
+<div id="link_eslit">
+</div>
+<div class="e1_left">
+<img src="img/event9.webp" alt="" loading="lazy">
+<div class="e_comment">
+<p>頭上を舞うホグワーツから届いたたくさんの手紙と壁面のエンブレムとともに、特別な一枚を撮影いただけます。「ハリー・ポッター」とコラボレーションしたドリンク販売もございます。</p>
+<p class="e_jikan"><span class="kan">観覧時間</span> 11:00～20:00</p>
+<p class="e_jikan_new">※本装飾拠点には、HBOオリジナル新シリーズ「ハリー・ポッターと賢者の石」のアートを使用しています。</p>
+</div>
+</div>
+<div class="e1_right">
+</div>
+</div>
+
+<!--
+<a href="MARUNOUCHI_BRIGHT_HOLIDAY_MAP.pdf" target="_blank" rel="noopener noreferrer">
+<img src="img/link_btn1.webp" class="link_btn1" alt="" loading="lazy">
+</a>
+<p class="event_kome2">※クリックするとPDFが別ウィンドウで開きます。</p>
+-->
+<p class="event_kome">※イベント内容は変更する場合がございます。 ※画像はイメージです。</p>
+</div><!-- top2_waku END -->
+
+<div class="pc_ex_img_box pc">
+<div id="link_ex">
+</div>
+<div id="link_ex2">
+</div>
+<div id="link_estar">
+</div>
+<img src="img/pc_ex_img.webp" class="pc_ex_img">
+<a href="https://marunouchi-streetpark.com/" target="_blank">
+<img src="img/link_btn3.webp" class="link_btn3" alt="" loading="lazy">
+</a>
+<a href="/pickup/event/11040/" target="_blank">
+<img src="img/link_btn3.webp" class="link_btn3xx" alt="" loading="lazy">
+</a>
+<a href="illumination/marunouchi_illumination_2026.pdf" target="_blank">
+<img src="img/link_btn3.webp" class="link_btn3new" alt="" loading="lazy">
+</a>
+<a href="MARUNOUCHI_BRIGHT_HOLIDAY_MAP.pdf" target="_blank">
+<p class="link_btn3yuki">MARUNOUCHI BRIGHT HOLIDAY MAP(PDF)</p>
+</a>
+<a href="MARUNOUCHI_BRIGHT_HOLIDAY_MAP.pdf" target="_blank">
+<p class="link_btn3xxyuki">MARUNOUCHI BRIGHT HOLIDAY MAP(PDF)</p>
+</a>
+<a href="MARUNOUCHI_BRIGHT_HOLIDAY_MAP.pdf" target="_blank">
+<p class="link_btn3newyuki">MARUNOUCHI BRIGHT HOLIDAY MAP(PDF)</p>
+</a>
+
+</div>
+
+<div class="pc_ex_img_box mb">
+<div id="mb_link_ex">
+</div>
+<div id="mb_link_ex2">
+</div>
+<div id="mb_link_estar">
+</div>
+<img src="img/mb_ex_img.webp" class="pc_ex_img">
+<a href="https://marunouchi-streetpark.com/" target="_blank">
+<img src="img/link_btn3.webp" class="link_btn3" alt="" loading="lazy">
+</a>
+<a href="/pickup/event/11040/" target="_blank">
+<img src="img/link_btn3.webp" class="link_btn3xx" alt="" loading="lazy">
+</a>
+<a href="illumination/marunouchi_illumination_2026.pdf" target="_blank">
+<img src="img/link_btn3.webp" class="link_btn3new" alt="" loading="lazy">
+</a>
+<a href="MARUNOUCHI_BRIGHT_HOLIDAY_MAP.pdf" target="_blank">
+<p class="link_btn3yuki">MARUNOUCHI BRIGHT HOLIDAY MAP(PDF)</p>
+</a>
+<a href="MARUNOUCHI_BRIGHT_HOLIDAY_MAP.pdf" target="_blank">
+<p class="link_btn3xxyuki">MARUNOUCHI BRIGHT HOLIDAY MAP(PDF)</p>
+</a>
+<a href="MARUNOUCHI_BRIGHT_HOLIDAY_MAP.pdf" target="_blank">
+<p class="link_btn3newyuki">MARUNOUCHI BRIGHT HOLIDAY MAP(PDF)</p>
+</a>
+</div>
+
+<div class="padxx">
+</div>
+
+<div id="stamp_rally">
+</div>
+
+<div class="c1">
+<div class="c1_inbox">
+
+<a href="/building/marubiru/floorguide/?floor=5" target="_blank">
+<div class="c1_b1">
+<p class="c1_red">❶</p>
+<p class="c1_com">丸ビル 5F<br>マルデッキ前</p>
+</div>
+</a>
+
+<a href="/building/shinmaru/floorguide/?floor=4" target="_blank">
+<div class="c1_b2">
+<p class="c1_red">❷</p>
+<p class="c1_com">新丸ビル 4F<br>クラークス前</p>
+</div>
+</a>
+
+<a href="/building/marunouchiterrace/floorguide/" target="_blank">
+<div class="c1_b3">
+<p class="c1_red">❸</p>
+<p class="c1_com">丸の内テラス 1F<br>MARUNOUCHI BASE前</p>
+</div>
+</a>
+
+<a href="https://www.otemachi-financialcity.jp/floor_guide/" target="_blank">
+<div class="c1_b4">
+<p class="c1_red">❹</p>
+<p class="c1_com2">大手町フィナンシャルシティ グランキューブ B1F<br>
+NIKU九前</p>
+</div>
+</a>
+
+<a href="/building/tokyotorchterrace/floorguide/" target="_blank">
+<div class="c1_b5">
+<p class="c1_red">❺</p>
+<p class="c1_com">TOKYO TORCH Terrace 1F<br>
+8TH SEA OYSTER Terrace前</p>
+</div>
+</a>
+
+<a href="/building/oazo/floorguide/?floor=6" target="_blank">
+<div class="c1_b6">
+<p class="c1_red">❻</p>
+<p class="c1_com">丸の内オアゾ 6F<br>エスカレーター横</p>
+</div>
+</a>
+
+<a href="/building/tokia/floorguide/?floor=B1" target="_blank">
+<div class="c1_b7">
+<p class="c1_red">❼</p>
+<p class="c1_com">東京ビル TOKIA B1F<br>トナリ横</p>
+</div>
+</a>
+
+<a href="/building/shinkokusai/" target="_blank">
+<div class="c1_b8">
+<p class="c1_red">❽</p>
+<p class="c1_com">新国際ビル 1F<br>Slit Park</p>
+</div>
+</a>
+
+<a href="/building/yurakucho_denki/" target="_blank">
+<div class="c1_b9">
+<p class="c1_red">❾</p>
+<p class="c1_com">有楽町電気ビル 1F<br>ビームス ゴルフ横</p>
+</div>
+</a>
+
+<a href="/building/nijubashi/floorguide/?floor=B1" target="_blank">
+<div class="c1_b10">
+<p class="c1_red">➓</p>
+<p class="c1_com">二重橋スクエア B1F<br>焼き鳥 松元横</p>
+</div>
+</a>
+
+</div>
+<a href="" target="_blank">
+<img src="img/c1_marunouchi.webp" class="c1_link2" alt="" loading="lazy">
+</a>
+<a href="#collaboration_goods" target="_blank">
+<img src="img/c1_link.webp" class="c1_link" alt="" loading="lazy">
+</a>
+</div>
+
+<div id="link3">
+</div>
+<div class="c2">
+<div class="c2_in">
+<p class="c2_red">❶</p> 
+<p class="c2xx"><a href="https://www.instagram.com/marunouchi.com_official/">Marunouchi.com（@marunouchi.com_oﬃcial）</a>のアカウントをフォロー</p>
+<p class="c2_red2">❷</p> 
+<p class="c2xx2">「#丸の内を彩る魔法の雪」のタグとともに<br>@marunouchi.com_officialを<br>メンションしてInstagramに<br>投稿しよう！</p>
+</div>
+<div class="c2_bottom">
+<p>※応募にあたっては、SNSキャンペーン応募規約を御確認ください。</p>
+<p class="c2_bottom_link2"><a href="sns-terms/Instagram_Campaign_Terms_and_Conditions.pdf" target="_blank">SNSキャンペーン応募規約はこちら</a></p>
+<p>※当選発表は商品の発送をもって代えさせていただきます。</p>
+</div>
+</div>
+<div class="padxx">
+</div>
+
+<div class="c3">
+<a href="https://upload.content-mmpa.com/static/etc/marunouchi/deeplink/marupon_base/campaigndetail/deeplink.html?id=10180032000003172" target="_blank">
+<img src="img/link_btn2.webp" class="link_btn2" alt="" loading="lazy">
+</a>
+</div>
+
+<div class="c4">
+<div class="c4_in">
+<a href="/shopservice/" target="_blank">
+<img src="img/c4_link1.webp" class="">
+</a>
+<a href="/restaurants/" target="_blank">
+<img src="img/c4_link2.webp" class="c4_link2">
+</a>
+</div>
+
+</div>
+
+<div id="link4">
+</div>
+<div class="c5">
+</div>
+
+
+<div id="workshop">
+</div>
+<div class="c6">
+<a href="https://peatix.com/event/5240108" target="_blank">
+<img src="img/c6_btn.webp" class="c6_btn">
+</a>
+</div>
+
+<div class="c7">
+</div>
+
+<!-- xxxxxxxxx SPECIAL GOODS xxxxxxxxxxxx -->
+<div id="collaboration_goods">
+</div>
+<div class="padxx">
+</div>
+<div class="goods_box_out">
+
+<img src="img/mb_goods_title.webp" class="mb_goods_title" alt="" loading="lazy">
+
+<div class="g_top_pad">
+</div>
+
+<div class="goods_out">
+
+<div class="goods_inline2">
+
+<div class="goods_box">
+<a href="/tenants/7348/" target="_blank">
+<img src="img/item/item1.webp" class="goods1" alt="" loading="lazy">
+</a>
+<div class="gpad1">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop">ポール・スミス丸の内店</p>
+<p class="item_floor">新東京ビル1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ハリー・ポッター シャツ </p>
+<p class="g_color">(白)</p>
+<p class="kakaku">¥26,400<span class="zei">(税込)</span></p>
+<p class="goods_comment">「ハリー・ポッター」からインスパイアされた、オールドイングリッシュ調のワッペンを施し、星型の刺繍をデザインしたカジュアルシャツ。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/7348/" target="_blank">
+<img src="img/item/item2.webp" class="goods2" alt="" loading="lazy">
+</a>
+<div class="gpad2">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop">ポール・スミス丸の内店</p>
+<p class="item_floor">新東京ビル1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ハリー・ポッター パーカー </p>
+<p class="g_color">(ブラック / チャコール)</p>
+<p class="kakaku">各¥27,500<span class="zei">(税込)</span></p>
+<p class="goods_comment">「ハリー・ポッター」からインスパイアされた、オールドイングリッシュ調のワッペンを施し、大きめのシルエットで綺麗に着られるダンボールニットパーカー。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/7348/" target="_blank">
+<img src="img/item/item3.webp" class="goods3" alt="" loading="lazy">
+</a>
+<div class="gpad3">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop">ポール・スミス丸の内店</p>
+<p class="item_floor">新東京ビル1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ハリー・ポッター トートバッグ </p>
+<p class="g_color">(バーガンディ)</p>
+<p class="kakaku">¥16,500<span class="zei">(税込)</span></p>
+<p class="goods_comment">「ハリー・ポッター」からインスパイアされた、バーガンディのカラーに星型の刺繍が映えるトートバッグ。</p>
+</div>
+</div>
+</div>
+</div><!-- goods inline END -->
+
+<div class="goods_inline">
+
+<div class="goods_box">
+<a href="/tenants/7348/" target="_blank">
+<img src="img/item/item4.webp" class="goods4" alt="" loading="lazy">
+</a>
+<div class="gpad4">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop">ポール・スミス丸の内店</p>
+<p class="item_floor">新東京ビル1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ハリー・ポッター ニット帽 </p>
+<p class="g_color">(チャコール / バーガンディ)</p>
+<p class="kakaku">各¥7,700<span class="zei">(税込)</span></p>
+<p class="goods_comment">「ハリー・ポッター」からインスパイアされた、オールドイングリッシュ調のワッペンを配置したクラシックなウールニット帽。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/10278/" target="_blank">
+<img src="img/item/item5.webp" class="goods5" alt="" loading="lazy">
+</a>
+<div class="gpad5">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop">Marunouchi Happ.STORE</p>
+<p class="item_floor">三菱ビル 1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">❶ハリー・ポッター クルックシャンクス </p>
+<p class="kakaku">¥1,100<span class="zei">(税込)</span></p>
+<p class="goods_comment">ハーマイオニーの愛猫・クルックシャンクスの気ままな日常を描いた、愛嬌あふれる一枚。</p>
+<p class="item_namexx">❷ハリー・ポッター アンブリッジ キャット/ コレクション</p>
+<p class="kakaku">¥1,100<span class="zei">(税込)</span></p>
+<p class="goods_comment">アンブリッジ先生の愛らしい猫たちを散りばめた上品で華やかな一枚。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/10312/" target="_blank">
+<img src="img/item/item6.webp" class="goods6" alt="" loading="lazy">
+</a>
+<div class="gpad6">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop2">TSUTAYA BOOKSTORE<br>MARUNOUCHI</p>
+<p class="item_floor">丸ビル 4F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">TENJI BOOK COVER </p>
+<p class="g_color2">（ 「Harry Potter」/「Hermione Granger」/ 「Ron Weasley」 ）</p>
+<p class="kakaku">各¥2,420<span class="zei">(税込)</span></p>
+<p class="goods_comment">守護霊の呪文を唱えているアートの文庫本ブックカバー。点字蔵書をリサイクルした凹凸がポイント。文庫本サイズのノート付き。</p>
+</div>
+</div>
+</div>
+</div><!-- goods inline END -->
+
+<div class="goods_inline">
+
+<div class="goods_box">
+<a href="/tenants/10312/" target="_blank">
+<img src="img/item/item7.webp" class="goods7" alt="" loading="lazy">
+</a>
+<div class="gpad7">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop2">TSUTAYA BOOKSTORE<br>MARUNOUCHI</p>
+<p class="item_floor">丸ビル 4F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">Harry Potter 「PATRONUS」Tumbler </p>
+<p class="kakaku">¥7,980<span class="zei">(税込)</span></p>
+<p class="goods_comment">呪文「エクスペクト・パトローナム」をモチーフにした、機能性のあるSTTOKEとのコラボ商品。 暗闇に持っていくとまるで魔法がかかったように光を放ちます。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/2018/" target="_blank">
+<img src="img/item/item8.webp" class="goods8 goods8xx" alt="" loading="lazy">
+</a>
+<div class="gpad8">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop">Tabio MEN 丸の内オアゾ店</p>
+<p class="item_floor">丸の内オアゾ 1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_namerr">❶【ハリー・ポッター】ホグワーツ プリントソックス</p>
+<p class="g_color3">(モスグリーン)</p>
+<p class="kakaku">¥2,750<span class="zei">(税込)</span></p>
+<p class="goods_comment">ホグワーツ4つの寮のモチーフと象徴動物をデザインした、爽やかなカラーが目を引くソックス。</p>
+<p class="item_namezz">❷【ハリー・ポッター】ヘドウィグ プリントソックス</p>
+<p class="g_color3">(オフホワイト)</p>
+<p class="kakaku">¥2,750<span class="zei">(税込)</span></p>
+<p class="goods_comment">ヘドウィグなど、ハリー・ポッターの世界を彩るおなじみのモチーフを、遊び心たっぷりにちりばめた総柄ソックス。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/9661/" target="_blank">
+<img src="img/item/item9.webp" class="goods8 goods9xx" alt="" loading="lazy">
+</a>
+<div class="gpad9">
+<div class="item_box">
+<div class="item_left">
+<p class="item_shop3">CANTERBURY MARUNOUCHI</p>
+<p class="item_floor">新丸ビル 4F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">L/S HARRY POTTER RUGBY JERSEY </p>
+<p class="g_color">（MR/FG/ N/ DM ）</p>
+<p class="kakaku">各¥16,500<span class="zei">(税込)</span></p>
+<p class="goods_comment">カンタベリー定番のラグビージャージーをベースに、「ハリー・ポッター」に登場する4寮のカラーを先染めストライプで表現、また右胸には各寮のエンブレムロゴを刺繍加工しました。背面には、「ハリー・ポッター」のロゴが刺繍加工されています。</p>
+</div>
+</div>
+</div>
+</div><!-- goods inline END -->
+
+<div class="goods_inline3">
+
+<div class="goods_box">
+<a href="/tenants/10304/" target="_blank">
+<img src="img/item/item10.webp" class="goods9 goods9zz" alt="" loading="lazy">
+</a>
+<div class="gpad10">
+<div class="item_box2">
+<div class="item_left">
+<p class="item_shop">(Epoi)</p>
+<p class="item_floor">新丸ビル 3F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ストラップ付きIDケース（ハリー・ポッター）</p>
+<p class="g_color">（黒 / きり）</p>
+<p class="kakaku">各¥25,300<span class="zei">(税込)</span></p>
+<p class="goods_comment">本革IDケース。ホグワーツからの招待状を想起させる絵柄は、魔法の世界への扉を開くようなワクワク感を高めてくれます。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/10304/" target="_blank">
+<img src="img/item/item11.webp" class="goods10" alt="" loading="lazy">
+</a>
+<div class="gpad11">
+<div class="item_box2">
+<div class="item_left">
+<p class="item_shop">(Epoi)</p>
+<p class="item_floor">新丸ビル 3F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ペンケース（ハリー・ポッター） </p>
+<p class="g_color">（黒 / きり）</p>
+<p class="kakaku">各¥20,900<span class="zei">(税込)</span></p>
+<p class="goods_comment">日本製の上質なレザーを使用したペンケース。ペンが4～5本入る丁度いいサイズ感で、ポーチ代わりにもおすすめです。</p>
+</div>
+</div>
+</div>
+
+<div class="goods_box">
+<a href="/tenants/2015/" target="_blank">
+<img src="img/item/item12.webp" class="goods11" alt="" loading="lazy">
+</a>
+<div class="gpad12">
+<div class="item_box2">
+<div class="item_left">
+<p class="item_shop">丸善・丸の内本店</p>
+<p class="item_floor">丸の内オアゾ 1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ハリー・ポッター／クリアファイル </p>
+<p class="g_color">（ハーマイオニー / ルーナ）</p>
+<p class="kakaku">各¥880<span class="zei">(税込)</span></p>
+<p class="goods_comment">知性と勇気で知られるハーマイオニー・グレンジャー。自由な心と不思議な魅力にあふれるルーナ・ラブグッド。お気に入りの書類を入れて、毎日の学校や仕事にも魔法を。</p>
+</div>
+</div>
+</div>
+</div><!-- goods inline END -->
+
+<div class="goods_inline">
+
+<div class="goods_box">
+<a href="/tenants/2015/" target="_blank">
+<img src="img/item/item13.webp" class="goods12" alt="" loading="lazy">
+</a>
+<div class="gpad13">
+<div class="item_box2">
+<div class="item_left">
+<p class="item_shop">丸善・丸の内本店</p>
+<p class="item_floor">丸の内オアゾ 1F</p>
+</div>
+<div class="item_right">
+<div class="gentei_box">
+<img src="img/gentei.webp" class="" alt="" loading="lazy">
+</div>
+</div>
+<img src="img/line1.webp" class="line1" loading="lazy">
+<p class="item_name">ハリー・ポッター／マグカップ</p>
+<p class="g_color">（ハーマイオニー/ルーナ）</p>
+<p class="kakaku">各¥2,200<span class="zei">(税込)</span></p>
+<p class="goods_comment">知性と勇気で知られるハーマイオニー・グレンジャー。自由な心と唯一無二の感性を持つ、ルーナ・ラブグッド。 ふたりの魅力を、暮らしに寄り添うマグカップに込めました。 赤を基調としたハーマイオニー マグカップ。青を基調としたルーナ マグカップ。毎日使うたびに、ホグワーツの思い出や魔法の世界を感じられるアイテムです。</p>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- goods_out END -->
+
+<p class="goods_bottom_com">※掲載内容は予告なく変更となる場合がございます。※店舗により、販売時期が異なる場合がございます。※掲載商品には数に限りがございます。売り切れの際はご容赦ください。詳細は店舗にお問い合わせください。</p>
+
+
+
+</div>
+
+<!-- xxxxxxxxx SPECIAL GOODS END xxxxxxxxxxxx -->
+
+
+<!-- xxxxxxxxx SPECIAL MENU xxxxxxxxxxxx -->
+<div id="collaboration_menu">
+</div>
+<div class="menu_box_out">
+<div class="pad1 pc">
+</div>
+
+<img src="img/mb_menu_title.webp" class="mb_menu_title" alt="" loading="lazy">
+<img src="img/mb_menu_title2.webp" class="mb_menu_title2" alt="" loading="lazy">
+
+<div class="m_shiromado">
+<p>店舗により、販売時間・時期が異なる場合がございます。<br>
+掲載商品には数に限りがある場合がございます。<br>
+詳細は店舗にお問い合わせください。</p>
+</div>
+
+<div class="menu_menu_menu">
+
+<div class="menu_box1">
+<div class="menu_left">
+<a href="/tenants/1096/" target="_blank">
+<img src="img/s_menu/menu1_photo.webp" class="" alt="" loading="lazy">
+</a>
+</div>
+<div class="menu_right">
+<p class="menu_shop1ttt">グリル満天星 麻布十番<img src="img/eatin.webp" alt="" loading="lazy"></p>
+<p class="menu_floor1">丸ビル 5F<img src="img/menu_line1.webp" alt="" class="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item">❶ マンドレイク ガーデンサラダ </p>
+<p class="menu_kakaku">¥2,420<span class="zei2">(税込)</span></p>
+<p class="menu_item">❷ ハグリッド パンプキンスープ </p>
+<p class="menu_kakaku">¥1,760<span class="zei2">(税込)</span></p>
+<p class="menu_item">❸ ドラゴンエッグ メンチ </p>
+<p class="menu_kakaku">¥2,640<span class="zei2">(税込)</span></p>
+<p class="menu_item">❹ 大広間 ごちそう ローストビーフ </p>
+<p class="menu_kakaku">¥5,500<span class="zei2">(税込)</span></p>
+<p class="menu_item">❺ 9と3/4番線 マカロニグラタン </p>
+<p class="menu_kakaku">¥2,640<span class="zei2">(税込)</span></p>
+<p class="menu_item">❻ ヘドウィグ カヌレ </p>
+<p class="menu_kakaku">¥2,530<span class="zei2">(税込)</span></p>
+<p class="menu_item">❼ ハウスプライド サプライズ </p>
+<p class="menu_kakaku">¥2,310<span class="zei2">(税込)</span></p>
+<p class="menu_item">ホグワーツ クリスマスディナーコース</p>
+<p class="menu_kakaku">¥13,000<span class="zei2">(税込) ※12.18(金)販売開始、要予約 ※数量限定</span></p>
+</div>
+</div>
+</div>
+
+<div class="menu_box2">
+<div class="menu_left">
+<a href="https://marunouchi-streetpark.com/map_contents/" target="_blank">
+<img src="img/s_menu/menu2_photo.webp" class="" alt="" loading="lazy">
+</a>
+</div>
+<div class="menu_right2">
+<p class="menu_shop1">Marunouchi Street Park Christmas market</p>
+<p class="menu_floorxx">丸の内仲通り・行幸通り<img src="img/menu_line1.webp" alt="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item">❶ ホグワーツ クリスマスシチューパイ </p>
+<p class="menu_kakaku">¥1,600<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❷ ホグワーツ 雪のプレッツェル </p>
+<p class="menu_kakaku">¥900<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❸ グリフィンドール チェリーとイチゴソーダ </p>
+<p class="menu_kakaku">¥800<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❹ ハッフルパフ 洋ナシとハニーソーダ </p>
+<p class="menu_kakaku">¥800<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❺ レイブンクロー ブルーベリーソーダ </p>
+<p class="menu_kakaku">¥800<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❻ スリザリン グリーンアップルソーダ </p>
+<p class="menu_kakaku">¥800<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❼ ヘドウィグ ホットココア </p>
+<p class="menu_kakaku">¥900<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❽ 爆発ボンボン ソーダ </p>
+<p class="menu_kakaku">¥900<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_kikan">※行幸通りクリスマスマーケット開催期間中(11.27(金)〜予定)<br>※詳細は<a href="https://marunouchi-streetpark.com/" target="_blank">Marunouchi Street Park 2026 ホームページ</a>をご確認ください。</p>
+</div>
+</div>
+</div>
+
+<div class="menu_box3">
+<div class="menu_left">
+<a href="/tenants/10288/" target="_blank">
+<img src="img/s_menu/menu3_photo.webp" class="" alt="" loading="lazy">
+</a>
+</div>
+<div class="menu_right3">
+<p class="menu_shop1ppp">THE FRONT ROOM<img src="img/eatin.webp" alt="" loading="lazy"></p>
+<p class="menu_floor1">丸ビル 1F<img src="img/menu_line1.webp" alt="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item">❶ グレイトホール シェパーズパイ</p>
+<p class="menu_kakaku">¥1,980<span class="zei2">(税込) ※数量限定</span></p>
+<p class="menu_item">❷ グリフィンドール 4種ベリー</p>
+<p class="menu_kakaku">¥1,045<span class="zei2">(税込)</span></p>
+<p class="menu_item">❸ ハッフルパフ 洋ナシ＆レモン </p>
+<p class="menu_kakaku">¥1,045<span class="zei2">(税込)</span></p>
+<p class="menu_item">❹ レイブンクロー ヨーグルト＆ブルーキュラソー </p>
+<p class="menu_kakaku">¥1,045<span class="zei2">(税込)</span></p>
+<p class="menu_item">❺ スリザリン メロン＆ライム </p>
+<p class="menu_kakaku">¥1,045<span class="zei2">(税込)</span></p>
+<p class="menu_kakaku_tsuika">※平日土日祝11:00～ラストオーダーでのご提供になります。</p>
+</div>
+</div>
+</div>
+
+<div class="menu_box4">
+<div class="menu_left">
+<a href="/tenants/4017/" target="_blank">
+<img src="img/s_menu/menu4_photo.webp" class="" alt="" loading="lazy">
+</a>
+</div>
+<div class="menu_right4">
+<p class="menu_shop1rrr">BARBARA market place 151<img src="img/eatin.webp" alt="" loading="lazy"></p>
+<p class="menu_floor1qq">新丸ビル B1F<img src="img/menu_line1.webp" alt="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item">❶ ホグワーツ クラシック ミートパイ</p>
+<p class="menu_kakaku">¥1,100<span class="zei2">(税込)</span></p>
+<p class="menu_item">❷ ホグワーツ入学許可証 クレープ</p>
+<p class="menu_kakaku">¥1,760<span class="zei2">(税込)</span></p>
+<p class="menu_item">❸ COLOVARIA ハーブティ</p>
+<p class="menu_kakaku">¥990<span class="zei2">(税込)</span></p>
+<p class="menu_item">❹ ホグズミード ホットチョコレート</p>
+<p class="menu_kakaku">¥990<span class="zei2">(税込)</span></p>
+<p class="menu_kakaku_tsuika2">※平日15:00～ 土日祝 終日でのご提供になります。</p>
+</div>
+</div>
+</div>
+
+<div class="menu_box5">
+<div class="menu_left">
+<a href="/tenants/20095/" target="_blank">
+<img src="img/s_menu/menu5_photo.webp" class="" alt="" loading="lazy">
+</a>
+</div>
+<div class="menu_right5">
+<p class="menu_shop1aa">Slit Park YURAKUCHO<img src="img/takeout.webp" alt="" loading="lazy"></p>
+<p class="menu_floor1qq">新国際ビル 1F<img src="img/menu_line1.webp" alt="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item">❶ Gryffindor Strawberry Lemonade (Hot/Iced) </p>
+<p class="menu_kakaku">¥900<span class="zei2">(税込)</span></p>
+<p class="menu_item">❷ Huﬄepuﬀ Honey Pumpkin Oat Café au Lait<br><span class="hi">(Hot/Iced)</span></p>
+<p class="menu_kakaku">¥900<span class="zei2">(税込)</span></p>
+<p class="menu_item">❸ Ravenclaw Lavender Chocolate (Hot/Iced)</p>
+<p class="menu_kakaku">¥900<span class="zei2">(税込)</span></p>
+<p class="menu_item">❹ Slytherin Botanical Infusion (Hot/Iced)</p>
+<p class="menu_kakaku">¥900<span class="zei2">(税込)</span></p>
+<p class="menu_kakaku_tsuika3">※平日11:00～20:00 土日祝12:00～20:00でのご提供になります。<br>
+※期間中は、日曜・祝日も営業いたします。</p>
+</div>
+</div>
+</div>
+
+<div class="menu_box6">
+<div class="menu_left">
+<a href="/tenants/2024/" target="_blank">
+<img src="img/s_menu/menu6_photo.webp" class="" alt="" loading="lazy">
+</a>
+</div>
+<div class="menu_right6">
+<p class="menu_shop1qqq">エムシー・カフェ<img src="img/eatin.webp" alt="" loading="lazy"></p>
+<p class="menu_floorzz">丸の内オアゾ 4F<img src="img/menu_line1.webp" alt="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item">❶ Gryﬃndor Parfait</p>
+<p class="menu_kakaku">¥1,280<span class="zei2">(税込)</span></p>
+<p class="menu_item">❷ Huﬄepuﬀ Parfait</p>
+<p class="menu_kakaku">¥1,280<span class="zei2">(税込)</span></p>
+<p class="menu_item">❸ Ravenclaw Parfait </p>
+<p class="menu_kakaku">¥1,280<span class="zei2">(税込)</span></p>
+<p class="menu_item">❹ Slytherin Parfait</p>
+<p class="menu_kakaku">¥1,280<span class="zei2">(税込)</span></p>
+</div>
+</div>
+</div>
+
+<div class="menu_menu_inline">
+<div class="menu_box7">
+<a href="/tenants/1097/" target="_blank">
+<img src="img/s_menu/menu7_photo.webp" class="menu_photo2" alt="" loading="lazy">
+</a>
+<p class="menu_shop2">小岩井農場TOKYO<img src="img/eatin.webp" alt=""></p>
+<p class="menu_floor3">丸ビル 5F<img src="img/menu_line1.webp" class="mb" alt="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item2">ハリー・ポッター ハンバーグ </p>
+<p class="menu_kakaku2">¥3,400<span class="zei2">(税込)</span></p>
+<p class="menu_kakaku_tsuika4">※平日土日祝11:00～14:00でのご提供になります。</p>
+</div>
+</div>
+
+<div class="menu_box8">
+<a href="/tenants/9745/" target="_blank">
+<img src="img/s_menu/menu8_photo.webp" class="menu_photo2" alt="">
+</a>
+<p class="menu_shop3">Marunouchi Happ. Stand &amp; Gallery<img src="img/eatin.webp" alt="" loading="lazy"><img src="img/takeout.webp" alt="" loading="lazy"></p>
+<p class="menu_floor3">丸の内二丁目ビル 1F<img src="img/menu_line1.webp" class="mb" alt="" loading="lazy"></p>
+<div class="menu_menu1">
+<p class="menu_item2">Hot Chocolate Frog </p>
+<p class="menu_kakaku2">¥990<span class="zei2">(税込)</span></p>
+<p class="menu_kakaku_tsuika4">※平日14:30～21:30　土日祝11:00～19:30でのご提供になります。</p>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+<!-- xxxxxxxxx SPECIAL MENU END xxxxxxxxxxxx -->
+
+<div id="link7">
+</div>
+<img src="img/dd_title.webp" class="dd_title" alt="" loading="lazy">
+<div class="dd1">
+<a href="https://www.wbstudiotour.jp/magical-winter/?utm_source=postcard&amp;utm_medium=qr&amp;utm_campaign=Marunouchi&amp;utm_content=magicalwinter" target="blank">
+<img src="img/d_btn1.webp" class="d_btn1" alt="" loading="lazy">
+</a>
+<div class="dd1_box">
+<div class="dd1_left">
+<a href="https://www.harrypotter-mahou-dokoro-benelic.com/" target="_blank">
+<img src="img/d_btn1.webp" class="dd1_img1" alt="" loading="lazy">
+</a>
+
+</div>
+<div class="dd1_right">
+<a href="https://tcg.movic.jp/harrypotter/" target="_blank">
+    <img src="img/d_btn1.webp" class="dd1_img2xx" alt="" loading="lazy">
+</a>
+</div>
+</div>
+
+<div class="dd_box2">
+<div class="dd_box2_left">
+<a href="https://www.harrypotter.com/ja/sorting-hat" target="_blank">
+<img src="img/d_btn2.webp" class="dd1_img2" alt="" loading="lazy">
+</a>
+</div>
+<div class="dd_box2_right">
+<a href="https://x.com/HP_jp_official" target="_blank">
+<img src="img/d_btn3.webp" class="sns1" alt="" loading="lazy">
+</a>
+<a href="https://www.instagram.com/harrypotter_jp_official/" target="_blank">
+<img src="img/d_btn4.webp" class="sns1" alt="" loading="lazy">
+</a>
+<a href="https://www.tiktok.com/@harrypotter_japan" target="_blank">
+<img src="img/d_btn5.webp" class="sns1" alt="" loading="lazy">
+</a>
+</div>
+</div>
+
+<div class="dd_pad">
+</div>
+
+</div>
+
+<div class="dd_pad2">
+</div>
+
+
+
+
+<img src="img/copylight.webp" class="copylight" loading="lazy">
+
+</div>
+
+
+<div id="otherevent">
+</div>
+<div class="other_event">
+<img src="img/other_title.webp" class="other_title">
+
+<div class="other_box">
+<a href="https://tabelog.com/tieup/main/marunouchi-gourmet2627/" target="_blank">
+<img src="img/other1.webp" class="other_img">
+</a>
+<a href="https://artetokyo.jp/ja/" target="_blank">
+<img src="img/other2.webp" class="other_img">
+</a>
+<a href="/pickup/event/11528/" target="_blank">
+<img src="img/other4.webp" class="other_img">
+</a>
+
+
+
+</div>
+<a href="/" target="_blank">
+<img src="img/bottom_link2.webp" class="bottom_link2" loading="lazy">
+</a>
+
+</div>
+
+
+
+
+
+
+<script>
+const menuTrigger = document.getElementById('menu-trigger');
+const dropdownMenu = document.getElementById('dropdown-menu');
+
+function isMobileMenu() {
+  return window.matchMedia('(max-width: 768px)').matches;
+}
+
+function closeDropdownMenu() {
+  dropdownMenu.classList.remove('menu-open');
+  dropdownMenu.classList.add('menu-closed');
+  dropdownMenu.querySelectorAll('.has-submenu.is-open').forEach(function(item) {
+    item.classList.remove('is-open');
+  });
+  dropdownMenu.querySelectorAll('.submenu-toggle').forEach(function(toggle) {
+    toggle.setAttribute('aria-expanded', 'false');
+  });
+}
+
+function openDropdownMenu() {
+  dropdownMenu.classList.add('menu-open');
+  dropdownMenu.classList.remove('menu-closed');
+}
+
+// スマホ：MENUボタンで開閉
+menuTrigger.addEventListener('click', function(event) {
+  if (isMobileMenu()) {
+    event.preventDefault();
+    if (dropdownMenu.classList.contains('menu-open')) {
+      closeDropdownMenu();
+    } else {
+      openDropdownMenu();
+    }
+  }
+});
+
+// GIFT&FOOD：スマホではタップで小メニューを開閉
+document.querySelectorAll('#dropdown-menu .submenu-toggle').forEach(function(toggle) {
+  toggle.addEventListener('click', function(event) {
+    if (!isMobileMenu()) return;
+    event.preventDefault();
+    var parent = toggle.closest('.has-submenu');
+    var willOpen = !parent.classList.contains('is-open');
+    dropdownMenu.querySelectorAll('.has-submenu.is-open').forEach(function(item) {
+      item.classList.remove('is-open');
+      var itemToggle = item.querySelector(':scope > .submenu-toggle');
+      if (itemToggle) itemToggle.setAttribute('aria-expanded', 'false');
+    });
+    if (willOpen) {
+      parent.classList.add('is-open');
+      toggle.setAttribute('aria-expanded', 'true');
+    }
+  });
+});
+
+// 通常項目・小メニュー項目をタップしたらメニューを閉じる
+
+document.querySelectorAll('#dropdown-menu a:not(.submenu-toggle)').forEach(function(link) {
+
+  link.addEventListener('click', function() {
+
+    closeDropdownMenu();
+
+  });
+
+});
+
+// PC上部メニュー：対象サブメニュー内のリンクを押したら即時に閉じる
+// document の capture で拾うため、他のスクロール処理より先に実行する
+document.addEventListener('click', function(event) {
+  var link = event.target.closest('.pc_topm8_wrap .topmx_dropdown a[href^="#"], .pc_topm8_wrap .topmx_dropdown2 a[href^="#"]');
+  if (!link) return;
+
+  var wrap = link.closest('.pc_topm8_wrap');
+  if (!wrap) return;
+
+  var isChristmasEvent = !!wrap.querySelector(':scope > a[href="#link_eve_top"]');
+  var isSpecialGoodsMenu = !!wrap.querySelector(':scope > .topmx_dropdown2');
+  if (!isChristmasEvent && !isSpecialGoodsMenu) return;
+
+  var submenu = link.closest('.topmx_dropdown, .topmx_dropdown2');
+  if (!submenu) return;
+
+  wrap.classList.add('submenu-suspended');
+  submenu.style.setProperty('opacity', '0', 'important');
+  submenu.style.setProperty('visibility', 'hidden', 'important');
+  submenu.style.setProperty('pointer-events', 'none', 'important');
+}, true);
+
+// 親メニュー領域からポインターが完全に離れたら、次のホバーで再表示できるように戻す
+document.querySelectorAll('.pc_topm8_wrap').forEach(function(wrap) {
+  wrap.addEventListener('pointerleave', function() {
+    if (!wrap.classList.contains('submenu-suspended')) return;
+    wrap.classList.remove('submenu-suspended');
+    var submenu = wrap.querySelector(':scope > .topmx_dropdown, :scope > .topmx_dropdown2');
+    if (submenu) {
+      submenu.style.removeProperty('opacity');
+      submenu.style.removeProperty('visibility');
+      submenu.style.removeProperty('pointer-events');
+    }
+  });
+});
+
+// 左上MENU：サブメニュー内のページ内リンクを押したら、サブメニューを強制的に閉じる
+// クリック後にスクロールやmouseleaveが発生しても、ポインターがメニュー領域を
+// 出るまでは閉じた状態を維持する。
+(function() {
+  var forceCloseStyle = document.createElement('style');
+  forceCloseStyle.textContent = `
+    #dropdown-menu .has-submenu.submenu-force-closed > .menu-submenu {
+      display: none !important;
+      visibility: hidden !important;
+      opacity: 0 !important;
+      pointer-events: none !important;
+    }
+  `;
+  document.head.appendChild(forceCloseStyle);
+
+  function closeLeftSubmenus() {
+    dropdownMenu.querySelectorAll('.has-submenu').forEach(function(parent) {
+      parent.classList.add('submenu-force-closed');
+      var toggle = parent.querySelector(':scope > .submenu-toggle');
+      if (toggle) toggle.setAttribute('aria-expanded', 'false');
+    });
+  }
+
+  function reopenLeftSubmenus() {
+    dropdownMenu.querySelectorAll('.has-submenu.submenu-force-closed').forEach(function(parent) {
+      parent.classList.remove('submenu-force-closed');
+    });
+  }
+
+  // captureで取得し、スクロール処理より先に閉じる
+  dropdownMenu.addEventListener('click', function(event) {
+    if (isMobileMenu()) return;
+    var link = event.target.closest('.has-submenu > .menu-submenu a[href^="#"]');
+    if (!link || !dropdownMenu.contains(link)) return;
+    closeLeftSubmenus();
+  }, true);
+
+  // hashchangeも補助的に監視（hashが変わるタイプのページ内移動）
+  window.addEventListener('hashchange', function() {
+    if (!isMobileMenu()) closeLeftSubmenus();
+  });
+
+  // メニュー領域からポインターが完全に出た時だけ、次回ホバー用にロック解除
+  document.addEventListener('pointermove', function(event) {
+    if (isMobileMenu()) return;
+    if (!dropdownMenu.querySelector('.has-submenu.submenu-force-closed')) return;
+    var rect = dropdownMenu.getBoundingClientRect();
+    var inside = event.clientX >= rect.left && event.clientX <= rect.right &&
+                 event.clientY >= rect.top && event.clientY <= rect.bottom;
+    if (!inside) reopenLeftSubmenus();
+  }, true);
+})();
+
+// PC：カーソルがメニューから離れたら通常状態に戻す
+dropdownMenu.addEventListener('mouseleave', function() {
+   if (!isMobileMenu()) {
+    closeDropdownMenu();
+    dropdownMenu.classList.remove('menu-clicked');
+  }
+});
+
+// スマホ：メニューの外側をタップしたら閉じる
+document.addEventListener('click', function(event) {
+  if (!isMobileMenu()) return;
+  if (!dropdownMenu.contains(event.target) && !menuTrigger.contains(event.target)) {
+    closeDropdownMenu();
+  }
+});
+
+// PC：ホバーでメニューを表示
+
+menuTrigger.addEventListener('mouseenter', function() {
+
+  if (!isMobileMenu()) {
+
+    dropdownMenu.classList.remove('menu-closed');
+
+  }
+
+});
+
+dropdownMenu.addEventListener('mouseenter', function() {
+
+  if (!isMobileMenu()) {
+
+    dropdownMenu.classList.remove('menu-closed');
+
+  }
+
+});
+
+// PC：メニューからカーソルが離れたらサブメニューもリセット
+
+dropdownMenu.addEventListener('mouseleave', function() {
+
+  if (!isMobileMenu()) {
+
+    closeDropdownMenu();
+
+  }
+
+});
+
+// 画面幅がPCサイズに変わった場合に、スマホ用の開閉状態を解除
+window.addEventListener('resize', function() {
+  if (!isMobileMenu()) {
+    dropdownMenu.classList.remove('menu-open', 'menu-closed');
+  } else {
+    closeDropdownMenu();
+  }
+});
+</script>
+
+<script>
+const mapArea = document.querySelector('.map-area');
+document.querySelectorAll('.map-item a').forEach(function(link) {
+  link.addEventListener('click', function() {
+   mapArea.classList.add('popup-dismissed');
+  });
+ });
+
+document.querySelectorAll('.map-item').forEach(function(item) {
+  item.addEventListener('mouseenter', function() {
+    mapArea.classList.remove('popup-dismissed');
+  });
+ });
+</script>
+
+<script src="js/scroll.js"></script>
+<a href="#top" class="back-to-top">
+  <img src="img/back_to_top.webp" alt="TOP" loading="lazy">
+</a>
+<a href="#map" class="back-to-map">
+  <img src="img/back_to_map.webp" alt="TOP" loading="lazy">
+</a>
+<script src="js/mb_map.js"></script>
+
+<script>
+/*
+ * 初回表示ローダー（高速表示＋#ID位置優先）
+ * - #IDがある場合：その手前にあるimgだけ読み込みを待って位置を補正
+ * - #IDがない場合：ファーストビュー付近のimgだけ待つ
+ * - CSS background-imageはレイアウト高さを決めないため待たない
+ * - 既存のimg / CSS background-image自動リトライ処理はそのまま維持
+ * - ページ下部の画像と既存のloading="lazy"は基本的にそのまま
+ */
+(function () {
+  var overlay = document.getElementById('initial-loader');
+  if (!overlay) return;
+
+  var initialHash = window.location.hash;
+  var IMAGE_WAIT_LIMIT = 12000;
+  var FONT_WAIT_LIMIT = 1500;
+
+  function getAnchorTarget() {
+    if (!initialHash || initialHash === '#') return null;
+    var id;
+    try {
+      id = decodeURIComponent(initialHash.slice(1));
+    } catch (e) {
+      id = initialHash.slice(1);
+    }
+    var target = document.getElementById(id);
+    if (!target) {
+      try { target = document.querySelector(initialHash); } catch (e) {}
+    }
+    return target;
+  }
+
+  function restoreInitialAnchor() {
+    var target = getAnchorTarget();
+    if (!target) return Promise.resolve();
+
+    // ページ内リンクと同じ計算・レイアウト補正を使う。
+    if (window.StableAnchorScroll && typeof window.StableAnchorScroll.scrollTo === 'function') {
+      return window.StableAnchorScroll.scrollTo(target);
+    }
+
+    // scroll.jsが読み込めなかった場合のフォールバック。
+    var style = getComputedStyle(target);
+    var marginTop = parseFloat(style.scrollMarginTop) || 0;
+    var top = target.getBoundingClientRect().top + window.scrollY - marginTop;
+    window.scrollTo({ top: Math.max(0, top), left: 0, behavior: 'instant' });
+    return Promise.resolve();
+  }
+
+  function waitForLayout() {
+    return new Promise(function (resolve) {
+      requestAnimationFrame(function () {
+        requestAnimationFrame(resolve);
+      });
+    });
+  }
+
+  function waitWithLimit(promise, limit) {
+    return Promise.race([
+      promise,
+      new Promise(function (resolve) { setTimeout(resolve, limit); })
+    ]);
+  }
+
+  function waitForFonts() {
+    if (!document.fonts || !document.fonts.ready) return Promise.resolve();
+    return waitWithLimit(document.fonts.ready.catch(function () {}), FONT_WAIT_LIMIT);
+  }
+
+  function isBeforeTarget(img, target) {
+    if (!target) return false;
+    return !!(target.compareDocumentPosition(img) & Node.DOCUMENT_POSITION_PRECEDING);
+  }
+
+  function getImagesToWait(target) {
+    var all = Array.prototype.slice.call(document.querySelectorAll('img'));
+
+    if (target) {
+      // #IDより前にある画像だけ。後ろの画像は待たない。
+      return all.filter(function (img) {
+        return isBeforeTarget(img, target) && getComputedStyle(img).display !== 'none';
+      });
+    }
+
+    // 通常アクセスではファーストビュー周辺だけを対象にする。
+    var limit = window.innerHeight * 1.5;
+    return all.filter(function (img) {
+      if (getComputedStyle(img).display === 'none') return false;
+      var rect = img.getBoundingClientRect();
+      return rect.top < limit && rect.bottom > 0;
+    });
+  }
+
+  function waitForImageElement(img) {
+    return new Promise(function (resolve) {
+      var finished = false;
+      var timer;
+
+      function finish() {
+        if (finished) return;
+        finished = true;
+        clearTimeout(timer);
+        img.removeEventListener('load', onLoad);
+        img.removeEventListener('error', onError);
+        resolve();
+      }
+
+      function onLoad() {
+        // decode()で描画可能な状態まで確認。非対応・失敗時も先へ進む。
+        if (img.decode) {
+          img.decode().catch(function () {}).then(finish);
+        } else {
+          finish();
+        }
+      }
+
+      function onError() {
+        // 既存のcapture-phaseリトライ処理が動くため、すぐには完了扱いにしない。
+        // リトライ成功を待ちつつ、上限時間で必ずローディングを解除する。
+      }
+
+      var src = img.currentSrc || img.src || img.getAttribute('src');
+      if (!src || /^(data:|blob:)/i.test(src)) {
+        finish();
+        return;
+      }
+
+      // #IDより前のlazy画像は今回だけ先に読み込ませる。
+      img.loading = 'eager';
+      img.addEventListener('load', onLoad);
+      img.addEventListener('error', onError);
+      timer = setTimeout(finish, IMAGE_WAIT_LIMIT);
+
+      if (img.complete) {
+        if (img.naturalWidth > 0) onLoad();
+        // completeかつnaturalWidth=0の場合はリトライを待ち、上限時間で進む。
+      }
+    });
+  }
+
+  function showPage() {
+    document.body.classList.add('page-ready');
+    document.documentElement.classList.remove('initial-loading');
+    overlay.classList.add('is-hiding');
+    setTimeout(function () {
+      if (overlay && overlay.parentNode) overlay.parentNode.removeChild(overlay);
+    }, 850);
+  }
+
+  function start() {
+    var target = getAnchorTarget();
+    var images = getImagesToWait(target);
+
+    // 対象画像の読み込み開始を優先し、CSS背景画像やページ下部は待たない。
+    var imageTasks = images.map(waitForImageElement);
+
+    Promise.all(imageTasks)
+      .then(waitForFonts)
+      .then(waitForLayout)
+      .then(function () {
+        return restoreInitialAnchor().then(waitForLayout);
+      })
+      .then(function () {
+        showPage();
+
+      })
+      .catch(function () {
+        restoreInitialAnchor();
+        showPage();
+      });
+  }
+
+  if (document.readyState === 'complete') {
+    start();
+  } else {
+    window.addEventListener('load', start, { once: true });
+  }
+})();
+</script>
+
+
+</body></html>

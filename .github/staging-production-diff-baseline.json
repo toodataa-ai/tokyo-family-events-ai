@@ -7,7 +7,7 @@
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1512,
+  "expected_total_differences_after_governance": 1513,
   "allowed_differences": [
     {
       "path": "research/2026-11-20-thin-wards/pages/l70_artfestevents.html",
@@ -16492,6 +16492,14 @@
       "kind": "staging_only",
       "category": "event_change_dome_20261218",
       "reason": "2026-12-18の利用者承認による東京ドームシティの12/20中止・変更の反映用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-thin-wards243-20261218.yml",
+      "kind": "staging_only",
+      "category": "daily_precheck_20261218",
+      "reason": "2026-12-18の毎日更新の事前確認用・読み取り専用の取得ワークフロー。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     }

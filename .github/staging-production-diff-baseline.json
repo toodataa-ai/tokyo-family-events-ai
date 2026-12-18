@@ -7,7 +7,7 @@
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1509,
+  "expected_total_differences_after_governance": 1512,
   "allowed_differences": [
     {
       "path": "research/2026-11-20-thin-wards/pages/l70_artfestevents.html",
@@ -16468,6 +16468,30 @@
       "kind": "staging_only",
       "category": "daily_update_20261217",
       "reason": "2026-12-17 毎日更新（lead87）のツール・検証・根拠の公式ページ（受付終了の取り下げ1件）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tools/event_change_dome_20261218.py",
+      "kind": "staging_only",
+      "category": "event_change_dome_20261218",
+      "reason": "2026-12-18の利用者承認による東京ドームシティの12/20中止・変更の反映用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tools/validate_event_change_dome_20261218.py",
+      "kind": "staging_only",
+      "category": "event_change_dome_20261218",
+      "reason": "2026-12-18の利用者承認による東京ドームシティの12/20中止・変更の反映用ファイル。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/dome_cinema_christmas_20261218.html",
+      "kind": "staging_only",
+      "category": "event_change_dome_20261218",
+      "reason": "2026-12-18の利用者承認による東京ドームシティの12/20中止・変更の反映用ファイル。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     }

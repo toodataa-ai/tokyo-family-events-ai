@@ -2,12 +2,12 @@
   "schema_version": 1,
   "purpose": "Intentional differences between main (staging control plane) and production (released app). Unknown differences must never be described as already approved.",
   "audited_at_jst": "2026-11-15T13:28:31.213344+09:00",
-  "baseline_app_release": "release/2026-12-19-r1403",
-  "baseline_production_commit": "ee55ee566974506a0a3a196dfec42f100e768a92",
+  "baseline_app_release": "release/2026-12-19-r1407",
+  "baseline_production_commit": "30d4f54a25e7e8519a786de0f048d20c7090e7c7",
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1517,
+  "expected_total_differences_after_governance": 1522,
   "allowed_differences": [
     {
       "path": "research/2026-11-20-thin-wards/pages/l70_artfestevents.html",
@@ -16518,40 +16518,76 @@
       "requires_user_approval_to_release": true
     },
     {
-      "path": "site/canva.html",
-      "kind": "different",
-      "category": "pending_staging_app",
-      "reason": "2026-12-19 利用者指定: Canva並び替えをCanvaのページ一覧のような2列表示に（カード長押しで1件、ページ番号長押しでページごと移動）。1ページ2件の区切り線も含む。ステージング確認後、本番OKで公開。",
+      "path": "tests/__pycache__/test_independent_holiday.cpython-313.pyc",
+      "kind": "production_only",
+      "category": "pending_production_cleanup",
+      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
       "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
+      "requires_user_approval_to_release": true
     },
     {
-      "path": "site/canva-draft.css",
-      "kind": "different",
-      "category": "pending_staging_app",
-      "reason": "2026-12-19 利用者指定: Canva並び替えをCanvaのページ一覧のような2列表示に（カード長押しで1件、ページ番号長押しでページごと移動）。1ページ2件の区切り線も含む。ステージング確認後、本番OKで公開。",
+      "path": "tests/__pycache__/test_nerima_forest_schedule.cpython-313.pyc",
+      "kind": "production_only",
+      "category": "pending_production_cleanup",
+      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
       "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
+      "requires_user_approval_to_release": true
     },
     {
-      "path": "site/canva-page-grid-sort.js",
-      "kind": "staging_only",
-      "category": "pending_staging_app",
-      "reason": "2026-12-19 利用者指定: Canva並び替えをCanvaのページ一覧のような2列表示に（カード長押しで1件、ページ番号長押しでページごと移動）。1ページ2件の区切り線も含む。ステージング確認後、本番OKで公開。",
+      "path": "tests/__pycache__/test_official_schedule_annual.cpython-313.pyc",
+      "kind": "production_only",
+      "category": "pending_production_cleanup",
+      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
       "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
+      "requires_user_approval_to_release": true
     },
     {
-      "path": "tests/canva_page_grid_sort.test.mjs",
-      "kind": "staging_only",
-      "category": "pending_staging_app",
-      "reason": "2026-12-19 利用者指定: Canva並び替えをCanvaのページ一覧のような2列表示に（カード長押しで1件、ページ番号長押しでページごと移動）。1ページ2件の区切り線も含む。ステージング確認後、本番OKで公開。",
+      "path": "tests/__pycache__/test_official_schedule_audit.cpython-313.pyc",
+      "kind": "production_only",
+      "category": "pending_production_cleanup",
+      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
       "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tests/__pycache__/test_official_schedule_discovery.cpython-313.pyc",
+      "kind": "production_only",
+      "category": "pending_production_cleanup",
+      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tests/__pycache__/test_official_schedule_rubric_version.cpython-313.pyc",
+      "kind": "production_only",
+      "category": "pending_production_cleanup",
+      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tests/__pycache__/test_protected_events.cpython-313.pyc",
+      "kind": "production_only",
+      "category": "pending_production_cleanup",
+      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tests/__pycache__/test_rolling_horizon.cpython-313.pyc",
+      "kind": "production_only",
+      "category": "pending_production_cleanup",
+      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tests/__pycache__/test_sankaku_event_listing.cpython-313.pyc",
+      "kind": "production_only",
+      "category": "pending_production_cleanup",
+      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
     }
   ],
   "latest_verified_staging_baseline_commit": "3fe5f316dfde618ad02a187f64657b93bb5c5f4f",

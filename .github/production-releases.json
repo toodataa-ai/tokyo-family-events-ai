@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-19-r1403",
+  "current_public_release": "release/2026-12-19-r1407",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -779,7 +779,16 @@
       "workflow_run_id": 50430571352,
       "public_version": "1.86",
       "note": "利用者の2026-12-19「本番リリース OK」による本番v1.86（PR #192）。検索ページで近所の小さな催し（1件ずつ確認した45件）を一覧の最後にたたむ表示。イベントデータの変更なし。data-production 5ee680d8f7566eb7b569acf55f9feacd1e29b1a5。"
+    },
+    {
+      "release_id": "release/2026-12-19-r1407",
+      "branch": "release/2026-12-19-r1407",
+      "commit_sha": "30d4f54a25e7e8519a786de0f048d20c7090e7c7",
+      "deployed_at": "2026-12-19T02:58:29Z",
+      "workflow_run_id": 50434606562,
+      "public_version": "1.87",
+      "note": "利用者の2026-12-19「本番リリース OK」による本番v1.87（PR #193）。Canva並び替えをページ一覧風の2列表示に（カード長押しで1件、ページ番号長押しでページごと移動）、リスト表示に1ページ2件の区切り線。イベントデータの変更なし。data-production 5ee680d8f7566eb7b569acf55f9feacd1e29b1a5。"
     }
   ],
-  "current_public_version": "1.86"
+  "current_public_version": "1.87"
 }

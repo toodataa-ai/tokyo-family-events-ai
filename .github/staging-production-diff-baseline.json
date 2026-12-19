@@ -7,7 +7,7 @@
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1513,
+  "expected_total_differences_after_governance": 1520,
   "allowed_differences": [
     {
       "path": "research/2026-11-20-thin-wards/pages/l70_artfestevents.html",
@@ -16500,6 +16500,62 @@
       "kind": "staging_only",
       "category": "daily_precheck_20261218",
       "reason": "2026-12-18の毎日更新の事前確認用・読み取り専用の取得ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tools/lead88_addition_20261121.py",
+      "kind": "staging_only",
+      "category": "daily_update_20261219",
+      "reason": "2026-12-19 毎日更新 lead88（アリオ亀有 こども縁日・わくわくキッズイベント）の追加ツール・検証・公式ページの保存と読み取り専用取得。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tools/validate_lead88_addition_20261121.py",
+      "kind": "staging_only",
+      "category": "daily_update_20261219",
+      "reason": "2026-12-19 毎日更新 lead88（アリオ亀有 こども縁日・わくわくキッズイベント）の追加ツール・検証・公式ページの保存と読み取り専用取得。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l88_ennichi.html",
+      "kind": "staging_only",
+      "category": "daily_update_20261219",
+      "reason": "2026-12-19 毎日更新 lead88（アリオ亀有 こども縁日・わくわくキッズイベント）の追加ツール・検証・公式ページの保存と読み取り専用取得。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l88_wakuwaku.html",
+      "kind": "staging_only",
+      "category": "daily_update_20261219",
+      "reason": "2026-12-19 毎日更新 lead88（アリオ亀有 こども縁日・わくわくキッズイベント）の追加ツール・検証・公式ページの保存と読み取り専用取得。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/urls245.txt",
+      "kind": "staging_only",
+      "category": "daily_update_20261219",
+      "reason": "2026-12-19 毎日更新 lead88（アリオ亀有 こども縁日・わくわくキッズイベント）の追加ツール・検証・公式ページの保存と読み取り専用取得。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-thin-wards244-20261219.yml",
+      "kind": "staging_only",
+      "category": "daily_update_20261219",
+      "reason": "2026-12-19 毎日更新 lead88（アリオ亀有 こども縁日・わくわくキッズイベント）の追加ツール・検証・公式ページの保存と読み取り専用取得。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-thin-wards245-20261219.yml",
+      "kind": "staging_only",
+      "category": "daily_update_20261219",
+      "reason": "2026-12-19 毎日更新 lead88（アリオ亀有 こども縁日・わくわくキッズイベント）の追加ツール・検証・公式ページの保存と読み取り専用取得。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     }

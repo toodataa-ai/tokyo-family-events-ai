@@ -2,12 +2,12 @@
   "schema_version": 1,
   "purpose": "Intentional differences between main (staging control plane) and production (released app). Unknown differences must never be described as already approved.",
   "audited_at_jst": "2026-11-15T13:28:31.213344+09:00",
-  "baseline_app_release": "release/2026-12-19-r1407",
-  "baseline_production_commit": "30d4f54a25e7e8519a786de0f048d20c7090e7c7",
+  "baseline_app_release": "release/2026-12-19-r1411",
+  "baseline_production_commit": "67b8f57eb2bf0509e394c90a8433c311fd01bf5c",
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1527,
+  "expected_total_differences_after_governance": 1518,
   "allowed_differences": [
     {
       "path": "research/2026-11-20-thin-wards/pages/l70_artfestevents.html",
@@ -16514,78 +16514,6 @@
       "kind": "staging_only",
       "category": "daily_update_20261219",
       "reason": "2026-12-19 毎日更新 lead88（アリオ亀有 こども縁日・わくわくキッズイベント）の追加ツール・検証・公式ページの保存と読み取り専用取得。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "tests/__pycache__/test_independent_holiday.cpython-313.pyc",
-      "kind": "production_only",
-      "category": "pending_production_cleanup",
-      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "tests/__pycache__/test_nerima_forest_schedule.cpython-313.pyc",
-      "kind": "production_only",
-      "category": "pending_production_cleanup",
-      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "tests/__pycache__/test_official_schedule_annual.cpython-313.pyc",
-      "kind": "production_only",
-      "category": "pending_production_cleanup",
-      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "tests/__pycache__/test_official_schedule_audit.cpython-313.pyc",
-      "kind": "production_only",
-      "category": "pending_production_cleanup",
-      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "tests/__pycache__/test_official_schedule_discovery.cpython-313.pyc",
-      "kind": "production_only",
-      "category": "pending_production_cleanup",
-      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "tests/__pycache__/test_official_schedule_rubric_version.cpython-313.pyc",
-      "kind": "production_only",
-      "category": "pending_production_cleanup",
-      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "tests/__pycache__/test_protected_events.cpython-313.pyc",
-      "kind": "production_only",
-      "category": "pending_production_cleanup",
-      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "tests/__pycache__/test_rolling_horizon.cpython-313.pyc",
-      "kind": "production_only",
-      "category": "pending_production_cleanup",
-      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "tests/__pycache__/test_sankaku_event_listing.cpython-313.pyc",
-      "kind": "production_only",
-      "category": "pending_production_cleanup",
-      "reason": "2026-12-19 v1.87リリース時の作業ミスで本番ブランチに混入したPythonテストのキャッシュ（tests/配下、公開サイトには配信されない）。削除は利用者承認後に本番から外す。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     },

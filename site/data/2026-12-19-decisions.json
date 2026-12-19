@@ -4,8 +4,8 @@
   "generated": "2026-11-16",
   "migration_incomplete": false,
   "summary": {
-    "candidate_total": 324,
-    "published": 320,
+    "candidate_total": 325,
+    "published": 321,
     "excluded": 1,
     "duplicate": 3,
     "hard_excluded": 0,
@@ -42507,6 +42507,133 @@
           "channel": "ai_cross",
           "kind": "ai_cross_search",
           "url": "https://ichigoland-ishiinouen.tokyo/"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20261219-ario-kameari-kodomo-ennichi-1219",
+      "name": "こども縁日（アリオ亀有・12/19〜20）",
+      "ward": "葛飾区",
+      "decision": "published",
+      "family_fit": {
+        "grade": "A",
+        "overall": "A",
+        "rubric_version": "family-fit-v2",
+        "reason": "子どもが遊べる縁日のコーナー（12/19〜20）。こども縁日（アリオ亀有・12/19〜20）（12/19・20）",
+        "axes": {
+          "child_target": {
+            "grade": "A",
+            "reason": "子ども向けの縁日"
+          },
+          "interactivity": {
+            "grade": "A",
+            "reason": "すくいやくじで遊ぶ"
+          },
+          "age_fit": {
+            "grade": "A",
+            "reason": "幼児から楽しめる"
+          },
+          "stay_flexibility": {
+            "grade": "A",
+            "reason": "時間内に自由に寄れる"
+          },
+          "burden": {
+            "grade": "B",
+            "reason": "屋外"
+          },
+          "cost": {
+            "grade": "C",
+            "reason": "料金の記載がない"
+          },
+          "reservation": {
+            "grade": "A",
+            "reason": "予約の記載がない"
+          },
+          "family_value": {
+            "grade": "B",
+            "reason": "親子で季節の遊びができる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-19",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "child_program",
+          "child_activity_confirmed": true,
+          "strengths": [
+            "好きな時間に縁日遊びができる（12/19〜20）"
+          ],
+          "limitations": [
+            "料金の記載がなく、屋外で天候の影響がある"
+          ],
+          "grade_comparison": "総合A（12/19・20・こども縁日（アリオ亀有・12/19〜20））：好きな時間に縁日遊びができる（12/19〜20）。注意点：料金の記載がなく、屋外で天候の影響がある。",
+          "unsupported_axes": [],
+          "evidence": [
+            {
+              "url": "https://kameari.ario.jp/event/1300012708",
+              "quote": "スーパーボールすくいやヨーヨー釣り、くじ引き、金魚すくいなど、懐かしい「縁日」を開催します。",
+              "checked_at": "2026-12-19",
+              "sha256": "8a3de89229378639049a4293221423c2b636b3557e76a4f11a384edd82c80f48",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-19にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://kameari.ario.jp/event/1300012708",
+              "quote": "※悪天候時、中止の場合あり。",
+              "checked_at": "2026-12-19",
+              "sha256": "29c720d6d774ce706bd50ae2fda30d004ec76f73608572bf94c6693bd637ce05",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-19にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://kameari.ario.jp/event/1300012708",
+              "quote": "2026/12/19(土) 〜 2026/12/20(日)",
+              "checked_at": "2026-12-19",
+              "sha256": "914a3c240acfc267ab93094214d4264532aefc4afece83d36329c051daee7cef",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-19にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed",
+        "child_activity_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "子どもが遊べる縁日のコーナー（12/19〜20）。こども縁日（アリオ亀有・12/19〜20）（12/19・20）"
+      ],
+      "evidence": [
+        {
+          "url": "https://kameari.ario.jp/event/1300012708",
+          "basis": "2026-12-19 official page or organizer-issued press release (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://kameari.ario.jp/event/1300012708"
         }
       ]
     }

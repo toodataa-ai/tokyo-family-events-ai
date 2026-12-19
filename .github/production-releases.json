@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-17-r1392",
+  "current_public_release": "release/2026-12-19-r1401",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -761,7 +761,16 @@
       "workflow_run_id": 49953620562,
       "public_version": "1.84",
       "note": "利用者の2026-12-08・12-11の承認による本番v1.84（PR #190）。見送り一覧（粕谷児童館コンサートの受付終了1件）と残課題カタログの確認日のみ。data-production 0838a103f86c33cdeaa2b9c272794d6ad1f9aaec（lead87）。"
+    },
+    {
+      "release_id": "release/2026-12-19-r1401",
+      "branch": "release/2026-12-19-r1401",
+      "commit_sha": "b68ba33eb2dba17df13ace25ed51244cd4b0b42f",
+      "deployed_at": "2026-12-19T01:38:15Z",
+      "workflow_run_id": 50426372326,
+      "public_version": "1.85",
+      "note": "利用者の2026-12-08・12-11の承認による本番v1.85（PR #191）。見送り一覧（7件追記）と残課題カタログの更新のみ。data-production 5ee680d8f7566eb7b569acf55f9feacd1e29b1a5（lead88）。"
     }
   ],
-  "current_public_version": "1.84"
+  "current_public_version": "1.85"
 }

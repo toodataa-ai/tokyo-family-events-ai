@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>イベント検索｜東京子連れイベントAI収集</title>
-<link rel="stylesheet" href="styles.css?v=20261010-single-period">
+<link rel="stylesheet" href="styles.css?v=20261215-local-fold">
 <link rel="stylesheet" href="canva-draft.css?v=1">
 </head>
 <body class="search-page" data-season="winter">
@@ -76,7 +76,9 @@ import {createMultiFilterUI} from './multi-filter-ui.js?v=20261205-check-lists';
 import {loadChangeData,changeBadge,currentChangeCounts,changeKind} from './recent-event-changes.js?v=20261108-weekly-identity';
 import {groupFestivalDisplayEvents,festivalDisplayChangeKind,festivalMemberSummary,groupedEventChangeCounts,NAKANO_FESTIVAL_GROUP_ID} from './festival-display-grouping.js?v=20261027-fest-parent';
 import {CANVA_FORMAT,readCanvaSelection,saveCanvaSelection} from './canva-draft-contract.js?v=20261024-fixed-cover-36-v1';
+import {splitFoldedEvents,foldLabel} from './local-fold.js?v=20261215-local-fold';
 
+let foldData=null,foldOpen=false;
 let checkListData=null,manifest=null,registry=null,currentData=null,filterUI=null,changes=null;
 let changeFilter=['added','updated'].includes(new URLSearchParams(location.search).get('changes'))?new URLSearchParams(location.search).get('changes'):'';
 const $=id=>document.getElementById(id);
@@ -145,7 +147,7 @@ function render(){
   $('rangeText').textContent=filterUI.filters().dates.length?`${filterUI.filters().dates.length}期間を指定`:'今週末以降';
   $('countText').textContent=`${displayed.length}件`;
   const grid=$('grid');if(!displayed.length){grid.innerHTML='<p class="empty">条件に合うイベントはありません。</p>';syncUrl();return;}
-  grid.innerHTML=displayed.map(ev=>{
+  const cardHtml=ev=>{
     const href=safeHttpUrl(ev.official_url||ev.url),img=safeHttpUrl(ev.image),grade=ev.family_fit?.overall||ev.family_fit?.grade||'C',state=verificationStateMeta(ev.verification?.status,ev.verification?.source_kind),verifyUrl=safeHttpUrl(ev.verification?.source);
     const verifyBadge=`<span class="badge ${state.className}">${escapeHtml(state.label)}</span>`;
     const verifyText=`<div class="source"><b>${verificationSourceHeading(ev.verification)}:</b> ${ev.verification?.verified_on?escapeHtml(ev.verification.verified_on)+' ／ ':''}${verifyUrl?`<a href="${escapeHtml(verifyUrl)}" target="_blank" rel="noopener">検証ソース</a>`:'検証ソース要確認'}${ev.verification?.note?`<br>${escapeHtml(ev.verification.note)}`:''}</div>`;
@@ -162,7 +164,11 @@ function render(){
     const detailMeta=`<div class="badges user-meta-badges"><span class="badge">${escapeHtml(ev.ward)}</span>${verifyBadge}${environmentLabel?`<span class="badge">${escapeHtml(environmentLabel)}</span>`:''}<span class="badge price-badge price-${priceClass}">${escapeHtml(priceText)}</span><span class="badge reservation-badge reservation-${reservationClass}" title="${escapeHtml(ev.reservation?.note||'')}">${escapeHtml(reservationText)}</span>${provBadge}</div><div class="event-meta">${ev.venue?`📍 ${escapeHtml(ev.venue)}`:''}${ev.time?`<br>🕒 ${escapeHtml(ev.time)}`:''}${ev.price?`<br>💰 ${escapeHtml(ev.price)}`:''}</div>${ev.description?`<div class="desc">${escapeHtml(ev.description)}</div>`:''}${ev.family_fit?.reason?`<div class="desc"><b>AI判定:</b> ${escapeHtml(ev.family_fit.reason)}</div>`:''}${renderAxes(ev.family_fit)}${verifyText}${ev.source?`<div class="source">情報元: ${escapeHtml(ev.source)}</div>`:''}`;
     const festivalDetail=festival?festivalProgramDetails(ev):'';
     return `<article class="card event-list-card"><div class="event-list-overview">${thumb}<div class="event-list-main"><div class="event-title">${title}${groupLabel}${changeMark}</div><div class="event-summary-meta"><span class="family-stars ${fitClass(grade)}" aria-label="子連れオススメ度">${familyStars(grade)}</span><span class="event-date">🗓 ${escapeHtml(ev.period||'')}</span></div></div><button class="event-expand-btn" type="button" aria-expanded="false" aria-label="詳細を開く">＋</button></div><div class="canva-card-actions">${selectionHtml}</div><div class="event-list-detail" hidden>${festivalDetail}${festival?'':detailMeta}</div></article>`;
-  }).join('');
+  };
+  const {main,folded}=splitFoldedEvents(displayed,foldData);
+  const label=escapeHtml(foldLabel(foldData));
+  const foldHtml=folded.length?`<details class="local-fold"${(foldOpen||!main.length)?' open':''}><summary class="local-fold-summary"><span class="local-fold-title">${label}（${folded.length}件）</span><span class="local-fold-note">児童館・図書館などの定例の催し。<span class="when-closed">タップで表示</span><span class="when-open">タップでたたむ</span></span></summary><div class="local-fold-list">${folded.map(cardHtml).join('')}</div></details>`:'';
+  grid.innerHTML=main.map(cardHtml).join('')+foldHtml;
   syncUrl();
 }
 
@@ -186,6 +192,7 @@ $('changeFilterBar').addEventListener('click',e=>{
   const btn=e.target.closest('button[data-change-filter]');if(!btn)return;
   changeFilter=btn.dataset.changeFilter||'';render();
 });
+$('grid').addEventListener('toggle',e=>{if(e.target.classList?.contains('local-fold'))foldOpen=e.target.open;},true);
 $('grid').addEventListener('click',e=>{const b=e.target.closest('.event-expand-btn');if(!b)return;const card=b.closest('.event-list-card'),panel=card?.querySelector('.event-list-detail');if(!panel)return;const open=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!open));b.setAttribute('aria-label',open?'詳細を開く':'詳細を閉じる');b.textContent=open?'＋':'−';panel.hidden=open;});
 $('grid').addEventListener('change',e=>{
   const check=e.target.closest('.canva-select-check');if(!check)return;
@@ -206,6 +213,7 @@ $('copyBtn').addEventListener('click',()=>{const url=new URL(buildCopyUrl(curren
   [manifest,registry]=await Promise.all([loadManifest(),loadDiscoverySources()]);
   $('searchInput').value=new URLSearchParams(location.search).get('q')||'';
   checkListData=await fetch('curation/check_lists.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  foldData=await fetch('curation/folded_events.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
   filterUI=createMultiFilterUI({manifest,registry,checkListData,onChange:render,getData:()=>currentData});
   applyHeroSeason();
   await loadSelected();

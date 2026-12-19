@@ -1,14 +1,14 @@
-# Local small events fold UI (user approval 2026-12-19 「本番リリース OK」).
+# Canva page-grid sorter (user approval 2026-12-19 「本番リリース OK」).
 operation=release
 production_ref=production
-production_sha=ee55ee566974506a0a3a196dfec42f100e768a92
-previous_production_sha=b68ba33eb2dba17df13ace25ed51244cd4b0b42f
-candidate_sha=bd1b54b461d6857521d1c64ef101ff41926d76d4
-pr=192
-target_public_version=1.86
-previous_public_release=release/2026-12-19-r1401
+production_sha=30d4f54a25e7e8519a786de0f048d20c7090e7c7
+previous_production_sha=ee55ee566974506a0a3a196dfec42f100e768a92
+candidate_sha=00d3acf747cbd5ade38d28c020e1b4df5121be5b
+pr=193
+target_public_version=1.87
+previous_public_release=release/2026-12-19-r1403
 release_date_jst=2026-12-19
 expected_data_production_sha=5ee680d8f7566eb7b569acf55f9feacd1e29b1a5
-approved_scope=site/search.html,site/styles.css,site/local-fold.js,site/curation/folded_events.json,tests/local_fold.test.mjs,package.json
+approved_scope=site/canva.html,site/canva-draft.css,site/canva-page-grid-sort.js,tests/canva_page_grid_sort.test.mjs,package.json
 event_record_mutation=none
-note=Fold local small events at the end of the search list (45 reviewed names); no event data change.
+note=Canva-like two-column page grid sorter with long-press card/page moves and 2-per-page dividers; no event data change.

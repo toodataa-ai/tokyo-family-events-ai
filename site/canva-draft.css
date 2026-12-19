@@ -178,3 +178,13 @@
 .canva-move-bar span{flex:1 0 100%;text-align:center}
 .canva-move-bar button{flex:1;min-height:42px;border:0;border-radius:8px;background:#fff;color:#1d5c40;font-weight:700;font-size:13px}
 @media(max-width:600px){.canva-draft-page .canva-sort-help{font-size:11px}.canva-draft-page .canva-sort-focus .canva-sort-help{display:none}}
+/* 2026-12-19 利用者指定: Canva 1ページ（紹介2件）ごとに区切り線。表紙が1ページ目なので1〜2番が2ページ目。並び替え中もDOM順で自動的に付け直る。 */
+.canva-chosen{counter-reset:canvapage 1}
+.canva-chosen>.canva-item:nth-child(2n){counter-increment:canvapage;position:relative;margin-bottom:20px}
+.canva-chosen>.canva-item:nth-child(2n)::after{
+  content:"↑ " counter(canvapage) "ページ目";
+  position:absolute;left:-5px;right:-5px;top:calc(100% + 7px);
+  border-top:2px dashed #5d8f73;padding:2px 4px 0;
+  font:700 10.5px/1 "Meiryo UI",Meiryo,sans-serif;color:#457057;text-align:right;
+  pointer-events:none
+}

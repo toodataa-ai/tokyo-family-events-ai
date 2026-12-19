@@ -2,12 +2,12 @@
   "schema_version": 1,
   "purpose": "Intentional differences between main (staging control plane) and production (released app). Unknown differences must never be described as already approved.",
   "audited_at_jst": "2026-11-15T13:28:31.213344+09:00",
-  "baseline_app_release": "release/2026-12-19-r1401",
-  "baseline_production_commit": "b68ba33eb2dba17df13ace25ed51244cd4b0b42f",
+  "baseline_app_release": "release/2026-12-19-r1403",
+  "baseline_production_commit": "ee55ee566974506a0a3a196dfec42f100e768a92",
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1520,
+  "expected_total_differences_after_governance": 1517,
   "allowed_differences": [
     {
       "path": "research/2026-11-20-thin-wards/pages/l70_artfestevents.html",
@@ -16238,48 +16238,6 @@
       "requires_user_approval_to_release": true
     },
     {
-      "path": "site/local-fold.js",
-      "kind": "staging_only",
-      "category": "ui_local_fold_20261215",
-      "reason": "2026-12-15 近所の小さな催しを一覧の最後にたたむ画面（利用者承認でステージングまで。本番OK待ち）。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "site/curation/folded_events.json",
-      "kind": "staging_only",
-      "category": "ui_local_fold_20261215",
-      "reason": "2026-12-15 近所の小さな催しを一覧の最後にたたむ画面（利用者承認でステージングまで。本番OK待ち）。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "tests/local_fold.test.mjs",
-      "kind": "staging_only",
-      "category": "ui_local_fold_20261215",
-      "reason": "2026-12-15 近所の小さな催しを一覧の最後にたたむ画面（利用者承認でステージングまで。本番OK待ち）。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "site/search.html",
-      "kind": "different",
-      "category": "pending_staging_app",
-      "reason": "2026-12-15 近所の小さな催しを一覧の最後にたたむ画面（利用者承認でステージングまで。本番OK待ち）。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
-    },
-    {
-      "path": "site/styles.css",
-      "kind": "different",
-      "category": "pending_staging_app",
-      "reason": "2026-12-15 近所の小さな催しを一覧の最後にたたむ画面（利用者承認でステージングまで。本番OK待ち）。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
-    },
-    {
       "path": ".github/workflows/fetch-thin-wards238-20261215.yml",
       "kind": "staging_only",
       "category": "competitor_check_20261215",
@@ -16558,6 +16516,24 @@
       "reason": "2026-12-19 毎日更新 lead88（アリオ亀有 こども縁日・わくわくキッズイベント）の追加ツール・検証・公式ページの保存と読み取り専用取得。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
+    },
+    {
+      "path": "site/canva.html",
+      "kind": "different",
+      "category": "pending_staging_app",
+      "reason": "2026-12-19 利用者指定: Canva並び替えで2件（1ページ分）ごとに区切り線とページ番号を表示。ステージングで確認後、本番OKで公開。",
+      "disposition": "pending_release",
+      "requires_user_approval_to_release": true,
+      "release_state": "pending_release"
+    },
+    {
+      "path": "site/canva-draft.css",
+      "kind": "different",
+      "category": "pending_staging_app",
+      "reason": "2026-12-19 利用者指定: Canva並び替えで2件（1ページ分）ごとに区切り線とページ番号を表示。ステージングで確認後、本番OKで公開。",
+      "disposition": "pending_release",
+      "requires_user_approval_to_release": true,
+      "release_state": "pending_release"
     }
   ],
   "latest_verified_staging_baseline_commit": "3fe5f316dfde618ad02a187f64657b93bb5c5f4f",

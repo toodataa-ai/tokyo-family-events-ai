@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-19-r1401",
+  "current_public_release": "release/2026-12-19-r1403",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -770,7 +770,16 @@
       "workflow_run_id": 50426372326,
       "public_version": "1.85",
       "note": "利用者の2026-12-08・12-11の承認による本番v1.85（PR #191）。見送り一覧（7件追記）と残課題カタログの更新のみ。data-production 5ee680d8f7566eb7b569acf55f9feacd1e29b1a5（lead88）。"
+    },
+    {
+      "release_id": "release/2026-12-19-r1403",
+      "branch": "release/2026-12-19-r1403",
+      "commit_sha": "ee55ee566974506a0a3a196dfec42f100e768a92",
+      "deployed_at": "2026-12-19T02:17:51Z",
+      "workflow_run_id": 50430571352,
+      "public_version": "1.86",
+      "note": "利用者の2026-12-19「本番リリース OK」による本番v1.86（PR #192）。検索ページで近所の小さな催し（1件ずつ確認した45件）を一覧の最後にたたむ表示。イベントデータの変更なし。data-production 5ee680d8f7566eb7b569acf55f9feacd1e29b1a5。"
     }
   ],
-  "current_public_version": "1.85"
+  "current_public_version": "1.86"
 }

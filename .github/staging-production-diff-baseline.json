@@ -16521,7 +16521,7 @@
       "path": "site/canva.html",
       "kind": "different",
       "category": "pending_staging_app",
-      "reason": "2026-12-19 利用者指定: Canva並び替えで2件（1ページ分）ごとに区切り線とページ番号を表示。ステージングで確認後、本番OKで公開。",
+      "reason": "2026-12-19 利用者指定: Canva並び替えをCanvaのページ一覧のような2列表示に（カード長押しで1件、ページ番号長押しでページごと移動）。1ページ2件の区切り線も含む。ステージング確認後、本番OKで公開。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true,
       "release_state": "pending_release"
@@ -16530,7 +16530,25 @@
       "path": "site/canva-draft.css",
       "kind": "different",
       "category": "pending_staging_app",
-      "reason": "2026-12-19 利用者指定: Canva並び替えで2件（1ページ分）ごとに区切り線とページ番号を表示。ステージングで確認後、本番OKで公開。",
+      "reason": "2026-12-19 利用者指定: Canva並び替えをCanvaのページ一覧のような2列表示に（カード長押しで1件、ページ番号長押しでページごと移動）。1ページ2件の区切り線も含む。ステージング確認後、本番OKで公開。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true,
+      "release_state": "pending_release"
+    },
+    {
+      "path": "site/canva-page-grid-sort.js",
+      "kind": "staging_only",
+      "category": "pending_staging_app",
+      "reason": "2026-12-19 利用者指定: Canva並び替えをCanvaのページ一覧のような2列表示に（カード長押しで1件、ページ番号長押しでページごと移動）。1ページ2件の区切り線も含む。ステージング確認後、本番OKで公開。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true,
+      "release_state": "pending_release"
+    },
+    {
+      "path": "tests/canva_page_grid_sort.test.mjs",
+      "kind": "staging_only",
+      "category": "pending_staging_app",
+      "reason": "2026-12-19 利用者指定: Canva並び替えをCanvaのページ一覧のような2列表示に（カード長押しで1件、ページ番号長押しでページごと移動）。1ページ2件の区切り線も含む。ステージング確認後、本番OKで公開。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true,
       "release_state": "pending_release"

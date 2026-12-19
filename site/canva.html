@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Canva投稿ドラフト｜東京子連れイベントAI収集</title>
 <link rel="stylesheet" href="styles.css?v=20261017-fixed-source-directory">
-<link rel="stylesheet" href="canva-draft.css?v=20261219-page-divider">
+<link rel="stylesheet" href="canva-draft.css?v=20261219-page-grid">
 </head>
 <body class="canva-draft-page">
 <header class="canva-draft-header">
@@ -19,7 +19,8 @@
       <span id="canvaCount" class="canva-count" aria-live="polite">読み込み中…</span>
     </div>
     <div class="canva-sort-toolbar">
-      <span class="canva-sort-help">▲▼で1つ移動。離れた順番へは、イベント名をタップしてから移動先の行をタップ（⠿ドラッグも使えます）</span>
+      <span class="canva-sort-help" id="canvaSortHelp">カードを長押しして動かす。ページ番号を長押しでページごと移動</span>
+      <button type="button" id="canvaViewToggle" class="canva-sort-tool-btn" aria-pressed="false">リスト表示</button>
       <button type="button" id="canvaUndo" class="canva-sort-tool-btn" disabled>元に戻す</button>
       <button type="button" id="canvaAssistToggle" class="canva-sort-tool-btn" aria-pressed="false">番号指定・削除</button>
       <button type="button" id="canvaFocusToggle" class="canva-sort-tool-btn" aria-pressed="false">全画面で並び替え</button>
@@ -32,7 +33,8 @@
       <button type="button" data-move-to="cancel">やめる</button>
     </div>
     <div id="canvaListViewport" class="canva-list-viewport" tabindex="0" aria-label="選択イベントの並び順">
-      <ol id="canvaChosen" class="canva-chosen"></ol>
+      <div id="canvaPageGrid" class="cpg-grid" aria-label="Canvaのページ順（2列）"></div>
+      <ol id="canvaChosen" class="canva-chosen" hidden></ol>
       <p id="canvaEmpty" class="canva-empty" hidden>まだイベントが選ばれていません。<a href="search.html">イベント検索画面</a>で「Canvaに追加」にチェックしてください。</p>
     </div>
     <details class="canva-audit-notices"><summary>ドラフト作成上の注意事項を確認</summary>
@@ -67,9 +69,10 @@
 import {loadManifest,loadWeekend,mergeEventsAcrossWeeks,escapeHtml} from './app.js?v=20261021-arts-venue-chain';
 import {CANVA_FORMAT,canvaPageCount,readCanvaSelection,saveCanvaSelection,moveCanvaSelection,selectedEvents,buildCanvaDraft,buildCanvaPrompt,draftAsCsv} from './canva-draft-contract.js?v=20261025-direct-sort-v1';
 import {createFluidCanvaSorter} from './canva-fluid-sort.js?v=20261128-tap-move';
+import {createPageGridSorter} from './canva-page-grid-sort.js?v=20261219-page-grid';
 import {groupFestivalDisplayEvents} from './festival-display-grouping.js?v=20261027-fest-parent';
 const $=id=>document.getElementById(id);
-let allEvents=[],selectedIds=[],loaded=false,pickedId='',undoIds=null;
+let allEvents=[],selectedIds=[],loaded=false,pickedId='',undoIds=null,listView=false;
 const PROMPT_TEMPLATE_URL='./canva-prompt-template-v2.txt?v=20261024-fixed-cover-36-v1';
 let loadedPromptTemplate=null;
 async function getCanvaTemplate(){
@@ -91,7 +94,8 @@ function useSelection(ids,focusId=''){
   render();
   if(focusId){
     const row=Array.from($('canvaChosen').children).find(el=>el.dataset.id===focusId);
-    row?.querySelector('.canva-drag-handle')?.focus({preventScroll:true});
+    if(listView)row?.querySelector('.canva-drag-handle')?.focus({preventScroll:true});
+    else Array.from($('canvaPageGrid').querySelectorAll('.cpg-card')).find(el=>el.dataset.id===focusId)?.focus({preventScroll:true});
   }
 }
 function render(){
@@ -116,6 +120,9 @@ function render(){
         <button type="button" data-remove="1" aria-label="${escapeHtml(ev.name)}を除外">×</button>
       </div></li>`;
   }).join('');
+  renderGrid(found);
+  $('canvaPageGrid').hidden=listView||!found.length;
+  $('canvaChosen').hidden=!listView;
   const picked=found.findIndex(ev=>ev.id===pickedId);
   $('canvaMoveBar').hidden=picked<0;
   $('canvaMoveText').textContent=picked<0?'':`${picked+1}番を移動中：移動先の行をタップ`;
@@ -131,6 +138,25 @@ function render(){
   if(found.some(e=>e.image))warnings.push('公式イベント画像・公式ページ内の共通画像・当年チラシを順に確認し、非公開Canvaドラフトに出典付きで配置する候補にします。出典表記だけではSNS公開の許諾になりません。');
   $('canvaWarnings').innerHTML=warnings.map(w=>`<p>※ ${escapeHtml(w)}</p>`).join('');
   ['copyCanvaPrompt','downloadCanvaCsv','downloadCanvaJson','copyCanvaLink'].forEach(id=>$(id).disabled=!found.length);
+}
+// Canva-like 2-column page view: cover, event pages of 2 cards, closing page.
+function renderGrid(found){
+  const pages=Math.ceil(found.length/2),title=$('canvaCoverTitle').value,date=$('canvaCoverDate').value.trim();
+  const card=(ev,i)=>{
+    const thumb=ev.image?`<img class="cpg-thumb" src="${escapeHtml(ev.image)}" alt="" loading="lazy" draggable="false" onerror="this.remove()">`:'';
+    return `<div class="cpg-card" data-id="${escapeHtml(ev.id)}" tabindex="0" role="listitem" aria-label="${i+1}番：${escapeHtml(ev.name)}（長押しで移動、矢印キーでも移動）">
+      <b class="cpg-title">${escapeHtml(ev.name)}</b>
+      <div class="cpg-body">${thumb}<small>${escapeHtml(ev.ward||'')}${ev.venue?'<br>'+escapeHtml(ev.venue):''}</small></div>
+      <button type="button" class="cpg-remove" data-remove="1" aria-label="${escapeHtml(ev.name)}を除外">×</button></div>`;
+  };
+  let html=`<div class="cpg-tile"><div class="cpg-page cpg-cover"><span>${escapeHtml(title)}</span><small>${escapeHtml(date||'日付は下で入力')}</small></div><div class="cpg-label">1<small>表紙</small></div></div>`;
+  for(let p=0;p<pages;p++){
+    const slot=k=>{const i=p*2+k;return i<found.length?`<div class="cpg-slot" data-n="${i+1}">${card(found[i],i)}</div>`:'<div class="cpg-slot cpg-slot-empty" data-n=""></div>';};
+    html+=`<div class="cpg-tile"><div class="cpg-page" data-page-index="${p}">${slot(0)}${slot(1)}</div>
+      <button type="button" class="cpg-label cpg-page-handle" aria-label="${p+2}ページ目（長押しでページごと移動）">${p+2}</button></div>`;
+  }
+  html+=`<div class="cpg-tile"><div class="cpg-page cpg-closing"><span>締めページ</span><small>固定</small></div><div class="cpg-label">${pages+2}<small>最終</small></div></div>`;
+  $('canvaPageGrid').innerHTML=found.length?html:'';
 }
 function moveTo(from,to){
   if(from<0||to<0||to>=selectedIds.length||from===to){pickedId='';render();return;}
@@ -176,6 +202,28 @@ createFluidCanvaSorter({
     alertStatus(move.from+'番 → '+move.to+'番へ移動しました。');
   },
   onCancel:()=>render()
+});
+createPageGridSorter({
+  grid:$('canvaPageGrid'),
+  scrollArea:$('canvaListViewport'),
+  onCommit:(ids,move)=>{
+    useSelection(ids,move.focusId||'');
+    alertStatus(move.kind==='page'?move.from+'ページ目 → '+move.to+'ページ目へ移動しました。':move.from+'番 → '+move.to+'番へ移動しました。');
+  },
+  onCancel:()=>render()
+});
+$('canvaPageGrid').addEventListener('click',e=>{
+  const btn=e.target.closest('.cpg-remove'),card=btn?.closest('.cpg-card');if(!card)return;
+  const i=selectedIds.indexOf(card.dataset.id);if(i<0)return;
+  useSelection(selectedIds.filter(x=>x!==card.dataset.id));alertStatus((i+1)+'番を外しました。');
+});
+$('canvaCoverDate').addEventListener('input',()=>render());
+$('canvaViewToggle').addEventListener('click',()=>{
+  listView=!listView;
+  $('canvaViewToggle').setAttribute('aria-pressed',String(listView));
+  $('canvaViewToggle').textContent=listView?'ページ表示':'リスト表示';
+  $('canvaSortHelp').textContent=listView?'▲▼で1つ移動。イベント名をタップしてから移動先の行をタップ（⠿ドラッグも可）':'カードを長押しして動かす。ページ番号を長押しでページごと移動';
+  pickedId='';render();
 });
 $('canvaAssistToggle').addEventListener('click',()=>{
   const enabled=$('canvaSortPanel').classList.toggle('canva-assist-visible');

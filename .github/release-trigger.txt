@@ -1,14 +1,14 @@
-# Canva page-grid sorter (user approval 2026-12-19 「本番リリース OK」).
+# Remove stray test cache files added by v1.87 (user approval 2026-12-19 「削除もお願い」).
 operation=release
 production_ref=production
-production_sha=30d4f54a25e7e8519a786de0f048d20c7090e7c7
-previous_production_sha=ee55ee566974506a0a3a196dfec42f100e768a92
-candidate_sha=00d3acf747cbd5ade38d28c020e1b4df5121be5b
-pr=193
-target_public_version=1.87
-previous_public_release=release/2026-12-19-r1403
+production_sha=67b8f57eb2bf0509e394c90a8433c311fd01bf5c
+previous_production_sha=30d4f54a25e7e8519a786de0f048d20c7090e7c7
+candidate_sha=ae0c040635db6ad343433928c6fd03ca7649fffe
+pr=194
+target_public_version=1.88
+previous_public_release=release/2026-12-19-r1407
 release_date_jst=2026-12-19
-expected_data_production_sha=5ee680d8f7566eb7b569acf55f9feacd1e29b1a5
-approved_scope=site/canva.html,site/canva-draft.css,site/canva-page-grid-sort.js,tests/canva_page_grid_sort.test.mjs,package.json
+expected_data_production_sha=8f323b35f9590e56ee7515792203ad4fba7930a0
+approved_scope=tests/__pycache__/test_independent_holiday.cpython-313.pyc,tests/__pycache__/test_nerima_forest_schedule.cpython-313.pyc,tests/__pycache__/test_official_schedule_annual.cpython-313.pyc,tests/__pycache__/test_official_schedule_audit.cpython-313.pyc,tests/__pycache__/test_official_schedule_discovery.cpython-313.pyc,tests/__pycache__/test_official_schedule_rubric_version.cpython-313.pyc,tests/__pycache__/test_protected_events.cpython-313.pyc,tests/__pycache__/test_rolling_horizon.cpython-313.pyc,tests/__pycache__/test_sankaku_event_listing.cpython-313.pyc
 event_record_mutation=none
-note=Canva-like two-column page grid sorter with long-press card/page moves and 2-per-page dividers; no event data change.
+note=Delete 9 stray .pyc test cache files accidentally added in v1.87; no app or event data change.

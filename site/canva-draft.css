@@ -178,3 +178,60 @@
 .canva-move-bar span{flex:1 0 100%;text-align:center}
 .canva-move-bar button{flex:1;min-height:42px;border:0;border-radius:8px;background:#fff;color:#1d5c40;font-weight:700;font-size:13px}
 @media(max-width:600px){.canva-draft-page .canva-sort-help{font-size:11px}.canva-draft-page .canva-sort-focus .canva-sort-help{display:none}}
+/* 2026-12-19 利用者指定: Canva 1ページ（紹介2件）ごとに区切り線。表紙が1ページ目なので1〜2番が2ページ目。並び替え中もDOM順で自動的に付け直る。 */
+.canva-chosen{counter-reset:canvapage 1}
+.canva-chosen>.canva-item:nth-child(2n){counter-increment:canvapage;position:relative;margin-bottom:20px}
+.canva-chosen>.canva-item:nth-child(2n)::after{
+  content:"↑ " counter(canvapage) "ページ目";
+  position:absolute;left:-5px;right:-5px;top:calc(100% + 7px);
+  border-top:2px dashed #5d8f73;padding:2px 4px 0;
+  font:700 10.5px/1 "Meiryo UI",Meiryo,sans-serif;color:#457057;text-align:right;
+  pointer-events:none
+}
+/* 2026-12-19 利用者指定: Canvaのページ一覧のような2列表示。カード長押しで1件、ページ番号長押しでページごと移動。 */
+.cpg-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 12px;padding:12px 10px 16px;background:#f2f3f5}
+.cpg-grid[hidden],.canva-chosen[hidden]{display:none}
+.cpg-tile{display:flex;flex-direction:column;align-items:stretch;gap:5px;min-width:0}
+.cpg-page{
+  aspect-ratio:4/5;box-sizing:border-box;display:grid;grid-template-rows:1fr 1fr;gap:4px;padding:5px;
+  background:#f6d2d4;border:1px solid #ecc0c3;border-radius:9px;box-shadow:0 1px 3px rgba(0,0,0,.08);
+  transition:box-shadow .15s,outline-color .15s;outline:2px solid transparent;outline-offset:2px
+}
+.cpg-cover,.cpg-closing{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;text-align:center;
+  font:800 14px/1.35 "Meiryo UI",Meiryo,sans-serif;color:#24413a;padding:10px}
+.cpg-cover{background:linear-gradient(160deg,#cfe8ff,#fff3c9 60%,#ffd9c6);border-color:#d8dfe8}
+.cpg-closing{background:#eef0f2;border-style:dashed;border-color:#c9ced3;color:#6b747c}
+.cpg-cover small,.cpg-closing small{font:600 10.5px "Meiryo UI",Meiryo,sans-serif;color:#5c6a66}
+.cpg-slot{position:relative;min-height:0;min-width:0;display:flex}
+.cpg-slot::before{content:attr(data-n);position:absolute;left:3px;top:3px;z-index:2;min-width:17px;height:17px;padding:0 3px;box-sizing:border-box;
+  border-radius:9px;background:#c95c69;color:#fff;font:800 10.5px/17px "Meiryo UI",Meiryo,sans-serif;text-align:center;pointer-events:none}
+.cpg-slot-empty::before{display:none}
+.cpg-slot-empty{border:1px dashed #e2a9ae;border-radius:6px}
+.cpg-card{
+  position:relative;flex:1;min-width:0;min-height:0;overflow:hidden;box-sizing:border-box;
+  display:flex;flex-direction:column;gap:3px;padding:4px 5px 4px 23px;
+  background:#fff8f7;border-radius:6px;cursor:grab;
+  user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;
+  will-change:transform
+}
+.cpg-card:focus-visible{outline:2px solid #1f8656;outline-offset:1px}
+.cpg-title{font:700 11px/1.3 "Meiryo UI",Meiryo,sans-serif;color:#3a2a2c;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;padding-right:12px}
+.cpg-body{display:flex;gap:4px;min-height:0;flex:1;align-items:flex-start}
+.cpg-thumb{width:46%;max-height:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px;flex:none;pointer-events:none}
+.cpg-body small{font:600 9.5px/1.3 "Meiryo UI",Meiryo,sans-serif;color:#7a5b5f;overflow:hidden;min-width:0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical}
+.cpg-remove{position:absolute;right:1px;top:1px;width:22px;height:22px;padding:0;border:0;border-radius:11px;background:transparent;color:#a77;font:700 13px/1 sans-serif;cursor:pointer}
+.cpg-label{align-self:flex-start;display:flex;align-items:baseline;gap:5px;border:0;background:none;padding:2px 6px;
+  font:700 16px "Meiryo UI",Meiryo,sans-serif;color:#2c3a33}
+.cpg-label small{font-size:10.5px;color:#6f7d76;font-weight:600}
+.cpg-page-handle{cursor:grab;border-radius:6px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.cpg-page-handle::before{content:"⠿";font-size:13px;color:#7b9a88;margin-right:2px}
+.cpg-placeholder{opacity:.25;outline:2px dashed #8a6a6e;outline-offset:-2px}
+.cpg-page-lifted{outline-color:#7c5cdb}
+.cpg-ghost{position:fixed;z-index:9999;margin:0;pointer-events:none;box-sizing:border-box;
+  transition:box-shadow .15s,scale .15s;box-shadow:0 4px 10px rgba(0,0,0,.15);will-change:transform}
+.cpg-ghost.cpg-card{border:2px solid #7c5cdb;background:#fff}
+.cpg-ghost-lifted{scale:1.06;box-shadow:0 14px 30px rgba(40,20,80,.28)}
+.cpg-ghost .cpg-remove{display:none}
+.cpg-sorting,.cpg-sorting *{user-select:none;-webkit-user-select:none}
+.cpg-sorting .cpg-page[data-page-index]{outline-color:rgba(124,92,219,.25)}
+@media(min-width:760px){.cpg-grid{grid-template-columns:repeat(3,1fr)}.cpg-title{font-size:12.5px}.cpg-body small{font-size:11px}}

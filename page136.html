@@ -1,0 +1,1180 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport"
+          content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+    <title>竹久夢二 時代を創る表現者|【公式】東京都千代田区の観光情報公式サイト / Visit Chiyoda</title>
+    <meta name="keywords" content=" 千代田区観光協会,竹久夢二 時代を創る表現者">
+    <meta name="description" content=" 千代田区観光協会のイベント紹介ページです。竹久夢二 時代を創る表現者をご紹介します。">
+
+
+    <link rel="icon" href="/common/icons/favicon.ico">
+    <link rel="stylesheet" href="/common/css/import.css">
+    <link rel="stylesheet" href="/common/css/sub_style.css?t=26071501">
+
+    <link rel="stylesheet" href="/event/uniq/css/uniq.css">
+    <link rel="stylesheet" href="/event/uniq/css/mobile.css"/>
+    <link rel="stylesheet" href="/common/css/slick.css"/>
+    <link rel="stylesheet" href="/common/css/slick-theme.css"/>
+	<link rel="stylesheet" href="/event/uniq/css/print.css" media="print"/>
+	
+
+    <link rel="stylesheet" href="/app/upload/css/custom.css"/>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TGV3WDC');</script>
+<!-- End Google Tag Manager -->
+    <script type="text/javascript">
+        $(function () {
+            //$('.arrow').on('click', function () {
+            $(document).on('click', '.arrow', function () {
+                $this = $(this);
+                var year = $this.data("year");
+                var month = $this.data("month");
+
+                console.log('年' + year + '月' + month + "です。");
+
+                $.ajaxSetup({
+                    headers: {
+                        'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+                    }
+                });
+
+                $.ajax({
+                    type: "GET",
+                    //なければ不要(data)
+                    data: {
+                        year: year,
+                        month: month,
+                    },
+                    url: "https://visit-chiyoda.tokyo/app/event/calendar/952",
+                    dataType: "html",
+
+                    success: function (html) {
+                        console.log(html);
+                        $('#calendarArea').html(html);
+
+                    },
+
+                    error: function (XMLHttpRequest, textStatus, errorThrown) {
+                        console.log("エラーが発生しました：" + textStatus + ":\n" + XMLHttpRequest.statusText);
+                    }
+                });
+            });
+        });
+
+        $(function () {
+            $('.commentButton').on('click', function () {
+
+                var name = $('#comment_name').val();
+                var sex_id = $('#comment_sex_id').val();
+                var age_id = $('#comment_age_id').val();
+                var comment = $('#comment_comment').val();
+
+                console.log('name' + name + "です。");
+
+                $.ajaxSetup({
+                    headers: {
+                        'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+                    }
+                });
+
+                $.ajax({
+                    type: "PUT",
+                    //なければ不要(data)
+                    data: {
+                        name: name,
+                        sex_id: sex_id,
+                        age_id: age_id,
+                        comment: comment,
+                    },
+                    url: "https://visit-chiyoda.tokyo/app/event/detail/952/comment",
+                    dataType: "json",
+
+                    success: function (json) {
+                        console.log(json);
+                        $('#comment_error').hide();
+                        $('#comment_form').hide();
+                        $('#comment_success').html('コメント登録が完了しました。管理者の承認後表示されます。');
+                        $('#comment_success').show();
+
+                    },
+
+                    error: function (XMLHttpRequest, textStatus, errorThrown) {
+                        console.log("エラーが発生しました：" + textStatus + ":\n" + XMLHttpRequest.statusText);
+
+                        var res = $.parseJSON(XMLHttpRequest.responseText);
+
+                        var errorMessage = "";
+                        for (var key in res['errors']) {
+                            errorMessage += res['errors'][key] + "<br>";
+                        }
+                        $('#comment_error').show();
+                        $('#comment_error').html(errorMessage);
+                    }
+                });
+
+            });
+        });
+    </script>
+</head>
+
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TGV3WDC"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+<!-- ▼▼▼　header start ▼▼▼ -->
+<header id="pagetop">
+
+    <!-- head-bar start -->
+<!-- <div id="load_white">&nbsp;</div> -->
+<div class="head_fixed">
+    <div class="head_bar">
+        <!-- ▼▼▼ TOPページ用　start ▼▼▼　-->
+        <p class="logo top"><a href="/"><img src="/common/images/logo.png" alt="千代田区観光協会"></a></p>
+        <!-- ▲▲▲ TOPページ用　end   ▲▲▲　-->
+
+        <!-- ▼▼▼ SUBページ用　検索フォーム　start ▼▼▼　-->
+        <div class="logo sub"><a href="/"><img src="/common/images/logo.png" alt="千代田区観光協会"></a>
+
+            <div class="search_in">
+                <form action="/app/search">
+                    <input name="searchWord" type="text" placeholder="観光スポット">
+                    <input type="submit" value="探す">
+                </form>
+            </div>
+
+        </div>
+        <!-- ▲▲▲ SUBページ用　検索フォーム　end   ▲▲▲　-->
+
+        <div class="menu">
+            <!-- <div id="google_translate_element"></div> -->
+            <div class="heads_btn">
+                <p class="heads_btn_p heads_btn_left"><a href="/app/archive">閲覧履歴</a></p>
+                <p class="heads_btn_p heads_btn_right"><span id="cl_pl_dw">Language</span></p>
+
+                <ul id="pl_dw">
+                    <li><a href="/" class="cl-norewrite">日本語</a></li>                   
+                    <li><a href="/en/">English</a></li>
+                    <li><a href="/translate/">繁體中文</a></li>
+                    <li><a href="/translate/">简体中文</a></li>
+                    <li><a href="/translate/">한국</a></li>
+                </ul>
+            </div>
+            <div class="menuBtn" id="sp_btn">&nbsp;</div>
+        </div>
+        <div class="clear">&nbsp;</div>
+        <div class="topHeaderNaviWrap">
+            <ul class="topHeaderNavi">
+                <li>
+                    <a href="#" class="topHeaderNaviNoLink">
+                        <div class="topHeaderNaviImg">
+                            <img src="/uniq/images/nav_icon03.png" alt="旬のおすすめ情報">
+                        </div>
+                        <div>
+                            <div class="topHeaderNaviJp">旬のおすすめ情報</div>
+                            <span class="topHeaderNaviEn">Recommend</span>
+                        </div>
+                    </a>
+                    <ul class="topHeaderNaviHoverItem">
+                        <li>
+                            <a href="/app/event">イベント情報</a>
+                        </li>
+                        <li>
+                            <a href="/app/feature">特集</a>
+                        </li>
+                        <li>
+                            <a href="/experience/">体験取材ウェブサイト</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#" class="topHeaderNaviNoLink">
+                        <div class="topHeaderNaviImg">
+                            <img src="/uniq/images/nav_icon04.png" alt="エリアガイド">
+                        </div>
+                        <div>
+                            <div class="topHeaderNaviJp">エリアガイド</div>
+                            <span class="topHeaderNaviEn">Area Guide</span>
+                        </div>
+                    </a>
+                    <ul class="topHeaderNaviHoverItem">
+                        <li>
+                            <a href="/app/area">CHIYODA AREA MAP</a>
+                        </li>
+                        <li>
+                            <a href="/app/area#area01">皇居・東京駅・日比谷</a>
+                        </li>
+                        <li>
+                            <a href="/app/area#area02">麴町・半蔵門・永田町</a>
+                        </li>
+                        <li>
+                            <a href="/app/area#area03">秋葉原・神田</a>
+                        </li>
+                        <li>
+                            <a href="/app/area#area04">神保町・お茶の水</a>
+                        </li>
+                        <li>
+                            <a href="/app/area#area05">飯田橋・九段・市ヶ谷・北の丸</a>
+                        </li>
+                        <li>
+                            <a href="/app/course/">ちよだ人と街歩き(コース)</a>
+                        </li>
+                        <li>
+                            <a href="/guide_map/">観光マップ</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="/app/spot">
+                        <div class="topHeaderNaviImg">
+                            <img src="/uniq/images/nav_icon01.png" alt="スポットを探す">
+                        </div>
+                        <div>
+                            <div class="topHeaderNaviJp">スポットを探す</div>
+                            <span class="topHeaderNaviEn">Search</span>
+                        </div>
+                    </a>
+                    <ul class="topHeaderNaviHoverItem">
+                        <li>
+                            <a href="/app/spot?searchWord=&searchCategory%5B%5D=1">観光スポット</a>
+                        </li>
+                        <li>
+                            <a href="/app/spot?searchWord=&searchCategory%5B%5D=3">グルメ</a>
+                        </li>
+                        <li>
+                            <a href="/app/spot?searchWord=&searchCategory%5B%5D=4">ショッピング</a>
+                        </li>
+                        <li>
+                            <a href="/app/spot?searchWord=&searchCategory%5B%5D=11">シアター＆ミュージアム</a>
+                        </li>
+                        <li>
+                            <a href="/app/spot?searchWord=&searchCategory%5B%5D=5">宿泊</a>
+                        </li>
+                        <li>
+                            <a href="/app/spot?searchWord=&searchCategory%5B%5D=6">ヒストリー＆カルチャー</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#" class="topHeaderNaviNoLink">
+                        <div class="topHeaderNaviImg">
+                            <img src="/uniq/images/nav_icon06.png" alt="ツアー">
+                        </div>
+                        <div>
+                            <div class="topHeaderNaviJp">ツアー</div>
+                            <span class="topHeaderNaviEn">Tour</span>
+                        </div>
+                    </a>
+                    <ul class="topHeaderNaviHoverItem">
+                        <li>
+                            <a href="/volunteer/">観光ガイド</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="/basic_info/">
+                        <div class="topHeaderNaviImg">
+                            <img src="/uniq/images/nav_icon05.png" alt="旅のお役立ち">
+                        </div>
+                        <div>
+                            <div class="topHeaderNaviJp">旅のお役立ち</div>
+                            <span class="topHeaderNaviEn">Information</span>
+                        </div>
+                    </a>
+                    <ul class="topHeaderNaviHoverItem">
+                        <li>
+                            <a href="/information_office/">観光案内所</a>
+                        </li>
+                        <li>
+                            <a href="/traffic/">観光交通情報</a>
+                        </li>
+                        <li>
+                            <a href="/access/">アクセス</a>
+                        </li>
+                        <li>
+                            <a href="/parkingspace/">自動車・大型バス駐車場</a>
+                        </li>
+                        <li>
+                            <a href="/exchange_atm/">両替・ATM</a>
+                        </li>
+                        <li>
+                            <a href="/useful_information/">観光サポート情報</a>
+                        </li>
+                        <li>
+                            <a href="/useful_information/#sec02">防災情報</a>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div><!-- head-bar end -->
+
+    <!-- Bread List start -->
+    <div class="bread">
+        <ul class="bread_list inner1080">
+            <li class="top"><a href="/">ホーム</a></li>
+            <li class="top"><a href="https://visit-chiyoda.tokyo/app/event">イベント一覧</a></li>
+            <li class="sub current">竹久夢二 時代を創る表現者</li>
+        </ul>
+    </div>
+    <!-- Bread List end -->
+
+    </header>
+<!-- ▲▲▲　header end ▲▲▲ -->
+
+<!-- ▼▼▼　contentwrap start ▼▼▼ -->
+<div id="contentwrap" class="subwrap">
+    <div class="inner1080 main-content">
+        <div class="content">
+            <div class="ttl_area">
+                <h3 class="ttl_pin">
+                    <span>
+                                                    <b><a href="https://visit-chiyoda.tokyo/app/event/search?searchArea%5B%5D=1" style="color: #ffffff">飯田橋・九段・市ヶ谷・北の丸</a></b>                        <b>イベント</b>                    </span>
+                    竹久夢二 時代を創る表現者
+                </h3>
+
+                <ul class="cate_list">
+                                            <li>
+                            <a href="https://visit-chiyoda.tokyo/app/event/search?searchCategory%5B%5D=12"
+                               style="color: #ffffff">
+                                イベント
+                            </a>
+                        </li>
+                                                                                            <li>
+                                <a href="https://visit-chiyoda.tokyo/app/event/search?searchSubCategory%5B%5D=26"
+                                   style="color: #ffffff">
+                                    美術館・博物館</a>
+                            </li>
+                                                            </ul>
+            </div>
+            
+            <div class="img_slider img_slider_top">
+                                    <div class="slide01">
+                        <img src="/event/uniq/images/opa_side.png"
+                             style="background: url('/app/upload/event_image/8dcc909ddde91cadbe2029e8d6a1c289.jpg') no-repeat center; background-size: contain;"
+                             alt="slider">
+                    </div>
+                                                    <div class="slide02">
+                        <img src="/event/uniq/images/opa_side.png"
+                             style="background: url('/app/upload/event_image/25576cb0088ea97a102333b8c97b96c2.jpg') no-repeat center; background-size: contain;"
+                             alt="slider">
+                    </div>
+                                                    <div class="slide03">
+                        <img src="/event/uniq/images/opa_side.png"
+                             style="background: url('/app/upload/event_image/55d922cf16f0c694f2774297e40e72d6.jpg') no-repeat center; background-size: contain;"
+                             alt="slider">
+                    </div>
+                            </div>
+            <div class="snsBtn_side snsBtn_side_top">
+                <p class="snsBtn_side_copy">千代田区観光協会公式SNSで見所をチェック!</p>
+
+                <a class="wb" href="https://www.weibo.com/visitchiyoda" target="_blank"><img src="/common/images/icon_wey.png" alt="weibo"></a>
+
+                <a class="twt" href="https://twitter.com/ChiyodaCityPR" target="_blank"><img src="/common/images/icon_x_w.png"  alt="X"></a>
+
+                <a class="fb" href="https://www.facebook.com/ChiyodaCityPR/" target="_blank"><img src="/common/images/icon_fb.png" alt="facebook"></a>
+                <a class="fb en_sns k_sns" href="https://www.facebook.com/visitchiyoda/" target="_blank"><img src="/common/images/icon_fb.png" alt="facebook"></a>
+
+                <a class="inst" href="https://www.instagram.com/chiyoda_city_pr/" target="_blank"><img src="/common/images/icon_inst.png" alt="instagram"></a>
+
+                <a class="yt_btn" href="https://www.youtube.com/@visitchiyoda-experiencethe3724" target="_blank"><img src="/common/images/icon_yt.png" alt="youtube"></a>
+            </div>
+            <ul class="side_bt_btn pn">
+                <!--
+                <li class="rbtn03"><a href="#">参加を申し込む</a></li>
+                <li class="rbtn03"><a href="#">応募する</a></li>
+                -->
+
+                
+
+                
+                
+                                    <li class="rbtn04"><a href="/app/upload/flyer/69490940cdfc635bff7deb2c4727118f.pdf"
+                                          target="_blank"><span>イベントのチラシはこちら</span></a></li>
+                
+                            </ul>
+            <div class="p_pd10">
+                
+            </div>
+
+            
+            <section class="s_conts s_conts01">
+                <h3 class="min ttl_sub_f"><span class="en">INFORMATION</span>基本情報</h3>
+                <p><table width="100%">
+	<tbody>
+		<tr>
+			<th>会場：</th>
+			<td>東京国立近代美術館　1F企画展ギャラリー</td>
+		</tr>
+		<tr>
+			<th>会期：</th>
+			<td>2026年10月23日（金）～2027年1月11日（月・祝）<br />
+			［前期］2026年10月23日（金）～11月23日（月・祝）<br />
+			［後期］2026年11月25日（水）～2027年1月11日（月・祝）</td>
+		</tr>
+		<tr>
+			<th>開催時間：</th>
+			<td>10:00&ndash;17:00（金曜・土曜は10:00&ndash;20:00）<br />
+			入館は閉館30分前まで</td>
+		</tr>
+		<tr>
+			<th>休館日：</th>
+			<td>月曜日（ただし11月23日、1月11日は開館）、11月24日、年末年始（12月28日～1月1日）</td>
+		</tr>
+		<tr>
+			<th>公式ウェブサイト</th>
+			<td><a href="https://yumeji2026-28.jp/" target="_blank">https://yumeji2026-28.jp/</a></td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="font-size: 25px; font-weight: bold; margin-bottom: 20px;">展覧会概要</p>
+
+<ul class="w_clmn w_clmn02" style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;overflow: hidden;margin-bottom: 40px">
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: left;width: 49%;font-size: 14px;line-height: 25px">
+	<p style="margin-bottom: 20px;">竹久夢二（1884&ndash;1934）は、画家、詩人、ジャーナリスト、デザイナー、イラストレーターなど、いくつもの顔をもつ表現者として、明治の終わりから昭和のはじめにかけて活躍しました。「夢二式」と呼ばれた女性像や、レトロモダンなデザインによって、大正ロマンを象徴する人物として知られています。</p>
+
+	<p style="margin-bottom: 20px;">青春の感傷や郷愁、江戸情緒と異国趣味、都会の洗練への憧れが描き出された抒情あふれる作品は、雑誌や絵葉書、展覧会などを通して人々の共感を呼び、一世を風靡します。また、暮しを彩る日用雑貨のデザイン、子どものための本や雑誌作り、流行歌「宵待草」の作詩、関東大震災の記録など、時代をリードする仕事により、続く世代にも大きな影響を与えました。幅広いジャンルで活躍した夢二は、アートとメディアを横断した先駆的なクリエイターと言えるでしょう。</p>
+
+	<p>本展覧会は、夢二の最高傑作と名高い《黒船屋》をはじめ、日本画や油彩画、木版画、スケッチ、多種多様なデザイン、スクラップブックなど、全国の夢二コレクションから約500点の作品や資料を集めることで、その多岐にわたる仕事に迫ります。「美術」という枠を超えて、時代を捉え、流行を生み、人々に愛された表現者、夢二にご注目ください。</p>
+	</li>
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: right;width: 49%;font-size: 14px;line-height: 25px"><img alt="#" src="/app/upload/images/yumeji_01.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" /></li>
+</ul>
+
+<p style="font-size: 25px; font-weight: bold; margin-bottom: 20px;">見どころ</p>
+
+<p style="font-size: 20px; font-weight: bold; margin-bottom: 20px; padding-bottom: 5px; border-bottom: 2px solid #b94000;">1　最高傑作《黒船屋》、約40年ぶりに東京へ</p>
+
+<ul class="w_clmn w_clmn02" style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;overflow: hidden;margin-bottom: 40px">
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: left;width: 49%;font-size: 14px;line-height: 25px">
+	<p style="margin-bottom: 20px;">夢二の最高傑作と名高い《黒船屋》。黄八丈の着物をまとい、黒猫を腕に抱いて、「黒船屋」と書かれた木箱に腰かけた女性のイメージには、日本の浮世絵と西洋の近代絵画のエッセンスがみごとに融合されています。黄色と黒のコントラストに加えて、襟のオレンジや帯のグリーン、袖と裾からのぞく襦袢のピンクと紫など、夢二のモダンな色彩感覚が光ります。また、江戸時代には、黒猫を飼うと結核が治ると信じられていたことから、制作当時、結核を患っていた恋人の彦乃を想って描いた作品と思われます。本作品を所蔵する竹久夢二伊香保記念館の協力により、約40年ぶりに東京で公開されます。</p>
+	</li>
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: right;width: 49%;font-size: 14px;line-height: 25px"><img alt="#" src="/app/upload/images/yumeji_02.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" />《黒船屋》(部分) 1919（大正8）年　竹久夢二伊香保記念館</li>
+</ul>
+
+<p style="font-size: 20px; font-weight: bold; margin-bottom: 20px; padding-bottom: 5px; border-bottom: 2px solid #b94000;">2　全国の夢二コレクションが集結!</p>
+
+<ul class="w_clmn w_clmn02" style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;overflow: hidden;margin-bottom: 40px">
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: left;width: 49%;font-size: 14px;line-height: 25px">
+	<p style="margin-bottom: 20px;">竹久夢二伊香保記念館、夢二郷土美術館、金沢湯涌夢二館、竹久夢二美術館、千代田区（龍星閣竹久夢二コレクション）といった全国の夢二コレクションから、夢二の代表作や知られざる名作をはじめ、約500点の作品や資料が集結! また円熟期の日本画である《黒船屋》や《秋のいこい》《九連環》などが勢ぞろいする大変貴重な機会です。絵画だけでなくデザインや資料も交えて夢二の全貌に迫る、夢二展の決定版にご期待ください。</p>
+	</li>
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: right;width: 49%;font-size: 14px;line-height: 25px"><img alt="#" src="/app/upload/images/yumeji_03.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" />《秋のいこい》　1920（大正9）年　夢二郷土美術館</li>
+</ul>
+
+<p style="font-size: 20px; font-weight: bold; margin-bottom: 20px; padding-bottom: 5px; border-bottom: 2px solid #b94000;">3　レトロモダンな夢二のデザインを一挙紹介</p>
+
+<p style="margin: 10px 0 40px 0;padding: 0;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none">本の装幀、雑誌や楽譜の表紙、ポスターなどのグラフィックデザインから、千代紙、絵封筒、手拭い、浴衣、半襟などの日用雑貨や、ファッションのデザインまで、夢二のデザインの仕事を余すところなく紹介します。大正時代の人々を魅了したレトロモダンなデザインは、100 年以上経った今も色褪せない魅力を放っています。</p>
+
+<ul class="w_clmn" style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;overflow: hidden;margin-bottom: 20px">
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: left;width: 49%;font-size: 14px;line-height: 25px"><img alt="#" src="/app/upload/images/yumeji_04.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" />
+	<p style="margin-bottom: 20px;margin-top: 15px;width: 100%;font-size: 14px;line-height: 25px;">千代紙「桜草」（港屋版）　1914&ndash;1916（大正3&ndash;5）年　竹久夢二伊香保記念館</p>
+	</li>
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: right;width: 49%;font-size: 14px;line-height: 25px"><img alt="#" src="/app/upload/images/yumeji_05.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" />
+	<p style="margin-bottom: 20px; margin-top: 15px;width: 100%;font-size: 14px;line-height: 25px;">『婦人グラフ』第3巻第5号（国際情報社）　1926（大正15）年5月1日　竹久夢二伊香保記念館</p>
+	</li>
+</ul>
+
+<p style="font-size: 25px; font-weight: bold; margin-bottom: 20px;">章立て・主な展示作品</p>
+
+<p style="font-size: 20px; font-weight: bold; margin-bottom: 20px; padding-bottom: 5px; border-bottom: 2px solid #b94000;">１章　夢二式のはじまり</p>
+
+<p style="margin: 0 0 40px 0;padding: 0;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none">岡山県出身の竹久夢二（本名・茂次郎）は、1901（明治34）年、17歳になる夏に上京、苦学しながらの投書家時代を経て新聞や雑誌のために絵や文章を手がけるようになります。日常のなにげない情景を掬い上げる新鮮な視点と、大ぶりな筆使いの素朴な絵の親しみやすさが人々の共感を呼び、明治時代末期から大正時代初期にかけて、夢二の仕事は雑誌や詩画集、絵葉書などを通じてたちまち人気を博しました。細身の体つきで黒目やまつげの強調された大きな目を持つ独特の女性像は「夢二式」と称され、従来の浮世絵系の挿絵とは異なる、近代的な美意識を反映したものとして若い人々の支持を得ました。</p>
+
+<figure class="sngl_clmn" style="margin: 0;padding: 0;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;margin-bottom: 40px"><img alt="#" src="/app/upload/images/yumeji_07.jpg" style="border-style: none;border: none;vertical-align: bottom;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;display: block;width: 100%" />
+<figcaption style="margin: 0;padding: 0;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;font-size: 13px;padding-top: 10px">【前期展示】『夢二画集　春の巻』（洛陽堂）　1911（明治44）年　［1909年初版］千代田区（龍星閣竹久夢二コレクション）</figcaption>
+</figure>
+
+<ul class="w_clmn" style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;overflow: hidden;margin-bottom: 20px">
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: left;width: 49%;font-size: 14px;line-height: 25px"><img alt="#" src="/app/upload/images/yumeji_06.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" />
+	<p style="margin-bottom: 20px;margin-top: 15px;width: 100%;font-size: 14px;line-height: 25px;">【前期展示】《草に憩う女》　大正初期　静岡市美術館</p>
+	</li>
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: right;width: 49%;font-size: 14px;line-height: 25px"><img alt="#" src="/app/upload/images/yumeji_08.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" />
+	<p style="margin-bottom: 20px; margin-top: 15px;width: 100%;font-size: 14px;line-height: 25px;">《無題》　『直言』第2巻第20号（直行社）1905（明治38）年 6月18日　金沢湯涌夢二館</p>
+	</li>
+</ul>
+
+<p style="font-size: 20px; font-weight: bold; margin-bottom: 20px; padding-bottom: 5px; border-bottom: 2px solid #b94000;">２章　夢二式のデザイン</p>
+
+<ul class="w_clmn w_clmn02" style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;overflow: hidden;margin-bottom: 40px">
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: left;width: 49%;font-size: 14px;line-height: 25px">
+	<p style="margin-bottom: 20px;">夢二は、千代紙、便箋や封筒、手拭いやうちわ、浴衣や半襟、書籍や楽譜などのデザインによって、人々の暮らしを美しく豊かにすることを提案しました。国内外の美術雑誌を参照して古今東西の美術や工芸のイメージを取り入れながら、植物や幾何学などを鮮やかな色彩で大胆に配置することにより、それまでにない斬新なデザインを次々と生み出します。夢二のデザインした品々は、1914（大正3）年に日本橋に開店した「港屋絵草紙店」や、大阪の「柳屋」で売り出され、人気を博します。美術家が自らの作品を商品化して販売するという画期的な試みであった港屋には、恩地孝四郎や東郷青児ら若き芸術家や作家も集いました。</p>
+	</li>
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: right;width: 49%;font-size: 14px;line-height: 25px"><img alt="#" src="/app/upload/images/yumeji_09.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" />《港屋絵草紙店（港屋版）》　1914（大正3）年　金沢湯涌夢二館</li>
+</ul>
+
+<ul class="w_clmn" style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;overflow: hidden;margin-bottom: 20px">
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: left;width: 49%;font-size: 14px;line-height: 25px"><img alt="#" src="/app/upload/images/yumeji_10.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" />
+	<p style="margin-bottom: 20px;margin-top: 15px;width: 100%;font-size: 14px;line-height: 25px;">半襟図案原画［赤い実と小鳥］　1914&ndash;1916（大正3&ndash;5）年　竹久夢二伊香保記念館</p>
+	</li>
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: right;width: 49%;font-size: 14px;line-height: 25px"><img alt="#" src="/app/upload/images/yumeji_11.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" />
+	<p style="margin-bottom: 20px; margin-top: 15px;width: 100%;font-size: 14px;line-height: 25px;">【前期展示】セノオ楽譜 No. 106『待宵草』　1921（大正10）年［1918年 初版］　千代田区（龍星閣竹久夢二コレクション） 6月18日　金沢湯涌夢二館</p>
+	</li>
+</ul>
+
+<p style="font-size: 20px; font-weight: bold; margin-bottom: 20px; padding-bottom: 5px; border-bottom: 2px solid #b94000;">３章　レトロモダンの創出</p>
+
+<ul class="w_clmn w_clmn02" style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;overflow: hidden;margin-bottom: 40px">
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: left;width: 49%;font-size: 14px;line-height: 25px">
+	<p style="margin-bottom: 20px;">懐かしくて新しいものは、いつの時代も人々をも惹きつけてやみません。とりわけ急速に近代化が進んだ明治末期から大正時代にかけて、次第に遠のきつつある江戸時代への追憶や、まだ見ぬ異国の文化への憧憬が、人々の情緒の基調をなしました。この時代に絵かきと物書きの道へと進んだ夢二は、古く過ぎ去りゆくものと、新しく渡来してくるもの、いずれにも心を動かし、それらを矛盾なく自己の表現の中で統一してゆきます。レトロモダンという新しい価値の創出、そこにこそ、夢二があれほどまでに大衆の人気を得た理由があるのではないでしょうか。</p>
+	</li>
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: right;width: 49%;font-size: 14px;line-height: 25px"><img alt="#" src="/app/upload/images/yumeji_12.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" />右：【前期展示】《猪苗代の秋》1923（大正12）年頃　竹久夢二美術館<br />
+	左：【前期展示】《嵐狭の春》　1923（大正12）年頃　竹久夢二美術館</li>
+</ul>
+
+<p style="font-size: 20px; font-weight: bold; margin-bottom: 20px; padding-bottom: 5px; border-bottom: 2px solid #b94000;">４章　生活の美の理想郷を求めて</p>
+
+<ul class="w_clmn w_clmn02" style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;overflow: hidden;margin-bottom: 40px">
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: left;width: 49%;font-size: 14px;line-height: 25px">
+	<p style="margin-bottom: 20px;">関東大震災は東京の街を灰と化し、夢二人気も終焉に向かいます。そんな中、夢二は自ら設計した自宅兼アトリエである「少年山荘」で取り組んだ創作人形の分野で新風を起こす一方、群馬県の榛名(はるな)の自然に心を寄せ、生活と結びついた芸術への関心から、「榛名山美術研究所」を構想します。それは、身近な自然や手仕事を尊ぶ姿勢に根ざしつつ、社会生活の変化をとらえる尖鋭的な視点から生まれたものでした。研究所の開設は産業美術の視察を目的とする外遊のために延期され、帰国後も実現には至りませんでしたが、この理想郷の夢が叶っていたならば、時代を表す活動の一つとなったでしょう。</p>
+	</li>
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: right;width: 49%;font-size: 14px;line-height: 25px"><img alt="#" src="/app/upload/images/yumeji_16.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" />《震災スケッチ　築地三一教会》　1923（大正12）年　竹久夢二伊香保記念館</li>
+</ul>
+
+<ul class="w_clmn" style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;overflow: hidden;margin-bottom: 20px">
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: left;width: 49%;font-size: 14px;line-height: 25px"><img alt="#" src="/app/upload/images/yumeji_14.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" />
+	<p style="margin-bottom: 20px;margin-top: 15px;width: 100%;font-size: 14px;line-height: 25px;">《榛名山賦》　1931（昭和6）年　竹久夢二伊香保記念館</p>
+	</li>
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: right;width: 49%;font-size: 14px;line-height: 25px"><img alt="#" src="/app/upload/images/yumeji_15.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" />
+	<p style="margin-bottom: 20px; margin-top: 15px;width: 100%;font-size: 14px;line-height: 25px;">《立田姫》　1931（昭和6）年　夢二郷土美術館</p>
+	</li>
+</ul>
+
+<p style="font-size: 20px; font-weight: bold; margin-bottom: 20px; padding-bottom: 5px; border-bottom: 2px solid #b94000;">５章　着物と洋服のモダンガール</p>
+
+<ul class="w_clmn w_clmn02" style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;overflow: hidden;margin-bottom: 40px">
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: left;width: 49%;font-size: 14px;line-height: 25px">
+	<p style="margin-bottom: 20px;">関東大震災からの復興が進んだ大正末期から昭和初期にかけて、都市に花開いた大衆文化を享受し、新しいファッションに身を包んだ「モダンガール」たちが登場します。かつて「夢二式」の女性像で一世を風靡した夢二は、移り行く時代の中で、洋服を着用し、髪を短く切り揃え、西洋風の装身具を身に着けた女性や、流行のウェーブヘアで着物をモダンに着こなす女性たちの姿を描き出しました。雑誌やポスターを中心に、夢二が生み出した着物と洋服のモダンガールで、展覧会を締めくくります。</p>
+	</li>
+	<li style="margin: 0;padding: 0;list-style: none;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;float: right;width: 49%;font-size: 14px;line-height: 25px"><img alt="#" src="/app/upload/images/yumeji_17.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" />『若草』第1巻第1号（宝文館）　1925（大正14）年10月1日　竹久夢二伊香保記念館</li>
+</ul>
+
+<figure class="sngl_clmn" style="margin: 0;padding: 0;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;margin-bottom: 40px"><img alt="#" src="/app/upload/images/yumeji_18.jpg" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: bottom; box-sizing: border-box; transition: 0.4s; outline: none; display: block;" />
+<figcaption style="margin: 0;padding: 0;-webkit-box-sizing: border-box;-moz-box-sizing: border-box;-o-box-sizing: border-box;-ms-box-sizing: border-box;box-sizing: border-box;-webkit-transition: 0.4s;-moz-transition: 0.4s;-o-transition: 0.4s;-ms-transition: 0.4s;transition: 0.4s;outline: none;font-size: 13px;padding-top: 10px">《四季の女》　1929（昭和4）年　朝日町立ふるさと美術館</figcaption>
+</figure></p>
+            </section>
+
+            <section class="s_conts s_conts02 voice">
+                <h3 class="min ttl_sub_f"><span class="en">REVIEW</span>体験者の声
+                    <a id="post_form">感想を投稿する</a></h3>
+                <div class="post_form_area" id="post_form_area">
+                    <div id="comment_error" class="alert alert-danger" style="display: none"></div>
+                    <div id="comment_success" class="alert alert-success" style="display: none"></div>
+                    <form method="POST" action="https://visit-chiyoda.tokyo/app/event/detail/952" accept-charset="UTF-8" class="form-horizontal"><input name="_token" type="hidden" value="KbGZKkapIjELr6tflh413etgXpC3gkNIcNcm0xIW">
+                    <div id="comment_form">
+                        <table>
+                            <tbody>
+                            <tr>
+                                <th>名前</th>
+                                <td><input class="form-control" maxlength="100" id="comment_name" name="name" type="text"></td>
+                            </tr>
+                            <tr>
+                                <th>年代</th>
+                                <td><select class="form-control" id="comment_age_id" name="age_id"><option value="" selected="selected">選択してください</option><option value="1">10代</option><option value="2">20代</option><option value="3">30代</option><option value="4">40代</option><option value="5">50代</option><option value="6">60代</option><option value="7">70代</option><option value="8">80代</option><option value="9">90代</option></select></td>
+                            </tr>
+                            <tr>
+                                <th>性別</th>
+                                <td><select class="form-control" id="comment_sex_id" name="sex_id"><option value="" selected="selected">選択してください</option><option value="1">男性</option><option value="2">女性</option><option value="99">未選択</option></select></td>
+                            </tr>
+                            <tr>
+                                <th>コメント</th>
+                                <td><textarea class="form-control" maxlength="1000" id="comment_comment" name="comment" cols="50" rows="10"></textarea></td>
+                            </tr>
+                            </tbody>
+                        </table>
+                        <input type="button" name="" value="送信する" class="commentButton">
+                        <input class="form-control" maxlength="1000" comment_id="952" name="comment_id" type="hidden">
+                        </form>
+                    </div>
+                </div>
+
+
+                <ul class="voice_list">
+                                    </ul>
+
+                            </section>
+        </div>
+
+        <div class="sidebar">
+            <div class="sidebar__innner">
+                                    <div class="img_slider">
+                        
+                                                                                                                                             <div class="slide01"><img
+                                            src="/app/upload/event_image/8dcc909ddde91cadbe2029e8d6a1c289.jpg"
+                                            alt=" 竹久夢二 時代を創る表現者 ">
+                                </div>                                                                                                                <div class="slide01"><img
+                                            src="/app/upload/event_image/25576cb0088ea97a102333b8c97b96c2.jpg"
+                                            alt=" 竹久夢二 時代を創る表現者 ">
+                                </div>                                                                                                                <div class="slide01"><img
+                                            src="/app/upload/event_image/55d922cf16f0c694f2774297e40e72d6.jpg"
+                                            alt=" 竹久夢二 時代を創る表現者 ">
+                                </div>                                                                                                                <div class="slide01"><img
+                                            src="/app/upload/event_image/ca372d077b1f3f84870c0f2017068dbd.jpg"
+                                            alt=" 竹久夢二 時代を創る表現者 ">
+                                </div>                                                                                                                <div class="slide01"><img
+                                            src="/app/upload/event_image/f2f94d43fb784fa99a5608fd44684d74.jpg"
+                                            alt=" 竹久夢二 時代を創る表現者 ">
+                                </div>                                                                                                                <div class="slide01"><img
+                                            src="/app/upload/event_image/fc12f67e709dcf5c2ef2aec9925c4b85.jpg"
+                                            alt=" 竹久夢二 時代を創る表現者 ">
+                                </div>                                                                                                                <div class="slide01"><img
+                                            src="/app/upload/event_image/29d1aabcdcc95967f4469a77f92769ca.jpg"
+                                            alt=" 竹久夢二 時代を創る表現者 ">
+                                </div>                                                                                                                <div class="slide01"><img
+                                            src="/app/upload/event_image/73c7e2a956b72309ba23b07008320fe5.jpg"
+                                            alt=" 竹久夢二 時代を創る表現者 ">
+                                </div>                                                                                                                <div class="slide01"><img
+                                            src="/app/upload/event_image/6ee2c0de360faadb107fb4d455f1f53d.jpg"
+                                            alt=" 竹久夢二 時代を創る表現者 ">
+                                </div>                                                                                                                <div class="slide01"><img
+                                            src="/app/upload/event_image/4305dd1e41086e8fb8b41111d73aa9e1.jpg"
+                                            alt=" 竹久夢二 時代を創る表現者 ">
+                                </div>                                            </div>
+                
+                <div class="snsBtn_side">
+                    <p class="snsBtn_side_copy">千代田区観光協会公式SNSで見所をチェック!</p>
+                    
+                    <a class="wb" href="https://www.weibo.com/visitchiyoda" target="_blank"><img src="/common/images/icon_wey.png" alt="weibo"></a>
+
+                    <a class="twt" href="https://twitter.com/ChiyodaCityPR" target="_blank"><img src="/common/images/icon_x_w.png"  alt="X"></a>
+
+                    <a class="fb" href="https://www.facebook.com/ChiyodaCityPR/" target="_blank"><img src="/common/images/icon_fb.png" alt="facebook"></a>
+                    <a class="fb en_sns k_sns" href="https://www.facebook.com/visitchiyoda/" target="_blank"><img src="/common/images/icon_fb.png" alt="facebook"></a>
+
+                    <a class="inst" href="https://www.instagram.com/chiyoda_city_pr/" target="_blank"><img src="/common/images/icon_inst.png" alt="instagram"></a>
+
+                    <a class="yt_btn" href="https://www.youtube.com/@visitchiyoda-experiencethe3724" target="_blank"><img src="/common/images/icon_yt.png" alt="youtube"></a>
+                </div>
+
+                <ul class="side_bt_btn">
+
+                    
+
+                    
+                                            <li class="rbtn04"><a href="/app/upload/flyer/69490940cdfc635bff7deb2c4727118f.pdf"
+                                              target="_blank"><span>イベントのチラシはこちら</span></a></li>
+                    
+                                    </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ▲▲▲　contentwrap end ▲▲▲ -->
+
+    <section class="s_conts s_conts03">
+        <div class="inner1080">
+            <h3 class="min ttl_sub_f"><span class="en">MAP</span>竹久夢二 時代を創る表現者の位置
+                <a href="https://www.google.co.jp/maps/?q=35.6905282,139.7546257" target="_blank">Google
+                    Mapで見る</a></h3>
+            <p>所在地 : 東京都千代田区北の丸公園３−１</p>
+            <iframe frameborder="0" style="border:0"
+                    src="https://www.google.com/maps/embed/v1/place?key=AIzaSyAR1RpGDWnZPyFVhTpGuMIGpo0-90q5SGw&q=35.6905282,139.7546257"
+                    allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+<!-- ▼▼▼　sub_footer start ▼▼▼ -->
+<section class="sub_footer_dtl">
+            <div class="inner1080 inner1080sm">
+            <h3 class="min ttl_sub_f"><span class="en">NEAR SPOT</span>近くのスポット</h3>
+            <ul class="block_list block_list_a">
+                                    <li><a href="https://visit-chiyoda.tokyo/app/spot/detail/741">
+                            <div class="list_img">
+                                                                    <img src="/common/images/opa_list01.png"
+                                         style="background: url(/app/upload/spot_image/e6608776b3d6e78fe46e69885df4430d.jpg) no-repeat center; background-size: cover;"
+                                         alt=" 陶芸教室 陶房江戸遊">
+                                                            </div>
+                            <p class="cate">ヒストリー＆カルチャー</p>
+                            <dl>
+                                <dt class="title">陶芸教室 陶房江戸遊</dt>
+                                <dd class="txt">飯田橋の陶芸教室「陶房江戸遊」では、初心者から上級者まで楽しく陶芸を学ぶことができます。</dd>
+                            </dl>
+                            <p class="area">                                    <span>飯田橋・九段・市ヶ谷・北の丸</span></p>
+                        </a></li>
+                                    <li><a href="https://visit-chiyoda.tokyo/app/spot/detail/739">
+                            <div class="list_img">
+                                                                    <img src="/common/images/opa_list01.png"
+                                         style="background: url(/app/upload/spot_image/676a0268fe8d2274ec01a792c65f2e96.jpg) no-repeat center; background-size: cover;"
+                                         alt=" 日本燭台協会　RADIUS（ラディウス）">
+                                                            </div>
+                            <p class="cate">ヒストリー＆カルチャー</p>
+                            <dl>
+                                <dt class="title">日本燭台協会　RADIUS（ラディウス）</dt>
+                                <dd class="txt">キャンドル教室「RADIUS」では、ロウソクの種類を選んで、自分で一からキャンドルを作ります。先生は
+                                    ・・・</dd>
+                            </dl>
+                            <p class="area">                                    <span>飯田橋・九段・市ヶ谷・北の丸</span></p>
+                        </a></li>
+                                    <li><a href="https://visit-chiyoda.tokyo/app/spot/detail/813">
+                            <div class="list_img">
+                                                                    <img src="/common/images/opa_list01.png"
+                                         style="background: url(/app/upload/spot_image/919d209582306135259ab5271b8db583.jpg) no-repeat center; background-size: cover;"
+                                         alt=" ボスボラスハサン">
+                                                            </div>
+                            <p class="cate">グルメ</p>
+                            <dl>
+                                <dt class="title">ボスボラスハサン</dt>
+                                <dd class="txt"></dd>
+                            </dl>
+                            <p class="area">                                    <span>飯田橋・九段・市ヶ谷・北の丸</span></p>
+                        </a></li>
+                                    <li><a href="https://visit-chiyoda.tokyo/app/spot/detail/785">
+                            <div class="list_img">
+                                                                    <img src="/common/images/opa_list01.png"
+                                         style="background: url(/app/upload/spot_image/17bac589d2f44f785e1c852451f0cfc5.jpg) no-repeat center; background-size: cover;"
+                                         alt=" スルターン 飯田橋本店">
+                                                            </div>
+                            <p class="cate">グルメ</p>
+                            <dl>
+                                <dt class="title">スルターン 飯田橋本店</dt>
+                                <dd class="txt"></dd>
+                            </dl>
+                            <p class="area">                                    <span>飯田橋・九段・市ヶ谷・北の丸</span></p>
+                        </a></li>
+                            </ul>
+            <p class="seeMoreBtn en"><a href="https://visit-chiyoda.tokyo/app/spot?searchArea%5B%5D=1"><span>SEE MORE</span></a></p>
+        </div>
+    
+    
+            <div class="inner1080 inner1080sm">
+            <h3 class="min ttl_sub_f"><span class="en">RECOMMENDED COURSE</span>おすすめのコース</h3>
+            <ul class="block_list03">
+                                    <li>
+                                                <a href="https://visit-chiyoda.tokyo/app/course/detail/16">
+                            <div class="imgarea">
+                                                                    <figure>
+                                        <img src="/common/images/opa_list04.png"
+                                             style="background: url(/app/upload/course_image/e85b26c6cc2b6efd6f433f236badb095.JPG) no-repeat center; background-size: cover;"
+                                             alt=" 【定番コース】皇居エリア -旧江戸城の史跡が残る、自然豊かな公園-">
+                                    </figure>
+                                                            </div>
+                            <span class="couse">定番コース</span>
+                            <dl>
+                                <dt class="hight02">【定番コース】皇居エリア -旧江戸城の史跡が残る、自然豊かな公園-</dt>
+                                <dd class="hight03">千代田区観光協会</dd>
+                            </dl>
+                            <span class="date en">2H</span>
+                        </a></li>
+                                    <li>
+                                                <a href="https://visit-chiyoda.tokyo/app/course/detail/78">
+                            <div class="imgarea">
+                                                                    <figure>
+                                        <img src="/common/images/opa_list04.png"
+                                             style="background: url(/app/upload/course_image/78ae170986a09810adb945aa66788682.jpg) no-repeat center; background-size: cover;"
+                                             alt=" 【二松学舎大学生考案！】「1日で千代田区のメイン・サブカルチャーを存分に満喫できる過ごし方」">
+                                    </figure>
+                                                            </div>
+                            <span class="couse">定番コース</span>
+                            <dl>
+                                <dt class="hight02">【二松学舎大学生考案！】「1日で千代田区のメイン・サブカルチャーを存分に満喫できる過ごし方」</dt>
+                                <dd class="hight03">二松学舎大学生（小林友哉・外山然大・折笠光琉・井上悟）</dd>
+                            </dl>
+                            <span class="date en">3H</span>
+                        </a></li>
+                                    <li>
+                                                <a href="https://visit-chiyoda.tokyo/app/course/detail/70">
+                            <div class="imgarea">
+                                                                    <figure>
+                                        <img src="/common/images/opa_list04.png"
+                                             style="background: url(/app/upload/course_image/bb33c8d7ba26d643c1ee2fd6f0424419.JPG) no-repeat center; background-size: cover;"
+                                             alt=" 【二松学舎大学生考案！】「千代田区で働く方に癒しを。見方が変わる千代田の過ごし方」">
+                                    </figure>
+                                                            </div>
+                            <span class="couse">定番コース</span>
+                            <dl>
+                                <dt class="hight02">【二松学舎大学生考案！】「千代田区で働く方に癒しを。見方が変わる千代田の過ごし方」</dt>
+                                <dd class="hight03">二松学舎大学生（吉田はるか・ガンゾリグ ブレンザヤ・柿﨑翔英・石塚可偉・バクカン）</dd>
+                            </dl>
+                            <span class="date en">3H</span>
+                        </a></li>
+                                    <li>
+                                                <a href="https://visit-chiyoda.tokyo/app/course/detail/65">
+                            <div class="imgarea">
+                                                                    <figure>
+                                        <img src="/common/images/opa_list04.png"
+                                             style="background: url(/app/upload/course_image/8fb9ea75e5b855af94768bb97de94e49.JPG) no-repeat center; background-size: cover;"
+                                             alt=" 【二松学舎大学生考案！】「共働きで忙しい夫婦にスペシャルな一日を ～千代田区でデジタルデトックス～」">
+                                    </figure>
+                                                            </div>
+                            <span class="couse">定番コース</span>
+                            <dl>
+                                <dt class="hight02">【二松学舎大学生考案！】「共働きで忙しい夫婦にスペシャルな一日を ～千代田区でデジタルデトックス～」</dt>
+                                <dd class="hight03">二松学舎大学生（近藤奏空・井上文由香・黒田樹生・山口瑞葵・三須優聖）</dd>
+                            </dl>
+                            <span class="date en">3H</span>
+                        </a></li>
+                            </ul>
+            <p class="seeMoreBtn en"><a href="https://visit-chiyoda.tokyo/app/course?searchArea%5B%5D=1"><span>SEE MORE</span></a></p>
+        </div>
+    
+    <p class="rbtn"><a href="javascript:history.back();"><span>戻る</span></a></p>
+</section>
+<!-- ▲▲▲　sub_footer end ▲▲▲ -->
+
+
+<!-- ▼▼▼　footer start ▼▼▼ -->
+                        
+<footer>
+    <div class="logo_ft">
+        <p class="logo"><a href="/"><img src="/common/images/logo_ft.jpg" alt="千代田区観光協会"></a></p>
+        <p class="snsBtn">
+            <a class="wb_icon" href="https://www.weibo.com/visitchiyoda" target="_blank"><img src="/common/images/icon_wey02.png" alt="weibo"></a>
+
+            <a class="tw_icon" href="https://twitter.com/ChiyodaCityPR" target="_blank"><img src="/common/images/icon_x02_w.png" alt="X"></a>
+
+            <a class="fb_icon" id="ja_snsbtn" href="https://www.facebook.com/ChiyodaCityPR/" target="_blank"><img src="/common/images/icon_fb02.png" alt="facebook"></a>
+            <a class="fb_icon" id="en_snsbtn" href="https://www.facebook.com/visitchiyoda/" target="_blank"><img src="/common/images/icon_fb02.png" alt="facebook"></a>
+
+            <a class="inst_icon" href="https://www.instagram.com/chiyoda_city_pr/" target="_blank"><img src="/common/images/icon_inst02.png" alt="instagram"></a>
+
+            <a class="yt_icon" href="https://www.youtube.com/@visitchiyoda-experiencethe3724" target="_blank"><img src="/common/images/icon_yt02.png" alt="youtube"></a>
+        </p>
+    </div>
+
+    <div class="ft_nav">
+        <ul>
+            <li>AREA</li>
+            <li><a href="/app/area#area01"><span>皇居・東京駅・日比谷</span></a></li>
+            <li><a href="/app/area#area02"><span>麴町・半蔵門・永田町</span></a></li>
+            <li><a href="/app/area#area03"><span>秋葉原・神田</span></a></li>
+            <li><a href="/app/area#area04"><span>神保町・お茶の水</span></a></li>
+            <li><a href="/app/area#area05"><span>飯田橋・九段・市ヶ谷・北の丸</span></a></li>
+        </ul>
+
+        <ul>
+            <li>CATEGORY</li>
+            <li><a href="/app/spot?searchCategory%5B0%5D=1"><span>観光スポット</span></a></li>
+            <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=11"><span>シアター＆ミュージアム</span></a></li>
+            <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=3"><span>グルメ</span></a></li>
+            <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=4"><span>ショッピング</span></a></li>
+            <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=5"><span>宿泊</span></a></li>
+            <li><a href="/app/history"><span>ヒストリー&カルチャー</span></a></li>
+        </ul>
+
+        <ul>
+            <li>LET'S GO OUT</li>
+            <li><a href="/app/event"><span>開催中のイベント</span></a></li>
+            <li><a href="/app/feature"><span>特集：ちよだで学ぼう・遊ぼう</span></a></li>
+            <li><a href="/app/course"><span>ちよだ人と街歩き</span></a></li>
+        </ul>
+
+        <ul>
+            <li>INFORMATION</li>
+            <li><a href="/information_office/"><span>観光案内所</span></a></li>
+            <li><a href="/volunteer/"><span>観光ガイド</span></a></li>
+            <li><a href="/guide_map/"><span>観光マップ</span></a></li>
+            <li><a href="/traffic/"><span>観光交通情報</span></a></li>
+            <li><a href="/exchange_atm/"><span>両替・ATM</span></a></li>
+            <li><a href="/useful_information/"><span>観光サポート情報</span></a></li>
+            <li><a href="/parkingspace/"><span>自動車・大型バス駐車場</span></a></li>
+            <li><a href="/access/"><span>アクセス</span></a></li>
+        </ul>
+
+        <ul>
+            <li>&nbsp;</li>
+            <li><a href="/about/"><span>観光協会とは</span></a></li>
+            <li class="lang_none"><a href="/members/#conts_in02"><span>会員募集</span></a></li>
+            <li class="lang_none"><a href="/goods/"><span>グッズ</span></a></li>
+            <li><a href="/link/"><span>リンク集</span></a></li>
+            <li><a href="/app/contact/visiting"><span>お問い合わせ</span></a></li>
+            <li><a href="/photoprovided/"><span>写真提供について</span></a></li>
+            <li><a href="/photolibrary/"><span>フォトライブラリー</span></a></li>
+            <li><a href="/advertise/"><span>バナー広告募集</span></a></li>
+            <li><a href="/privacy/"><span>このサイトについて</span></a></li>
+        </ul>
+    </div>
+
+<!--    <div class="ft_lang">
+        <a href="#" class="actv">日本語</a>
+        <a href="#">English</a>
+        <a href="#">繁體中文</a>
+        <a href="#">简体中文</a>
+        <a href="#">한국</a>
+    </div> -->
+
+    <p class="copy">Copyright 2019 Chiyoda City Tourism Association. All rights reserved.</p>
+</footer>
+<script src="/common/js/common.js"></script>
+<script src="/uniq/js/top.js"></script>
+<!-- <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script> -->
+
+<!-- ▼▼▼ hidden-nav ▼▼▼ -->
+<div class="sp_nav" id="sp_nav">
+    <div class="left">
+        <div class="inner1200">
+            <div class="hid_serch_area">
+                <h2><a href="/">ちよだを、見つけにいこう</a></h2>
+                <div class="search_area">
+                    <div class="search_in">
+                        <form method="GET" action="/app/search" accept-charset="UTF-8" class="form-horizontal">
+                        <input placeholder="カレー" name="searchWord" type="text">
+                        <input type="submit" value="探す">
+                        </form>
+                    </div>
+                    <p class="s_txt">
+                        <a href="/app/search?searchWord=%E6%A1%9C">桜</a>
+                        <a href="/app/search?searchWord=%E3%82%AB%E3%83%AC%E3%83%BC">カレー</a>
+                        <a href="/app/search?searchWord=%E7%9A%87%E5%B1%85">皇居</a>
+                        <a href="/app/search?searchWord=%E5%85%AC%E5%9C%92">公園</a>
+                        <a href="/app/search?searchWord=%E3%83%A1%E3%82%A4%E3%83%89">メイド</a>
+                        <a href="/app/search?searchWord=%E3%82%A4%E3%83%AB%E3%83%9F%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3">イルミネーション</a>
+                        <a href="/app/search?searchWord=%E4%BA%BA%E6%B0%97">人気</a>
+                        <a href="/app/search?searchWord=%E8%A1%8C%E5%88%97">行列</a>
+                        <a href="/app/search?searchWord=%E3%81%8A%E3%81%84%E3%81%97%E3%81%84">おいしい</a>
+                        <a href="/app/search?searchWord=%E6%B8%8B%E6%B2%A2%E6%A0%84%E4%B8%80">渋沢栄一</a>
+                        <a href="/app/search?searchWord=%E7%99%92%E3%81%97">癒し</a>
+                        <a href="/app/search?searchWord=%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0">ショッピング</a>
+                    </p>
+                </div>
+            </div>
+            <div class="pn">
+                <p class="mid_top_btn"><a href="/app/archive"><span>閲覧履歴</span></a></p>
+            </div>
+            <div class="mid_area">
+                <div class="mid_list01 mid_list">
+                    <p class="mid_ttl"><span class="en">AREA</span><br><b class="en_none">ちよだについて</b></p>
+                    <ul class="min">
+                        <li><a href="/app/area#area01" class="close_link">皇居・東京駅・日比谷</a></li>
+                        <li><a href="/app/area#area02" class="close_link">麴町・半蔵門・永田町</a></li>
+                        <li><a href="/app/area#area03" class="close_link">秋葉原・神田</a></li>
+                        <li><a href="/app/area#area04" class="close_link">神保町・お茶の水</a></li>
+                        <li><a href="/app/area#area05" class="close_link">飯田橋・九段・市ヶ谷・北の丸</a></li>
+                    </ul>
+                </div>
+
+                <div class="mid_list02 mid_list">
+                    <p class="mid_ttl"><span class="en">CATEGORY</span><br><b class="en_none">スポットをみつけよう</b></p>
+                    <ul class="min">
+                        <li><a href="/app/spot?searchCategory%5B0%5D=1">観光スポット</a></li>
+                        <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=11">シアター＆ミュージアム</a></li>
+                        <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=3">グルメ</a></li>
+                        <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=4">ショッピング</a></li>
+                        <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=5">宿泊</a></li>
+                        <li><a href="/app/history">ヒストリー&カルチャー</a></li>
+                    </ul>
+                </div>
+
+                <div class="mid_list03 mid_list">
+                    <p class="mid_ttl"><span class="en">LET'S GO OUT</span><br><b class="en_none">でかけよう</b></p>
+                    <ul class="min">
+                        <li><a href="/app/event/">開催中のイベント</a></li>
+                        <li><a href="/app/feature/">特集：ちよだで学ぼう・遊ぼう</a></li>
+                        <li><a href="/app/course/">ちよだ人と街歩き</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bt_area">
+                <div class="en sp_ttl02">INFORMATION</div>
+                <ul class="bt_link_list bt_link_list01 min">
+                    <li><a href="/information_office/">観光案内所</a></li>
+                    <li><a href="/volunteer/">観光ガイド</a></li>
+                    <li><a href="/guide_map/">観光マップ</a></li>
+                    <li><a href="/traffic/">観光交通情報</a></li>
+                    <li><a href="/exchange_atm/">両替・ATM</a></li>
+                    <li><a href="/useful_information/">観光サポート情報</a></li>
+                    <li><a href="/parkingspace/">自動車・大型バス駐車場</a></li>
+                    <li><a href="/access/">アクセス</a></li>
+                </ul>
+
+                <ul class="bt_link_list bt_link_list02 min">
+                    <li><a href="/about/">観光協会とは</a></li>
+                    <li class="lang_none"><a href="/members/#conts_in02">会員募集</a></li>
+                    <li class="lang_none"><a href="/goods/">グッズ</a></li>
+                    <li><a href="/link/">リンク集</a></li>
+                    <li><a href="/app/contact/visiting">お問い合わせ</a></li>
+                    <li><a href="/photoprovided/">写真提供について</a></li>
+                    <li><a href="/photolibrary/">フォトライブラリー</a></li>
+                    <li><a href="/advertise/">バナー広告募集</a></li>
+                    <li><a href="/privacy/">このサイトについて</a></li>
+                </ul>
+            </div>
+               　　　 　　 　　
+            <ul class="bt_link_list bt_link_list03">
+                <li><a href="/" class="cl-norewrite">日本語</a></li>
+                <li><a href="/en/">English</a></li>
+                <li><a href="/translate/">繁體中文</a></li>
+                <li><a href="/translate/">简体中文</a></li>
+                <li><a href="/translate/">한국</a></li>
+            </ul>
+        </div>
+    </div>
+
+
+    <div class="wd_400">
+        <div id="clear_btn">×</div>
+        <div class="sp_sns">
+            <h3 class="en sp_ttl02">SNS INFORMATION</h3>
+            <div class="snsBtn_area">
+                <a class="wb_icon" href="https://www.weibo.com/visitchiyoda" target="_blank"><img src="/common/images/icon_wey.png" alt="weibo"></a>
+
+                <a class="tw_icon" href="https://twitter.com/ChiyodaCityPR" target="_blank"><img src="/common/images/icon_x_w.png" alt="X"></a>
+
+                <a class="fb_icon" id="ja_snsbtn" href="https://www.facebook.com/ChiyodaCityPR/" target="_blank"><img src="/common/images/icon_fb.png" alt="facebook"></a>
+                <a class="fb_icon" id="en_snsbtn" href="https://www.facebook.com/visitchiyoda/" target="_blank"><img src="/common/images/icon_fb.png" alt="facebook"></a>
+
+                <a class="inst_icon" href="https://www.instagram.com/chiyoda_city_pr/" target="_blank"><img src="/common/images/icon_inst.png" alt="instagram"></a>
+
+                <a class="yt_icon" href="https://www.youtube.com/@visitchiyoda-experiencethe3724" target="_blank"><img src="/common/images/icon_yt.png" alt="youtube"></a>
+            </div>
+        </div>
+
+        <div class="sp_list">
+            <h3 class="en sp_ttl02">WHAT’S YOUR PURPOSE?</h3>
+            <ul class="list_in">
+                <li><a href="/guide_map/"><span class="en">GUIDE MAP</span><br>ガイドマップ</a></li>
+                <li><a href="/app/spot"><span class="en">SPOT</span><br>観光地を探す</a></li>
+                <li><a href="/basic_info/"><span class="en">BASIC INFO</span><br>観光情報</a></li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+<div class="sp_area02">
+</div>
+<!-- ▲▲▲ hidden-nav  ▲▲▲ -->
+
+
+<!-- 英語サイト用（仮） -->
+<script>
+    var URLs = location.href;
+    var cssLink = '<link rel="stylesheet" href="/en/common/css/time/common.css"/>';
+
+    if( URLs.indexOf('e.ie.hp.transer.com') != -1 ){
+        document.write(cssLink);
+    }
+</script>
+
+
+<!-- 英語サイト用（仮） -->
+<script>
+
+    if( URLs.indexOf('e.ie.hp.transer.com') != -1 ){
+        // 英語サイト用（仮）
+        document.write('<link rel="stylesheet" href="/common/css/sns/sns_hp.css"/>'); }
+    else if( URLs.indexOf('c.ie.hp.transer.com') != -1 ){
+        // 中国簡体字
+        document.write('<link rel="stylesheet" href="/common/css/sns/sns_c.css"/>'); }
+    else if( URLs.indexOf('t.ie.hp.transer.com') != -1 ){
+        // 中国繁体字
+        document.write('<link rel="stylesheet" href="/common/css/sns/sns_t.css"/>'); }
+    else if( URLs.indexOf('k.ie.hp.transer.com') != -1 ){
+        // 韓国語
+        document.write('<link rel="stylesheet" href="/common/css/sns/sns_k.css"/>'); }
+</script>
+<!-- ▲▲▲　footer end ▲▲▲ -->
+
+<script src="/common/js/slick.min.js"></script>
+<script src="/common/js/sticky-sidebar.js"></script>
+<script>
+    $(document).on('ready', function () {
+        $(".img_slider").slick({
+            infinite: true,
+            fade: true,
+            easing: 'ease-out',
+            autoplay: true,
+            autoplaySpeed: 3000,
+            dots: true,
+            slidesToShow: 1,
+            slidesToScroll: 1,
+        });
+    });
+
+    window.addEventListener('load', function () {
+        var sidebar = new StickySidebar('.sidebar', {
+            topSpacing: 127,
+            bottomSpacing: 20,
+            containerSelector: '.main-content',
+            innerWrapperSelector: '.sidebar__innner'
+        });
+    }, false);
+
+    $(function () {
+        $('#other_review').click(function () {
+            $('#voice_list02').fadeToggle();
+            $(this).toggleClass('actv');
+        });
+
+        $('#post_form').click(function () {
+            $('#post_form_area').fadeToggle();
+
+            if ($(this).text() !== '閉じる') {
+                $(this).text('閉じる');
+            } else {
+                $(this).text('感想を投稿する');
+            }
+        });
+    });
+
+
+    // カレンダー箇所　prev next
+    var arrowBtn = document.getElementsByClassName('arrow');
+    var caleArea = document.getElementsByClassName('cale_area');
+
+    for (var i = 0; i < arrowBtn.length; i++) {
+        slideEvents(arrowBtn[i]);
+    }
+
+    function slideEvents(argm) {
+        argm.addEventListener('click', function () {
+            for (var i = 0; i < caleArea.length; i++) {
+                caleArea[i].classList.remove('actv');
+            }
+            var hidID = document.getElementById(this.getAttribute('data-title'));
+            hidID.classList.add('actv');
+
+        }, false);
+    }
+
+    // VOice テキスト（続きを読むボタン）
+    var voiceTxt = document.getElementsByClassName('voice_txt')
+    for (var i = 0; i < voiceTxt.length; i++) {
+        var maxTxt = voiceTxt[i].innerHTML;
+        moreTxt(maxTxt, voiceTxt[i]);
+        if (voiceTxt[i].innerHTML.length > 125) {
+            voiceTxt[i].innerHTML = voiceTxt[i].innerHTML.slice(0, 125);
+            voiceTxt[i].insertAdjacentHTML('beforeend', '…<a class="more">続きを読む</a>');
+            voiceTxt[i].classList.add('pointer');
+        }
+    }
+
+    function moreTxt(argm, argm02) {
+        argm02.addEventListener('click', function () {
+            argm02.innerHTML = argm;
+            this.classList.remove('pointer');
+        }, false);
+    }
+</script>
+
+
+<!-- 英語サイト用（仮） -->
+    <script>
+        var URLs = location.href;
+        document.write('<link rel="stylesheet" href="/common/css/sns/sns.css"/>');
+
+        if( URLs.indexOf('e.ie.hp.transer.com') != -1 ){
+            // 英語サイト用（仮）
+            document.write('<link rel="stylesheet" href="/common/css/sns/sns_hp.css"/>'); }
+        else if( URLs.indexOf('c.ie.hp.transer.com') != -1 ){
+            // 中国簡体字
+            document.write('<link rel="stylesheet" href="/common/css/sns/sns_c.css"/>'); }
+        else if( URLs.indexOf('t.ie.hp.transer.com') != -1 ){
+            // 中国繁体字
+            document.write('<link rel="stylesheet" href="/common/css/sns/sns_t.css"/>'); }
+        else if( URLs.indexOf('k.ie.hp.transer.com') != -1 ){
+            // 韓国語
+            document.write('<link rel="stylesheet" href="/common/css/sns/sns_k.css"/>'); }
+    </script>
+</body>
+</html>

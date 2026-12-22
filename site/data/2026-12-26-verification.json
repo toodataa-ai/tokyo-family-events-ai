@@ -9341,11 +9341,39 @@
           "description": "公式ページ（2026-12-22にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
         }
       ]
+    },
+    {
+      "id": "verified-20261227-c195-083",
+      "status": "verified",
+      "source": "https://www.city.katsushika.lg.jp/event/1000107/1000586.html",
+      "source_kind": "competitor_listing",
+      "verified_on": "2026-12-22",
+      "fields": {
+        "name": "pass",
+        "date": "pass",
+        "venue": "pass",
+        "time": "unknown",
+        "price": "unknown",
+        "reservation": "unknown",
+        "official_url": "unknown"
+      },
+      "corrections": {},
+      "note": "競合チェックIssue #195の掲載内容をそのまま載せた（2026-12-22 利用者指定：競合・前年チェックは無条件で載せ、公式確認も省く）。公式ページでの確認はしていない。",
+      "evidence": [
+        {
+          "url": "https://www.city.katsushika.lg.jp/event/1000107/1000586.html",
+          "quote": "83. わくわくドキドキ お楽しみトレインデー／2026-12-27 10:00〜12:00・13:00〜16:00（雨天中止、2027-01-24・03-28にも開催）／新宿交通公園／葛飾区／https://www.instagram.com/p/DhP3SXwk5Sn/ ／https://www.city.katsushika.lg.jp/event/1000107/1000586.html ／就学前児童無料（大人付き添い要）・小学生1回30円・中学生以上1回100円、事前申込不要",
+          "checked_at": "2026-12-22",
+          "sha256": "cb7e2792d3adddc7602219b40e0434da776efccae7c037450102fe5263d102ed",
+          "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+          "description": "競合チェックIssue #195（Museが作成）の本文引用。2026-12-22にGitHub APIで取得しresearch/2026-11-20-thin-wards/pages/に不変保存。公式ページでの確認はしていない（2026-12-22 利用者指定：競合・前年チェックは無条件で載せる）。引用文字列だけのUTF-8 SHA-256。"
+        }
+      ]
     }
   ],
   "summary": {
-    "total": 232,
-    "verified": 232,
+    "total": 233,
+    "verified": 233,
     "announced": 0
   }
 }

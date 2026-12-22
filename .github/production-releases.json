@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-19-r1411",
+  "current_public_release": "release/2026-12-22-r1442",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -797,7 +797,25 @@
       "workflow_run_id": 50440560117,
       "public_version": "1.88",
       "note": "利用者の2026-12-19の承認（「削除もお願い」）による本番v1.88（PR #194）。v1.87で誤って混入した tests/__pycache__ の .pyc 9件を削除。アプリ・イベントデータの変更なし。data-production 8f323b35f9590e56ee7515792203ad4fba7930a0。"
+    },
+    {
+      "release_id": "release/2026-12-22-r1439",
+      "branch": "release/2026-12-22-r1439",
+      "commit_sha": "ca779ae0a2939955fe64491bf9174bdbe7f7817d",
+      "deployed_at": "2026-12-22T12:13:05Z",
+      "workflow_run_id": 51054160365,
+      "public_version": "1.89",
+      "note": "利用者の2026-12-08の承認（チェックリストと見送り一覧は本番OK待ちなし）による本番v1.89（PR #197）。チェックリスト（競合チェック#195・前年チェック#196）と見送り一覧7件の追記のみ。data-production b37e65abd1e025a3b32b3cb79c80d6a6d03be00f（lead96）。"
+    },
+    {
+      "release_id": "release/2026-12-22-r1442",
+      "branch": "release/2026-12-22-r1442",
+      "commit_sha": "378a2fcfb391fe773152c9224b4a70072b4bda52",
+      "deployed_at": "2026-12-22T12:21:33Z",
+      "workflow_run_id": 51055825627,
+      "public_version": "1.90",
+      "note": "利用者の2026-12-08の承認による本番v1.90（PR #198）。チェックリストに1行事（お楽しみトレインデー）を追記のみ。data-production 06a76dc61a1b4383e61bb90eab9229770ae1e34f（lead97）。"
     }
   ],
-  "current_public_version": "1.88"
+  "current_public_version": "1.90"
 }

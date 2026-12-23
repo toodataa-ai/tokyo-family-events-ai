@@ -1,3 +1,5 @@
+import {outputPeriod} from './long-run-period.js';
+
 export const COPY_CONTRACT_VERSION = '1.0';
 
 export const COPY_FIELD_KEYS = [
@@ -7,7 +9,7 @@ export const COPY_FIELD_KEYS = [
 export function copyValues(ev){
   const title = ev?.name || ev?.url || '';
   const venue = ev?.venue || ev?.ward || '';
-  const datetime = (ev?.period || '') + (ev?.time ? '　' + ev.time : '');
+  const datetime = outputPeriod(ev) + (ev?.time ? '　' + ev.time : '');
   const price = ev?.price || '（料金情報は公式サイトでご確認ください）';
   const description = ev?.description || '';
   const official = ev?.official_url || ev?.url || '';

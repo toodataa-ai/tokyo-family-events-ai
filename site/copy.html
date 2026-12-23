@@ -65,6 +65,7 @@
 <script src="usage-metrics.js?v=20261028-today" defer></script>
 <script type="module">
 import {WARDS,defaultDate,saturdayOf,fmtRange,filterEvents,countsByWard,loadManifest,loadWeekend,loadDiscoverySources,escapeHtml,safeHttpUrl,rollingWeekSlots,shortWeekendLabel,holidayPeriodSlots,holidayTabMeta,holidayRangeLabel,eventsOverlappingPeriod,verificationStateMeta,verificationSourceHeading,mergeEventsAcrossWeeks,indoorOutdoorLabel,eventPriceCategory,eventPriceLabel,reservationLabel,reservationCategory,eventDiscoveryProvenance,familyFitAxisRows,heroSeasonForDate} from './app.js?v=20261205-check-lists';
+import {longRunBadgeText} from './long-run-period.js';
 import {createMultiFilterUI} from './multi-filter-ui.js?v=20261205-check-lists';
 import {loadChangeData,changeBadge,currentChangeCounts,changeKind} from './recent-event-changes.js?v=20261108-weekly-identity';
 import {groupFestivalDisplayEvents,festivalDisplayChangeKind,festivalMemberSummary,groupedEventChangeCounts} from './festival-display-grouping.js?v=20261027-fest-parent';
@@ -175,7 +176,7 @@ function render(){
           ${thumb}
           <div class="event-list-main">
             <div class="event-title">${title}${groupLabel}${changeMark}</div>
-            <div class="event-summary-meta"><span class="family-stars ${fitClass(grade)}" aria-label="子連れオススメ度">${copyFamilyStars(grade)}</span><span class="event-date">🗓 ${escapeHtml(ev.period||'')}</span></div>
+            <div class="event-summary-meta"><span class="family-stars ${fitClass(grade)}" aria-label="子連れオススメ度">${copyFamilyStars(grade)}</span><span class="event-date">🗓 ${escapeHtml(ev.period||'')}</span></div>${ev._long_run?`<span class="long-run-badge${ev._long_run.basis==='quote'?'':' is-listed'}">${escapeHtml(longRunBadgeText(ev._long_run))}</span>`:''}
           </div>
         </div>
         <div class="copy-event-detail">

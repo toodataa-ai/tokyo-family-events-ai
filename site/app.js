@@ -1,3 +1,4 @@
+import {annotateLongRun} from './long-run-period.js';
 export const WARDS = [
   '千代田区','中央区','港区','新宿区','文京区','台東区','墨田区','江東区','品川区','目黒区','大田区',
   '世田谷区','渋谷区','中野区','杉並区','豊島区','北区','荒川区','板橋区','練馬区','足立区','葛飾区','江戸川区'
@@ -360,7 +361,8 @@ export function mergeEventsAcrossWeeks(weekData){
       if(data?.sat && !merged._week_sats.includes(data.sat)) merged._week_sats.push(data.sat);
     }
   }
-  return [...map.values()];
+  // 長期開催の期間を表示用に添える（元の行・IDは変えない）。
+  return annotateLongRun([...map.values()]);
 }
 
 export function eventSearchText(ev){

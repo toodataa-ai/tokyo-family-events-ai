@@ -1,14 +1,14 @@
-# Check lists only (user approval 2026-12-08, standing scope).
+# Long-run period display (user approval 2026-12-23 「本番リリース OK」).
 operation=release
 production_ref=production
-production_sha=378a2fcfb391fe773152c9224b4a70072b4bda52
-previous_production_sha=ca779ae0a2939955fe64491bf9174bdbe7f7817d
-candidate_sha=74d0653d5bc0299daa274ce2d51a433c2ba3e5e1
-pr=198
-target_public_version=1.90
-previous_public_release=release/2026-12-22-r1439
-release_date_jst=2026-12-22
-expected_data_production_sha=06a76dc61a1b4383e61bb90eab9229770ae1e34f
-approved_scope=site/curation/check_lists.json
+production_sha=8c157ca2c90d93ad27f96657fc77ef51e9ea7353
+previous_production_sha=378a2fcfb391fe773152c9224b4a70072b4bda52
+candidate_sha=b87a6122e9186f8fbed3b36f252232c74e7e01f0
+pr=199
+target_public_version=1.91
+previous_public_release=release/2026-12-22-r1442
+release_date_jst=2026-12-23
+expected_data_production_sha=e4af9a910ffe2f9f4aa7dbd9aa5db78a0f5456fc
+approved_scope=site/app.js,site/canva-draft-contract.js,site/copy-contract.js,site/copy.html,site/search.html,site/styles.css,site/long-run-period.js,tests/long_run_period.test.mjs,package.json
 event_record_mutation=none
-note=Check lists only.
+note=Long-running events show their official run period in place of the weekend date, with a long-run badge under the date; copy text and Canva date fields use the period; no event data change.

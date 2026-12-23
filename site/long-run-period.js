@@ -121,10 +121,17 @@ export function longRunFor(ev, events){
   return officialLongRun(ev) || listedWeekendsSpan(ev, events);
 }
 
-// 画面に出す日付の右に添える短い説明。
+// カードの日付欄。公式の期間が分かる長期開催は、週末の日付を開催期間に置き換える
+// （2026-12-23 利用者「元々の日付を置き換えることはできない？」）。
+export function cardPeriod(ev){
+  const lr = ev?._long_run;
+  return lr?.basis === 'quote' ? lr.label : (ev?.period || '');
+}
+
+// 日付の下に添える短い印。長期開催は期間を日付欄に出したので「長期開催」だけ。
 export function longRunBadgeText(lr){
   if(!lr) return '';
-  return lr.basis === 'quote' ? `長期開催 ${lr.label}` : `ほかの週末も開催（掲載 ${lr.label}）`;
+  return lr.basis === 'quote' ? '長期開催' : `ほかの週末も開催（掲載 ${lr.label}）`;
 }
 
 // コピー文・Canva の日付欄。公式の期間が分かるものは期間を主に、分からないものは週末の日付のまま。

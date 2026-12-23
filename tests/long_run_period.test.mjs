@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {rangesInText,officialLongRun,listedWeekendsSpan,annotateLongRun,outputPeriod,longRunBadgeText} from '../site/long-run-period.js';
+import {cardPeriod,rangesInText,officialLongRun,listedWeekendsSpan,annotateLongRun,outputPeriod,longRunBadgeText} from '../site/long-run-period.js';
 import {copyValues} from '../site/copy-contract.js';
 import {eventDraftRow} from '../site/canva-draft-contract.js';
 
@@ -42,16 +42,18 @@ assert.equal(listedWeekendsSpan(sat,[sat,{...next,venue:'別会場'}]),null);
 
 // 表示と出力
 const [a]=annotateLongRun([withQuote('2026年11月20日～2027年2月17日')]);
-assert.equal(longRunBadgeText(a._long_run),'長期開催 11/20〜2/17');
+assert.equal(longRunBadgeText(a._long_run),'長期開催');
+assert.equal(cardPeriod(a),'11/20〜2/17');
 assert.equal(outputPeriod(a),'11/20〜2/17（長期開催）');
 assert.equal(copyValues(a).datetime,'11/20〜2/17（長期開催）　17:00〜22:00');
 assert.equal(eventDraftRow(a).period,'11/20〜2/17（長期開催）');
 const [, , c]=annotateLongRun([sat,sun,next]);
 assert.equal(outputPeriod(c),'1/9〜11（ほかの週末も開催）');
 assert.equal(longRunBadgeText(c._long_run),'ほかの週末も開催（掲載 12/26〜1/11）');
+assert.equal(cardPeriod(c),'1/9〜11');
 // 長期でなければそのまま
 const [plain]=annotateLongRun([ev()]);
-assert.equal(plain._long_run,undefined); assert.equal(outputPeriod(plain),'12/26・27');
+assert.equal(plain._long_run,undefined); assert.equal(cardPeriod(plain),'12/26・27'); assert.equal(outputPeriod(plain),'12/26・27');
 assert.equal(copyValues(ev()).datetime,'12/26・27　17:00〜22:00');
 // 元の行は変えない
 const orig=withQuote('2026年11月20日～2027年2月17日'); annotateLongRun([orig]); assert.equal(orig._long_run,undefined);

@@ -1,3 +1,4 @@
+import {outputPeriod} from './long-run-period.js';
 // Canva handoff contract. Read-only with respect to published event data.
 // No Canva credentials, tokens, or private information belong in this module.
 export const CANVA_FORMAT=Object.freeze({
@@ -75,7 +76,7 @@ export function eventDraftRow(ev){
   const verification=ev?.verification?.status||'unverified';
   return {
     id:safeText(ev?.id),title:safeText(ev?.name),ward:safeText(ev?.ward),
-    period:safeText(ev?.period),time:safeText(ev?.time),
+    period:safeText(outputPeriod(ev)),time:safeText(ev?.time),
     venue:safeText(ev?.venue),price:safeText(ev?.price),
     description:safeText(ev?.description),official_url:safeUrl(ev?.official_url||ev?.url),
     image_reference_url:safeUrl(ev?.image),

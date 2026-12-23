@@ -864,3 +864,8 @@ body[data-season="winter"] .site-hero{background-position:center 47%}
 .local-fold-note{font-size:11.5px;color:var(--sub)}
 .local-fold-list{display:grid;grid-template-columns:1fr;gap:8px;padding:0 10px 12px}
 .local-fold .when-open{display:none}.local-fold[open] .when-open{display:inline}.local-fold[open] .when-closed{display:none}
+
+/* 長期開催の表示（2026-12-23） */
+.long-run-badge{display:table;margin:4px 0 0 auto;text-align:right;padding:2px 8px;border-radius:999px;background:#fff4e5;color:#9a4b00;border:1px solid #f5c07a;font-size:11.5px;font-weight:800;line-height:1.5}
+.long-run-badge.is-listed{text-align:left;background:#eef4ff;color:#1d4ed8;border-color:#b7cdfa;font-weight:700}
+@media(max-width:680px){.long-run-badge{font-size:10.5px}}

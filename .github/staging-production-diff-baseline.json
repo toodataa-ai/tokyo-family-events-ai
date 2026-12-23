@@ -2,12 +2,12 @@
   "schema_version": 1,
   "purpose": "Intentional differences between main (staging control plane) and production (released app). Unknown differences must never be described as already approved.",
   "audited_at_jst": "2026-11-15T13:28:31.213344+09:00",
-  "baseline_app_release": "release/2026-12-22-r1442",
-  "baseline_production_commit": "378a2fcfb391fe773152c9224b4a70072b4bda52",
+  "baseline_app_release": "release/2026-12-23-r1451",
+  "baseline_production_commit": "8c157ca2c90d93ad27f96657fc77ef51e9ea7353",
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1610,
+  "expected_total_differences_after_governance": 1602,
   "allowed_differences": [
     {
       "path": "research/2026-11-20-thin-wards/pages/l70_artfestevents.html",
@@ -17226,76 +17226,6 @@
       "kind": "staging_only",
       "category": "daily_update_20261223",
       "reason": "2026-12-23 毎日更新（第256・257回の読み取り専用取得と、lead98＝公式ページで確認した未掲載の行事4件の追加ツール・検証・保存ページ）。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "site/app.js",
-      "kind": "different",
-      "category": "pending_staging_app_long_run_20261223",
-      "reason": "2026-12-23 利用者の依頼「長期開催の表示から進めて」。長期開催のイベントに開催期間（公式の引用文・期間欄の7日以上の範囲）を表示し、コピー文・Canvaの日付欄にも期間を出す。ステージングのみ。本番公開には利用者の「本番OK」が必要。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
-    },
-    {
-      "path": "site/canva-draft-contract.js",
-      "kind": "different",
-      "category": "pending_staging_app_long_run_20261223",
-      "reason": "2026-12-23 利用者の依頼「長期開催の表示から進めて」。長期開催のイベントに開催期間（公式の引用文・期間欄の7日以上の範囲）を表示し、コピー文・Canvaの日付欄にも期間を出す。ステージングのみ。本番公開には利用者の「本番OK」が必要。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
-    },
-    {
-      "path": "site/copy-contract.js",
-      "kind": "different",
-      "category": "pending_staging_app_long_run_20261223",
-      "reason": "2026-12-23 利用者の依頼「長期開催の表示から進めて」。長期開催のイベントに開催期間（公式の引用文・期間欄の7日以上の範囲）を表示し、コピー文・Canvaの日付欄にも期間を出す。ステージングのみ。本番公開には利用者の「本番OK」が必要。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
-    },
-    {
-      "path": "site/copy.html",
-      "kind": "different",
-      "category": "pending_staging_app_long_run_20261223",
-      "reason": "2026-12-23 利用者の依頼「長期開催の表示から進めて」。長期開催のイベントに開催期間（公式の引用文・期間欄の7日以上の範囲）を表示し、コピー文・Canvaの日付欄にも期間を出す。ステージングのみ。本番公開には利用者の「本番OK」が必要。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
-    },
-    {
-      "path": "site/search.html",
-      "kind": "different",
-      "category": "pending_staging_app_long_run_20261223",
-      "reason": "2026-12-23 利用者の依頼「長期開催の表示から進めて」。長期開催のイベントに開催期間（公式の引用文・期間欄の7日以上の範囲）を表示し、コピー文・Canvaの日付欄にも期間を出す。ステージングのみ。本番公開には利用者の「本番OK」が必要。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
-    },
-    {
-      "path": "site/styles.css",
-      "kind": "different",
-      "category": "pending_staging_app_long_run_20261223",
-      "reason": "2026-12-23 利用者の依頼「長期開催の表示から進めて」。長期開催のイベントに開催期間（公式の引用文・期間欄の7日以上の範囲）を表示し、コピー文・Canvaの日付欄にも期間を出す。ステージングのみ。本番公開には利用者の「本番OK」が必要。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true,
-      "release_state": "pending_release"
-    },
-    {
-      "path": "site/long-run-period.js",
-      "kind": "staging_only",
-      "category": "pending_staging_app_long_run_20261223",
-      "reason": "2026-12-23 利用者の依頼「長期開催の表示から進めて」。長期開催のイベントに開催期間（公式の引用文・期間欄の7日以上の範囲）を表示し、コピー文・Canvaの日付欄にも期間を出す。ステージングのみ。本番公開には利用者の「本番OK」が必要。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "tests/long_run_period.test.mjs",
-      "kind": "staging_only",
-      "category": "pending_staging_app_long_run_20261223",
-      "reason": "2026-12-23 利用者の依頼「長期開催の表示から進めて」。長期開催のイベントに開催期間（公式の引用文・期間欄の7日以上の範囲）を表示し、コピー文・Canvaの日付欄にも期間を出す。ステージングのみ。本番公開には利用者の「本番OK」が必要。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     }

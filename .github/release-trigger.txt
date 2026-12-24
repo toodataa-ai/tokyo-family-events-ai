@@ -1,14 +1,14 @@
-# Long-run period display (user approval 2026-12-23 「本番リリース OK」).
+# Omitted list only (standing user approval 2026-12-08: omitted list goes to production without waiting).
 operation=release
 production_ref=production
-production_sha=8c157ca2c90d93ad27f96657fc77ef51e9ea7353
-previous_production_sha=378a2fcfb391fe773152c9224b4a70072b4bda52
-candidate_sha=b87a6122e9186f8fbed3b36f252232c74e7e01f0
-pr=199
-target_public_version=1.91
-previous_public_release=release/2026-12-22-r1442
-release_date_jst=2026-12-23
-expected_data_production_sha=e4af9a910ffe2f9f4aa7dbd9aa5db78a0f5456fc
-approved_scope=site/app.js,site/canva-draft-contract.js,site/copy-contract.js,site/copy.html,site/search.html,site/styles.css,site/long-run-period.js,tests/long_run_period.test.mjs,package.json
+production_sha=639c84bedc5488daba9349ebcd040b9a8ad27cd2
+previous_production_sha=8c157ca2c90d93ad27f96657fc77ef51e9ea7353
+candidate_sha=3c6d88dca67ceea6da485304a507f14d977b7cd7
+pr=200
+target_public_version=1.92
+previous_public_release=release/2026-12-23-r1451
+release_date_jst=2026-12-24
+expected_data_production_sha=c59db0a79379aea9d7382b10058c12e562b99737
+approved_scope=site/curation/omitted_records.json
 event_record_mutation=none
-note=Long-running events show their official run period in place of the weekend date, with a long-run badge under the date; copy text and Canva date fields use the period; no event data change.
+note=Omitted list adds the 4 listings withdrawn on 2026-12-24 because registration closed; no app code or event data change in this release.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-24-r1465",
+  "current_public_release": "release/2026-12-24-r1467",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -833,7 +833,16 @@
       "workflow_run_id": 51536707477,
       "public_version": "1.92",
       "note": "利用者の2026-12-08の承認（見送り一覧は本番OK待ちなし）による本番v1.92（PR #200）。見送り一覧に、申込受付が終わって取り下げた4件を追記のみ。data-production c59db0a79379aea9d7382b10058c12e562b99737。"
+    },
+    {
+      "release_id": "release/2026-12-24-r1467",
+      "branch": "release/2026-12-24-r1467",
+      "commit_sha": "211a8713f564ea15491b1d0e78214d86ee7a12d9",
+      "deployed_at": "2026-12-24T08:40:00Z",
+      "workflow_run_id": 51561054510,
+      "public_version": "1.93",
+      "note": "利用者の2026-12-24「本番OK」による本番v1.93（PR #201）。事前申込制と申込締切（過ぎたら「申込締切済み」）を検索・コピー・Canvaの画面に表示。コピー文に申込の行、Canvaの引き継ぎ文に申込・申込先の行。イベントデータの変更なし。data-production c59db0a79379aea9d7382b10058c12e562b99737。"
     }
   ],
-  "current_public_version": "1.92"
+  "current_public_version": "1.93"
 }

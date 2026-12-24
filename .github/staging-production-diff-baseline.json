@@ -7,7 +7,7 @@
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1631,
+  "expected_total_differences_after_governance": 1637,
   "allowed_differences": [
     {
       "path": "research/2026-11-20-thin-wards/pages/l70_artfestevents.html",
@@ -17458,6 +17458,54 @@
       "kind": "different",
       "category": "application_status_20261224",
       "reason": "2026-12-24 利用者の依頼：事前申込制と申込の締切を、サイトを見る段階・コピー文・Canvaの引き継ぎ文で分かるようにする（ステージングのみ、本番OK待ち）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tools/closed_registration_removal_20261224.py",
+      "kind": "staging_only",
+      "category": "closed_registration_removal_20261224",
+      "reason": "2026-12-24 申込受付が終わった4件の取り下げ（利用者の常設指定2026-12-05と、海の森学校は12-24のチャットの報告）：取り下げツール・検証・公式ページの保存・削除承認台帳・公開ゲートの操作名。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tools/validate_closed_registration_removal_20261224.py",
+      "kind": "staging_only",
+      "category": "closed_registration_removal_20261224",
+      "reason": "2026-12-24 申込受付が終わった4件の取り下げ（利用者の常設指定2026-12-05と、海の森学校は12-24のチャットの報告）：取り下げツール・検証・公式ページの保存・削除承認台帳・公開ゲートの操作名。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/cl24_uminomori.html",
+      "kind": "staging_only",
+      "category": "closed_registration_removal_20261224",
+      "reason": "2026-12-24 申込受付が終わった4件の取り下げ（利用者の常設指定2026-12-05と、海の森学校は12-24のチャットの報告）：取り下げツール・検証・公式ページの保存・削除承認台帳・公開ゲートの操作名。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/cl24_tamakagi.html",
+      "kind": "staging_only",
+      "category": "closed_registration_removal_20261224",
+      "reason": "2026-12-24 申込受付が終わった4件の取り下げ（利用者の常設指定2026-12-05と、海の森学校は12-24のチャットの報告）：取り下げツール・検証・公式ページの保存・削除承認台帳・公開ゲートの操作名。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/cl24_kurage.html",
+      "kind": "staging_only",
+      "category": "closed_registration_removal_20261224",
+      "reason": "2026-12-24 申込受付が終わった4件の取り下げ（利用者の常設指定2026-12-05と、海の森学校は12-24のチャットの報告）：取り下げツール・検証・公式ページの保存・削除承認台帳・公開ゲートの操作名。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/cl24_yacho.html",
+      "kind": "staging_only",
+      "category": "closed_registration_removal_20261224",
+      "reason": "2026-12-24 申込受付が終わった4件の取り下げ（利用者の常設指定2026-12-05と、海の森学校は12-24のチャットの報告）：取り下げツール・検証・公式ページの保存・削除承認台帳・公開ゲートの操作名。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     }

@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <title>江東おでかけ情報局</title>
+<meta name="description" content="「江東おでかけ情報局」は、一般社団法人江東区観光協会が運営するサービスです。来訪される方々及び区民の皆さんにとって有用なものとなるように、わかりやすく、使いやすく、そして新鮮な情報を提供していきます。">
+<meta name="keywords" content="江東区,観光,イベント,グルメ,観光スポット">
+<meta http-equiv="X-UA-Compatible" content="IE=11">
+<!-- OGP -->
+<meta property="og:title" content="江東おでかけ情報局" />
+<meta property="og:description" content="「江東おでかけ情報局」は、一般社団法人江東区観光協会が運営するサービスです。来訪される方々及び区民の皆さんにとって有用なものとなるように、わかりやすく、使いやすく、そして新鮮な情報を提供していきます。" />
+<meta property="og:site_name" content="江東おでかけ情報局" />
+<meta property="og:url" content="https://koto-kanko.jp/" />
+  <meta property="og:type" content="website" />
+<!--　イメージ画像　-->
+<meta property="og:image" content="https://koto-kanko.jp/img/ogp.jpg" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=yes">
+<meta name="format-detection" content="telephone=no">
+
+<!-- リニューアル用のcss -->
+<link rel="stylesheet" href="/css/renewal/renewal.css?2026122410" />
+
+<!-- Google Font Lora 読み込み -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<!-- Google Font Zen Kaku Gothic New 読み込み -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-40020366-1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'UA-40020366-1');
+  </script>
+
+<script src="https://cdn.autolingual.io/autolingualjs/v1.0.0/autolingual.js?id=18218b7f-ff8f-4a7f-b5f4-afd386b66c3b"></script>  <link rel="stylesheet" href="/js/swiper/swiper-bundle.min.css" />
+</head>
+
+<body>
+  <!-- ヘッダー -->
+  <header class="header">
+  <div class="header__inner">
+    <div class="header__content header__content--left" clftx="exclude">
+      <a class="header__logo-anchor" href="/">
+        <img class="header__logo" src="/img/renewal/logo.png" alt="ロゴ" />
+      </a>
+      <div class="header__logo-line ifpc"></div>
+      <p class="header__logo-text ifpc">江東区公式観光情報サイト</p>
+    </div>
+    <div class="header__content header__content--right">
+      <a href="https://koto-kanko.jp/business_person/" class="header__business-button ifpc">
+        <img class="header__business-button-icon" src="./img/renewal/men-icon.svg" alt="男性のアイコン" />
+        <span class="header__business-button-text">事業者様へ</span>
+      </a>
+      <!-- <button class="header__menu header__menu--lang" id="langMenu">
+        <img class="header__menu-icon" src="./img/renewal/language-icon.svg" alt="言語アイコン" />
+        <span class="header__menu-text">LANG</span>
+      </button> -->
+      <button class="header__menu header__menu--menu" id="navMenu">
+        <div class="header__menu-border">
+          <span class="header__menu-line header__menu-line--1"></span>
+          <span class="header__menu-line header__menu-line--2"></span>
+          <span class="header__menu-line header__menu-line--3"></span>
+        </div>
+        <span class="header__menu-text">MENU</span>
+      </button>
+    </div>
+  </div>
+  <!-- 言語メニュー -->
+  <div class="header__lang-nav" id="langNav">
+    <div class="header__nav-inner--dark header__nav-inner--dark--lang"></div>
+    <div class="header__nav-inner--white header__nav-inner--white--lang">
+      <a href="https://koto-kanko.jp/" class="header__nav-inner-item header__nav-inner-item--jp cl-notranslate cl-norewrite">
+        日本語
+      </a>
+      <a href="https://koto-kanko.jp.e.agh.hp.transer.com/" class="header__nav-inner-item header__nav-inner-item--en">
+        English
+      </a>
+      <a href="https://koto-kanko.jp.c.agh.hp.transer.com/" class="header__nav-inner-item header__nav-inner-item--cn">
+        簡体中文
+      </a>
+      <a href="https://koto-kanko.jp.t.agh.hp.transer.com/" class="header__nav-inner-item header__nav-inner-item--hk">
+        繁体中文
+      </a>
+      <a href="https://koto-kanko.jp.k.agh.hp.transer.com/" class="header__nav-inner-item header__nav-inner-item--kr">
+        한국어
+      </a>
+    </div>
+  </div>
+  <!-- ナビメニュー -->
+  <div class="header__nav" id="headerNav">
+    <div class="header__nav-inner--dark header__nav-inner--dark--nav"></div>
+    <div class="header__nav-inner--white header__nav-inner--white--nav">
+      <h2 class="header__nav-title">MENU</h2>
+      <div class="border-line border-line--blue"></div>
+      <div class="header__nav-content" clftx="exclude">
+        <!-- トピックス -->
+        <a class="header__nav-content-item header__nav-content-item--1" href="/topics/">
+          <svg class="header__nav-content-item-icon header__nav-content-item-icon--1" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="bullhorn" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg="">
+            <path fill="currentColor" d="M576 240c0-23.63-12.95-44.04-32-55.12V32.01C544 23.26 537.02 0 512 0c-7.12 0-14.19 2.38-19.98 7.02l-85.03 68.03C364.28 109.19 310.66 128 256 128H64c-35.35 0-64 28.65-64 64v96c0 35.35 28.65 64 64 64h33.7c-1.39 10.48-2.18 21.14-2.18 32 0 39.77 9.26 77.35 25.56 110.94 5.19 10.69 16.52 17.06 28.4 17.06h74.28c26.05 0 41.69-29.84 25.9-50.56-16.4-21.52-26.15-48.36-26.15-77.44 0-11.11 1.62-21.79 4.41-32H256c54.66 0 108.28 18.81 150.98 52.95l85.03 68.03a32.023 32.023 0 0 0 19.98 7.02c24.92 0 32-22.78 32-32V295.13C563.05 284.04 576 263.63 576 240zm-96 141.42l-33.05-26.44C392.95 311.78 325.12 288 256 288v-96c69.12 0 136.95-23.78 190.95-66.98L480 98.58v282.84z"></path>
+          </svg>
+          <span class="header__nav-content-item-text">トピックス</span>
+        </a>
+        <!-- イベント -->
+        <a class="header__nav-content-item header__nav-content-item--2" href="/event/">
+          <svg class="header__nav-content-item-icon header__nav-content-item-icon--2" aria-hidden="true" focusable="false" data-prefix="far" data-icon="calendar-alt" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+            <path fill="currentColor" d="M148 288h-40c-6.6 0-12-5.4-12-12v-40c0-6.6 5.4-12 12-12h40c6.6 0 12 5.4 12 12v40c0 6.6-5.4 12-12 12zm108-12v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm96 0v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm-96 96v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm-96 0v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm192 0v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm96-260v352c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V112c0-26.5 21.5-48 48-48h48V12c0-6.6 5.4-12 12-12h40c6.6 0 12 5.4 12 12v52h128V12c0-6.6 5.4-12 12-12h40c6.6 0 12 5.4 12 12v52h48c26.5 0 48 21.5 48 48zm-48 346V160H48v298c0 3.3 2.7 6 6 6h340c3.3 0 6-2.7 6-6z"></path>
+          </svg>
+          <span class="header__nav-content-item-text">イベント</span>
+        </a>
+        <!-- 観光情報 -->
+        <a class="header__nav-content-item header__nav-content-item--3" href="/tourism/">
+          <svg class="header__nav-content-item-icon header__nav-content-item-icon--3" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="binoculars" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg="">
+            <path fill="currentColor" d="M416 48c0-8.84-7.16-16-16-16h-64c-8.84 0-16 7.16-16 16v48h96V48zM63.91 159.99C61.4 253.84 3.46 274.22 0 404v44c0 17.67 14.33 32 32 32h96c17.67 0 32-14.33 32-32V288h32V128H95.84c-17.63 0-31.45 14.37-31.93 31.99zm384.18 0c-.48-17.62-14.3-31.99-31.93-31.99H320v160h32v160c0 17.67 14.33 32 32 32h96c17.67 0 32-14.33 32-32v-44c-3.46-129.78-61.4-150.16-63.91-244.01zM176 32h-64c-8.84 0-16 7.16-16 16v48h96V48c0-8.84-7.16-16-16-16zm48 256h64V128h-64v160z"></path>
+          </svg>
+          <span class="header__nav-content-item-text">観光情報</span>
+        </a>
+        <!-- 江東の魅力 -->
+        <a class="header__nav-content-item header__nav-content-item--4" href="/special/">
+          <svg class="header__nav-content-item-icon header__nav-content-item-icon--4" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="award" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" data-fa-i2svg="">
+            <path fill="currentColor" d="M97.12 362.63c-8.69-8.69-4.16-6.24-25.12-11.85-9.51-2.55-17.87-7.45-25.43-13.32L1.2 448.7c-4.39 10.77 3.81 22.47 15.43 22.03l52.69-2.01L105.56 507c8 8.44 22.04 5.81 26.43-4.96l52.05-127.62c-10.84 6.04-22.87 9.58-35.31 9.58-19.5 0-37.82-7.59-51.61-21.37zM382.8 448.7l-45.37-111.24c-7.56 5.88-15.92 10.77-25.43 13.32-21.07 5.64-16.45 3.18-25.12 11.85-13.79 13.78-32.12 21.37-51.62 21.37-12.44 0-24.47-3.55-35.31-9.58L252 502.04c4.39 10.77 18.44 13.4 26.43 4.96l36.25-38.28 52.69 2.01c11.62.44 19.82-11.27 15.43-22.03zM263 340c15.28-15.55 17.03-14.21 38.79-20.14 13.89-3.79 24.75-14.84 28.47-28.98 7.48-28.4 5.54-24.97 25.95-45.75 10.17-10.35 14.14-25.44 10.42-39.58-7.47-28.38-7.48-24.42 0-52.83 3.72-14.14-.25-29.23-10.42-39.58-20.41-20.78-18.47-17.36-25.95-45.75-3.72-14.14-14.58-25.19-28.47-28.98-27.88-7.61-24.52-5.62-44.95-26.41-10.17-10.35-25-14.4-38.89-10.61-27.87 7.6-23.98 7.61-51.9 0-13.89-3.79-28.72.25-38.89 10.61-20.41 20.78-17.05 18.8-44.94 26.41-13.89 3.79-24.75 14.84-28.47 28.98-7.47 28.39-5.54 24.97-25.95 45.75-10.17 10.35-14.15 25.44-10.42 39.58 7.47 28.36 7.48 24.4 0 52.82-3.72 14.14.25 29.23 10.42 39.59 20.41 20.78 18.47 17.35 25.95 45.75 3.72 14.14 14.58 25.19 28.47 28.98C104.6 325.96 106.27 325 121 340c13.23 13.47 33.84 15.88 49.74 5.82a39.676 39.676 0 0 1 42.53 0c15.89 10.06 36.5 7.65 49.73-5.82zM97.66 175.96c0-53.03 42.24-96.02 94.34-96.02s94.34 42.99 94.34 96.02-42.24 96.02-94.34 96.02-94.34-42.99-94.34-96.02z"></path>
+          </svg>
+          <span class="header__nav-content-item-text">江東の魅力</span>
+        </a>
+        <!-- ガイドサービス -->
+        <a class="header__nav-content-item header__nav-content-item--5" href="/machiaruki/">
+          <svg class="header__nav-content-item-icon header__nav-content-item-icon--5" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="walking" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg="">
+            <path fill="currentColor" d="M208 96c26.5 0 48-21.5 48-48S234.5 0 208 0s-48 21.5-48 48 21.5 48 48 48zm94.5 149.1l-23.3-11.8-9.7-29.4c-14.7-44.6-55.7-75.8-102.2-75.9-36-.1-55.9 10.1-93.3 25.2-21.6 8.7-39.3 25.2-49.7 46.2L17.6 213c-7.8 15.8-1.5 35 14.2 42.9 15.6 7.9 34.6 1.5 42.5-14.3L81 228c3.5-7 9.3-12.5 16.5-15.4l26.8-10.8-15.2 60.7c-5.2 20.8.4 42.9 14.9 58.8l59.9 65.4c7.2 7.9 12.3 17.4 14.9 27.7l18.3 73.3c4.3 17.1 21.7 27.6 38.8 23.3 17.1-4.3 27.6-21.7 23.3-38.8l-22.2-89c-2.6-10.3-7.7-19.9-14.9-27.7l-45.5-49.7 17.2-68.7 5.5 16.5c5.3 16.1 16.7 29.4 31.7 37l23.3 11.8c15.6 7.9 34.6 1.5 42.5-14.3 7.7-15.7 1.4-35.1-14.3-43zM73.6 385.8c-3.2 8.1-8 15.4-14.2 21.5l-50 50.1c-12.5 12.5-12.5 32.8 0 45.3s32.7 12.5 45.2 0l59.4-59.4c6.1-6.1 10.9-13.4 14.2-21.5l13.5-33.8c-55.3-60.3-38.7-41.8-47.4-53.7l-20.7 51.5z"></path>
+          </svg>
+          <span class="header__nav-content-item-text">ガイドサービス</span>
+        </a>
+        <!-- アクセス -->
+        <a class="header__nav-content-item header__nav-content-item--6" href="/access/">
+          <svg class="header__nav-content-item-icon header__nav-content-item-icon--6" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="map-marked-alt" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg="">
+            <path fill="currentColor" d="M288 0c-69.59 0-126 56.41-126 126 0 56.26 82.35 158.8 113.9 196.02 6.39 7.54 17.82 7.54 24.2 0C331.65 284.8 414 182.26 414 126 414 56.41 357.59 0 288 0zm0 168c-23.2 0-42-18.8-42-42s18.8-42 42-42 42 18.8 42 42-18.8 42-42 42zM20.12 215.95A32.006 32.006 0 0 0 0 245.66v250.32c0 11.32 11.43 19.06 21.94 14.86L160 448V214.92c-8.84-15.98-16.07-31.54-21.25-46.42L20.12 215.95zM288 359.67c-14.07 0-27.38-6.18-36.51-16.96-19.66-23.2-40.57-49.62-59.49-76.72v182l192 64V266c-18.92 27.09-39.82 53.52-59.49 76.72-9.13 10.77-22.44 16.95-36.51 16.95zm266.06-198.51L416 224v288l139.88-55.95A31.996 31.996 0 0 0 576 426.34V176.02c0-11.32-11.43-19.06-21.94-14.86z"></path>
+          </svg>
+          <span class="header__nav-content-item-text">アクセス</span>
+        </a>
+        <!-- 江東区とは -->
+        <div class="header__nav-content-item header__nav-content-item--7">
+          <svg class="header__nav-content-item-icon header__nav-content-item-icon--7" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="map-marker-alt" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" data-fa-i2svg="">
+            <path fill="currentColor" d="M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z"></path>
+          </svg>
+          <span class="header__nav-content-item-text">江東区とは</span>
+        </div>
+        <!-- 当協会について -->
+        <div class="header__nav-content-item header__nav-content-item--8">
+          <svg class="header__nav-content-item-icon header__nav-content-item-icon--8" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="info-circle" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg="">
+            <path fill="currentColor" d="M256 8C119.043 8 8 119.083 8 256c0 136.997 111.043 248 248 248s248-111.003 248-248C504 119.083 392.957 8 256 8zm0 110c23.196 0 42 18.804 42 42s-18.804 42-42 42-42-18.804-42-42 18.804-42 42-42zm56 254c0 6.627-5.373 12-12 12h-88c-6.627 0-12-5.373-12-12v-24c0-6.627 5.373-12 12-12h12v-64h-12c-6.627 0-12-5.373-12-12v-24c0-6.627 5.373-12 12-12h64c6.627 0 12 5.373 12 12v100h12c6.627 0 12 5.373 12 12v24z"></path>
+          </svg>
+          <span class="header__nav-content-item-text">当協会について</span>
+        </div>
+      </div>
+      <!-- 「江東区とは」用のアコーディオンメニュー -->
+      <div class="header__nav-accordion header__nav-accordion--1">
+        <a class="header__nav-accordion-item header__nav-accordion-item--1" href="/guide/">
+          江東区とは
+        </a>
+        <a class="header__nav-accordion-item header__nav-accordion-item--1" href="/guide/hotel/">
+          宿泊施設一覧
+        </a>
+        <a class="header__nav-accordion-item header__nav-accordion-item--1" href="/gourmet/">
+          グルメ
+        </a>
+        <a class="header__nav-accordion-item header__nav-accordion-item--1" href="/filmcommission/">
+          フィルムコミッション
+        </a>
+        <a class="header__nav-accordion-item header__nav-accordion-item--1" href="/guide/map/">
+          観光マップ
+        </a>
+      </div>
+      <!-- 「当協会について」用のアコーディオンメニュー -->
+      <div class="header__nav-accordion header__nav-accordion--2">
+        <a class="header__nav-accordion-item header__nav-accordion-item--2" href="/association">
+          当協会について
+        </a>
+        <a class="header__nav-accordion-item header__nav-accordion-item--2" href="/association/#join">
+          入会のご案内
+        </a>
+        <a class="header__nav-accordion-item header__nav-accordion-item--2" href="/association/memberlist">
+          会員紹介
+        </a>
+        <a class="header__nav-accordion-item header__nav-accordion-item--2" href="/member">
+          会員専用ページ
+        </a>
+      </div>
+      <a href="https://koto-kanko.jp/business_person/" class="header__business-button ifsp">
+        <img class="header__business-button-icon" src="./img/renewal/men-icon.svg" alt="男性のアイコン" />
+        <span class="header__business-button-text">事業者様へ</span>
+      </a>
+    </div>
+  </div>
+</header>  <main class="main main--top">
+    <!-- メインビジュアル -->
+    <section class="main-visual">
+      <!-- リンク -->
+              <a href="https://koto-kanko.jp/topics/detail.php?tid=T0430" class="main-visual__anchor" ></a>
+            <!-- タイトル -->
+              <div class="main-visual__title-wrap">
+          <p class="main-visual__title left-bottom">イルミネーションスポット2026-27</p>
+        </div>
+            <!-- 画像 -->
+      <img class="main-visual__image" src="/img_data/MV54_3c0a00839705f128.JPG" alt="イルミネーションスポット2026-27" />
+      <!-- 検索フォーム -->
+      <div class="main-visual__search-wrap">
+        <form class="main-visual__search" action="/search/" method="get" name="srch">
+          <input class="main-visual__search-input" type="text" placeholder="観光スポット・イベントなどを探す" name="keyword" />
+          <button class="main-visual__search-button" type="submit">
+            検索する
+          </button>
+        </form>
+      </div>
+      <!-- PC用のナビ -->
+      <div class="main-visual__nav ifpc">
+        <div class="main-visual__nav-inner" clftx="exclude">
+          <a class="main-visual__nav-item main-visual__nav-item--1" href="/topics/">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--1" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="bullhorn" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M576 240c0-23.63-12.95-44.04-32-55.12V32.01C544 23.26 537.02 0 512 0c-7.12 0-14.19 2.38-19.98 7.02l-85.03 68.03C364.28 109.19 310.66 128 256 128H64c-35.35 0-64 28.65-64 64v96c0 35.35 28.65 64 64 64h33.7c-1.39 10.48-2.18 21.14-2.18 32 0 39.77 9.26 77.35 25.56 110.94 5.19 10.69 16.52 17.06 28.4 17.06h74.28c26.05 0 41.69-29.84 25.9-50.56-16.4-21.52-26.15-48.36-26.15-77.44 0-11.11 1.62-21.79 4.41-32H256c54.66 0 108.28 18.81 150.98 52.95l85.03 68.03a32.023 32.023 0 0 0 19.98 7.02c24.92 0 32-22.78 32-32V295.13C563.05 284.04 576 263.63 576 240zm-96 141.42l-33.05-26.44C392.95 311.78 325.12 288 256 288v-96c69.12 0 136.95-23.78 190.95-66.98L480 98.58v282.84z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">トピックス</span>
+          </a>
+          <a class="main-visual__nav-item main-visual__nav-item--2" href="/event/">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--2" aria-hidden="true" focusable="false" data-prefix="far" data-icon="calendar-alt" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M148 288h-40c-6.6 0-12-5.4-12-12v-40c0-6.6 5.4-12 12-12h40c6.6 0 12 5.4 12 12v40c0 6.6-5.4 12-12 12zm108-12v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm96 0v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm-96 96v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm-96 0v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm192 0v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm96-260v352c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V112c0-26.5 21.5-48 48-48h48V12c0-6.6 5.4-12 12-12h40c6.6 0 12 5.4 12 12v52h128V12c0-6.6 5.4-12 12-12h40c6.6 0 12 5.4 12 12v52h48c26.5 0 48 21.5 48 48zm-48 346V160H48v298c0 3.3 2.7 6 6 6h340c3.3 0 6-2.7 6-6z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">イベント</span>
+          </a>
+          <a class="main-visual__nav-item main-visual__nav-item--3" href="/tourism/">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--3" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="binoculars" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M416 48c0-8.84-7.16-16-16-16h-64c-8.84 0-16 7.16-16 16v48h96V48zM63.91 159.99C61.4 253.84 3.46 274.22 0 404v44c0 17.67 14.33 32 32 32h96c17.67 0 32-14.33 32-32V288h32V128H95.84c-17.63 0-31.45 14.37-31.93 31.99zm384.18 0c-.48-17.62-14.3-31.99-31.93-31.99H320v160h32v160c0 17.67 14.33 32 32 32h96c17.67 0 32-14.33 32-32v-44c-3.46-129.78-61.4-150.16-63.91-244.01zM176 32h-64c-8.84 0-16 7.16-16 16v48h96V48c0-8.84-7.16-16-16-16zm48 256h64V128h-64v160z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">観光情報</span>
+          </a>
+          <a class="main-visual__nav-item main-visual__nav-item--4" href="/special/">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--4" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="award" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M97.12 362.63c-8.69-8.69-4.16-6.24-25.12-11.85-9.51-2.55-17.87-7.45-25.43-13.32L1.2 448.7c-4.39 10.77 3.81 22.47 15.43 22.03l52.69-2.01L105.56 507c8 8.44 22.04 5.81 26.43-4.96l52.05-127.62c-10.84 6.04-22.87 9.58-35.31 9.58-19.5 0-37.82-7.59-51.61-21.37zM382.8 448.7l-45.37-111.24c-7.56 5.88-15.92 10.77-25.43 13.32-21.07 5.64-16.45 3.18-25.12 11.85-13.79 13.78-32.12 21.37-51.62 21.37-12.44 0-24.47-3.55-35.31-9.58L252 502.04c4.39 10.77 18.44 13.4 26.43 4.96l36.25-38.28 52.69 2.01c11.62.44 19.82-11.27 15.43-22.03zM263 340c15.28-15.55 17.03-14.21 38.79-20.14 13.89-3.79 24.75-14.84 28.47-28.98 7.48-28.4 5.54-24.97 25.95-45.75 10.17-10.35 14.14-25.44 10.42-39.58-7.47-28.38-7.48-24.42 0-52.83 3.72-14.14-.25-29.23-10.42-39.58-20.41-20.78-18.47-17.36-25.95-45.75-3.72-14.14-14.58-25.19-28.47-28.98-27.88-7.61-24.52-5.62-44.95-26.41-10.17-10.35-25-14.4-38.89-10.61-27.87 7.6-23.98 7.61-51.9 0-13.89-3.79-28.72.25-38.89 10.61-20.41 20.78-17.05 18.8-44.94 26.41-13.89 3.79-24.75 14.84-28.47 28.98-7.47 28.39-5.54 24.97-25.95 45.75-10.17 10.35-14.15 25.44-10.42 39.58 7.47 28.36 7.48 24.4 0 52.82-3.72 14.14.25 29.23 10.42 39.59 20.41 20.78 18.47 17.35 25.95 45.75 3.72 14.14 14.58 25.19 28.47 28.98C104.6 325.96 106.27 325 121 340c13.23 13.47 33.84 15.88 49.74 5.82a39.676 39.676 0 0 1 42.53 0c15.89 10.06 36.5 7.65 49.73-5.82zM97.66 175.96c0-53.03 42.24-96.02 94.34-96.02s94.34 42.99 94.34 96.02-42.24 96.02-94.34 96.02-94.34-42.99-94.34-96.02z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">江東の魅力</span>
+          </a>
+          <a class="main-visual__nav-item main-visual__nav-item--5" href="/machiaruki/">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--5" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="walking" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M208 96c26.5 0 48-21.5 48-48S234.5 0 208 0s-48 21.5-48 48 21.5 48 48 48zm94.5 149.1l-23.3-11.8-9.7-29.4c-14.7-44.6-55.7-75.8-102.2-75.9-36-.1-55.9 10.1-93.3 25.2-21.6 8.7-39.3 25.2-49.7 46.2L17.6 213c-7.8 15.8-1.5 35 14.2 42.9 15.6 7.9 34.6 1.5 42.5-14.3L81 228c3.5-7 9.3-12.5 16.5-15.4l26.8-10.8-15.2 60.7c-5.2 20.8.4 42.9 14.9 58.8l59.9 65.4c7.2 7.9 12.3 17.4 14.9 27.7l18.3 73.3c4.3 17.1 21.7 27.6 38.8 23.3 17.1-4.3 27.6-21.7 23.3-38.8l-22.2-89c-2.6-10.3-7.7-19.9-14.9-27.7l-45.5-49.7 17.2-68.7 5.5 16.5c5.3 16.1 16.7 29.4 31.7 37l23.3 11.8c15.6 7.9 34.6 1.5 42.5-14.3 7.7-15.7 1.4-35.1-14.3-43zM73.6 385.8c-3.2 8.1-8 15.4-14.2 21.5l-50 50.1c-12.5 12.5-12.5 32.8 0 45.3s32.7 12.5 45.2 0l59.4-59.4c6.1-6.1 10.9-13.4 14.2-21.5l13.5-33.8c-55.3-60.3-38.7-41.8-47.4-53.7l-20.7 51.5z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">ガイドサービス</span>
+          </a>
+          <a class="main-visual__nav-item main-visual__nav-item--6" href="/access/">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--6" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="map-marked-alt" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M288 0c-69.59 0-126 56.41-126 126 0 56.26 82.35 158.8 113.9 196.02 6.39 7.54 17.82 7.54 24.2 0C331.65 284.8 414 182.26 414 126 414 56.41 357.59 0 288 0zm0 168c-23.2 0-42-18.8-42-42s18.8-42 42-42 42 18.8 42 42-18.8 42-42 42zM20.12 215.95A32.006 32.006 0 0 0 0 245.66v250.32c0 11.32 11.43 19.06 21.94 14.86L160 448V214.92c-8.84-15.98-16.07-31.54-21.25-46.42L20.12 215.95zM288 359.67c-14.07 0-27.38-6.18-36.51-16.96-19.66-23.2-40.57-49.62-59.49-76.72v182l192 64V266c-18.92 27.09-39.82 53.52-59.49 76.72-9.13 10.77-22.44 16.95-36.51 16.95zm266.06-198.51L416 224v288l139.88-55.95A31.996 31.996 0 0 0 576 426.34V176.02c0-11.32-11.43-19.06-21.94-14.86z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">アクセス</span>
+          </a>
+          <div class="main-visual__nav-item main-visual__nav-item--7 main-visual__nav-item--accordion">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--7" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="map-marker-alt" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">江東区とは</span>
+          </div>
+          <div class="main-visual__nav-item main-visual__nav-item--8 main-visual__nav-item--accordion">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--8" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="info-circle" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M256 8C119.043 8 8 119.083 8 256c0 136.997 111.043 248 248 248s248-111.003 248-248C504 119.083 392.957 8 256 8zm0 110c23.196 0 42 18.804 42 42s-18.804 42-42 42-42-18.804-42-42 18.804-42 42-42zm56 254c0 6.627-5.373 12-12 12h-88c-6.627 0-12-5.373-12-12v-24c0-6.627 5.373-12 12-12h12v-64h-12c-6.627 0-12-5.373-12-12v-24c0-6.627 5.373-12 12-12h64c6.627 0 12 5.373 12 12v100h12c6.627 0 12 5.373 12 12v24z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">当協会について</span>
+          </div>
+        </div>
+        <!-- 江東区とは用のアコーディオンメニュー -->
+        <div class="main-visual__nav-accordion main-visual__nav-accordion--1">
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--1" href="/guide/">
+            江東区とは
+          </a>
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--1" href="/guide/hotel/">
+            宿泊施設一覧
+          </a>
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--1" href="/gourmet/">
+            グルメ
+          </a>
+          <!-- <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--1" href="/guide/location/">
+            ロケ地詳細
+          </a> -->
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--1" href="/guide/map/">
+            観光マップ
+          </a>
+        </div>
+        <!-- 当協会について用のアコーディオンメニュー -->
+        <div class="main-visual__nav-accordion main-visual__nav-accordion--2">
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--2" href="/association">
+            当協会について
+          </a>
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--2" href="/association/#join">
+            入会のご案内
+          </a>
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--2" href="/association/memberlist">
+            会員紹介
+          </a>
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--2" href="/member">
+            会員専用ページ
+          </a>
+        </div>
+      </div>
+      <!-- スマホ用のナビ -->
+      <div class="main-visual__nav ifsp">
+        <div class="main-visual__nav-inner main-visual__nav-inner--1" clftx="exclude">
+          <a class="main-visual__nav-item main-visual__nav-item--1" href="/topics/">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--1" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="bullhorn" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M576 240c0-23.63-12.95-44.04-32-55.12V32.01C544 23.26 537.02 0 512 0c-7.12 0-14.19 2.38-19.98 7.02l-85.03 68.03C364.28 109.19 310.66 128 256 128H64c-35.35 0-64 28.65-64 64v96c0 35.35 28.65 64 64 64h33.7c-1.39 10.48-2.18 21.14-2.18 32 0 39.77 9.26 77.35 25.56 110.94 5.19 10.69 16.52 17.06 28.4 17.06h74.28c26.05 0 41.69-29.84 25.9-50.56-16.4-21.52-26.15-48.36-26.15-77.44 0-11.11 1.62-21.79 4.41-32H256c54.66 0 108.28 18.81 150.98 52.95l85.03 68.03a32.023 32.023 0 0 0 19.98 7.02c24.92 0 32-22.78 32-32V295.13C563.05 284.04 576 263.63 576 240zm-96 141.42l-33.05-26.44C392.95 311.78 325.12 288 256 288v-96c69.12 0 136.95-23.78 190.95-66.98L480 98.58v282.84z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">トピックス</span>
+          </a>
+          <a class="main-visual__nav-item main-visual__nav-item--2" href="/event/">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--2" aria-hidden="true" focusable="false" data-prefix="far" data-icon="calendar-alt" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M148 288h-40c-6.6 0-12-5.4-12-12v-40c0-6.6 5.4-12 12-12h40c6.6 0 12 5.4 12 12v40c0 6.6-5.4 12-12 12zm108-12v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm96 0v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm-96 96v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm-96 0v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm192 0v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm96-260v352c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V112c0-26.5 21.5-48 48-48h48V12c0-6.6 5.4-12 12-12h40c6.6 0 12 5.4 12 12v52h128V12c0-6.6 5.4-12 12-12h40c6.6 0 12 5.4 12 12v52h48c26.5 0 48 21.5 48 48zm-48 346V160H48v298c0 3.3 2.7 6 6 6h340c3.3 0 6-2.7 6-6z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">イベント</span>
+          </a>
+          <a class="main-visual__nav-item main-visual__nav-item--3" href="/tourism/">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--3" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="binoculars" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M416 48c0-8.84-7.16-16-16-16h-64c-8.84 0-16 7.16-16 16v48h96V48zM63.91 159.99C61.4 253.84 3.46 274.22 0 404v44c0 17.67 14.33 32 32 32h96c17.67 0 32-14.33 32-32V288h32V128H95.84c-17.63 0-31.45 14.37-31.93 31.99zm384.18 0c-.48-17.62-14.3-31.99-31.93-31.99H320v160h32v160c0 17.67 14.33 32 32 32h96c17.67 0 32-14.33 32-32v-44c-3.46-129.78-61.4-150.16-63.91-244.01zM176 32h-64c-8.84 0-16 7.16-16 16v48h96V48c0-8.84-7.16-16-16-16zm48 256h64V128h-64v160z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">観光情報</span>
+          </a>
+          <a class="main-visual__nav-item main-visual__nav-item--4" href="/special/">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--4" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="award" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M97.12 362.63c-8.69-8.69-4.16-6.24-25.12-11.85-9.51-2.55-17.87-7.45-25.43-13.32L1.2 448.7c-4.39 10.77 3.81 22.47 15.43 22.03l52.69-2.01L105.56 507c8 8.44 22.04 5.81 26.43-4.96l52.05-127.62c-10.84 6.04-22.87 9.58-35.31 9.58-19.5 0-37.82-7.59-51.61-21.37zM382.8 448.7l-45.37-111.24c-7.56 5.88-15.92 10.77-25.43 13.32-21.07 5.64-16.45 3.18-25.12 11.85-13.79 13.78-32.12 21.37-51.62 21.37-12.44 0-24.47-3.55-35.31-9.58L252 502.04c4.39 10.77 18.44 13.4 26.43 4.96l36.25-38.28 52.69 2.01c11.62.44 19.82-11.27 15.43-22.03zM263 340c15.28-15.55 17.03-14.21 38.79-20.14 13.89-3.79 24.75-14.84 28.47-28.98 7.48-28.4 5.54-24.97 25.95-45.75 10.17-10.35 14.14-25.44 10.42-39.58-7.47-28.38-7.48-24.42 0-52.83 3.72-14.14-.25-29.23-10.42-39.58-20.41-20.78-18.47-17.36-25.95-45.75-3.72-14.14-14.58-25.19-28.47-28.98-27.88-7.61-24.52-5.62-44.95-26.41-10.17-10.35-25-14.4-38.89-10.61-27.87 7.6-23.98 7.61-51.9 0-13.89-3.79-28.72.25-38.89 10.61-20.41 20.78-17.05 18.8-44.94 26.41-13.89 3.79-24.75 14.84-28.47 28.98-7.47 28.39-5.54 24.97-25.95 45.75-10.17 10.35-14.15 25.44-10.42 39.58 7.47 28.36 7.48 24.4 0 52.82-3.72 14.14.25 29.23 10.42 39.59 20.41 20.78 18.47 17.35 25.95 45.75 3.72 14.14 14.58 25.19 28.47 28.98C104.6 325.96 106.27 325 121 340c13.23 13.47 33.84 15.88 49.74 5.82a39.676 39.676 0 0 1 42.53 0c15.89 10.06 36.5 7.65 49.73-5.82zM97.66 175.96c0-53.03 42.24-96.02 94.34-96.02s94.34 42.99 94.34 96.02-42.24 96.02-94.34 96.02-94.34-42.99-94.34-96.02z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">江東の魅力</span>
+          </a>
+          <a class="main-visual__nav-item main-visual__nav-item--5" href="/machiaruki/">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--5" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="walking" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M208 96c26.5 0 48-21.5 48-48S234.5 0 208 0s-48 21.5-48 48 21.5 48 48 48zm94.5 149.1l-23.3-11.8-9.7-29.4c-14.7-44.6-55.7-75.8-102.2-75.9-36-.1-55.9 10.1-93.3 25.2-21.6 8.7-39.3 25.2-49.7 46.2L17.6 213c-7.8 15.8-1.5 35 14.2 42.9 15.6 7.9 34.6 1.5 42.5-14.3L81 228c3.5-7 9.3-12.5 16.5-15.4l26.8-10.8-15.2 60.7c-5.2 20.8.4 42.9 14.9 58.8l59.9 65.4c7.2 7.9 12.3 17.4 14.9 27.7l18.3 73.3c4.3 17.1 21.7 27.6 38.8 23.3 17.1-4.3 27.6-21.7 23.3-38.8l-22.2-89c-2.6-10.3-7.7-19.9-14.9-27.7l-45.5-49.7 17.2-68.7 5.5 16.5c5.3 16.1 16.7 29.4 31.7 37l23.3 11.8c15.6 7.9 34.6 1.5 42.5-14.3 7.7-15.7 1.4-35.1-14.3-43zM73.6 385.8c-3.2 8.1-8 15.4-14.2 21.5l-50 50.1c-12.5 12.5-12.5 32.8 0 45.3s32.7 12.5 45.2 0l59.4-59.4c6.1-6.1 10.9-13.4 14.2-21.5l13.5-33.8c-55.3-60.3-38.7-41.8-47.4-53.7l-20.7 51.5z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">ガイドサービス</span>
+          </a>
+          <a class="main-visual__nav-item main-visual__nav-item--6" href="/access/">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--6" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="map-marked-alt" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M288 0c-69.59 0-126 56.41-126 126 0 56.26 82.35 158.8 113.9 196.02 6.39 7.54 17.82 7.54 24.2 0C331.65 284.8 414 182.26 414 126 414 56.41 357.59 0 288 0zm0 168c-23.2 0-42-18.8-42-42s18.8-42 42-42 42 18.8 42 42-18.8 42-42 42zM20.12 215.95A32.006 32.006 0 0 0 0 245.66v250.32c0 11.32 11.43 19.06 21.94 14.86L160 448V214.92c-8.84-15.98-16.07-31.54-21.25-46.42L20.12 215.95zM288 359.67c-14.07 0-27.38-6.18-36.51-16.96-19.66-23.2-40.57-49.62-59.49-76.72v182l192 64V266c-18.92 27.09-39.82 53.52-59.49 76.72-9.13 10.77-22.44 16.95-36.51 16.95zm266.06-198.51L416 224v288l139.88-55.95A31.996 31.996 0 0 0 576 426.34V176.02c0-11.32-11.43-19.06-21.94-14.86z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">アクセス</span>
+          </a>
+        </div>
+        <div class="main-visual__nav-inner main-visual__nav-inner--2">
+          <div class="main-visual__nav-item main-visual__nav-item--7 main-visual__nav-item--accordion" clftx="exclude">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--7" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="map-marker-alt" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">江東区とは</span>
+          </div>
+          <div class="main-visual__nav-item main-visual__nav-item--8 main-visual__nav-item--accordion" clftx="exclude">
+            <svg class="header__nav-content-item-icon header__nav-content-item-icon--8" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="info-circle" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg="">
+              <path fill="currentColor" d="M256 8C119.043 8 8 119.083 8 256c0 136.997 111.043 248 248 248s248-111.003 248-248C504 119.083 392.957 8 256 8zm0 110c23.196 0 42 18.804 42 42s-18.804 42-42 42-42-18.804-42-42 18.804-42 42-42zm56 254c0 6.627-5.373 12-12 12h-88c-6.627 0-12-5.373-12-12v-24c0-6.627 5.373-12 12-12h12v-64h-12c-6.627 0-12-5.373-12-12v-24c0-6.627 5.373-12 12-12h64c6.627 0 12 5.373 12 12v100h12c6.627 0 12 5.373 12 12v24z"></path>
+            </svg>
+            <span class="main-visual__nav-item-text">当協会について</span>
+          </div>
+        </div>
+        <!-- 江東区とは用のアコーディオンメニュー -->
+        <div class="main-visual__nav-accordion main-visual__nav-accordion--1">
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--1" href="/guide/">
+            江東区とは
+          </a>
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--1" href="/guide/hotel/">
+            宿泊施設一覧
+          </a>
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--1" href="/gourmet/">
+            グルメ
+          </a>
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--1" href="/guide/location/">
+            ロケ地詳細
+          </a>
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--1" href="/guide/map/">
+            観光マップ
+          </a>
+        </div>
+        <!-- 当協会について用のアコーディオンメニュー -->
+        <div class="main-visual__nav-accordion main-visual__nav-accordion--2">
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--2" href="/association">
+            当協会について
+          </a>
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--2" href="/association/#join">
+            入会のご案内
+          </a>
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--2" href="/association/memberlist">
+            会員紹介
+          </a>
+          <a class="main-visual__nav-accordion-item main-visual__nav-accordion-item--2" href="/member">
+            会員専用ページ
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="top-slider">
+      <div class="swiper">
+        <div class="swiper-wrapper">
+                      <a class="top-slider__item swiper-slide" href="https://koto-kanko.jp/topics/detail.php?tid=T0434" >
+              <img class="top-slider__item-image" src="/img_data/TB_753fa312d037.png" alt="コトミちゃんグッズ区内施設+TOSHOP販売中" />
+            </a>
+                      <a class="top-slider__item swiper-slide" href="https://koto-kanko.jp/topics/detail.php?tid=T0417" >
+              <img class="top-slider__item-image" src="/img_data/TB0139.png" alt="ショールーム" />
+            </a>
+                      <a class="top-slider__item swiper-slide" href="https://koto-kanko.jp/topics/detail.php?tid=T0386" >
+              <img class="top-slider__item-image" src="/img_data/TB0129.png" alt="ことみちゃんおさんぽクッキー" />
+            </a>
+                      <a class="top-slider__item swiper-slide" href="https://koto-kanko.jp/topics/detail.php?tid=T0386" >
+              <img class="top-slider__item-image" src="/img_data/TB0131.png" alt="ことみちゃんコロコロボーロ" />
+            </a>
+                      <a class="top-slider__item swiper-slide" href="https://koto-kanko.jp/tourism/detail_spot.php?sid=S00134" >
+              <img class="top-slider__item-image" src="/img_data/TB0103.png" alt="深川江戸資料館" />
+            </a>
+                      <a class="top-slider__item swiper-slide" href="https://koto-kanko.jp/tourism/detail_spot.php?sid=S00167" >
+              <img class="top-slider__item-image" src="/img_data/TB0104.png" alt="中川船番所資料館" />
+            </a>
+                      <a class="top-slider__item swiper-slide" href="https://koto-kanko.jp/tourism/detail_spot.php?sid=S00194" >
+              <img class="top-slider__item-image" src="/img_data/TB0105.png" alt="芭蕉記念館" />
+            </a>
+                  </div>
+      </div>
+    </div>
+
+    <!-- トピックス -->
+    <section class="recommend-information">
+      <div class="recommend-information__inner">
+        <div class="section-title">
+          <div class="section-title__icon-wrap section-title__icon-wrap--blue">
+            <svg class="section-title__icon section-title__icon--blue" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="bullhorn" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg="">
+              <g>
+                <path class="section-title__icon-path section-title__icon-path--blue" d="M576 240c0-23.63-12.95-44.04-32-55.12V32.01C544 23.26 537.02 0 512 0c-7.12 0-14.19 2.38-19.98 7.02l-85.03 68.03C364.28 109.19 310.66 128 256 128H64c-35.35 0-64 28.65-64 64v96c0 35.35 28.65 64 64 64h33.7c-1.39 10.48-2.18 21.14-2.18 32 0 39.77 9.26 77.35 25.56 110.94 5.19 10.69 16.52 17.06 28.4 17.06h74.28c26.05 0 41.69-29.84 25.9-50.56-16.4-21.52-26.15-48.36-26.15-77.44 0-11.11 1.62-21.79 4.41-32H256c54.66 0 108.28 18.81 150.98 52.95l85.03 68.03a32.023 32.023 0 0 0 19.98 7.02c24.92 0 32-22.78 32-32V295.13C563.05 284.04 576 263.63 576 240zm-96 141.42l-33.05-26.44C392.95 311.78 325.12 288 256 288v-96c69.12 0 136.95-23.78 190.95-66.98L480 98.58v282.84z"></path>
+              </g>
+            </svg>
+          </div>
+          <h2 class="section-title__text">トピックス</h2>
+        </div>
+        <div class="recommend-information__list">
+                      <a class="recommend-information__item" href="./topics/detail.php?tid=T0436">
+              <img class="recommend-information__list-image" src="/img_data/TP_2d0ab449a9c7.png" alt="トピックス">
+            </a>
+                      <a class="recommend-information__item" href="./topics/detail.php?tid=T0431">
+              <img class="recommend-information__list-image" src="/img_data/TP_982041e4da84.png" alt="トピックス">
+            </a>
+                              <a class="recommend-information__item" href="./special/detail.php?spid=59">
+            <img class="recommend-information__list-image" src="/img_data/SPI59_2.png" alt="タイトル">
+          </a>
+                              <a class="recommend-information__item" href="./topics/detail.php?tid=T0427">
+            <img class="recommend-information__list-image" src="/img_data/T0427_b.jpg" alt="トピックス">
+          </a>
+                  </div>
+        <a class="button button--blue" href="/information/">
+          <div class="button__inner">一覧を見る</div>
+        </a>
+      </div>
+    </section>
+    <!-- バナー・サブナビ -->
+    <section class="sub-nav">
+      <div class="sub-nav__banner">
+        <a href="./machiaruki/"><img class="sub-nav__banner-image sub-nav__banner-image--1" src="./images/top-banner--1.webp" alt="まちあるきガイドサービス" /></a>
+        <a href="/goods/"><img class="sub-nav__banner-image sub-nav__banner-image--4" src="./images/top-banner--4.webp" alt="江東のおみやげ" /></a>
+        <a href="./photo/"><img class="sub-nav__banner-image sub-nav__banner-image--2" src="./images/top-banner--2.webp" alt="フォトライブラリーコンテスト" /></a>
+        <a href="./filmcommission/"><img class="sub-nav__banner-image sub-nav__banner-image--3" src="./images/top-banner--3.webp" alt="KOTOフィルムコミッション" /></a>
+      </div>
+      <div class="sub-nav__list">
+        <a class="sub-nav__list-item sub-nav__list-item--1" href="https://www.fukagawatokyo.com/" target="_blank" rel="noopener noreferrer">
+          <img class="sub-nav__list-item-image sub-nav__list-item-image--1" src="./images/sub-nav-image--1.webp" alt="深川東京モダン館" />
+          <h3 class="sub-nav__list-item-title">深川東京モダン館</h3>
+        </a>
+        <a class="sub-nav__list-item sub-nav__list-item--2" href="/guide/map/">
+          <img class="sub-nav__list-item-image sub-nav__list-item-image--2" src="./images/sub-nav-image--2.webp" alt="ガイドマップ" />
+          <h3 class="sub-nav__list-item-title">ガイドマップ</h3>
+        </a>
+        <a class="sub-nav__list-item sub-nav__list-item--3" href="/guide/hotel/">
+          <img class="sub-nav__list-item-image sub-nav__list-item-image--3" src="./images/sub-nav-image--3.webp" alt="ガイドマップ" />
+          <h3 class="sub-nav__list-item-title">宿泊施設</h3>
+        </a>
+        <a class="sub-nav__list-item sub-nav__list-item--4" href="/flower/">
+          <img class="sub-nav__list-item-image sub-nav__list-item-image--4" src="./images/sub-nav-image--4.webp" alt="宿泊施設" />
+          <h3 class="sub-nav__list-item-title">花めぐり</h3>
+        </a>
+        <a class="sub-nav__list-item sub-nav__list-item--5" href="/guide/kotomi/">
+          <img class="sub-nav__list-item-image sub-nav__list-item-image--5" src="./images/sub-nav-image--5.webp" alt="コトミちゃん" />
+          <h3 class="sub-nav__list-item-title">コトミちゃん</h3>
+        </a>
+        <a class="sub-nav__list-item sub-nav__list-item--6" href="./fukagawameshi/">
+          <img class="sub-nav__list-item-image sub-nav__list-item-image--6" src="./images/sub-nav-image--6.webp" alt="深川めし" />
+          <h3 class="sub-nav__list-item-title">深川めし</h3>
+        </a>
+        <a class="sub-nav__list-item sub-nav__list-item--7" href="/gourmet/">
+          <img class="sub-nav__list-item-image sub-nav__list-item-image--7" src="./images/sub-nav-image--7.webp" alt="グルメ" />
+          <h3 class="sub-nav__list-item-title">グルメ</h3>
+        </a>
+        <a class="sub-nav__list-item--8" href="member/index.php">
+          <h3 class="sub-nav__list-item-title">江東区観光協会会員様へ
+          </h3>
+        </a>
+      </div>
+      <div class="sub-nav__links">
+        <a class="sub-nav__links-item" href="travel/index.php">旅行業について</a>
+        <a class="sub-nav__links-item" href="business_person/index.php#guidetour">旅行会社様へ</a>
+      </div>
+    </section>
+
+    <section class="top-information">
+      <div class="top-information__inner">
+        <!-- イベント情報 -->
+        <section class="event-information top-information__inner-element">
+          <div class="section-title">
+            <div class="section-title__icon-wrap section-title__icon-wrap--green">
+              <svg class="section-title__icon section-title__icon--blue" aria-hidden="true" focusable="false" data-prefix="far" data-icon="calendar-alt" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg="">
+                <path class="section-title__icon-path section-title__icon-path--green" d="M148 288h-40c-6.6 0-12-5.4-12-12v-40c0-6.6 5.4-12 12-12h40c6.6 0 12 5.4 12 12v40c0 6.6-5.4 12-12 12zm108-12v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm96 0v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm-96 96v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm-96 0v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm192 0v-40c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v40c0 6.6 5.4 12 12 12h40c6.6 0 12-5.4 12-12zm96-260v352c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V112c0-26.5 21.5-48 48-48h48V12c0-6.6 5.4-12 12-12h40c6.6 0 12 5.4 12 12v52h128V12c0-6.6 5.4-12 12-12h40c6.6 0 12 5.4 12 12v52h48c26.5 0 48 21.5 48 48zm-48 346V160H48v298c0 3.3 2.7 6 6 6h340c3.3 0 6-2.7 6-6z"></path>
+              </svg>
+            </div>
+            <h2 class="section-title__text">イベント情報</h2>
+          </div>
+          <div class="event-information__inner">
+                          <a class="event-information__item" href="./event/detail.php?eid=2392">
+                <img class="event-information__item-image " src="/img_data/EV_2dccee7896f2.jpg" alt="江東区内のおすすめ初日の出スポット【2027】" />
+                <div class="event-information__content">
+                  <time class="event-information__content-time">2027年1月1日(金・祝)</time>
+                  <h3 class="event-information__content-title">江東区内のおすすめ初日の出スポット【2027】</h3>
+                </div>
+              </a>
+                          <a class="event-information__item" href="./event/detail.php?eid=2410">
+                <img class="event-information__item-image guard" src="/img_data/EV_845f300b74b9.jpg" alt="エンターテイメント亀戸！Vol.45" />
+                <div class="event-information__content">
+                  <time class="event-information__content-time">2027年1月10日(日)</time>
+                  <h3 class="event-information__content-title">エンターテイメント亀戸！Vol.45</h3>
+                </div>
+              </a>
+                          <a class="event-information__item" href="./event/detail.php?eid=2409">
+                <img class="event-information__item-image " src="/img_data/EV_bd50efb24723.jpg" alt="深川東京モダン館　1月の催し" />
+                <div class="event-information__content">
+                  <time class="event-information__content-time">2027年1月1日（金祝）～1月31日（日）</time>
+                  <h3 class="event-information__content-title">深川東京モダン館　1月の催し</h3>
+                </div>
+              </a>
+                      </div>
+          <a class="button button--green" href="/event/">
+            <div class="button__inner">一覧を見る</div>
+          </a>
+        </section>
+        <!-- 会員ニュース -->
+        <section class="member-news  top-information__inner-element">
+          <div class="section-title">
+            <div class="section-title__icon-wrap section-title__icon-wrap--blue">
+              <svg class="section-title__icon section-title__icon--blue" x="0px" y="0px" viewBox="0 0 512 512">
+                <g>
+                  <path class="section-title__icon-path section-title__icon-path--blue" d="M256,128.198c35.391,0,64.096-28.697,64.096-64.103C320.095,28.697,291.391,0,256,0
+		c-35.405,0-64.095,28.697-64.095,64.095C191.905,99.5,220.595,128.198,256,128.198z"></path>
+                  <path class="section-title__icon-path section-title__icon-path--blue" d="M467.733,291.466v-92.64l-68.136,14.462c-15.014-30.456-45.579-45.063-76.45-52.018l-63.732,81.784
+		l-3.386,0.72l-3.474-0.742l-63.732-81.761c-30.856,6.955-61.407,21.562-76.421,52.018l-68.15-14.462v92.64
+		c-17.703,2.326-31.379,17.441-31.379,35.79c0,18.342,13.676,33.458,31.379,35.783v104.078l205.265,43.5l6.511,1.381l6.511-1.381
+		l205.192-43.5V363.04c17.717-2.326,31.394-17.442,31.394-35.783C499.127,308.908,485.45,293.799,467.733,291.466z M249.518,497.328
+		L57.29,456.589v-94.188c15.958-3.757,27.848-18.052,27.848-35.144c0-17.106-11.889-31.393-27.848-35.144v-77.169l192.228,40.732
+		V497.328z M454.696,292.113c-15.944,3.75-27.847,18.037-27.847,35.144c0,17.092,11.903,31.387,27.847,35.144v94.188L262.54,497.328
+		V255.677l192.156-40.732V292.113z"></path>
+                  <polygon class="section-title__icon-path section-title__icon-path--blue" points="214.665,274.898 96.081,248.584 96.081,273.96 214.665,300.267"></polygon>
+                  <polygon class="section-title__icon-path section-title__icon-path--blue" points="215.755,320.506 97.157,294.185 94.991,304.438 213.589,330.752"></polygon>
+                  <polygon class="section-title__icon-path section-title__icon-path--blue" points="215.755,345.882 97.157,319.554 94.991,329.808 213.589,356.129"></polygon>
+                  <polygon class="section-title__icon-path section-title__icon-path--blue" points="215.755,385.626 97.157,359.298 94.991,369.551 213.589,395.88"></polygon>
+                  <polygon class="section-title__icon-path section-title__icon-path--blue" points="215.755,410.995 97.157,384.666 94.991,394.928 213.589,421.242"></polygon>
+                  <polygon class="section-title__icon-path section-title__icon-path--blue" points="215.755,436.35 97.157,410.028 94.991,420.282 213.589,446.604"></polygon>
+                  <polygon class="section-title__icon-path section-title__icon-path--blue" points="138.535,444.169 97.157,435.391 94.991,445.637 136.369,454.423"></polygon>
+                  <path d="M413.724,360.431L295.126,386.76v50.724l118.598-26.314V360.431z M403.231,402.674L305.62,424.54v-29.286
+		l97.611-21.881V402.674z" class="section-title__icon-path section-title__icon-path--blue"></path>
+                  <polygon points="294.05,457.722 296.216,467.969 414.799,441.654 412.634,431.393 	" class="section-title__icon-path section-title__icon-path--blue"></polygon>
+                  <polygon points="413.724,261.556 411.559,251.331 293.323,277.579 295.489,287.804 	" class="section-title__icon-path section-title__icon-path--blue"></polygon>
+                  <polygon points="413.724,286.844 411.559,276.62 293.323,302.869 295.489,313.079 	" class="section-title__icon-path section-title__icon-path--blue"></polygon>
+                  <polygon points="413.724,312.112 411.559,301.895 293.323,328.136 295.489,338.361 	" class="section-title__icon-path section-title__icon-path--blue"></polygon>
+                  <polygon points="413.724,337.402 411.559,327.177 293.323,353.44 295.489,363.65 	" class="section-title__icon-path section-title__icon-path--blue"></polygon>
+                  <rect x="241.509" y="159.127" width="28.952" height="14.482" class="section-title__icon-path section-title__icon-path--blue"></rect>
+                  <polygon points="241.509,215.838 256,234.413 270.462,215.838 270.462,179.939 241.509,179.939 	" class="section-title__icon-path section-title__icon-path--blue"></polygon>
+                </g>
+              </svg>
+            </div>
+            <h2 class="section-title__text">会員ニュース</h2>
+          </div>
+          <div class="member-news__list">
+                          <a class="member-news__list-item" href="./member_topics/detail.php?nid=167">
+                <time class="member-news__list-time">2026-12-05</time>
+                <h3 class="member-news__list-title">年末年始シャトルバス 門前仲町 発着所変更 のお知らせ
+</h3>
+                <p class="member-news__list-text">豊洲 千客万来</p>
+              </a>
+                          <a class="member-news__list-item" href="./member_topics/detail.php?nid=166">
+                <time class="member-news__list-time">2026-12-11</time>
+                <h3 class="member-news__list-title">期間限定「クレープショップ」パビリオンオープン！
+2種類のクレープ作りを通じて「小麦粉」への理解を深める体験プログラム</h3>
+                <p class="member-news__list-text">キッザニア東京</p>
+              </a>
+                          <a class="member-news__list-item" href="./member_topics/detail.php?nid=164">
+                <time class="member-news__list-time">2026-12-01</time>
+                <h3 class="member-news__list-title">富岡八幡宮 神楽舞奉納式</h3>
+                <p class="member-news__list-text">成田山 深川不動堂</p>
+              </a>
+                      </div>
+          <a class="button button--blue" href="/member_topics/">
+            <div class="button__inner">一覧を見る</div>
+          </a>
+        </section>
+
+        <!-- エリア紹介 -->
+        <section class="area-introduction  top-information__inner-element">
+          <div class="section-title">
+            <div class="section-title__icon-wrap section-title__icon-wrap--red">
+              <svg class="section-title__icon section-title__icon--red" x="0px" y="0px" viewBox="0 0 512 512">
+                <g>
+                  <path class="section-title__icon-path section-title__icon-path--red" d="M173.46,224.688c28.906,55.406,70,112.531,70.219,112.859l13.594,18.906l13.578-18.906
+		c0.156-0.203,24.078-33.531,48.219-73.766c12.063-20.156,24.203-42.031,33.531-62.734c4.641-10.359,8.609-20.406,11.5-30.016
+		c2.875-9.609,4.75-18.719,4.781-27.781c-0.016-61.656-49.953-111.625-111.609-111.641
+		c-61.672,0.016-111.625,49.984-111.641,111.641c0.047,9.063,1.922,18.172,4.797,27.781
+		C155.491,187.813,163.819,206.141,173.46,224.688z M201.976,87.953c14.203-14.172,33.641-22.891,55.297-22.906
+		c21.641,0.016,41.078,8.734,55.281,22.906c14.172,14.219,22.891,33.641,22.891,55.297c0.031,4.047-1.047,10.531-3.359,18.156
+		c-4.016,13.438-11.578,30.406-20.672,47.828c-13.625,26.172-30.641,53.531-44.172,74.203c-3.641,5.531-6.969,10.531-9.969,14.969
+		c-9.453-13.969-22.578-34-35.422-55.672c-11.25-18.984-22.25-39.188-30.234-57.266c-4-9-7.25-17.484-9.391-24.813
+		c-2.172-7.297-3.172-13.5-3.141-17.406C179.085,121.594,187.804,102.172,201.976,87.953z"></path>
+                  <path class="section-title__icon-path section-title__icon-path--red" d="M257.272,179.547c20.031,0,36.297-16.234,36.297-36.297c0-20.047-16.266-36.313-36.297-36.313
+		c-20.047,0-36.313,16.266-36.313,36.313C220.96,163.313,237.226,179.547,257.272,179.547z"></path>
+                  <path class="section-title__icon-path section-title__icon-path--red" d="M511.851,457.813c-0.203-1.438-0.563-2.906-1.125-4.375c-0.547-1.5-1.266-3-2.188-4.484l-97.734-163.313
+		c-0.203-0.359-0.469-0.734-0.766-1.078c-0.313-0.359-0.656-0.688-1.031-1.047c-0.391-0.328-0.797-0.672-1.25-1.016
+		c-0.469-0.313-0.953-0.656-1.469-0.953c-0.781-0.484-1.609-0.922-2.5-1.328c-0.906-0.422-1.859-0.828-2.875-1.219
+		c-1-0.344-2.031-0.719-3.141-1c-1.109-0.344-2.234-0.656-3.406-0.922s-2.375-0.5-3.625-0.719c-1.234-0.203-2.516-0.391-3.797-0.531
+		c-1.281-0.125-2.578-0.25-3.906-0.313c-1.297-0.078-2.609-0.141-3.922-0.141h-47.75c-0.391,0.656-0.719,1.25-1.109,1.906
+		c-2.406,4-4.797,7.906-7.156,11.734h54.344l13.141,28.641h-73.578l-2.859-14.438c-5.641,8.781-10.844,16.656-15.266,23.156h0.625
+		l5.922,44.906h-38.281h-11.141h-11.156h-38.281l5.938-44.906h0.609c-4.422-6.5-9.625-14.375-15.266-23.156l-2.859,14.438h-73.578
+		l13.156-28.641h54.344c-2.375-3.828-4.766-7.734-7.172-11.734c-0.391-0.656-0.719-1.25-1.109-1.906h-47.75
+		c-1.313,0-2.609,0.063-3.922,0.141c-1.313,0.063-2.625,0.188-3.906,0.313c-1.281,0.141-2.563,0.328-3.797,0.531
+		c-1.234,0.219-2.438,0.453-3.609,0.719s-2.313,0.578-3.406,0.922c-1.109,0.281-2.156,0.656-3.156,1
+		c-1.016,0.391-1.969,0.797-2.875,1.219c-0.891,0.406-1.719,0.844-2.5,1.328c-0.516,0.297-1,0.641-1.453,0.953
+		c-0.453,0.344-0.875,0.688-1.266,1.016c-0.375,0.359-0.719,0.688-1.016,1.047c-0.313,0.344-0.578,0.719-0.797,1.078L3.46,448.953
+		c-0.906,1.484-1.625,2.984-2.188,4.484c-0.547,1.469-0.922,2.938-1.109,4.375c-0.203,1.438-0.219,2.875-0.063,4.219
+		c0.156,1.359,0.484,2.672,1,3.938c0.484,1.266,1.172,2.469,2.016,3.594c0.828,1.172,1.828,2.234,3,3.219
+		c1.172,1,2.484,1.922,3.969,2.734c1.469,0.844,3.094,1.578,4.875,2.234c1.203,0.391,2.453,0.781,3.781,1.109
+		c1.297,0.328,2.672,0.609,4.109,0.828c1.438,0.234,2.922,0.391,4.453,0.531c1.516,0.094,3.094,0.172,4.719,0.172h223.984h223.984
+		c1.609,0,3.188-0.078,4.719-0.172c1.531-0.141,3.016-0.297,4.453-0.531c1.422-0.219,2.797-0.5,4.109-0.828s2.578-0.719,3.781-1.109
+		c1.766-0.656,3.391-1.391,4.875-2.234c1.469-0.813,2.797-1.734,3.969-2.734c1.156-0.984,2.141-2.047,3-3.219
+		c0.828-1.125,1.516-2.328,2-3.594c0.5-1.266,0.844-2.578,1-3.938C512.054,460.688,512.038,459.25,511.851,457.813z
+		 M170.726,440.078h-105.5l25.891-56.422h90.797L170.726,440.078z M184.366,371.281H96.819l20.594-44.906h75.844L184.366,371.281z
+		 M256.007,440.078h-58.531l7.453-56.422h51.078h51.063l7.469,56.422H256.007z M318.741,326.375h75.844l20.609,44.906h-87.563
+		L318.741,326.375z M341.272,440.078l-11.172-56.422h90.781l25.891,56.422H341.272z"></path>
+                </g>
+              </svg>
+            </div>
+            <h2 class="section-title__text">エリア紹介</h2>
+          </div>
+          <div class="area-introduction__inner">
+            <div class="area-introduction__nav-list area-introduction__nav-list--1">
+              <a class="area-introduction__nav-item area-introduction__nav-item--1" href="/area/?area_id=fukagawan">
+                <img class="area-introduction__nav-image area-introduction__nav-image--1" src="../img_data/fukagawan_img.jpg" alt="" />
+                <h3 class="area-introduction__nav-title area-introduction__nav-title--1">
+                  深川北
+                </h3>
+              </a>
+              <a class="area-introduction__nav-item area-introduction__nav-item--2" href="/area/?area_id=fukagawas">
+                <img class="area-introduction__nav-image area-introduction__nav-image--2" src="../img_data/fukagawas_img.jpg" alt="" />
+                <h3 class="area-introduction__nav-title area-introduction__nav-title--2">
+                  深川南
+                </h3>
+              </a>
+              <a class="area-introduction__nav-item area-introduction__nav-item--3" href="/area/?area_id=rinkaibu">
+                <img class="area-introduction__nav-image area-introduction__nav-image--3" src="../img_data/rinkaibu_img.jpg" alt="" />
+                <h3 class="area-introduction__nav-title area-introduction__nav-title--3">
+                  湾岸
+                </h3>
+              </a>
+            </div>
+            <div class="area-introduction__map">
+              <a href="/area/?area_id=fukagawan" class="area-introduction__text area-introduction__text--fukagawan">深川北</a>
+              <a href="/area/?area_id=fukagawas" class="area-introduction__text area-introduction__text--fukagawas">深川南</a>
+              <a href="/area/?area_id=rinkaibu" class="area-introduction__text area-introduction__text--rinkaibu">湾岸</a>
+              <img class="area-introduction__map-image" src="./images/map-image.svg" alt="地図" />
+              <a href="/area/?area_id=kameido" class="area-introduction__text area-introduction__text--kamedo">亀戸</a>
+              <a href="/area/?area_id=oshima" class="area-introduction__text area-introduction__text--oojima">大島</a>
+              <a href="/area/?area_id=sunamachi" class="area-introduction__text area-introduction__text--sunamachi">砂町</a>
+            </div>
+            <div class="area-introduction__nav-list area-introduction__nav-list--1">
+              <a class="area-introduction__nav-item area-introduction__nav-item--1" href="/area/?area_id=kameido">
+                <img class="area-introduction__nav-image area-introduction__nav-image--4" src="../img_data/kameido_img.jpg" alt="" />
+                <h3 class="area-introduction__nav-title area-introduction__nav-title--4">
+                  亀戸
+                </h3>
+              </a>
+              <a class="area-introduction__nav-item area-introduction__nav-item--2" href="/area/?area_id=oshima">
+                <img class="area-introduction__nav-image area-introduction__nav-image--5" class="area-introduction__map" src="../img_data/oshima_img.jpg" alt="" />
+                <h3 class="area-introduction__nav-title area-introduction__nav-title--5">
+                  大島
+                </h3>
+              </a>
+              <a class="area-introduction__nav-item area-introduction__nav-item--3" href="/area/?area_id=sunamachi">
+                <img class="area-introduction__nav-image area-introduction__nav-image--6" src="./img_data/sunamachi_img.jpg" alt="" />
+                <h3 class="area-introduction__nav-title area-introduction__nav-title--6">
+                  砂町
+                </h3>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- 週間アクセス数ランキング -->
+        <section class="access-ranking  top-information__inner-element">
+          <div class="section-title">
+            <div class="section-title__icon-wrap section-title__icon-wrap--red-strong">
+              <svg class="section-title__icon section-title__icon--red-strong" x="0px" y="0px" viewBox="0 0 512 512">
+                <g>
+                  <path d="M124.536,178.991c12.892,0,23.33-10.438,23.33-23.322s-10.438-23.322-23.33-23.322
+		c-12.876,0-23.314,10.438-23.314,23.322S111.66,178.991,124.536,178.991z" class="section-title__icon-path section-title__icon-path--red-strong"></path>
+                  <path d="M46.66,211.508c0-12.883-10.454-23.321-23.33-23.321C10.454,188.187,0,198.625,0,211.508
+		c0,12.884,10.454,23.322,23.33,23.322C36.206,234.83,46.66,224.392,46.66,211.508z" class="section-title__icon-path section-title__icon-path--red-strong"></path>
+                  <path d="M387.464,178.991c12.892,0,23.33-10.438,23.33-23.322s-10.438-23.322-23.33-23.322
+		c-12.876,0-23.314,10.438-23.314,23.322S374.588,178.991,387.464,178.991z" class="section-title__icon-path section-title__icon-path--red-strong"></path>
+                  <path d="M488.686,188.187c-12.892,0-23.33,10.438-23.33,23.321c0,12.884,10.438,23.322,23.33,23.322
+		c12.876,0,23.314-10.438,23.314-23.322C512,198.625,501.562,188.187,488.686,188.187z" class="section-title__icon-path section-title__icon-path--red-strong"></path>
+                  <rect x="80.101" y="399.236" width="351.815" height="36.296" class="section-title__icon-path section-title__icon-path--red-strong"></rect>
+                  <path d="M400.193,272.999c-33.932-23.322-14.839-82.694-14.839-82.694l-19.388-5.661
+		c-40.721,77.385-100.608,73.761-95.937-12.728v-27.715h33.686v-28.05h-33.686V76.468h-28.058v39.682h-33.702v28.05h33.702v27.715
+		c4.679,86.49-55.2,90.113-95.938,12.728l-19.371,5.661c0,0,19.076,59.372-14.839,82.694
+		c-33.932,23.321-63.626-33.923-63.626-33.923l-19.076,8.474L82.13,374.777H429.87l53.008-127.226l-19.076-8.474
+		C463.802,239.076,434.125,296.32,400.193,272.999z M170.852,321.058c-9.26,0-16.77-7.501-16.77-16.762
+		c0-9.252,7.51-16.753,16.77-16.753c9.244,0,16.753,7.501,16.753,16.753C187.606,313.557,180.096,321.058,170.852,321.058z
+		 M256.008,312.681c-9.26,0-16.762-7.501-16.762-16.762c0-9.252,7.501-16.753,16.762-16.753c9.252,0,16.753,7.501,16.753,16.753
+		C272.762,305.18,265.26,312.681,256.008,312.681z M341.164,321.058c-9.26,0-16.753-7.501-16.753-16.762
+		c0-9.252,7.493-16.753,16.753-16.753c9.26,0,16.753,7.501,16.753,16.753C357.918,313.557,350.425,321.058,341.164,321.058z" class="section-title__icon-path section-title__icon-path--red-strong"></path>
+                </g>
+              </svg>
+            </div>
+            <h2 class="section-title__text">週間アクセス数ランキング</h2>
+          </div>
+          <div class="access-ranking__inner">
+                                        <a class="access-ranking__item" href="/topics/detail.php?tid=T0436">
+                <div class="access-ranking__item-number access-ranking__item-number--1">
+                  1                </div>
+                <img class="access-ranking__item-image access-ranking__item-image--1 " src="/img_data/TP_2d0ab449a9c7.png" alt="江東区観光協会×アルバルク東京特別企画「船で行く！ TOYOTA ARENA TOKYO」" />
+                <div class="access-ranking__item-title">
+                  <div class="access-ranking__item-category access-ranking__item-category--topics">
+                    トピックス                  </div>
+                  <h3 class="access-ranking__item-text">江東区観光協会×アルバルク東京特別企･･･</h3>
+                </div>
+              </a>
+                                        <a class="access-ranking__item" href="/topics/detail.php?tid=T0435">
+                <div class="access-ranking__item-number access-ranking__item-number--2">
+                  2                </div>
+                <img class="access-ranking__item-image access-ranking__item-image--2 " src="/img_data/TP_da4c3a6c429d.png" alt="デザインマンホールのパネルを先行展示します！" />
+                <div class="access-ranking__item-title">
+                  <div class="access-ranking__item-category access-ranking__item-category--topics">
+                    トピックス                  </div>
+                  <h3 class="access-ranking__item-text">デザインマンホールのパネルを先行展示･･･</h3>
+                </div>
+              </a>
+                                        <a class="access-ranking__item" href="/topics/detail.php?tid=T0430">
+                <div class="access-ranking__item-number access-ranking__item-number--3">
+                  3                </div>
+                <img class="access-ranking__item-image access-ranking__item-image--3 " src="/img_data/TP_3bd37edb4004.png" alt="江東区内のイルミネーションスポット《2026-2027》" />
+                <div class="access-ranking__item-title">
+                  <div class="access-ranking__item-category access-ranking__item-category--topics">
+                    トピックス                  </div>
+                  <h3 class="access-ranking__item-text">江東区内のイルミネーションスポット《･･･</h3>
+                </div>
+              </a>
+                                        <a class="access-ranking__item" href="/special/detail.php?spid=57">
+                <div class="access-ranking__item-number access-ranking__item-number--4">
+                  4                </div>
+                <img class="access-ranking__item-image access-ranking__item-image--4 " src="/img_data/SPI57_2.png" alt="いざ、聖地へ！ロケ地巡礼のススメ【2025-2026】" />
+                <div class="access-ranking__item-title">
+                  <div class="access-ranking__item-category access-ranking__item-category--special">
+                    江東区の魅力                  </div>
+                  <h3 class="access-ranking__item-text">いざ、聖地へ！ロケ地巡礼のススメ【2･･･</h3>
+                </div>
+              </a>
+                                        <a class="access-ranking__item" href="/event/detail.php?eid=2381">
+                <div class="access-ranking__item-number access-ranking__item-number--5">
+                  5                </div>
+                <img class="access-ranking__item-image access-ranking__item-image--5 " src="/img_data/EV_7e2320602274.jpg" alt="江東湾岸まつり 2026" />
+                <div class="access-ranking__item-title">
+                  <div class="access-ranking__item-category access-ranking__item-category--event">
+                    イベント                  </div>
+                  <h3 class="access-ranking__item-text">江東湾岸まつり 2026</h3>
+                </div>
+              </a>
+                                        <a class="access-ranking__item" href="/event/detail.php?eid=2405">
+                <div class="access-ranking__item-number access-ranking__item-number--6">
+                  6                </div>
+                <img class="access-ranking__item-image access-ranking__item-image--6 guard" src="/img_data/EV_8ad7e39b7611.jpg" alt="有明ガーデン新春特別イベント" />
+                <div class="access-ranking__item-title">
+                  <div class="access-ranking__item-category access-ranking__item-category--event">
+                    イベント                  </div>
+                  <h3 class="access-ranking__item-text">有明ガーデン新春特別イベント･･･</h3>
+                </div>
+              </a>
+                      </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- 公式SNS -->
+    <section class="top-SNS">
+      <div class="section-title">
+        <div class="section-title__icon-wrap section-title__icon-wrap--blue">
+          <svg class="section-title__icon section-title__icon--blue" x="0px" y="0px" viewBox="0 0 512 512">
+            <g>
+              <path class="section-title__icon-path section-title__icon-path--blue" d="M256,0C127.869,0,24,101.48,24,226.666c0,65.062,28.102,123.68,73.041,165.018l-0.104-0.014
+		c39.738,36.961,89.172,84.664,196.256,120.33v-61.606C403.635,433,488,339.476,488,226.666C488,101.48,384.129,0,256,0z
+		 M366.285,260.906c-19.356,0-35.045-15.331-35.045-34.24c0-18.911,15.689-34.24,35.045-34.24c19.356,0,35.047,15.329,35.047,34.24
+		C401.332,245.575,385.641,260.906,366.285,260.906z M256,260.906c-19.356,0-35.047-15.331-35.047-34.24
+		c0-18.911,15.691-34.24,35.047-34.24c19.354,0,35.045,15.329,35.045,34.24C291.045,245.575,275.354,260.906,256,260.906z
+		 M180.758,226.666c0,18.909-15.69,34.24-35.045,34.24c-19.355,0-35.045-15.331-35.045-34.24c0-18.911,15.69-34.24,35.045-34.24
+		C165.068,192.426,180.758,207.755,180.758,226.666z"></path>
+            </g>
+          </svg>
+        </div>
+        <h2 class="section-title__text">公式SNS</h2>
+      </div>
+      <a href="sns_policy/index.php" class="top-SNS__button">sns運用ポリシー</a>
+      <div class="top-SNS__list">
+        <a class="top-SNS__list-item top-SNS__list-item--X" href="https://twitter.com/kotokanko" class="top-SNS__item" target="_blank" rel="noopener noreferrer">
+          <img class="top-SNS__list-item-image" src="./images/x-icon.webp" alt="" />
+          <p class="top-SNS__list-item-text top-SNS__list-item-text--X">
+            江東区観光協会<br /><span class="top-SNS__list-item-text--EN">X @kotokanko</span>
+          </p>
+        </a>
+        <a class="top-SNS__list-item top-SNS__list-item--instagram" href="https://www.instagram.com/koto_tourism/" class="top-SNS__item" target="_blank" rel="noopener noreferrer">
+          <img class="top-SNS__list-item-image" src="./images/instagram-icon.webp" alt="" />
+          <p class="top-SNS__list-item-text top-SNS__list-item-text--instagram">
+            江東区観光協会<br /><span class="top-SNS__list-item-text--EN">Instagram @koto_tourism</span>
+          </p>
+        </a>
+        <a class="top-SNS__list-item top-SNS__list-item--facebook" href="https://www.facebook.com/tokyo.kotokanko" class="top-SNS__item" target="_blank" rel="noopener noreferrer">
+          <img class="top-SNS__list-item-image" src="./images/facebook-icon.webp" alt="" />
+          <p class="top-SNS__list-item-text top-SNS__list-item-text--facebook">
+            江東区観光協会<br /><span class="top-SNS__list-item-text--EN">Facebook</span>
+          </p>
+        </a>
+      </div>
+      <div class="top-SNS__insta">
+        <h3 class="top-SNS__insta-title">Instagram</h3>
+        <div class="top-SNS__insta-list">
+          
+        <a class="top-SNS__insta-list-item" href="https://www.instagram.com/reel/DhPlSxFBge6/" target="_blank" rel="noopener noreferrer">
+                <img class="top-SNS__insta-list-item-image" src="https://scontent-nrt1-3.cdninstagram.com/v/t51.82787-15/958685604_18121403882237844_9071152943024869216_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=9m12TiLTwbwQ7kNvwFb6wax&_nc_oc=AdqicoeU46eEBB1uu_Ad8F5525dTloeKbmglx0gmAT5jV9BBVGulcQkzK7CvV-nPn38&_nc_zt=23&_nc_ht=scontent-nrt1-3.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yY7Q5hybBeyix_CDp3NKhQ&_nc_tpa=Q5bMBQKq3feUYj3mGoa8Y2fuNqzmjCtXnz4KuCWeZ5vH-K9o-6Al8qFkx6AZnVssYov3o9sh69g1vcb4&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXNLfv9ItOoMkruxrlwWg1_k5KLtJhToi0L1Fbt7WYDqg&oe=6B322BF0" alt="" load="lazy" />
+    </a>
+        <a class="top-SNS__insta-list-item" href="https://www.instagram.com/p/DhM9IIChK6I/" target="_blank" rel="noopener noreferrer">
+                <img class="top-SNS__insta-list-item-image" src="https://scontent-nrt1-2.cdninstagram.com/v/t51.82787-15/962123128_18121327169237844_1999273094536022245_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=uW4kSGSyu70Q7kNvwGUvyuv&_nc_oc=AdrV4S3MVPUQVX24lNHdzH9Gaq_dj6NvBMFceralCcI5Z1EJ2Tw6GABCU4cSVvh6Fqk&_nc_zt=23&_nc_ht=scontent-nrt1-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yY7Q5hybBeyix_CDp3NKhQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQV3D2AQE2VSR2zG4a7rDp0P_2E4asNHhoCuTgeMeeW5Yw&oe=6B323626" alt="" load="lazy" />
+    </a>
+        <a class="top-SNS__insta-list-item" href="https://www.instagram.com/reel/DhHvWFnhuvd/" target="_blank" rel="noopener noreferrer">
+                <img class="top-SNS__insta-list-item-image" src="https://scontent-nrt1-1.cdninstagram.com/v/t51.82787-15/966320050_18121167329237844_2223864213958291686_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=mKxTB5PXmxEQ7kNvwFy3SQ7&_nc_oc=AdoCVtROd7wVOWfLTvpl_3AHvYcX8ZY0uYTaTWW6agJaefelMS9SwYnTcZvxqVP7zwc&_nc_zt=23&_nc_ht=scontent-nrt1-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yY7Q5hybBeyix_CDp3NKhQ&_nc_tpa=Q5bMBQIE6kCSoFTIVInNsi6z81NuLYxqOQK7zz8c27VKFeIx1aWMfSB5TsKbHmoElFnqHKKyI_o03Aat&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWhMJZY5JUN31apluXV8mExbXhX0g_W1dt-72JCDPtylQ&oe=6B324172" alt="" load="lazy" />
+    </a>
+        <a class="top-SNS__insta-list-item" href="https://www.instagram.com/p/DhAOc7OmNX0/" target="_blank" rel="noopener noreferrer">
+                <img class="top-SNS__insta-list-item-image" src="https://scontent-nrt1-3.cdninstagram.com/v/t51.82787-15/950728978_18120938075237844_5782334205106498084_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0hHWagBanmMQ7kNvwEfUzT0&_nc_oc=AdohJTqmi82Ehbb5Lj5f-seAU0UDNm6RKkRRNv4PBmAX3cLr1ICW0RTgmvaIiOCvNdg&_nc_zt=23&_nc_ht=scontent-nrt1-3.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yY7Q5hybBeyix_CDp3NKhQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVtYXuTLhcJt3AP74EVLqLmyM2BUQC73i5rOHQS4_0kxg&oe=6B32277D" alt="" load="lazy" />
+    </a>
+        <a class="top-SNS__insta-list-item" href="https://www.instagram.com/p/DgzTFaWGLVS/" target="_blank" rel="noopener noreferrer">
+                <img class="top-SNS__insta-list-item-image" src="https://scontent-nrt6-1.cdninstagram.com/v/t51.82787-15/958335582_18120512882237844_5186041797126882642_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=loQUAyqzkiAQ7kNvwEg3N--&_nc_oc=AdrsIsEJw6EVI3k_TV43sK8Qp-wMwfB9CcTDgw70NJVdcoq6YPINrZJ84RwidmPYQP8&_nc_zt=23&_nc_ht=scontent-nrt6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yY7Q5hybBeyix_CDp3NKhQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQV2fTPv351tcI3lL509V0Hk-8aILTPFN3YFZaP_gh1cPg&oe=6B322C4B" alt="" load="lazy" />
+    </a>
+        <a class="top-SNS__insta-list-item" href="https://www.instagram.com/p/DguIdlCmDSE/" target="_blank" rel="noopener noreferrer">
+                <img class="top-SNS__insta-list-item-image" src="https://scontent-nrt1-3.cdninstagram.com/v/t51.82787-15/952361646_18120334910237844_7943624938597247880_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8yu3BHlm_x0Q7kNvwFJm2ib&_nc_oc=AdoI_4rMSwmNr4YsyZ5BIDTjr6w1QDtfn0FgrOPCb1VWnsMGmgu8USzEL6r5KCyI1bw&_nc_zt=23&_nc_ht=scontent-nrt1-3.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yY7Q5hybBeyix_CDp3NKhQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUOuw1L0j2Q7hsuB-lKkWa2IMyxPH22VaDMRyYFK6aWYg&oe=6B324AFC" alt="" load="lazy" />
+    </a>
+        <a class="top-SNS__insta-list-item" href="https://www.instagram.com/p/DgrxWaCz94d/" target="_blank" rel="noopener noreferrer">
+                <img class="top-SNS__insta-list-item-image" src="https://scontent-nrt1-3.cdninstagram.com/v/t51.82787-15/948125860_18120260555237844_3236878427179095272_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1F1JCltbGfMQ7kNvwFkMjbK&_nc_oc=AdqAHKe5bONAqSsZTzTuxgOwGKoRil3FthLdq1uslIt8to-vK0IGpi6EcnKOqrYn8vw&_nc_zt=23&_nc_ht=scontent-nrt1-3.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yY7Q5hybBeyix_CDp3NKhQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQXmPH2_Q4bSZ7cXso-GnYtINNwVx3cxF0uxG3RcWvYnBQ&oe=6B325709" alt="" load="lazy" />
+    </a>
+        <a class="top-SNS__insta-list-item" href="https://www.instagram.com/p/DgjQ1XPmFZR/" target="_blank" rel="noopener noreferrer">
+                <img class="top-SNS__insta-list-item-image" src="https://scontent-nrt1-1.cdninstagram.com/v/t51.82787-15/941868755_18119974490237844_2838658544302029351_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=u85yeiGM7RgQ7kNvwE1VoU5&_nc_oc=AdrlFI7e_-URiTcymBEX7A_HEYIVzIFywx_n8kWLf2abPNi15blupNzyVVqOPuX6TtI&_nc_zt=23&_nc_ht=scontent-nrt1-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yY7Q5hybBeyix_CDp3NKhQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVzfN3alRLHBvIl6eeyUMdybyppBcxS5WF02Jxdxa2kTw&oe=6B323930" alt="" load="lazy" />
+    </a>
+        <a class="top-SNS__insta-list-item" href="https://www.instagram.com/p/DgZteJBPxnT/" target="_blank" rel="noopener noreferrer">
+                <img class="top-SNS__insta-list-item-image" src="https://scontent-nrt6-1.cdninstagram.com/v/t51.82787-15/938149140_18119675627237844_3605058951641516000_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GnQVL44LaGIQ7kNvwFyt8q9&_nc_oc=AdoWd3WwIX0rN2I1MrxCjJldmq6pAwkk4e5xw4E9VSZuaRyloplodY-3JazloldwX8Y&_nc_zt=23&_nc_ht=scontent-nrt6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yY7Q5hybBeyix_CDp3NKhQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWMGHvmuj2YHp9xCSFs9mhE_2A5l07TCeOaMZNwudxIMw&oe=6B3247EC" alt="" load="lazy" />
+    </a>
+        <a class="top-SNS__insta-list-item" href="https://www.instagram.com/p/DgPMZxFMvok/" target="_blank" rel="noopener noreferrer">
+                <img class="top-SNS__insta-list-item-image" src="https://scontent-nrt6-1.cdninstagram.com/v/t51.82787-15/931316701_18119317577237844_523301490919061197_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Vo_NYlGEKdoQ7kNvwEL3mVe&_nc_oc=AdpsLoMBJPaBbwTkCl_sBRrWighyF9lNotHh2uFnC5DXYJAmtNC-iFqQjSIeZVSh5B0&_nc_zt=23&_nc_ht=scontent-nrt6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yY7Q5hybBeyix_CDp3NKhQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQUNlSguF4zeeW64pTSs4aRh3Z3aIVwXn5OOh0WRksljGg&oe=6B322F50" alt="" load="lazy" />
+    </a>
+        <a class="top-SNS__insta-list-item" href="https://www.instagram.com/p/DgHi8BwEyNX/" target="_blank" rel="noopener noreferrer">
+                <img class="top-SNS__insta-list-item-image" src="https://scontent-nrt1-3.cdninstagram.com/v/t51.82787-15/927711716_18119056250237844_1615208347722124518_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_O71LH7lXlIQ7kNvwGoXj52&_nc_oc=AdpPNMkvYqfj61WV_maHTm5QxY9fDG_hgbRegYowK_GlnOmT6pX6NOf4yKr4oECYtCo&_nc_zt=23&_nc_ht=scontent-nrt1-3.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yY7Q5hybBeyix_CDp3NKhQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVFtNWV4_LTrXrH6mJ865QOY3TRzUw-Y2CZ5lHOi81IHg&oe=6B3232E4" alt="" load="lazy" />
+    </a>
+        <a class="top-SNS__insta-list-item" href="https://www.instagram.com/p/Df1vp-lmCLT/" target="_blank" rel="noopener noreferrer">
+                <img class="top-SNS__insta-list-item-image" src="https://scontent-nrt1-2.cdninstagram.com/v/t51.82787-15/907875268_18118449920237844_4380177263674879882_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vEf9VBW6uGIQ7kNvwGKKm7O&_nc_oc=AdoNYjHvxq8Dc2MqpQGTGZ90y_qup8F_yRylCMx3ECOtyZNG3qYID87ntUX5k4HUnyk&_nc_zt=23&_nc_ht=scontent-nrt1-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yY7Q5hybBeyix_CDp3NKhQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXXGaGZtpM6dfkmFP6YkWWEQ7JDBoOJhLC65_C4ljrbug&oe=6B322873" alt="" load="lazy" />
+    </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="top-link">
+      <div class="section-title">
+        <div class="section-title__icon-wrap section-title__icon-wrap--pink">
+          <svg class="section-title__icon section-title__icon--pink" x="0px" y="0px" viewBox="0 0 512 512">
+            <g>
+              <path class="section-title__icon-path section-title__icon-path--pink" d="M509.445,113.129c-2.547-13.219-7.047-26.141-13.453-38.359c-6.391-12.203-14.75-23.641-24.938-33.828
+		c-13.563-13.578-29.406-23.875-46.265-30.719c-25.297-10.219-52.828-12.781-79.266-7.656c-13.219,2.563-26.156,7-38.359,13.422
+		c-12.172,6.422-23.641,14.75-33.828,24.953l-66.25,66.25c-13.375,13.344-13.375,35.047,0,48.391s35.031,13.344,48.391,0
+		l66.25-66.281c7.031-7,15.016-12.172,23.594-15.672c12.844-5.203,27.031-6.531,40.547-3.906c6.75,1.313,13.328,3.594,19.531,6.844
+		c6.188,3.25,12,7.469,17.281,12.734c7.031,7.078,12.187,15.047,15.687,23.609c5.203,12.844,6.531,27.047,3.906,40.547
+		c-1.313,6.766-3.594,13.344-6.828,19.516c-3.281,6.219-7.484,12.031-12.765,17.313l-66.25,66.234
+		c-13.359,13.359-13.359,35.047,0,48.391s35.016,13.344,48.375,0l66.25-66.265c13.594-13.563,23.875-29.406,30.703-46.266
+		C512.008,167.083,514.555,139.551,509.445,113.129z"></path>
+              <path class="section-title__icon-path section-title__icon-path--pink" d="M256.54,356.426l-66.266,66.266c-7.047,7.016-15.031,12.188-23.594,15.672
+		c-12.844,5.219-27.047,6.547-40.547,3.938c-6.766-1.328-13.328-3.625-19.531-6.859c-6.188-3.266-12-7.5-17.281-12.75
+		c-7.031-7.063-12.203-15.031-15.688-23.609c-5.203-12.828-6.531-27.031-3.922-40.563c1.313-6.75,3.609-13.328,6.844-19.516
+		c3.281-6.188,7.484-12,12.766-17.297l66.266-66.25c13.344-13.344,13.344-35.016,0-48.359c-13.375-13.359-35.031-13.359-48.391,0
+		l-66.25,66.234c-13.594,13.594-23.875,29.406-30.719,46.297c-10.234,25.266-12.781,52.844-7.672,79.219
+		c2.547,13.219,7.031,26.156,13.453,38.359c6.406,12.203,14.75,23.672,24.938,33.844c13.594,13.578,29.406,23.891,46.266,30.688
+		c25.281,10.266,52.844,12.813,79.25,7.703c13.234-2.563,26.156-7.047,38.344-13.453c12.203-6.391,23.672-14.75,33.859-24.938
+		l66.25-66.266c13.344-13.344,13.344-35.016,0-48.359C291.54,343.066,269.883,343.066,256.54,356.426z"></path>
+              <path class="section-title__icon-path section-title__icon-path--pink" d="M342.43,169.567c-13.344-13.344-35.016-13.344-48.375,0l-124.516,124.5c-13.344,13.359-13.344,35.016,0,48.359
+		c13.375,13.375,35.047,13.375,48.391,0l124.5-124.5C355.805,204.567,355.805,182.926,342.43,169.567z"></path>
+            </g>
+          </svg>
+        </div>
+        <h2 class="section-title__text">Link</h2>
+      </div>
+      <div class="top-link__inner">
+        <div class="top-link__list">
+          <a class="top-link__list-item" href="http://www.city.koto.lg.jp/" target="_blank" rel="noopener noreferrer">
+            <img class="top-link__list-image" src="/img/link_bnr/koto.png" alt="江東区" />
+          </a>
+          <a class="top-link__list-item" href="http://kotomise.jp/" target="_blank" rel="noopener noreferrer">
+            <img class="top-link__list-image" src="/img/link_bnr/kotomise_banner.png" alt="ことみせ" />
+          </a>
+          <a class="top-link__list-item" href="https://www.guidoor.jp/cities/5116" target="_blank" rel="noopener noreferrer">
+            <img class="top-link__list-image" src="/img/link_bnr/Guidoor_banner.jpg" alt="guidoor" />
+          </a>
+          <a class="top-link__list-item" href="https://www.tokyo-odaiba.net/" target="_blank" rel="noopener noreferrer">
+            <img class="top-link__list-image" src="/img/link_bnr/bnr-odaibanet.jpg" alt="東京お台場.net" />
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- 広告 -->
+                    <section class="top-koukoku">
+          <h2 class="top-koukoku__title">広告</h2>
+          <div class="top-koukoku__inner">
+                          <a href="https://toyosu-kyousei.jp/" target="_blank" rel="noopener noreferrer">
+                <img class="top-koukoku__image" src="/images/advertise-banner--sensity-orthodontics.jpg" alt="センシティ矯正歯科">
+              </a>
+                        <a href="/banner_info/">
+              <img class="top-koukoku__image" src="/img/bnr/bnr.png" alt="広告のご案内">
+            </a>
+          </div>
+        </section>  </main>
+  <!-- フッター -->
+  <footer class="footer">
+	<div class="footer__inner">
+		<div class="footer__content footer__img">
+			<a href="./">
+				<img class="footer__logo" src="/img/logo.png" alt="ロゴ" />
+			</a>
+			<div class="footer__container">
+				<div class="footer__box">
+					<p class="footer__box-text">一般社団法人&nbsp;江東区観光協会</p>
+					<p class="footer__box-text">
+						〒135-0034&nbsp;東京都江東区永代2-31-1&nbsp;いちご永代ビル2階
+					</p>
+					<p class="footer__box-text">TEL:&nbsp;03-6458-7400</p>
+					<p class="footer__box-text">MAIL:&nbsp;info@koto-kanko.jp</p>
+				</div>
+				<div class="footer__flex">
+					<div class="footer__flex-nav1">
+						<ul class="footer__nav">
+							<li class="footer__nav-list">
+								<a href="/association/">当協会について</a>
+							</li>
+							<li class="footer__nav-list">
+								<a href="/association/memberlist/">会員一覧</a>
+							</li>
+							<li class="footer__nav-list">
+								<a href="/sitemap/">サイトマップ</a>
+							</li>
+						</ul>
+					</div>
+					<div class="footer__flex-nav2">
+						<ul class="footer__nav">
+							<li class="footer__nav-list">
+								<a href="/about/">このサイトについて</a>
+							</li>
+							<li class="footer__nav-list">
+								<a href="/policy/">プライバシーポリシー</a>
+							</li>
+							<li class="footer__nav-list">
+								<a href="/contact/">お問い合わせ</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<p class="footer__copyright">&copy;&nbsp;一般社団法人江東区観光協会.</p>
+</footer>
+  <script src="./js/navMenu.js"></script>
+  <script src="./js/mainVisualNav.js"></script>
+  <script src="/js/swiper/swiper-bundle.min.js"></script>
+  <script src="./js/topSwiper.js"></script>
+</body>
+
+</html>

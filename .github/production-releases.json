@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-23-r1451",
+  "current_public_release": "release/2026-12-24-r1465",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -824,7 +824,16 @@
       "workflow_run_id": 51291653198,
       "public_version": "1.91",
       "note": "利用者の2026-12-23「本番リリース OK」による本番v1.91（PR #199）。長期開催のイベントを開催期間で表示（カードの日付を期間に置き換え、日付の真下に「長期開催」の印。コピペ文・Canvaの日付欄も期間）。イベントデータの変更なし。data-production e4af9a910ffe2f9f4aa7dbd9aa5db78a0f5456fc。"
+    },
+    {
+      "release_id": "release/2026-12-24-r1465",
+      "branch": "release/2026-12-24-r1465",
+      "commit_sha": "639c84bedc5488daba9349ebcd040b9a8ad27cd2",
+      "deployed_at": "2026-12-24T07:50:00Z",
+      "workflow_run_id": 51536707477,
+      "public_version": "1.92",
+      "note": "利用者の2026-12-08の承認（見送り一覧は本番OK待ちなし）による本番v1.92（PR #200）。見送り一覧に、申込受付が終わって取り下げた4件を追記のみ。data-production c59db0a79379aea9d7382b10058c12e562b99737。"
     }
   ],
-  "current_public_version": "1.91"
+  "current_public_version": "1.92"
 }

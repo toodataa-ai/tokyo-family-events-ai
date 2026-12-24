@@ -2,12 +2,12 @@
   "schema_version": 1,
   "purpose": "Intentional differences between main (staging control plane) and production (released app). Unknown differences must never be described as already approved.",
   "audited_at_jst": "2026-11-15T13:28:31.213344+09:00",
-  "baseline_app_release": "release/2026-12-23-r1451",
-  "baseline_production_commit": "8c157ca2c90d93ad27f96657fc77ef51e9ea7353",
+  "baseline_app_release": "release/2026-12-24-r1465",
+  "baseline_production_commit": "639c84bedc5488daba9349ebcd040b9a8ad27cd2",
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1638,
+  "expected_total_differences_after_governance": 1637,
   "allowed_differences": [
     {
       "path": "research/2026-11-20-thin-wards/pages/l70_artfestevents.html",
@@ -17506,14 +17506,6 @@
       "kind": "staging_only",
       "category": "closed_registration_removal_20261224",
       "reason": "2026-12-24 申込受付が終わった4件の取り下げ（利用者の常設指定2026-12-05と、海の森学校は12-24のチャットの報告）：取り下げツール・検証・公式ページの保存・削除承認台帳・公開ゲートの操作名。",
-      "disposition": "intentional_staging_only",
-      "requires_user_approval_to_release": true
-    },
-    {
-      "path": "site/curation/omitted_records.json",
-      "kind": "different",
-      "category": "closed_registration_removal_20261224",
-      "reason": "2026-12-24 取り下げた4件（申込受付終了）を見送り一覧に追記。利用者指定（2026-12-08）により本番OK待ちなしで本番へ反映する。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     }

@@ -5,12 +5,14 @@
   "migration_incomplete": false,
   "summary": {
     "candidate_total": 91,
-    "published": 91,
-    "excluded": 0,
+    "published": 90,
+    "excluded": 1,
     "duplicate": 0,
     "hard_excluded": 0,
-    "soft_excluded": 0,
-    "reason_counts": {}
+    "soft_excluded": 1,
+    "reason_counts": {
+      "reservation_unavailable": 1
+    }
   },
   "decisions": [
     {
@@ -1304,12 +1306,12 @@
       "candidate_id": "verified-20270116-meguro-hanatomidori-yacho",
       "name": "花とみどりの学習館「目黒川の野鳥について知ろう！」",
       "ward": "目黒区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "B",
-        "overall": "B",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "小学生親子で野鳥について学べる。花とみどりの学習館「目黒川の野鳥について知ろう！」（1/16）",
+        "reason": "公式ページの申込期間（12月1日から12月17日まで、抽選）を過ぎたため取り下げた。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -1336,8 +1338,8 @@
             "reason": "費用の記載がない"
           },
           "reservation": {
-            "grade": "C",
-            "reason": "抽選・12/17締切"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-12-24確認）。"
           },
           "family_value": {
             "grade": "B",
@@ -1403,24 +1405,24 @@
         "child_activity_confirmed"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "reservation_unavailable"
       ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "family_value_high"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "小学生親子で野鳥について学べる。花とみどりの学習館「目黒川の野鳥について知ろう！」（1/16）"
+        "公式ページの申込期間（12月1日から12月17日まで、抽選）を過ぎたため取り下げた。"
       ],
       "evidence": [
         {
           "url": "https://www.city.meguro.tokyo.jp/douro/event/meguroyatyou.html",
-          "basis": "2026-12-11 official individual event page (HTTP200); 23 ward completeness not asserted"
+          "kind": "official_event_page",
+          "checked_at": "2026-12-24"
         }
       ],
-      "override_reason": "",
       "discovery_sources": [
         {
           "channel": "ai_cross",

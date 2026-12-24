@@ -5,14 +5,14 @@
   "migration_incomplete": false,
   "summary": {
     "candidate_total": 242,
-    "published": 240,
-    "excluded": 2,
+    "published": 238,
+    "excluded": 4,
     "duplicate": 0,
     "hard_excluded": 1,
-    "soft_excluded": 1,
+    "soft_excluded": 3,
     "reason_counts": {
       "no_official_basis": 1,
-      "reservation_unavailable": 1
+      "reservation_unavailable": 3
     }
   },
   "decisions": [
@@ -10206,12 +10206,12 @@
       "candidate_id": "verified-20261227-uminomori-gakko-newyear-wreath",
       "name": "海の森学校 お正月リース作り（海の森公園）",
       "ward": "江東区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "B",
-        "overall": "B",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "家族で参加する自然素材のリース作り。海の森学校 お正月リース作り（海の森公園）（12/27）",
+        "reason": "公式ページの申込み方法の欄が「定員に達したため申込を締め切りました」となったため取り下げた。",
         "axes": {
           "child_target": {
             "grade": "B",
@@ -10238,8 +10238,8 @@
             "reason": "500円の材料費"
           },
           "reservation": {
-            "grade": "C",
-            "reason": "事前予約が必要"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-12-24確認）。"
           },
           "family_value": {
             "grade": "A",
@@ -10303,24 +10303,24 @@
         "child_activity_confirmed"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "reservation_unavailable"
       ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "family_value_high"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "家族で参加する自然素材のリース作り。海の森学校 お正月リース作り（海の森公園）（12/27）"
+        "公式ページの申込み方法の欄が「定員に達したため申込を締め切りました」となったため取り下げた。"
       ],
       "evidence": [
         {
           "url": "https://uminomoripark.com/event/%e6%b5%b7%e3%81%ae%e6%a3%ae%e5%ad%a6%e6%a0%a1%ef%bc%8812%e6%9c%8827%e6%97%a5%ef%bc%89",
-          "basis": "2026-12-09 official individual event page (HTTP200); 23 ward completeness not asserted"
+          "kind": "official_event_page",
+          "checked_at": "2026-12-24"
         }
       ],
-      "override_reason": "",
       "discovery_sources": [
         {
           "channel": "ai_cross",
@@ -11580,12 +11580,12 @@
       "candidate_id": "verified-20261226-koganei-tamakagi-nitrogen-experiment-1226",
       "name": "親子で楽しむ 多摩科技実験教室「液体窒素の実験」（都立多摩科学技術高校）",
       "ward": "小金井市",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "A",
-        "overall": "A",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "小学1〜3年生と保護者が液体窒素の実験を体験する。親子で楽しむ 多摩科技実験教室「液体窒素の実験」（都立多摩科学技術高校）（12/26）",
+        "reason": "公式ページの申込締切（12/20）を過ぎ、抽選結果も12/21に通知済みのため取り下げた。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -11612,8 +11612,8 @@
             "reason": "参加無料"
           },
           "reservation": {
-            "grade": "C",
-            "reason": "応募多数の場合は抽選・申込締切12月20日"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-12-24確認）。"
           },
           "family_value": {
             "grade": "A",
@@ -11685,24 +11685,24 @@
         "child_activity_confirmed"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "reservation_unavailable"
       ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "family_value_high"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "小学1〜3年生と保護者が液体窒素の実験を体験する。親子で楽しむ 多摩科技実験教室「液体窒素の実験」（都立多摩科学技術高校）（12/26）"
+        "公式ページの申込締切（12/20）を過ぎ、抽選結果も12/21に通知済みのため取り下げた。"
       ],
       "evidence": [
         {
           "url": "https://kodomo-smile.metro.tokyo.lg.jp/events/4321",
-          "basis": "2026-12-12 official individual event page (HTTP200); 23 ward completeness not asserted"
+          "kind": "official_event_page",
+          "checked_at": "2026-12-24"
         }
       ],
-      "override_reason": "",
       "discovery_sources": [
         {
           "channel": "ai_cross",

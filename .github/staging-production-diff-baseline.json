@@ -7,7 +7,7 @@
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1622,
+  "expected_total_differences_after_governance": 1631,
   "allowed_differences": [
     {
       "path": "research/2026-11-20-thin-wards/pages/l70_artfestevents.html",
@@ -17386,6 +17386,78 @@
       "kind": "staging_only",
       "category": "commercial_facility_sources_20261223",
       "reason": "2026-12-24 毎日更新の事前確認（練馬月別・観光協会・アイテラス・商業施設の一覧）の読み取り専用取得（第262回）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "site/application-status.js",
+      "kind": "staging_only",
+      "category": "application_status_20261224",
+      "reason": "2026-12-24 利用者の依頼：事前申込制と申込の締切を、サイトを見る段階・コピー文・Canvaの引き継ぎ文で分かるようにする（ステージングのみ、本番OK待ち）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tests/application_status.test.mjs",
+      "kind": "staging_only",
+      "category": "application_status_20261224",
+      "reason": "2026-12-24 利用者の依頼：事前申込制と申込の締切を、サイトを見る段階・コピー文・Canvaの引き継ぎ文で分かるようにする（ステージングのみ、本番OK待ち）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "site/canva-draft-contract.js",
+      "kind": "different",
+      "category": "application_status_20261224",
+      "reason": "2026-12-24 利用者の依頼：事前申込制と申込の締切を、サイトを見る段階・コピー文・Canvaの引き継ぎ文で分かるようにする（ステージングのみ、本番OK待ち）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "site/canva.html",
+      "kind": "different",
+      "category": "application_status_20261224",
+      "reason": "2026-12-24 利用者の依頼：事前申込制と申込の締切を、サイトを見る段階・コピー文・Canvaの引き継ぎ文で分かるようにする（ステージングのみ、本番OK待ち）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "site/copy-contract.js",
+      "kind": "different",
+      "category": "application_status_20261224",
+      "reason": "2026-12-24 利用者の依頼：事前申込制と申込の締切を、サイトを見る段階・コピー文・Canvaの引き継ぎ文で分かるようにする（ステージングのみ、本番OK待ち）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "site/copy.html",
+      "kind": "different",
+      "category": "application_status_20261224",
+      "reason": "2026-12-24 利用者の依頼：事前申込制と申込の締切を、サイトを見る段階・コピー文・Canvaの引き継ぎ文で分かるようにする（ステージングのみ、本番OK待ち）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "site/search.html",
+      "kind": "different",
+      "category": "application_status_20261224",
+      "reason": "2026-12-24 利用者の依頼：事前申込制と申込の締切を、サイトを見る段階・コピー文・Canvaの引き継ぎ文で分かるようにする（ステージングのみ、本番OK待ち）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "site/styles.css",
+      "kind": "different",
+      "category": "application_status_20261224",
+      "reason": "2026-12-24 利用者の依頼：事前申込制と申込の締切を、サイトを見る段階・コピー文・Canvaの引き継ぎ文で分かるようにする（ステージングのみ、本番OK待ち）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tests/copy_contract.test.mjs",
+      "kind": "different",
+      "category": "application_status_20261224",
+      "reason": "2026-12-24 利用者の依頼：事前申込制と申込の締切を、サイトを見る段階・コピー文・Canvaの引き継ぎ文で分かるようにする（ステージングのみ、本番OK待ち）。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     }

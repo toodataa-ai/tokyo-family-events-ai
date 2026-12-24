@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Canva投稿ドラフト｜東京子連れイベントAI収集</title>
-<link rel="stylesheet" href="styles.css?v=20261017-fixed-source-directory">
+<link rel="stylesheet" href="styles.css?v=20261224-application">
 <link rel="stylesheet" href="canva-draft.css?v=20261219-page-grid">
 </head>
 <body class="canva-draft-page">
@@ -67,7 +67,8 @@
 </main>
 <script type="module">
 import {loadManifest,loadWeekend,mergeEventsAcrossWeeks,escapeHtml} from './app.js?v=20261021-arts-venue-chain';
-import {CANVA_FORMAT,canvaPageCount,readCanvaSelection,saveCanvaSelection,moveCanvaSelection,selectedEvents,buildCanvaDraft,buildCanvaPrompt,draftAsCsv} from './canva-draft-contract.js?v=20261025-direct-sort-v1';
+import {CANVA_FORMAT,canvaPageCount,readCanvaSelection,saveCanvaSelection,moveCanvaSelection,selectedEvents,buildCanvaDraft,buildCanvaPrompt,draftAsCsv} from './canva-draft-contract.js?v=20261224-application';
+import {applicationStatus} from './application-status.js?v=20261224';
 import {createFluidCanvaSorter} from './canva-fluid-sort.js?v=20261128-tap-move';
 import {createPageGridSorter} from './canva-page-grid-sort.js?v=20261219-page-grid';
 import {groupFestivalDisplayEvents} from './festival-display-grouping.js?v=20261027-fest-parent';
@@ -135,6 +136,10 @@ function render(){
   if(found.length&&!$('canvaCoverDate').value.trim())warnings.push('表紙の日付が未入力です。完成版の日付を流用しません。コピーした指示は日付確認を求めます。');
   const unverified=found.filter(e=>e.verification?.status!=='verified');
   if(unverified.length)warnings.push('公式確認完了ではないイベントが'+unverified.length+'件含まれます。公開前に必ず公式情報をご確認ください。');
+  const passed=found.filter(e=>applicationStatus(e).deadlinePassed);
+  if(passed.length)warnings.push('申込の締切を過ぎたイベントが'+passed.length+'件あります（'+passed.map(e=>e.name).join('、')+'）。使う前に公式ページをご確認ください。');
+  const needApply=found.filter(e=>applicationStatus(e).required&&!applicationStatus(e).deadlinePassed);
+  if(needApply.length)warnings.push('事前申込制のイベントが'+needApply.length+'件あります。定員に達して締め切られていることがあるので、Canvaで作業する前に公式ページで受付中かをご確認ください。');
   if(found.some(e=>e.image))warnings.push('公式イベント画像・公式ページ内の共通画像・当年チラシを順に確認し、非公開Canvaドラフトに出典付きで配置する候補にします。出典表記だけではSNS公開の許諾になりません。');
   $('canvaWarnings').innerHTML=warnings.map(w=>`<p>※ ${escapeHtml(w)}</p>`).join('');
   ['copyCanvaPrompt','downloadCanvaCsv','downloadCanvaJson','copyCanvaLink'].forEach(id=>$(id).disabled=!found.length);
@@ -146,7 +151,7 @@ function renderGrid(found){
     const thumb=ev.image?`<img class="cpg-thumb" src="${escapeHtml(ev.image)}" alt="" loading="lazy" draggable="false" onerror="this.remove()">`:'';
     return `<div class="cpg-card" data-id="${escapeHtml(ev.id)}" tabindex="0" role="listitem" aria-label="${i+1}番：${escapeHtml(ev.name)}（長押しで移動、矢印キーでも移動）">
       <b class="cpg-title">${escapeHtml(ev.name)}</b>
-      <div class="cpg-body">${thumb}<small>${escapeHtml(ev.ward||'')}${ev.venue?'<br>'+escapeHtml(ev.venue):''}</small></div>
+      <div class="cpg-body">${thumb}<small>${escapeHtml(ev.ward||'')}${ev.venue?'<br>'+escapeHtml(ev.venue):''}${(()=>{const a=applicationStatus(ev);return a.required?`<br><b class="cpg-apply${a.deadlinePassed?' is-passed':''}">${escapeHtml(a.deadlinePassed?'申込締切済み':a.badge+(a.deadline?'・'+a.deadlineLabel:''))}</b>`:'';})()}</small></div>
       <button type="button" class="cpg-remove" data-remove="1" aria-label="${escapeHtml(ev.name)}を除外">×</button></div>`;
   };
   let html=`<div class="cpg-tile"><div class="cpg-page cpg-cover"><span>${escapeHtml(title)}</span><small>${escapeHtml(date||'日付は下で入力')}</small></div><div class="cpg-label">1<small>表紙</small></div></div>`;

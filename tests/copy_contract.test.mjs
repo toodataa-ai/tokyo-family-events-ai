@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import {COPY_CONTRACT_VERSION,COPY_FIELD_KEYS,copyValues,copyFieldList,copyAllText} from '../site/copy-contract.js';
 
-assert.equal(COPY_CONTRACT_VERSION,'1.0');
+assert.equal(COPY_CONTRACT_VERSION,'1.1');
 assert.deepEqual(COPY_FIELD_KEYS,[
-  'title','venue','datetime','price','description','official','source','image'
+  'title','venue','datetime','price','application','description','official','source','image'
 ]);
 
 const full = {
@@ -14,7 +14,7 @@ const full = {
 
 assert.deepEqual(copyFieldList(full).map(x=>x.key),COPY_FIELD_KEYS);
 assert.equal(copyAllText(full),[
-  'テストイベント','中野サンプル会場','10/10〜10/11　10:00〜16:00','無料','説明本文',
+  'テストイベント','中野サンプル会場','10/10〜10/11　10:00〜16:00','無料','申込方法は公式サイトでご確認ください','説明本文',
   'https://example.com/official','https://example.com/source','https://example.com/image.jpg'
 ].join('\n'));
 
@@ -25,10 +25,12 @@ assert.equal(fv.venue,'杉並区');
 assert.equal(fv.datetime,'10/10');
 assert.equal(fv.price,'（料金情報は公式サイトでご確認ください）');
 assert.equal(fv.official,'https://example.com/e');
+assert.equal(fv.application,'申込方法は公式サイトでご確認ください');
+assert.equal(copyValues({reservation:{required:true,note:'公式フォームで12月7日まで申込。'},date_start:'2026-12-19'}).application.includes('事前申込制'),true);
 assert.equal(fv.source,'');
 assert.equal(fv.image,'');
 assert.deepEqual(copyFieldList(fallback).map(x=>x.key),[
-  'title','venue','datetime','price','description','official','source'
+  'title','venue','datetime','price','application','description','official','source'
 ]);
 
-console.log('copy contract v1: OK');
+console.log('copy contract v1.1: OK');

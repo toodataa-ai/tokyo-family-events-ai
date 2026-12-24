@@ -1,4 +1,5 @@
 import {outputPeriod} from './long-run-period.js';
+import {applicationStatus,applicationText} from './application-status.js';
 // Canva handoff contract. Read-only with respect to published event data.
 // No Canva credentials, tokens, or private information belong in this module.
 export const CANVA_FORMAT=Object.freeze({
@@ -78,6 +79,8 @@ export function eventDraftRow(ev){
     id:safeText(ev?.id),title:safeText(ev?.name),ward:safeText(ev?.ward),
     period:safeText(outputPeriod(ev)),time:safeText(ev?.time),
     venue:safeText(ev?.venue),price:safeText(ev?.price),
+    application:safeText(applicationText(ev)),application_required:applicationStatus(ev).required,
+    application_deadline:applicationStatus(ev).deadline,application_deadline_passed:applicationStatus(ev).deadlinePassed,
     description:safeText(ev?.description),official_url:safeUrl(ev?.official_url||ev?.url),
     image_reference_url:safeUrl(ev?.image),
     verification_status:verification,verification_source:safeUrl(ev?.verification?.source),
@@ -142,6 +145,7 @@ export function buildCanvaDraft(events,ids,{coverDate=''}={}){
       '承認済み7ページの表紙・紹介レイアウトを起点に11〜36件では紹介ページを締めの直前に追加する。1ページ2件、最多20ページ。最後は別参照デザインDAHYlmzKyq4の第7ページそのものを無変更コピーし、同デザインの6ページ目を使わない。',
       'イベント紹介の固定サイズはタイトル55px、イベント番号68px、本文36px、会場28px、日時36px。いずれも拡大縮小禁止。タイトルは55pxのまま折り返し可。',
       'イベント本文は必ずデータに基づき、日時・金額・予約情報を推測で追加しない。',
+      '事前申込制のイベントは、紹介ページの本文に「事前申込制」と入れる（締切日が分かれば締切日も）。作業の前に公式ページで受付中かを確認し、申込が締め切られていれば使わずに報告する。',
       '表紙は東京79、日付数字126、月日77、ハイフン77、週末イベント129、保存してあとから見返す44、選数字191、選75pxを固定。紹介の白背景長方形は全件同一高さ、本文けいふぉんとを要素ごとに検品。',
       '各回の表紙の日付は必ず投稿対象週末に差し替える。先頭イベントの長期開催期間や前回の10/24〜25を流用しない。',
       'イベント専用画像を最優先。共有OGP・サイトロゴ・重複画像は自動採用せず、当該公式ページでの掲載とイベントとの適合性を確認して非公開ドラフトの候補としてのみ使用できる。',
@@ -156,6 +160,8 @@ export function eventPromptBlocks(draft){
     '日付: '+r.period+(r.time?'／'+r.time:''),
     '場所: '+r.venue+'（'+r.ward+'）',
     '料金: '+(r.price||'要確認'),
+    '申込: '+(r.application||'申込方法は公式サイトでご確認ください'),
+    ...(r.application_required?['申込先: 公式ページ（'+(r.official_url||'未確認')+'）。作業の前に公式ページで受付中か確認し、締切・定員到達なら使わない'] : []),
     '説明: '+r.description,
     '公式: '+r.official_url,
     '公式確認根拠URL: '+(r.verification_source||'未確認'),

@@ -5,14 +5,14 @@
   "migration_incomplete": false,
   "summary": {
     "candidate_total": 242,
-    "published": 238,
-    "excluded": 4,
+    "published": 230,
+    "excluded": 12,
     "duplicate": 0,
     "hard_excluded": 1,
-    "soft_excluded": 3,
+    "soft_excluded": 11,
     "reason_counts": {
       "no_official_basis": 1,
-      "reservation_unavailable": 3
+      "reservation_unavailable": 11
     }
   },
   "decisions": [
@@ -1626,12 +1626,12 @@
       "candidate_id": "verified-20261226-shibuya-hachilabo-light-planet-2026",
       "name": "【ワークショップ】算数と光の実験で惑星のナゾを解き明かせ！（ハチラボ）",
       "ward": "渋谷区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "B",
-        "overall": "B",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "小3〜小6向けの無料の実験。算数と光で惑星を調べる。抽選で、受付は12/2〜12/9。",
+        "reason": "公式ページの募集期間（12月2日から12月9日まで、抽選）を過ぎたため取り下げた。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -1658,8 +1658,8 @@
             "reason": "無料"
           },
           "reservation": {
-            "grade": "C",
-            "reason": "事前申込（先着順または抽選）が必要"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-12-25確認）。"
           },
           "family_value": {
             "grade": "B",
@@ -1724,24 +1724,24 @@
         "child_activity_confirmed"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "reservation_unavailable"
       ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "family_value_high"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "小3〜小6向けの無料の実験。算数と光で惑星を調べる。抽選で、受付は12/2〜12/9。"
+        "公式ページの募集期間（12月2日から12月9日まで、抽選）を過ぎたため取り下げた。"
       ],
       "evidence": [
         {
           "url": "https://shibu-cul.jp/event/53568#planet",
-          "basis": "2026-11-23 official individual event page (HTTP200); 23 ward completeness not asserted"
+          "kind": "official_event_page",
+          "checked_at": "2026-12-25"
         }
       ],
-      "override_reason": "",
       "discovery_sources": [
         {
           "channel": "ai_cross",
@@ -1754,12 +1754,12 @@
       "candidate_id": "verified-20261227-shibuya-hachilabo-coin-bank-2026",
       "name": "【ワークショップ】コインが消える貯金箱（ハチラボ）",
       "ward": "渋谷区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "A",
-        "overall": "A",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "小1〜小6向けの無料の工作。2日間開くので日を選べる。抽選で、受付は12/2〜12/9。",
+        "reason": "公式ページの募集期間（12月2日から12月9日まで、抽選）を過ぎたため取り下げた。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -1786,8 +1786,8 @@
             "reason": "無料"
           },
           "reservation": {
-            "grade": "C",
-            "reason": "事前申込（先着順または抽選）が必要"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-12-25確認）。"
           },
           "family_value": {
             "grade": "A",
@@ -1852,24 +1852,24 @@
         "child_activity_confirmed"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "reservation_unavailable"
       ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "family_value_high"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "小1〜小6向けの無料の工作。2日間開くので日を選べる。抽選で、受付は12/2〜12/9。"
+        "公式ページの募集期間（12月2日から12月9日まで、抽選）を過ぎたため取り下げた。"
       ],
       "evidence": [
         {
           "url": "https://shibu-cul.jp/event/53568#coin-bank",
-          "basis": "2026-11-23 official individual event page (HTTP200); 23 ward completeness not asserted"
+          "kind": "official_event_page",
+          "checked_at": "2026-12-25"
         }
       ],
-      "override_reason": "",
       "discovery_sources": [
         {
           "channel": "ai_cross",
@@ -2141,12 +2141,12 @@
       "candidate_id": "verified-20261226-soshigaya-wakuwaku-shokudo-2026",
       "name": "祖師谷児童館 子ども夢プロジェクト「夢のわくわく食堂」",
       "ward": "世田谷区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "B",
-        "overall": "B",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "12/26(土)開催。子どもが企画した食堂で無料の昼食を楽しめる。先着30人で事前の申込が必要。",
+        "reason": "公式ページの申込受付期間（12月5日から12月19日まで）を過ぎたため取り下げた。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -2173,8 +2173,8 @@
             "reason": "公式ページで費用は無料"
           },
           "reservation": {
-            "grade": "B",
-            "reason": "事前の申込や整理券が必要"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-12-25確認）。"
           },
           "family_value": {
             "grade": "B",
@@ -2240,24 +2240,24 @@
         "child_activity_confirmed"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "reservation_unavailable"
       ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "family_value_high"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "12/26(土)開催。子どもが企画した食堂で無料の昼食を楽しめる。先着30人で事前の申込が必要。"
+        "公式ページの申込受付期間（12月5日から12月19日まで）を過ぎたため取り下げた。"
       ],
       "evidence": [
         {
           "url": "https://www.city.setagaya.lg.jp/03080/37093.html",
-          "basis": "2026-11-25 official individual event page (HTTP200); 23 ward completeness not asserted"
+          "kind": "official_event_page",
+          "checked_at": "2026-12-25"
         }
       ],
-      "override_reason": "",
       "discovery_sources": [
         {
           "channel": "ai_cross",
@@ -3472,12 +3472,12 @@
       "candidate_id": "verified-20261226-kasuya-teens-takopa-2026",
       "name": "粕谷児童館 TEENSプロジェクト「たこパ×チョコパで年忘れ！」",
       "ward": "世田谷区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "B",
-        "overall": "B",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "12/26(土)開催。中高生が無料で調理と食事を楽しめる。対象は中高生のみで事前申込が必要。",
+        "reason": "公式ページの申込期間（12月5日から12月24日まで）を過ぎたため取り下げた。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -3504,8 +3504,8 @@
             "reason": "公式ページで参加費は無料"
           },
           "reservation": {
-            "grade": "B",
-            "reason": "事前の申込やチケットが必要"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-12-25確認）。"
           },
           "family_value": {
             "grade": "B",
@@ -3587,24 +3587,24 @@
         "child_activity_confirmed"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "reservation_unavailable"
       ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "family_value_high"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "12/26(土)開催。中高生が無料で調理と食事を楽しめる。対象は中高生のみで事前申込が必要。"
+        "公式ページの申込期間（12月5日から12月24日まで）を過ぎたため取り下げた。"
       ],
       "evidence": [
         {
           "url": "https://www.city.setagaya.lg.jp/03085/36997.html",
-          "basis": "2026-11-26 official individual event page (HTTP200); 23 ward completeness not asserted"
+          "kind": "official_event_page",
+          "checked_at": "2026-12-25"
         }
       ],
-      "override_reason": "",
       "discovery_sources": [
         {
           "channel": "ai_cross",
@@ -4721,12 +4721,12 @@
       "candidate_id": "verified-20261226-setagaya-kamimachi-paopao-2026",
       "name": "上町児童館 年末パオパオ～ン大お楽しみ会",
       "ward": "世田谷区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "B",
-        "overall": "B",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "12/26(土)開催。小学生以上が料理や工作を無料で楽しめる。本人が期間内に児童館で直接申し込む必要がある。",
+        "reason": "公式ページの申込期間（12月5日から12月19日まで）を過ぎたため取り下げた。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -4753,8 +4753,8 @@
             "reason": "参加費は無料"
           },
           "reservation": {
-            "grade": "C",
-            "reason": "窓口での申込が必要"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-12-25確認）。"
           },
           "family_value": {
             "grade": "B",
@@ -4820,24 +4820,24 @@
         "child_activity_confirmed"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "reservation_unavailable"
       ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "family_value_high"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "12/26(土)開催。小学生以上が料理や工作を無料で楽しめる。本人が期間内に児童館で直接申し込む必要がある。"
+        "公式ページの申込期間（12月5日から12月19日まで）を過ぎたため取り下げた。"
       ],
       "evidence": [
         {
           "url": "https://www.city.setagaya.lg.jp/03065/36882.html",
-          "basis": "2026-11-27 official individual event page (HTTP200); 23 ward completeness not asserted"
+          "kind": "official_event_page",
+          "checked_at": "2026-12-25"
         }
       ],
-      "override_reason": "",
       "discovery_sources": [
         {
           "channel": "ai_cross",
@@ -4850,12 +4850,12 @@
       "candidate_id": "verified-20261226-chofu-shimekazari-2026",
       "name": "子どもはくぶつかん「正月のしめ飾りを作ろう」",
       "ward": "調布市",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "B",
-        "overall": "B",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "12/26(土)開催。小学生親子が正月飾り作りを無料で体験できる。各回4組の抽選で当選が必要。",
+        "reason": "公式ページの申込期間（11月27日から12月11日まで、多数の場合は抽選）を過ぎ、当落連絡も12月16日までに済んでいるため取り下げた。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -4882,8 +4882,8 @@
             "reason": "参加費は無料"
           },
           "reservation": {
-            "grade": "C",
-            "reason": "抽選の申込が必要"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-12-25確認）。"
           },
           "family_value": {
             "grade": "B",
@@ -4949,24 +4949,24 @@
         "child_activity_confirmed"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "reservation_unavailable"
       ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "family_value_high"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "12/26(土)開催。小学生親子が正月飾り作りを無料で体験できる。各回4組の抽選で当選が必要。"
+        "公式ページの申込期間（11月27日から12月11日まで、多数の場合は抽選）を過ぎ、当落連絡も12月16日までに済んでいるため取り下げた。"
       ],
       "evidence": [
         {
           "url": "https://www.city.chofu.lg.jp/100200/p073195.html",
-          "basis": "2026-11-27 official individual event page (HTTP200); 23 ward completeness not asserted"
+          "kind": "official_event_page",
+          "checked_at": "2026-12-25"
         }
       ],
-      "override_reason": "",
       "discovery_sources": [
         {
           "channel": "ai_cross",
@@ -9698,12 +9698,12 @@
       "candidate_id": "verified-20261226-galaxcity-sound-space-memory",
       "name": "あの夏の音、宇宙の記憶（ギャラクシティ）",
       "ward": "足立区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "B",
-        "overall": "B",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "暗闇で音の物語を体験する無料の催し。あの夏の音、宇宙の記憶（ギャラクシティ）（12/26）",
+        "reason": "公式ページに「受付終了」「定員に達しました。キャンセル待ちも受付終了です」と表示されたため取り下げた。",
         "axes": {
           "child_target": {
             "grade": "B",
@@ -9730,8 +9730,8 @@
             "reason": "無料"
           },
           "reservation": {
-            "grade": "C",
-            "reason": "先着の事前申込"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-12-25確認）。"
           },
           "family_value": {
             "grade": "B",
@@ -9787,24 +9787,24 @@
         "child_activity_confirmed"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "reservation_unavailable"
       ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "family_value_high"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "暗闇で音の物語を体験する無料の催し。あの夏の音、宇宙の記憶（ギャラクシティ）（12/26）"
+        "公式ページに「受付終了」「定員に達しました。キャンセル待ちも受付終了です」と表示されたため取り下げた。"
       ],
       "evidence": [
         {
           "url": "https://www.galaxcity.jp/future-creation-hall/event/20261226-009319.html",
-          "basis": "2026-12-08 official individual event page (HTTP200); 23 ward completeness not asserted"
+          "kind": "official_event_page",
+          "checked_at": "2026-12-25"
         }
       ],
-      "override_reason": "",
       "discovery_sources": [
         {
           "channel": "ai_cross",
@@ -23417,12 +23417,12 @@
       "candidate_id": "verified-20261227-c195-041",
       "name": "冬のキッズケーキ教室（吉祥寺エクセルホテル東急 親子ケーキづくり）",
       "ward": "武蔵野市",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "B",
-        "overall": "B",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "競合チェック#195で子連れ向けとして挙がった冬のキッズケーキ教室（吉祥寺エクセルホテル東急 親子ケーキづくり）を、利用者の指定により公式未確認のまま掲載。冬のキッズケーキ教室（吉祥寺エクセルホテル東急 親子ケーキづくり）（12/27）",
+        "reason": "主催者名義のプレスリリースの予約締切（12月21日）を過ぎたため取り下げた。",
         "axes": {
           "child_target": {
             "grade": "unknown",
@@ -23449,8 +23449,8 @@
             "reason": "競合の掲載情報のみで公式未確認"
           },
           "reservation": {
-            "grade": "unknown",
-            "reason": "競合の掲載情報のみで公式未確認"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-12-25確認）。"
           },
           "family_value": {
             "grade": "unknown",
@@ -23506,24 +23506,24 @@
         "competitor_listed_family_event"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "reservation_unavailable"
       ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "family_value_high"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "競合チェック#195で子連れ向けとして挙がった冬のキッズケーキ教室（吉祥寺エクセルホテル東急 親子ケーキづくり）を、利用者の指定により公式未確認のまま掲載。冬のキッズケーキ教室（吉祥寺エクセルホテル東急 親子ケーキづくり）（12/27）"
+        "主催者名義のプレスリリースの予約締切（12月21日）を過ぎたため取り下げた。"
       ],
       "evidence": [
         {
           "url": "https://prtimes.jp/main/html/rd/p/000004390.000005113.html",
-          "basis": "competitor listing (Issue #195) only; no official confirmation (user instruction 2026-12-22); 23 ward completeness not asserted"
+          "kind": "official_event_page",
+          "checked_at": "2026-12-25"
         }
       ],
-      "override_reason": "",
       "discovery_sources": [
         {
           "channel": "ai_cross",

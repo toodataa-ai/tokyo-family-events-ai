@@ -1,14 +1,14 @@
-# Application-required display (user approval 2026-12-24 「本番OK」).
+# Omitted-list release (user standing rule 2026-12-08, no 本番OK wait for site/curation/omitted_records.json).
 operation=release
 production_ref=production
-production_sha=211a8713f564ea15491b1d0e78214d86ee7a12d9
-previous_production_sha=639c84bedc5488daba9349ebcd040b9a8ad27cd2
-candidate_sha=be1d9d1da3162f40716b3a6000d2c40c59a8e28f
-pr=201
-target_public_version=1.93
-previous_public_release=release/2026-12-24-r1465
-release_date_jst=2026-12-24
-expected_data_production_sha=c59db0a79379aea9d7382b10058c12e562b99737
-approved_scope=site/application-status.js,site/canva-draft-contract.js,site/canva.html,site/copy-contract.js,site/copy.html,site/search.html,site/styles.css,tests/application_status.test.mjs,tests/copy_contract.test.mjs,package.json
+production_sha=2331cb2243f2cc6a90d77515bd126b2fb0a2503c
+previous_production_sha=211a8713f564ea15491b1d0e78214d86ee7a12d9
+candidate_sha=ebe4a604c399cb1ee0c8a9d6fb6c5b46acde8d3c
+pr=202
+target_public_version=1.94
+previous_public_release=release/2026-12-24-r1467
+release_date_jst=2026-12-25
+expected_data_production_sha=316473157832caed6d2323e7883ac8eaae354895
+approved_scope=site/curation/omitted_records.json
 event_record_mutation=none
-note=Pre-registration events show a badge and the application deadline (red when passed) on search, copy and Canva pages; copy text adds an application line; Canva handoff adds application and where-to-apply lines; no event data change.
+note=Omitted list adds the 9 listings withdrawn on 2026-12-25 because registration closed or the application period ended; no app code or event data change in this release.

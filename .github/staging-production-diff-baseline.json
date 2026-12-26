@@ -7,7 +7,7 @@
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1644,
+  "expected_total_differences_after_governance": 1646,
   "allowed_differences": [
     {
       "path": "research/2026-11-20-thin-wards/pages/l70_artfestevents.html",
@@ -17562,6 +17562,22 @@
       "kind": "staging_only",
       "category": "closed_registration_removal_20261226",
       "reason": "2026-12-26 毎日更新：事前申込制の確かめ直しで見つけた、定員に達して受付が終わった2件の取り下げ（利用者の常設指定2026-12-05）：取り下げツール・検証・公式ページの保存・削除承認台帳・公開ゲートの操作名。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-daily-20261226.yml",
+      "kind": "staging_only",
+      "category": "read_only_fetch_20261226",
+      "reason": "2026-12-26 毎日更新：事前申込制の公式ページと探索一覧を読むだけの取得ワークフローと、その取得先一覧（データ・アプリ本体は変えない）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-12-26-daily/urls.txt",
+      "kind": "staging_only",
+      "category": "read_only_fetch_20261226",
+      "reason": "2026-12-26 毎日更新：事前申込制の公式ページと探索一覧を読むだけの取得ワークフローと、その取得先一覧（データ・アプリ本体は変えない）。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     }

@@ -5,13 +5,13 @@
   "migration_incomplete": false,
   "summary": {
     "candidate_total": 118,
-    "published": 117,
-    "excluded": 1,
+    "published": 115,
+    "excluded": 3,
     "duplicate": 0,
     "hard_excluded": 0,
-    "soft_excluded": 1,
+    "soft_excluded": 3,
     "reason_counts": {
-      "reservation_unavailable": 1
+      "reservation_unavailable": 3
     }
   },
   "decisions": [
@@ -1569,12 +1569,12 @@
       "candidate_id": "verified-20270109-setagaya-kasuya-jidokan-mochitsuki",
       "name": "粕谷児童館 かすやこどもキッチン「新春 餅つき！」",
       "ward": "世田谷区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "A",
-        "overall": "A",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "小学生がもちつきを体験できる。粕谷児童館 かすやこどもキッチン「新春 餅つき！」（1/9）",
+        "reason": "公式ページに「【受付終了】」「定員に達したため受付を終了しました」と表示されたため取り下げた。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -1601,8 +1601,8 @@
             "reason": "無料"
           },
           "reservation": {
-            "grade": "B",
-            "reason": "事前申込"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-12-26確認）。"
           },
           "family_value": {
             "grade": "A",
@@ -1666,24 +1666,24 @@
         "child_activity_confirmed"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "reservation_unavailable"
       ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "family_value_high"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "小学生がもちつきを体験できる。粕谷児童館 かすやこどもキッチン「新春 餅つき！」（1/9）"
+        "公式ページに「【受付終了】」「定員に達したため受付を終了しました」と表示されたため取り下げた。"
       ],
       "evidence": [
         {
           "url": "https://www.city.setagaya.lg.jp/03085/36984.html",
-          "basis": "2026-12-11 official individual event page (HTTP200); 23 ward completeness not asserted"
+          "kind": "official_event_page",
+          "checked_at": "2026-12-26"
         }
       ],
-      "override_reason": "",
       "discovery_sources": [
         {
           "channel": "ai_cross",
@@ -1950,12 +1950,12 @@
       "candidate_id": "verified-20270109-setagaya-kamiyoga-jidokan-komatsuna",
       "name": "上用賀児童館 1月の土曜にこにこひろば「小松菜とり体験」",
       "ward": "世田谷区",
-      "decision": "published",
+      "decision": "excluded",
       "family_fit": {
-        "grade": "A",
-        "overall": "A",
+        "grade": "D",
+        "overall": "D",
         "rubric_version": "family-fit-v2",
-        "reason": "未就学児親子で小松菜の収穫ができる。上用賀児童館 1月の土曜にこにこひろば「小松菜とり体験」（1/9）",
+        "reason": "公式ページに「定員に達したため申込受付を終了しています」と表示されたため取り下げた。",
         "axes": {
           "child_target": {
             "grade": "A",
@@ -1982,8 +1982,8 @@
             "reason": "無料"
           },
           "reservation": {
-            "grade": "B",
-            "reason": "窓口で先着"
+            "grade": "D",
+            "reason": "事前申込の受付は終了（公式ページの表示、2026-12-26確認）。"
           },
           "family_value": {
             "grade": "A",
@@ -2047,24 +2047,24 @@
         "child_activity_confirmed"
       ],
       "negative_signals": [
-        "global_source_audit_pending"
+        "reservation_unavailable"
       ],
       "hard_exclusion": null,
-      "exclusion_type": null,
-      "primary_reason_code": "family_value_high",
+      "exclusion_type": "soft",
+      "primary_reason_code": "reservation_unavailable",
       "reason_codes": [
-        "family_value_high"
+        "reservation_unavailable"
       ],
       "reasons": [
-        "未就学児親子で小松菜の収穫ができる。上用賀児童館 1月の土曜にこにこひろば「小松菜とり体験」（1/9）"
+        "公式ページに「定員に達したため申込受付を終了しています」と表示されたため取り下げた。"
       ],
       "evidence": [
         {
           "url": "https://www.city.setagaya.lg.jp/03074/36631.html",
-          "basis": "2026-12-11 official individual event page (HTTP200); 23 ward completeness not asserted"
+          "kind": "official_event_page",
+          "checked_at": "2026-12-26"
         }
       ],
-      "override_reason": "",
       "discovery_sources": [
         {
           "channel": "ai_cross",

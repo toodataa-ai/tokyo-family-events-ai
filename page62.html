@@ -1,0 +1,1164 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport"
+          content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+    <title>イベント一覧|【公式】東京都千代田区の観光情報公式サイト / Visit Chiyoda</title>
+    <meta name="Keywords" content="千代田区観光協会,東京,皇居,旅行,観光">
+    <meta name="description" content="イベント一覧|東京の中心、東京都千代田区の観光情報公式ウェブサイト。東京駅・皇居・秋葉原・千鳥ヶ淵など定番観光スポットや最新イベント情報、楽しみ方やモデルコースなどを一挙検索！「ちよだを、見つけにいこう」">
+
+    <link rel="icon" href="/common/icons/favicon.ico">
+    <link rel="stylesheet" href="/common/css/import.css">
+    <link rel="stylesheet" href="/common/css/sub_style.css?t=26071501">
+
+    <link rel="stylesheet" href="/event/uniq/css/uniq.css?t=25090801">
+    <link rel="stylesheet" href="/event/uniq/css/mobile.css?t=25090801"/>
+    <link rel="stylesheet" href="/common/css/slick.css"/>
+    <link rel="stylesheet" href="/common/css/slick-theme.css"/>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TGV3WDC');</script>
+<!-- End Google Tag Manager -->
+    <script type="text/javascript">
+        $(function () {
+            //$('.arrow').on('click', function () {
+            $(document).on('click', '.arrow', function () {
+                $this = $(this);
+                var year = $this.data("year");
+
+                console.log('年' + year + "です。");
+
+                $.ajaxSetup({
+                    headers: {
+                        'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+                    }
+                });
+
+                $.ajax({
+                    type: "GET",
+                    //なければ不要(data)
+                    data: {
+                        year: year,
+                    },
+                    url: "https://visit-chiyoda.tokyo/app/event/ajax_year",
+                    dataType: "html",
+
+                    success: function (html) {
+                        console.log(html);
+                        $('#calendarArea').html(html);
+
+                    },
+
+                    error: function (XMLHttpRequest, textStatus, errorThrown) {
+                        console.log("エラーが発生しました：" + textStatus + ":\n" + XMLHttpRequest.statusText);
+                    }
+                });
+            });
+        });
+
+    </script>
+</head>
+
+<body class="bg_pattern">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TGV3WDC"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+<!-- ▼▼▼　header start ▼▼▼ -->
+<header id="pagetop" class="mb00">
+
+    <!-- head-bar start -->
+<!-- <div id="load_white">&nbsp;</div> -->
+<div class="head_fixed">
+    <div class="head_bar">
+        <!-- ▼▼▼ TOPページ用　start ▼▼▼　-->
+        <p class="logo top"><a href="/"><img src="/common/images/logo.png" alt="千代田区観光協会"></a></p>
+        <!-- ▲▲▲ TOPページ用　end   ▲▲▲　-->
+
+        <!-- ▼▼▼ SUBページ用　検索フォーム　start ▼▼▼　-->
+        <div class="logo sub"><a href="/"><img src="/common/images/logo.png" alt="千代田区観光協会"></a>
+
+            <div class="search_in">
+                <form action="/app/search">
+                    <input name="searchWord" type="text" placeholder="観光スポット">
+                    <input type="submit" value="探す">
+                </form>
+            </div>
+
+        </div>
+        <!-- ▲▲▲ SUBページ用　検索フォーム　end   ▲▲▲　-->
+
+        <div class="menu">
+            <!-- <div id="google_translate_element"></div> -->
+            <div class="heads_btn">
+                <p class="heads_btn_p heads_btn_left"><a href="/app/archive">閲覧履歴</a></p>
+                <p class="heads_btn_p heads_btn_right"><span id="cl_pl_dw">Language</span></p>
+
+                <ul id="pl_dw">
+                    <li><a href="/" class="cl-norewrite">日本語</a></li>                   
+                    <li><a href="/en/">English</a></li>
+                    <li><a href="/translate/">繁體中文</a></li>
+                    <li><a href="/translate/">简体中文</a></li>
+                    <li><a href="/translate/">한국</a></li>
+                </ul>
+            </div>
+            <div class="menuBtn" id="sp_btn">&nbsp;</div>
+        </div>
+        <div class="clear">&nbsp;</div>
+        <div class="topHeaderNaviWrap">
+            <ul class="topHeaderNavi">
+                <li>
+                    <a href="#" class="topHeaderNaviNoLink">
+                        <div class="topHeaderNaviImg">
+                            <img src="/uniq/images/nav_icon03.png" alt="旬のおすすめ情報">
+                        </div>
+                        <div>
+                            <div class="topHeaderNaviJp">旬のおすすめ情報</div>
+                            <span class="topHeaderNaviEn">Recommend</span>
+                        </div>
+                    </a>
+                    <ul class="topHeaderNaviHoverItem">
+                        <li>
+                            <a href="/app/event">イベント情報</a>
+                        </li>
+                        <li>
+                            <a href="/app/feature">特集</a>
+                        </li>
+                        <li>
+                            <a href="/experience/">体験取材ウェブサイト</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#" class="topHeaderNaviNoLink">
+                        <div class="topHeaderNaviImg">
+                            <img src="/uniq/images/nav_icon04.png" alt="エリアガイド">
+                        </div>
+                        <div>
+                            <div class="topHeaderNaviJp">エリアガイド</div>
+                            <span class="topHeaderNaviEn">Area Guide</span>
+                        </div>
+                    </a>
+                    <ul class="topHeaderNaviHoverItem">
+                        <li>
+                            <a href="/app/area">CHIYODA AREA MAP</a>
+                        </li>
+                        <li>
+                            <a href="/app/area#area01">皇居・東京駅・日比谷</a>
+                        </li>
+                        <li>
+                            <a href="/app/area#area02">麴町・半蔵門・永田町</a>
+                        </li>
+                        <li>
+                            <a href="/app/area#area03">秋葉原・神田</a>
+                        </li>
+                        <li>
+                            <a href="/app/area#area04">神保町・お茶の水</a>
+                        </li>
+                        <li>
+                            <a href="/app/area#area05">飯田橋・九段・市ヶ谷・北の丸</a>
+                        </li>
+                        <li>
+                            <a href="/app/course/">ちよだ人と街歩き(コース)</a>
+                        </li>
+                        <li>
+                            <a href="/guide_map/">観光マップ</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="/app/spot">
+                        <div class="topHeaderNaviImg">
+                            <img src="/uniq/images/nav_icon01.png" alt="スポットを探す">
+                        </div>
+                        <div>
+                            <div class="topHeaderNaviJp">スポットを探す</div>
+                            <span class="topHeaderNaviEn">Search</span>
+                        </div>
+                    </a>
+                    <ul class="topHeaderNaviHoverItem">
+                        <li>
+                            <a href="/app/spot?searchWord=&searchCategory%5B%5D=1">観光スポット</a>
+                        </li>
+                        <li>
+                            <a href="/app/spot?searchWord=&searchCategory%5B%5D=3">グルメ</a>
+                        </li>
+                        <li>
+                            <a href="/app/spot?searchWord=&searchCategory%5B%5D=4">ショッピング</a>
+                        </li>
+                        <li>
+                            <a href="/app/spot?searchWord=&searchCategory%5B%5D=11">シアター＆ミュージアム</a>
+                        </li>
+                        <li>
+                            <a href="/app/spot?searchWord=&searchCategory%5B%5D=5">宿泊</a>
+                        </li>
+                        <li>
+                            <a href="/app/spot?searchWord=&searchCategory%5B%5D=6">ヒストリー＆カルチャー</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#" class="topHeaderNaviNoLink">
+                        <div class="topHeaderNaviImg">
+                            <img src="/uniq/images/nav_icon06.png" alt="ツアー">
+                        </div>
+                        <div>
+                            <div class="topHeaderNaviJp">ツアー</div>
+                            <span class="topHeaderNaviEn">Tour</span>
+                        </div>
+                    </a>
+                    <ul class="topHeaderNaviHoverItem">
+                        <li>
+                            <a href="/volunteer/">観光ガイド</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="/basic_info/">
+                        <div class="topHeaderNaviImg">
+                            <img src="/uniq/images/nav_icon05.png" alt="旅のお役立ち">
+                        </div>
+                        <div>
+                            <div class="topHeaderNaviJp">旅のお役立ち</div>
+                            <span class="topHeaderNaviEn">Information</span>
+                        </div>
+                    </a>
+                    <ul class="topHeaderNaviHoverItem">
+                        <li>
+                            <a href="/information_office/">観光案内所</a>
+                        </li>
+                        <li>
+                            <a href="/traffic/">観光交通情報</a>
+                        </li>
+                        <li>
+                            <a href="/access/">アクセス</a>
+                        </li>
+                        <li>
+                            <a href="/parkingspace/">自動車・大型バス駐車場</a>
+                        </li>
+                        <li>
+                            <a href="/exchange_atm/">両替・ATM</a>
+                        </li>
+                        <li>
+                            <a href="/useful_information/">観光サポート情報</a>
+                        </li>
+                        <li>
+                            <a href="/useful_information/#sec02">防災情報</a>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div><!-- head-bar end -->
+
+    <!-- Bread List start -->
+    <div class="bread">
+        <ul class="bread_list inner1080">
+            <li class="top"><a href="/">ホーム</a></li>
+            <li class="sub current">イベント一覧</li>
+        </ul>
+    </div>
+    <!-- Bread List end -->
+</header>
+<!-- ▲▲▲　header end ▲▲▲ -->
+
+
+<!-- ▼▼▼　contentwrap start ▼▼▼ -->
+<div id="contentwrap" class="subwrap">
+    <section class="c_acv_conts c_acv_conts01">
+        <div class="center">
+            <h3 class="en ttl01">EVENT INFORMATION<br><span class="min">イベント情報</span></h3>
+        </div>
+
+                    <div class="slide_area">
+                <div class="inner1080"><h3 class="min ttl_sub_f"><span class="en">Featured events</span>注目イベント</h3>
+                </div>
+                <div class="press_slide inner1080">
+                                            <div class="slide_child">
+                            <a href="https://visit-chiyoda.tokyo/app/event/detail/925">
+                                <div class="thum">
+                                                                            <img src="/event/uniq/images/opa_thum02.png"
+                                             style="background: url(/app/upload/event_image/27c5c01d77b6d2a72181409a8438da4a.jpg) no-repeat center; background-size: cover;"
+                                             alt="丸の内 行幸マルシェ×青空市場 毎週（金）開催">
+                                                                                                                <span class="event_date en">2026-04-03~ 2027-03-31</span>
+                                                                    </div>
+                                <div class="detail">
+                                    <div class="cate">イベント</div>
+                                    <div class="title">丸の内 行幸マルシェ×青空市場 毎週（金）開催</div>
+                                </div>
+                            </a></div>
+                                            <div class="slide_child">
+                            <a href="https://visit-chiyoda.tokyo/app/event/detail/952">
+                                <div class="thum">
+                                                                            <img src="/event/uniq/images/opa_thum02.png"
+                                             style="background: url(/app/upload/event_image/8dcc909ddde91cadbe2029e8d6a1c289.jpg) no-repeat center; background-size: cover;"
+                                             alt="竹久夢二 時代を創る表現者">
+                                                                                                                <span class="event_date en">2026-10-23~ 2027-01-11</span>
+                                                                    </div>
+                                <div class="detail">
+                                    <div class="cate">イベント</div>
+                                    <div class="title">竹久夢二 時代を創る表現者</div>
+                                </div>
+                            </a></div>
+                                            <div class="slide_child">
+                            <a href="https://visit-chiyoda.tokyo/app/event/detail/954">
+                                <div class="thum">
+                                                                            <img src="/event/uniq/images/opa_thum02.png"
+                                             style="background: url(/app/upload/event_image/8810fa315420a7b9f2ae35e467f970d9.jpg) no-repeat center; background-size: cover;"
+                                             alt="フォンタネージ――イタリアの光・心の風景">
+                                                                                                                <span class="event_date en">2026-10-17~ 2027-01-24</span>
+                                                                    </div>
+                                <div class="detail">
+                                    <div class="cate">イベント</div>
+                                    <div class="title">フォンタネージ――イタリアの光・心の風景</div>
+                                </div>
+                            </a></div>
+                                            <div class="slide_child">
+                            <a href="https://visit-chiyoda.tokyo/app/event/detail/961">
+                                <div class="thum">
+                                                                            <img src="/event/uniq/images/opa_thum02.png"
+                                             style="background: url(/app/upload/event_image/d9c584fd11b7a6f5035672035d4bb58f.jpg) no-repeat center; background-size: cover;"
+                                             alt="神田錦町 謎解き街歩き">
+                                                                                                                <span class="event_date en">2026-10-03~ 2027-03-31</span>
+                                                                    </div>
+                                <div class="detail">
+                                    <div class="cate">イベント</div>
+                                    <div class="title">神田錦町 謎解き街歩き</div>
+                                </div>
+                            </a></div>
+                                            <div class="slide_child">
+                            <a href="https://visit-chiyoda.tokyo/app/event/detail/964">
+                                <div class="thum">
+                                                                            <img src="/event/uniq/images/opa_thum02.png"
+                                             style="background: url(/app/upload/event_image/c5f0bc42896ff2fcb6a33e950971737e.jpg) no-repeat center; background-size: cover;"
+                                             alt="丸の内イルミネーション 2026">
+                                                                                                                <span class="event_date en">2026-11-12~ 2027-02-14</span>
+                                                                    </div>
+                                <div class="detail">
+                                    <div class="cate">イベント</div>
+                                    <div class="title">丸の内イルミネーション 2026</div>
+                                </div>
+                            </a></div>
+                                            <div class="slide_child">
+                            <a href="https://visit-chiyoda.tokyo/app/event/detail/965">
+                                <div class="thum">
+                                                                            <img src="/event/uniq/images/opa_thum02.png"
+                                             style="background: url(/app/upload/event_image/83c4823fd7a1639503e77c4923433b0e.jpg) no-repeat center; background-size: cover;"
+                                             alt="HIBIYA Magic time illumination2026">
+                                                                                                                <span class="event_date en">2026-11-12~ 2027-02-28</span>
+                                                                    </div>
+                                <div class="detail">
+                                    <div class="cate">イベント</div>
+                                    <div class="title">HIBIYA Magic time illumination2026</div>
+                                </div>
+                            </a></div>
+                                            <div class="slide_child">
+                            <a href="https://visit-chiyoda.tokyo/app/event/detail/968">
+                                <div class="thum">
+                                                                            <img src="/event/uniq/images/opa_thum02.png"
+                                             style="background: url(/app/upload/event_image/a809dcc38d2cf2eef17b511861a76551.png) no-repeat center; background-size: cover;"
+                                             alt="KIOI ILLUMINATION 2026 –Color me Happy–">
+                                                                                                                <span class="event_date en">2026-11-12~ 2027-02-28</span>
+                                                                    </div>
+                                <div class="detail">
+                                    <div class="cate">イベント</div>
+                                    <div class="title">KIOI ILLUMINATION 2026 –Color me Happy–</div>
+                                </div>
+                            </a></div>
+                                            <div class="slide_child">
+                            <a href="https://visit-chiyoda.tokyo/app/event/detail/971">
+                                <div class="thum">
+                                                                            <img src="/event/uniq/images/opa_thum02.png"
+                                             style="background: url(/app/upload/event_image/9ecede1f4ee217dd933352d6176ee29b.jpg) no-repeat center; background-size: cover;"
+                                             alt="Otemachi One の冬">
+                                                                                                                <span class="event_date en">2026-11-13~ 2027-02-14</span>
+                                                                    </div>
+                                <div class="detail">
+                                    <div class="cate">イベント</div>
+                                    <div class="title">Otemachi One の冬</div>
+                                </div>
+                            </a></div>
+                                            <div class="slide_child">
+                            <a href="https://visit-chiyoda.tokyo/app/event/detail/974">
+                                <div class="thum">
+                                                                            <img src="/event/uniq/images/opa_thum02.png"
+                                             style="background: url(/app/upload/event_image/6da0940564113138759e56b64bce0f87.jpg) no-repeat center; background-size: cover;"
+                                             alt="Winter Illumination 2026 SPARKLE MOMENTS -光が弾む、心がつながる-">
+                                                                                                                <span class="event_date en">2026-12-10~ 2027-02-16</span>
+                                                                    </div>
+                                <div class="detail">
+                                    <div class="cate">イベント</div>
+                                    <div class="title">Winter Illumination 2026 SPARKLE MOMENTS -光が弾む、心がつながる-</div>
+                                </div>
+                            </a></div>
+                                            <div class="slide_child">
+                            <a href="https://visit-chiyoda.tokyo/app/event/detail/975">
+                                <div class="thum">
+                                                                            <img src="/event/uniq/images/opa_thum02.png"
+                                             style="background: url(/app/upload/event_image/7defb0b2e78ed717dc501c2bf074c8cc.jpg) no-repeat center; background-size: cover;"
+                                             alt="パリ・モンマルトル　芸術家の交差点―浮世と芸術が交わる街で">
+                                                                                                                <span class="event_date en">2027-02-20~ 2027-05-23</span>
+                                                                    </div>
+                                <div class="detail">
+                                    <div class="cate">イベント</div>
+                                    <div class="title">パリ・モンマルトル　芸術家の交差点―浮世と芸術が交わる街で</div>
+                                </div>
+                            </a></div>
+                                    </div>
+            </div>
+        
+        <div class="sub_footer_dtl">
+            <div class="inner1080">
+
+                <p class="pin">イベントを探す</p>
+                <div id="tab02" class="hids actv">
+                    <ul class="event_search_date_button">
+                        <li><a href="/app/event?searchTermStart=2026-12-26&searchTermEnd=2026-12-26#results" class="btn_today">本日</a></li>
+                        <li><a href="/app/event?searchTermStart=2026-12-27&searchTermEnd=2026-12-27#results" class="btn_tomorrow">明日</a></li>
+                        <li><a href="/app/event?searchTermStart=2026-12-26&searchTermEnd=2026-12-27#results" class="btn_weekend">今週末</a></li>
+                    </ul>
+
+                    <div class="search_area">
+                        <form method="GET" action="https://visit-chiyoda.tokyo/app/event#results" accept-charset="UTF-8" class="form-horizontal">
+                        <input placeholder="神田　アジア料理" name="searchWord" type="text">
+                            <p class="cate_select"><a>条件を選択</a></p>
+                            <input class="txt_search" type="submit" value="この条件で検索">
+
+                            <div class="hidden_area">
+                                <a id="close_btn_01" class="close_btn">CLOSE ×</a>
+                                <table>
+                                    <tr>
+                                        <th class="care">期間を選択する</th>
+                                        <td class="term flexbox">
+                                            <div class="flexitem">
+                                                <p><b>開始日</b></p>
+                                                <input type="date" name="searchTermStart" value="" />
+                                            </div>
+                                            <div class="flexitem">
+                                                <span>～</span>
+                                            </div>
+                                            <div class="flexitem">
+                                                <p><b>終了日</b></p>
+                                                <input type="date" name="searchTermEnd" value="" />
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th>カテゴリを選択する</th>
+                                        <td>
+                                            <p><b>エリア</b></p>
+                                                                                            <input class="chk-col-blue" id="area1" name="searchArea[]" type="checkbox" value="1">
+                                                <label for="area1" class="label">飯田橋・九段・市ヶ谷・北の丸</label>
+                                                                                            <input class="chk-col-blue" id="area2" name="searchArea[]" type="checkbox" value="2">
+                                                <label for="area2" class="label">神保町・お茶の水</label>
+                                                                                            <input class="chk-col-blue" id="area3" name="searchArea[]" type="checkbox" value="3">
+                                                <label for="area3" class="label">秋葉原・神田</label>
+                                                                                            <input class="chk-col-blue" id="area4" name="searchArea[]" type="checkbox" value="4">
+                                                <label for="area4" class="label">麹町・半蔵門・永田町</label>
+                                                                                            <input class="chk-col-blue" id="area5" name="searchArea[]" type="checkbox" value="5">
+                                                <label for="area5" class="label">皇居・東京駅・日比谷</label>
+                                                                                            <input class="chk-col-blue" id="area6" name="searchArea[]" type="checkbox" value="6">
+                                                <label for="area6" class="label">千代田区全体</label>
+                                                                                    </td>
+                                        
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                    
+                                                                                        <td>
+                                                <p><b>イベント</b></p>
+                                                
+                                                                                                    <input class="chk-col-blue" id="subCategory27" name="searchSubCategory[]" type="checkbox" value="27">
+                                                    <label for="subCategory27" class="label">神社・仏閣</label>
+                                                                                                    <input class="chk-col-blue" id="subCategory26" name="searchSubCategory[]" type="checkbox" value="26">
+                                                    <label for="subCategory26" class="label">美術館・博物館</label>
+                                                                                                    <input class="chk-col-blue" id="subCategory25" name="searchSubCategory[]" type="checkbox" value="25">
+                                                    <label for="subCategory25" class="label">秋まつり</label>
+                                                                                                    <input class="chk-col-blue" id="subCategory24" name="searchSubCategory[]" type="checkbox" value="24">
+                                                    <label for="subCategory24" class="label">さくらまつり</label>
+                                                                                                    <input class="chk-col-blue" id="subCategory28" name="searchSubCategory[]" type="checkbox" value="28">
+                                                    <label for="subCategory28" class="label">イルミネーション</label>
+                                                                                                    <input class="chk-col-blue" id="subCategory29" name="searchSubCategory[]" type="checkbox" value="29">
+                                                    <label for="subCategory29" class="label">グルメ</label>
+                                                                                                    <input class="chk-col-blue" id="subCategory30" name="searchSubCategory[]" type="checkbox" value="30">
+                                                    <label for="subCategory30" class="label">日比谷公園</label>
+                                                                                            </td>
+                                                                                    
+                                    </tr>
+                                </table>
+                                <a id="close_btn_02" class="close_btn">CLOSE ×</a>
+                            </div>
+                        </form>
+                        <p class="search_note">※開催状況については正確ではない場合があるため運営元にお問い合わせください。</p>
+                    </div>
+
+                    <!-- <a name="results" id="results"></a> -->
+                    <div class="current_search" id=results>
+                        <div class="search_txt"><b>現在の検索条件</b>
+                            
+                            
+                                                        
+                            
+                            
+                            
+                        </div>
+                    </div>
+                    <p class="press_counts">1-12件/12件表示</p>
+                </div>
+
+
+
+                                    <ul class="block_list">
+                                                    <li class="hight01">
+                                 <span class="status_txt">NEW</span>                                                                 <a href="https://visit-chiyoda.tokyo/app/event/detail/975">
+                                    <div class="list_img">
+                                                                                    <img src="../common/images/opa_list01.png"
+                                                 style="background: url(/app/upload/event_image/7defb0b2e78ed717dc501c2bf074c8cc.jpg) no-repeat center; background-size: cover;"
+                                                 alt="パリ・モンマルトル　芸術家の交差点―浮世と芸術が交わる街で">
+                                                                                                                            <span class="event_date en">2027-02-20~ 2027-05-23</span>
+                                                                            </div>
+                                    <p class="cate">イベント</p>
+                                    <dl>
+                                        <dt class="title">
+                                            パリ・モンマルトル　芸術家の交差点―浮世と芸術が交わる街で
+                                        </dt>
+                                        <dd class="txt"></dd>
+                                    </dl>
+                                    <div class="words"><span class="en">KEYWORDS</span>
+                                                                                                                                    #美術館・博物館
+                                                                                                                        </div>
+                                    <p class="area">                                            <span>皇居・東京駅・日比谷</span></p>
+                                </a></li>
+                                                    <li class="hight01">
+                                 <span class="status_txt">NEW</span>                                                                 <a href="https://visit-chiyoda.tokyo/app/event/detail/974">
+                                    <div class="list_img">
+                                                                                    <img src="../common/images/opa_list01.png"
+                                                 style="background: url(/app/upload/event_image/6da0940564113138759e56b64bce0f87.jpg) no-repeat center; background-size: cover;"
+                                                 alt="Winter Illumination 2026 SPARKLE MOMENTS -光が弾む、心がつながる-">
+                                                                                                                            <span class="event_date en">2026-12-10~ 2027-02-16</span>
+                                                                            </div>
+                                    <p class="cate">イベント</p>
+                                    <dl>
+                                        <dt class="title">
+                                            Winter Illumination 2026 SPARKLE MOMENTS -光が弾む、心がつながる-
+                                        </dt>
+                                        <dd class="txt"></dd>
+                                    </dl>
+                                    <div class="words"><span class="en">KEYWORDS</span>
+                                                                                                                                    #イルミネーション
+                                                                                                                        </div>
+                                    <p class="area">                                            <span>秋葉原・神田</span></p>
+                                </a></li>
+                                                    <li class="hight01">
+                                 <span class="status_txt">NEW</span>                                                                 <a href="https://visit-chiyoda.tokyo/app/event/detail/973">
+                                    <div class="list_img">
+                                                                                    <img src="../common/images/opa_list01.png"
+                                                 style="background: url(/app/upload/event_image/085035d7ea94fe50c903f91f69da4eaa.png) no-repeat center; background-size: cover;"
+                                                 alt="千商連 プレミアム付デジタル商品券・ポイント事業（麹町地域限定）">
+                                                                                                                            <span class="event_date en">2026-12-02~ 2027-03-10</span>
+                                                                            </div>
+                                    <p class="cate">イベント</p>
+                                    <dl>
+                                        <dt class="title">
+                                            千商連 プレミアム付デジタル商品券・ポイント事業（麹町地域限定）
+                                        </dt>
+                                        <dd class="txt"></dd>
+                                    </dl>
+                                    <div class="words"><span class="en">KEYWORDS</span>
+                                                                            </div>
+                                    <p class="area">                                            <span>麹町・半蔵門・永田町</span></p>
+                                </a></li>
+                                                    <li class="hight01">
+                                 <span class="status_txt">NEW</span>                                                                 <a href="https://visit-chiyoda.tokyo/app/event/detail/971">
+                                    <div class="list_img">
+                                                                                    <img src="../common/images/opa_list01.png"
+                                                 style="background: url(/app/upload/event_image/9ecede1f4ee217dd933352d6176ee29b.jpg) no-repeat center; background-size: cover;"
+                                                 alt="Otemachi One の冬">
+                                                                                                                            <span class="event_date en">2026-11-13~ 2027-02-14</span>
+                                                                            </div>
+                                    <p class="cate">イベント</p>
+                                    <dl>
+                                        <dt class="title">
+                                            Otemachi One の冬
+                                        </dt>
+                                        <dd class="txt"></dd>
+                                    </dl>
+                                    <div class="words"><span class="en">KEYWORDS</span>
+                                                                                                                                    #イルミネーション
+                                                                                                                        </div>
+                                    <p class="area">                                            <span>皇居・東京駅・日比谷</span></p>
+                                </a></li>
+                                                    <li class="hight01">
+                                                                                                <a href="https://visit-chiyoda.tokyo/app/event/detail/964">
+                                    <div class="list_img">
+                                                                                    <img src="../common/images/opa_list01.png"
+                                                 style="background: url(/app/upload/event_image/c5f0bc42896ff2fcb6a33e950971737e.jpg) no-repeat center; background-size: cover;"
+                                                 alt="丸の内イルミネーション 2026">
+                                                                                                                            <span class="event_date en">2026-11-12~ 2027-02-14</span>
+                                                                            </div>
+                                    <p class="cate">イベント</p>
+                                    <dl>
+                                        <dt class="title">
+                                            丸の内イルミネーション 2026
+                                        </dt>
+                                        <dd class="txt"></dd>
+                                    </dl>
+                                    <div class="words"><span class="en">KEYWORDS</span>
+                                                                                                                                    #イルミネーション
+                                                                                                                        </div>
+                                    <p class="area">                                            <span>皇居・東京駅・日比谷</span></p>
+                                </a></li>
+                                                    <li class="hight01">
+                                                                                                <a href="https://visit-chiyoda.tokyo/app/event/detail/965">
+                                    <div class="list_img">
+                                                                                    <img src="../common/images/opa_list01.png"
+                                                 style="background: url(/app/upload/event_image/83c4823fd7a1639503e77c4923433b0e.jpg) no-repeat center; background-size: cover;"
+                                                 alt="HIBIYA Magic time illumination2026">
+                                                                                                                            <span class="event_date en">2026-11-12~ 2027-02-28</span>
+                                                                            </div>
+                                    <p class="cate">イベント</p>
+                                    <dl>
+                                        <dt class="title">
+                                            HIBIYA Magic time illumination2026
+                                        </dt>
+                                        <dd class="txt"></dd>
+                                    </dl>
+                                    <div class="words"><span class="en">KEYWORDS</span>
+                                                                                                                                    #イルミネーション
+                                                                                                                        </div>
+                                    <p class="area">                                            <span>皇居・東京駅・日比谷</span></p>
+                                </a></li>
+                                                    <li class="hight01">
+                                                                                                <a href="https://visit-chiyoda.tokyo/app/event/detail/968">
+                                    <div class="list_img">
+                                                                                    <img src="../common/images/opa_list01.png"
+                                                 style="background: url(/app/upload/event_image/a809dcc38d2cf2eef17b511861a76551.png) no-repeat center; background-size: cover;"
+                                                 alt="KIOI ILLUMINATION 2026 –Color me Happy–">
+                                                                                                                            <span class="event_date en">2026-11-12~ 2027-02-28</span>
+                                                                            </div>
+                                    <p class="cate">イベント</p>
+                                    <dl>
+                                        <dt class="title">
+                                            KIOI ILLUMINATION 2026 –Color me Happy–
+                                        </dt>
+                                        <dd class="txt"></dd>
+                                    </dl>
+                                    <div class="words"><span class="en">KEYWORDS</span>
+                                                                                                                                    #イルミネーション
+                                                                                                                        </div>
+                                    <p class="area">                                            <span>麹町・半蔵門・永田町</span></p>
+                                </a></li>
+                                                    <li class="hight01">
+                                                                                                <a href="https://visit-chiyoda.tokyo/app/event/detail/952">
+                                    <div class="list_img">
+                                                                                    <img src="../common/images/opa_list01.png"
+                                                 style="background: url(/app/upload/event_image/8dcc909ddde91cadbe2029e8d6a1c289.jpg) no-repeat center; background-size: cover;"
+                                                 alt="竹久夢二 時代を創る表現者">
+                                                                                                                            <span class="event_date en">2026-10-23~ 2027-01-11</span>
+                                                                            </div>
+                                    <p class="cate">イベント</p>
+                                    <dl>
+                                        <dt class="title">
+                                            竹久夢二 時代を創る表現者
+                                        </dt>
+                                        <dd class="txt"></dd>
+                                    </dl>
+                                    <div class="words"><span class="en">KEYWORDS</span>
+                                                                                                                                    #美術館・博物館
+                                                                                                                        </div>
+                                    <p class="area">                                            <span>飯田橋・九段・市ヶ谷・北の丸</span></p>
+                                </a></li>
+                                                    <li class="hight01">
+                                                                                                <a href="https://visit-chiyoda.tokyo/app/event/detail/954">
+                                    <div class="list_img">
+                                                                                    <img src="../common/images/opa_list01.png"
+                                                 style="background: url(/app/upload/event_image/8810fa315420a7b9f2ae35e467f970d9.jpg) no-repeat center; background-size: cover;"
+                                                 alt="フォンタネージ――イタリアの光・心の風景">
+                                                                                                                            <span class="event_date en">2026-10-17~ 2027-01-24</span>
+                                                                            </div>
+                                    <p class="cate">イベント</p>
+                                    <dl>
+                                        <dt class="title">
+                                            フォンタネージ――イタリアの光・心の風景
+                                        </dt>
+                                        <dd class="txt"></dd>
+                                    </dl>
+                                    <div class="words"><span class="en">KEYWORDS</span>
+                                                                                                                                    #美術館・博物館
+                                                                                                                        </div>
+                                    <p class="area">                                            <span>皇居・東京駅・日比谷</span></p>
+                                </a></li>
+                                                    <li class="hight01">
+                                                                                                <a href="https://visit-chiyoda.tokyo/app/event/detail/961">
+                                    <div class="list_img">
+                                                                                    <img src="../common/images/opa_list01.png"
+                                                 style="background: url(/app/upload/event_image/d9c584fd11b7a6f5035672035d4bb58f.jpg) no-repeat center; background-size: cover;"
+                                                 alt="神田錦町 謎解き街歩き">
+                                                                                                                            <span class="event_date en">2026-10-03~ 2027-03-31</span>
+                                                                            </div>
+                                    <p class="cate">イベント</p>
+                                    <dl>
+                                        <dt class="title">
+                                            神田錦町 謎解き街歩き
+                                        </dt>
+                                        <dd class="txt"></dd>
+                                    </dl>
+                                    <div class="words"><span class="en">KEYWORDS</span>
+                                                                            </div>
+                                    <p class="area">                                            <span>秋葉原・神田</span></p>
+                                </a></li>
+                                                    <li class="hight01">
+                                                                                                <a href="https://visit-chiyoda.tokyo/app/event/detail/925">
+                                    <div class="list_img">
+                                                                                    <img src="../common/images/opa_list01.png"
+                                                 style="background: url(/app/upload/event_image/27c5c01d77b6d2a72181409a8438da4a.jpg) no-repeat center; background-size: cover;"
+                                                 alt="丸の内 行幸マルシェ×青空市場 毎週（金）開催">
+                                                                                                                            <span class="event_date en">2026-04-03~ 2027-03-31</span>
+                                                                            </div>
+                                    <p class="cate">イベント</p>
+                                    <dl>
+                                        <dt class="title">
+                                            丸の内 行幸マルシェ×青空市場 毎週（金）開催
+                                        </dt>
+                                        <dd class="txt"></dd>
+                                    </dl>
+                                    <div class="words"><span class="en">KEYWORDS</span>
+                                                                            </div>
+                                    <p class="area">                                            <span>皇居・東京駅・日比谷</span></p>
+                                </a></li>
+                                                    <li class="hight01">
+                                                                                                <a href="https://visit-chiyoda.tokyo/app/event/detail/816">
+                                    <div class="list_img">
+                                                                                    <img src="../common/images/opa_list01.png"
+                                                 style="background: url(/app/upload/event_image/3b39c57fea59cce60988cdf53781a4d6.jpg) no-repeat center; background-size: cover;"
+                                                 alt="皇居を巡る謎解きの旅 with QuizKnock">
+                                                                                                                            <span class="event_date en">2025-03-18~ 2027-03-31</span>
+                                                                            </div>
+                                    <p class="cate">蔦重</p>
+                                    <dl>
+                                        <dt class="title">
+                                            皇居を巡る謎解きの旅 with QuizKnock
+                                        </dt>
+                                        <dd class="txt"></dd>
+                                    </dl>
+                                    <div class="words"><span class="en">KEYWORDS</span>
+                                                                            </div>
+                                    <p class="area">                                            <span>皇居・東京駅・日比谷</span></p>
+                                </a></li>
+                                            </ul>
+                                
+
+            </div>
+        </div>
+
+    </section>
+</div>
+<!-- ▲▲▲　contentwrap end ▲▲▲ -->
+
+<!-- ▼▼▼　footer start ▼▼▼ -->
+                        
+<footer>
+    <div class="logo_ft">
+        <p class="logo"><a href="/"><img src="/common/images/logo_ft.jpg" alt="千代田区観光協会"></a></p>
+        <p class="snsBtn">
+            <a class="wb_icon" href="https://www.weibo.com/visitchiyoda" target="_blank"><img src="/common/images/icon_wey02.png" alt="weibo"></a>
+
+            <a class="tw_icon" href="https://twitter.com/ChiyodaCityPR" target="_blank"><img src="/common/images/icon_x02_w.png" alt="X"></a>
+
+            <a class="fb_icon" id="ja_snsbtn" href="https://www.facebook.com/ChiyodaCityPR/" target="_blank"><img src="/common/images/icon_fb02.png" alt="facebook"></a>
+            <a class="fb_icon" id="en_snsbtn" href="https://www.facebook.com/visitchiyoda/" target="_blank"><img src="/common/images/icon_fb02.png" alt="facebook"></a>
+
+            <a class="inst_icon" href="https://www.instagram.com/chiyoda_city_pr/" target="_blank"><img src="/common/images/icon_inst02.png" alt="instagram"></a>
+
+            <a class="yt_icon" href="https://www.youtube.com/@visitchiyoda-experiencethe3724" target="_blank"><img src="/common/images/icon_yt02.png" alt="youtube"></a>
+        </p>
+    </div>
+
+    <div class="ft_nav">
+        <ul>
+            <li>AREA</li>
+            <li><a href="/app/area#area01"><span>皇居・東京駅・日比谷</span></a></li>
+            <li><a href="/app/area#area02"><span>麴町・半蔵門・永田町</span></a></li>
+            <li><a href="/app/area#area03"><span>秋葉原・神田</span></a></li>
+            <li><a href="/app/area#area04"><span>神保町・お茶の水</span></a></li>
+            <li><a href="/app/area#area05"><span>飯田橋・九段・市ヶ谷・北の丸</span></a></li>
+        </ul>
+
+        <ul>
+            <li>CATEGORY</li>
+            <li><a href="/app/spot?searchCategory%5B0%5D=1"><span>観光スポット</span></a></li>
+            <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=11"><span>シアター＆ミュージアム</span></a></li>
+            <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=3"><span>グルメ</span></a></li>
+            <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=4"><span>ショッピング</span></a></li>
+            <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=5"><span>宿泊</span></a></li>
+            <li><a href="/app/history"><span>ヒストリー&カルチャー</span></a></li>
+        </ul>
+
+        <ul>
+            <li>LET'S GO OUT</li>
+            <li><a href="/app/event"><span>開催中のイベント</span></a></li>
+            <li><a href="/app/feature"><span>特集：ちよだで学ぼう・遊ぼう</span></a></li>
+            <li><a href="/app/course"><span>ちよだ人と街歩き</span></a></li>
+        </ul>
+
+        <ul>
+            <li>INFORMATION</li>
+            <li><a href="/information_office/"><span>観光案内所</span></a></li>
+            <li><a href="/volunteer/"><span>観光ガイド</span></a></li>
+            <li><a href="/guide_map/"><span>観光マップ</span></a></li>
+            <li><a href="/traffic/"><span>観光交通情報</span></a></li>
+            <li><a href="/exchange_atm/"><span>両替・ATM</span></a></li>
+            <li><a href="/useful_information/"><span>観光サポート情報</span></a></li>
+            <li><a href="/parkingspace/"><span>自動車・大型バス駐車場</span></a></li>
+            <li><a href="/access/"><span>アクセス</span></a></li>
+        </ul>
+
+        <ul>
+            <li>&nbsp;</li>
+            <li><a href="/about/"><span>観光協会とは</span></a></li>
+            <li class="lang_none"><a href="/members/#conts_in02"><span>会員募集</span></a></li>
+            <li class="lang_none"><a href="/goods/"><span>グッズ</span></a></li>
+            <li><a href="/link/"><span>リンク集</span></a></li>
+            <li><a href="/app/contact/visiting"><span>お問い合わせ</span></a></li>
+            <li><a href="/photoprovided/"><span>写真提供について</span></a></li>
+            <li><a href="/photolibrary/"><span>フォトライブラリー</span></a></li>
+            <li><a href="/advertise/"><span>バナー広告募集</span></a></li>
+            <li><a href="/privacy/"><span>このサイトについて</span></a></li>
+        </ul>
+    </div>
+
+<!--    <div class="ft_lang">
+        <a href="#" class="actv">日本語</a>
+        <a href="#">English</a>
+        <a href="#">繁體中文</a>
+        <a href="#">简体中文</a>
+        <a href="#">한국</a>
+    </div> -->
+
+    <p class="copy">Copyright 2019 Chiyoda City Tourism Association. All rights reserved.</p>
+</footer>
+<script src="/common/js/common.js"></script>
+<script src="/uniq/js/top.js"></script>
+<!-- <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script> -->
+
+<!-- ▼▼▼ hidden-nav ▼▼▼ -->
+<div class="sp_nav" id="sp_nav">
+    <div class="left">
+        <div class="inner1200">
+            <div class="hid_serch_area">
+                <h2><a href="/">ちよだを、見つけにいこう</a></h2>
+                <div class="search_area">
+                    <div class="search_in">
+                        <form method="GET" action="/app/search" accept-charset="UTF-8" class="form-horizontal">
+                        <input placeholder="カレー" name="searchWord" type="text">
+                        <input type="submit" value="探す">
+                        </form>
+                    </div>
+                    <p class="s_txt">
+                        <a href="/app/search?searchWord=%E6%A1%9C">桜</a>
+                        <a href="/app/search?searchWord=%E3%82%AB%E3%83%AC%E3%83%BC">カレー</a>
+                        <a href="/app/search?searchWord=%E7%9A%87%E5%B1%85">皇居</a>
+                        <a href="/app/search?searchWord=%E5%85%AC%E5%9C%92">公園</a>
+                        <a href="/app/search?searchWord=%E3%83%A1%E3%82%A4%E3%83%89">メイド</a>
+                        <a href="/app/search?searchWord=%E3%82%A4%E3%83%AB%E3%83%9F%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3">イルミネーション</a>
+                        <a href="/app/search?searchWord=%E4%BA%BA%E6%B0%97">人気</a>
+                        <a href="/app/search?searchWord=%E8%A1%8C%E5%88%97">行列</a>
+                        <a href="/app/search?searchWord=%E3%81%8A%E3%81%84%E3%81%97%E3%81%84">おいしい</a>
+                        <a href="/app/search?searchWord=%E6%B8%8B%E6%B2%A2%E6%A0%84%E4%B8%80">渋沢栄一</a>
+                        <a href="/app/search?searchWord=%E7%99%92%E3%81%97">癒し</a>
+                        <a href="/app/search?searchWord=%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0">ショッピング</a>
+                    </p>
+                </div>
+            </div>
+            <div class="pn">
+                <p class="mid_top_btn"><a href="/app/archive"><span>閲覧履歴</span></a></p>
+            </div>
+            <div class="mid_area">
+                <div class="mid_list01 mid_list">
+                    <p class="mid_ttl"><span class="en">AREA</span><br><b class="en_none">ちよだについて</b></p>
+                    <ul class="min">
+                        <li><a href="/app/area#area01" class="close_link">皇居・東京駅・日比谷</a></li>
+                        <li><a href="/app/area#area02" class="close_link">麴町・半蔵門・永田町</a></li>
+                        <li><a href="/app/area#area03" class="close_link">秋葉原・神田</a></li>
+                        <li><a href="/app/area#area04" class="close_link">神保町・お茶の水</a></li>
+                        <li><a href="/app/area#area05" class="close_link">飯田橋・九段・市ヶ谷・北の丸</a></li>
+                    </ul>
+                </div>
+
+                <div class="mid_list02 mid_list">
+                    <p class="mid_ttl"><span class="en">CATEGORY</span><br><b class="en_none">スポットをみつけよう</b></p>
+                    <ul class="min">
+                        <li><a href="/app/spot?searchCategory%5B0%5D=1">観光スポット</a></li>
+                        <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=11">シアター＆ミュージアム</a></li>
+                        <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=3">グルメ</a></li>
+                        <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=4">ショッピング</a></li>
+                        <li><a href="/app/spot?searchWord=&searchCategory%5B%5D=5">宿泊</a></li>
+                        <li><a href="/app/history">ヒストリー&カルチャー</a></li>
+                    </ul>
+                </div>
+
+                <div class="mid_list03 mid_list">
+                    <p class="mid_ttl"><span class="en">LET'S GO OUT</span><br><b class="en_none">でかけよう</b></p>
+                    <ul class="min">
+                        <li><a href="/app/event/">開催中のイベント</a></li>
+                        <li><a href="/app/feature/">特集：ちよだで学ぼう・遊ぼう</a></li>
+                        <li><a href="/app/course/">ちよだ人と街歩き</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bt_area">
+                <div class="en sp_ttl02">INFORMATION</div>
+                <ul class="bt_link_list bt_link_list01 min">
+                    <li><a href="/information_office/">観光案内所</a></li>
+                    <li><a href="/volunteer/">観光ガイド</a></li>
+                    <li><a href="/guide_map/">観光マップ</a></li>
+                    <li><a href="/traffic/">観光交通情報</a></li>
+                    <li><a href="/exchange_atm/">両替・ATM</a></li>
+                    <li><a href="/useful_information/">観光サポート情報</a></li>
+                    <li><a href="/parkingspace/">自動車・大型バス駐車場</a></li>
+                    <li><a href="/access/">アクセス</a></li>
+                </ul>
+
+                <ul class="bt_link_list bt_link_list02 min">
+                    <li><a href="/about/">観光協会とは</a></li>
+                    <li class="lang_none"><a href="/members/#conts_in02">会員募集</a></li>
+                    <li class="lang_none"><a href="/goods/">グッズ</a></li>
+                    <li><a href="/link/">リンク集</a></li>
+                    <li><a href="/app/contact/visiting">お問い合わせ</a></li>
+                    <li><a href="/photoprovided/">写真提供について</a></li>
+                    <li><a href="/photolibrary/">フォトライブラリー</a></li>
+                    <li><a href="/advertise/">バナー広告募集</a></li>
+                    <li><a href="/privacy/">このサイトについて</a></li>
+                </ul>
+            </div>
+               　　　 　　 　　
+            <ul class="bt_link_list bt_link_list03">
+                <li><a href="/" class="cl-norewrite">日本語</a></li>
+                <li><a href="/en/">English</a></li>
+                <li><a href="/translate/">繁體中文</a></li>
+                <li><a href="/translate/">简体中文</a></li>
+                <li><a href="/translate/">한국</a></li>
+            </ul>
+        </div>
+    </div>
+
+
+    <div class="wd_400">
+        <div id="clear_btn">×</div>
+        <div class="sp_sns">
+            <h3 class="en sp_ttl02">SNS INFORMATION</h3>
+            <div class="snsBtn_area">
+                <a class="wb_icon" href="https://www.weibo.com/visitchiyoda" target="_blank"><img src="/common/images/icon_wey.png" alt="weibo"></a>
+
+                <a class="tw_icon" href="https://twitter.com/ChiyodaCityPR" target="_blank"><img src="/common/images/icon_x_w.png" alt="X"></a>
+
+                <a class="fb_icon" id="ja_snsbtn" href="https://www.facebook.com/ChiyodaCityPR/" target="_blank"><img src="/common/images/icon_fb.png" alt="facebook"></a>
+                <a class="fb_icon" id="en_snsbtn" href="https://www.facebook.com/visitchiyoda/" target="_blank"><img src="/common/images/icon_fb.png" alt="facebook"></a>
+
+                <a class="inst_icon" href="https://www.instagram.com/chiyoda_city_pr/" target="_blank"><img src="/common/images/icon_inst.png" alt="instagram"></a>
+
+                <a class="yt_icon" href="https://www.youtube.com/@visitchiyoda-experiencethe3724" target="_blank"><img src="/common/images/icon_yt.png" alt="youtube"></a>
+            </div>
+        </div>
+
+        <div class="sp_list">
+            <h3 class="en sp_ttl02">WHAT’S YOUR PURPOSE?</h3>
+            <ul class="list_in">
+                <li><a href="/guide_map/"><span class="en">GUIDE MAP</span><br>ガイドマップ</a></li>
+                <li><a href="/app/spot"><span class="en">SPOT</span><br>観光地を探す</a></li>
+                <li><a href="/basic_info/"><span class="en">BASIC INFO</span><br>観光情報</a></li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+<div class="sp_area02">
+</div>
+<!-- ▲▲▲ hidden-nav  ▲▲▲ -->
+
+
+<!-- 英語サイト用（仮） -->
+<script>
+    var URLs = location.href;
+    var cssLink = '<link rel="stylesheet" href="/en/common/css/time/common.css"/>';
+
+    if( URLs.indexOf('e.ie.hp.transer.com') != -1 ){
+        document.write(cssLink);
+    }
+</script>
+
+
+<!-- 英語サイト用（仮） -->
+<script>
+
+    if( URLs.indexOf('e.ie.hp.transer.com') != -1 ){
+        // 英語サイト用（仮）
+        document.write('<link rel="stylesheet" href="/common/css/sns/sns_hp.css"/>'); }
+    else if( URLs.indexOf('c.ie.hp.transer.com') != -1 ){
+        // 中国簡体字
+        document.write('<link rel="stylesheet" href="/common/css/sns/sns_c.css"/>'); }
+    else if( URLs.indexOf('t.ie.hp.transer.com') != -1 ){
+        // 中国繁体字
+        document.write('<link rel="stylesheet" href="/common/css/sns/sns_t.css"/>'); }
+    else if( URLs.indexOf('k.ie.hp.transer.com') != -1 ){
+        // 韓国語
+        document.write('<link rel="stylesheet" href="/common/css/sns/sns_k.css"/>'); }
+</script>
+<!-- ▲▲▲　footer end ▲▲▲ -->
+
+<div class="hidden_area_bg" id="hidden_area_bg">&nbsp;</div>
+
+<script src="/common/js/slick.min.js"></script>
+<script>
+    $(document).on('ready', function () {
+        $(".press_slide").slick({
+            autoplay: false,
+            autoplaySpeed: 3000,
+            infinite: false,
+            slidesToShow: 4,
+            slidesToScroll: 4,
+            responsive: [{
+                breakpoint: 1080,
+                settings: {
+                    slidesToShow: 3,
+                    slidesToScroll: 3
+                }
+            }, {
+                breakpoint: 780,
+                settings: {
+                    slidesToShow: 2,
+                    slidesToScroll: 2
+                }
+            }]
+
+        });
+    });
+
+    // List要素　高さ揃え調整
+    var hight01 = document.getElementsByClassName('hight01');
+
+    window.addEventListener('load', function () {
+        rect(hight01);
+    }, false);
+    window.addEventListener('resize', function () {
+        rect(hight01);
+    }, false);
+
+    function rect(listIn) {
+        wHeight = window.innerHeight || document.documentElement.clientHeight;
+
+        if (wHeight) {
+            var arrayList = new Array();
+            for (var i = 0; i < listIn.length; i++) {
+                arrayList[i] = listIn[i].offsetHeight;
+            }
+            setTimeout(function () {
+                for (var i = 0; i < listIn.length; i++) {
+                    listIn[i].style.height = Math.max.apply(null, arrayList) + 'px';
+                }
+            }, 300);
+        }
+    }
+
+
+    // Input text フォーカス時の処理
+    $(function () {
+        var focusP = 0;
+        $(".cate_select a").click(function () {
+            if (focusP == 0) {
+                $(".hidden_area").fadeIn();
+                $(".hidden_area_bg").fadeIn();
+                $(this).addClass('actv');
+            }
+        });
+
+        $(".hidden_area_bg").click(function () {
+            hide_seem();
+        });
+        $(".close_btn").click(function () {
+            hide_seem();
+        });
+
+        function hide_seem() {
+            $(".hidden_area").fadeOut();
+            $(".hidden_area_bg").fadeOut();
+            $(".cate_select a").removeClass('actv');
+        }
+
+    });
+
+    var tabClick = document.getElementsByClassName('tab_click');
+    var Hids = document.getElementsByClassName('hids');
+
+    for (var i = 0; i < tabClick.length; i++) {
+        tabClick[i].addEventListener('click', function () {
+
+            var hidID = document.getElementById(this.getAttribute('data-title'));
+
+            for (var i = 0; i < Hids.length; i++) {
+                Hids[i].classList.remove('actv');
+                Hids[i].style.opacity = 0;
+            }
+            ;
+            for (var i = 0; i < tabClick.length; i++) {
+                tabClick[i].classList.remove('actv');
+            }
+            ;
+
+            this.classList.add('actv');
+            hidID.classList.add('actv');
+            setTimeout(function () {
+                hidID.style.opacity = 1;
+            }, 100);
+        }, false);
+
+    }
+    ;
+
+    // カレンダー箇所　prev next
+    /*
+    var arrowBtn = document.getElementsByClassName('arrow');
+    var caleArea = document.getElementsByClassName('cale_area');
+
+    for (var i = 0; i < arrowBtn.length; i++) {
+        slideEvents(arrowBtn[i]);
+    }
+
+    function slideEvents(argm) {
+        argm.addEventListener('click', function () {
+            for (var i = 0; i < caleArea.length; i++) {
+                caleArea[i].classList.remove('actv');
+            }
+            var hidID = document.getElementById(this.getAttribute('data-title'));
+            hidID.classList.add('actv');
+
+        }, false);
+    }
+    */
+
+</script>
+<style>
+    * {
+        -webkit-transition: inherit;
+        -moz-transition: inherit;
+        -o-transition: inherit;
+        -ms-transition: inherit;
+        transition: inherit;
+    }
+</style>
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-25-r1472",
+  "current_public_release": "release/2026-12-26-r1477",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -851,7 +851,16 @@
       "workflow_run_id": 51704144693,
       "public_version": "1.94",
       "note": "利用者の2026-12-08の承認（見送り一覧は本番OK待ちなし）による本番v1.94（PR #202）。見送り一覧に、2026-12-25に申込受付が終わって取り下げた9件を追記のみ。data-production 316473157832caed6d2323e7883ac8eaae354895。"
+    },
+    {
+      "release_id": "release/2026-12-26-r1477",
+      "branch": "release/2026-12-26-r1477",
+      "commit_sha": "1f26176eab918e7c104f99878d7475f09186b776",
+      "deployed_at": "2026-12-26T01:35:00Z",
+      "workflow_run_id": 51878119527,
+      "public_version": "1.95",
+      "note": "利用者の2026-12-08の承認（見送り一覧は本番OK待ちなし）による本番v1.95（PR #204）。見送り一覧に、2026-12-26に定員到達で申込受付が終わって取り下げた2件を追記のみ。data-production 765dc2ff5625f2cdcc688219ffaa7d1cfd01cbc4。"
     }
   ],
-  "current_public_version": "1.94"
+  "current_public_version": "1.95"
 }

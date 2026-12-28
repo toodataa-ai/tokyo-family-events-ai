@@ -4,8 +4,8 @@
   "generated": "2026-12-11",
   "migration_incomplete": false,
   "summary": {
-    "candidate_total": 91,
-    "published": 89,
+    "candidate_total": 92,
+    "published": 90,
     "excluded": 2,
     "duplicate": 0,
     "hard_excluded": 0,
@@ -11644,6 +11644,124 @@
           "channel": "ai_cross",
           "kind": "ai_cross_search",
           "url": "https://www.iterrace.jp/event/event_data.php?no=729"
+        }
+      ]
+    },
+    {
+      "candidate_id": "verified-20270116-l101-joypolis-digitaria",
+      "name": "東京ジョイポリス「デジタリアルイルミネーション 2026」",
+      "ward": "港区",
+      "decision": "published",
+      "family_fit": {
+        "grade": "B",
+        "overall": "B",
+        "rubric_version": "family-fit-v2",
+        "reason": "屋内のアミューズメント施設で、家族向けのパスもある冬の企画（1/16・17）",
+        "axes": {
+          "child_target": {
+            "grade": "B",
+            "reason": "全年齢向けで、子ども向けと明記された催しではない"
+          },
+          "interactivity": {
+            "grade": "A",
+            "reason": "アトラクションで体を動かして遊ぶ"
+          },
+          "age_fit": {
+            "grade": "B",
+            "reason": "年齢により遊べるものが異なる"
+          },
+          "stay_flexibility": {
+            "grade": "B",
+            "reason": "時間を決めて遊ぶ"
+          },
+          "burden": {
+            "grade": "A",
+            "reason": "屋内で天候に左右されない"
+          },
+          "cost": {
+            "grade": "C",
+            "reason": "パスポート5,000〜6,000円"
+          },
+          "reservation": {
+            "grade": "C",
+            "reason": "日付指定チケットは要予約"
+          },
+          "family_value": {
+            "grade": "B",
+            "reason": "家族で一日遊べる"
+          }
+        },
+        "review": {
+          "schema_version": 1,
+          "method": "individual_evidence_review",
+          "reviewed_on": "2026-12-28",
+          "axes_checked": [
+            "child_target",
+            "interactivity",
+            "age_fit",
+            "stay_flexibility",
+            "burden",
+            "cost",
+            "reservation",
+            "family_value"
+          ],
+          "audience_basis": "all_ages",
+          "child_activity_confirmed": false,
+          "strengths": [
+            "屋内で遊べ、小学生が無料になる親子向けのパスもある"
+          ],
+          "limitations": [
+            "有料で日付指定の予約が必要"
+          ],
+          "grade_comparison": "総合B（1/16・17・東京ジョイポリス「デジタリアルイルミネーション 2026」）：屋内で遊べ、小学生が無料になる親子向けのパスもある。注意点：有料で日付指定の予約が必要。",
+          "unsupported_axes": [],
+          "evidence": [
+            {
+              "url": "https://tokyo-joypolis.com/event/illumination2026/index.html",
+              "quote": "2026年11月20日(金)~2027年2月11日(木・祝)",
+              "checked_at": "2026-12-28",
+              "sha256": "1d85fcdabd0d3efb8469cee1e8ef2d21c1a0c9fe247676969ec8db43d71e9129",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-28にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。引用文字列だけのUTF-8 SHA-256。"
+            },
+            {
+              "url": "https://tokyo-joypolis.com/",
+              "quote": "このパスなら、小学生1名分が無料！",
+              "checked_at": "2026-12-28",
+              "sha256": "2f7f1e05be91c72d8eac664beef5d7ef04ef9d6c35d2cc5bfbacbaacb01ccfda",
+              "hash_scope": "quoted_text_only_not_HTTP_response_hash",
+              "description": "公式ページ（2026-12-28にHTTP200で取得、research/2026-11-20-thin-wards/pages/に不変保存）の本文引用。"
+            }
+          ]
+        }
+      },
+      "positive_signals": [
+        "official_date_confirmed"
+      ],
+      "negative_signals": [
+        "global_source_audit_pending"
+      ],
+      "hard_exclusion": null,
+      "exclusion_type": null,
+      "primary_reason_code": "family_value_high",
+      "reason_codes": [
+        "family_value_high"
+      ],
+      "reasons": [
+        "屋内のアミューズメント施設で、家族向けのパスもある冬の企画（1/16・17）"
+      ],
+      "evidence": [
+        {
+          "url": "https://tokyo-joypolis.com/event/illumination2026/index.html",
+          "basis": "2026-12-28 official page or organizer-issued press release (HTTP200); 23 ward completeness not asserted"
+        }
+      ],
+      "override_reason": "",
+      "discovery_sources": [
+        {
+          "channel": "ai_cross",
+          "kind": "ai_cross_search",
+          "url": "https://tokyo-joypolis.com/event/illumination2026/index.html"
         }
       ]
     }

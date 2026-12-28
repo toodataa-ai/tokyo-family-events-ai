@@ -7,7 +7,7 @@
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1652,
+  "expected_total_differences_after_governance": 1718,
   "allowed_differences": [
     {
       "path": "research/2026-11-20-thin-wards/pages/l70_artfestevents.html",
@@ -17626,6 +17626,534 @@
       "kind": "staging_only",
       "category": "verified_lead100_addition_20261226",
       "reason": "2026-12-26 毎日更新 lead100：観光協会の一覧から見つけた未掲載2行事（錦糸町アロハフェスタ、親子で火おこし）の追加：追加ツール・検証・公式ページの保存・公開ゲートの操作名。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/audit-rerun-20261228.yml",
+      "kind": "staging_only",
+      "category": "daily_readonly_fetch_20261227",
+      "reason": "2026-12-27 毎日更新：読み取り専用の取得ワークフローと取得先リスト（データ・アプリは変更しない）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-daily-20261227.yml",
+      "kind": "staging_only",
+      "category": "daily_readonly_fetch_20261227",
+      "reason": "2026-12-27 毎日更新：読み取り専用の取得ワークフローと取得先リスト（データ・アプリは変更しない）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-daily-20261227b.yml",
+      "kind": "staging_only",
+      "category": "daily_readonly_fetch_20261227",
+      "reason": "2026-12-27 毎日更新：読み取り専用の取得ワークフローと取得先リスト（データ・アプリは変更しない）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-daily-20261228.yml",
+      "kind": "staging_only",
+      "category": "daily_readonly_fetch_20261227",
+      "reason": "2026-12-27 毎日更新：読み取り専用の取得ワークフローと取得先リスト（データ・アプリは変更しない）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_01_minato_block.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_02_bunkyo_lib914.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_03_harumirai_uchu.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_04_meguro_kamime_tudoi15.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_05_meguro_higasine_tudoi270320.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_06_meguro_midorigaoka_tudoi270130.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_07_meguro_haratudooni0131.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_08_meguro_haramachigyoji.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_09_meguro_komabajidoukangyoji.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_10_koto_270130_tuika_mizubedebirdwatching.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_11_kotolib_930.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_12_otalib_hanedayakumo.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_13_www_city_setagaya_lg_jp_03069_37509_html.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_14_03062_37731.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_15_03068_25000.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_16_03068_36513.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_17_03083_37640.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_18_03083_37815.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_19_03075_37453.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_20_01030_22245.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_21_03063_37734.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_22_03084_37657.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_23_03071_32856.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_24_03070_36528.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_25_03067_31290.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_26_03079_27542.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_27_03083_37626.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_28_03085_37562.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_29_03066_37686.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_30_02261_31787.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_31_a042_koen_koen_playpark6_10.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_32_a042_koen_koen_playpark6_10.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_33_yamato.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_34_hachilab.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_35_gx_20270131_009401.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_36_gxd_20270228_009433.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_37_edo_2701universe.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_38_edo_27sumo.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_39_https_www_museum_city_katsushika_lg_jp_planetarium_.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_40_1044236.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_41_1044236.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_42_1044290.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_43_1044312.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_44_1044349.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_45_1044400.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_f_joy_home.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_f_joy_illumi.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_f_kidz_top.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_f_kidz_winter.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-11-20-thin-wards/pages/l101_f_wbst_magical.html",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-12-27-daily/urls.txt",
+      "kind": "staging_only",
+      "category": "daily_readonly_fetch_20261227",
+      "reason": "2026-12-27 毎日更新：読み取り専用の取得ワークフローと取得先リスト（データ・アプリは変更しない）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-12-27-daily/urls2.txt",
+      "kind": "staging_only",
+      "category": "daily_readonly_fetch_20261227",
+      "reason": "2026-12-27 毎日更新：読み取り専用の取得ワークフローと取得先リスト（データ・アプリは変更しない）。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-12-28-daily/urls.txt",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-12-28-lead101/held_extra.json",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-12-28-lead101/specs_famous.json",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-12-28-lead101/specs_week130.json",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-12-28-source-evidence/PROVENANCE.md",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-12-28-source-evidence/plan.json",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-12-28-source-evidence/requests.json",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-12-28-source-evidence/summary.json",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tools/lead101_addition_20261121.py",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "tools/validate_lead101_addition_20261121.py",
+      "kind": "staging_only",
+      "category": "verified_lead101_week_rollover_20261228",
+      "reason": "2026-12-28 毎日更新 lead101：窓送り（12/26〜1/30）と1/30週・有名イベントの追加：追加ツール・検証・公式ページの保存・取得証跡・読み取り専用ワークフロー。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     }

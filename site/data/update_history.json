@@ -7884,6 +7884,27 @@
       "full_23_ward_25_source_audit_complete": false,
       "production_release_authorized_only_after_validation": true,
       "ward_week_search_receipts_checked": 414
+    },
+    {
+      "run_id": "closed-registration-removal-20261229",
+      "run_type": "manual_closed_registration_removal",
+      "status": "excluded_decisions_recorded",
+      "as_of_jst": "2026-12-29",
+      "executed_at": "2026-12-29T11:30:00+09:00",
+      "base_data_production_sha": "a6c5cbf9c75150d4cf453b8fdefcccfaf46c0661",
+      "target_weekends": [
+        "2027-01-16"
+      ],
+      "prior_active_week_records": 660,
+      "candidate_active_week_records": 659,
+      "added_weekly_records": 0,
+      "new_event_ids": [],
+      "excluded_decisions_recorded": [
+        "verified-20270116-arakawa-satooya-movie-gru"
+      ],
+      "existing_event_records_physically_deleted": 0,
+      "global_source_audit_complete": false,
+      "note": "毎日の事前申込制の確かめ直しで見つけた、定員に達して受付が終わった1件（荒川区 里親普及啓発「怪盗グルーの月泥棒」映画上映会、2027-01-16開催）を、公式ページで確認し、決定記録（excluded・理由・公式URL）付きで公開リストから取り下げた。"
     }
   ]
 }

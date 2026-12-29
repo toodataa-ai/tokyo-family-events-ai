@@ -8,7 +8,7 @@ import urllib.parse as _up
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import suginami_addition_20261118 as S
 
-BASE = 'LEAD102_CAND_SHA'   # data-production after lead102
+BASE = 'a53fef1006fb32f92b357384e706a4bba9fd58f3'   # data-production after lead102
 CHECKED = '2026-12-29'
 AXES = S.AXES
 NOTE_AUDIT = '週別全源照合は未完（ためまっぷ403等）。この追加分は公式ページの個別確認に基づく。'

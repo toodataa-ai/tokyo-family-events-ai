@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_public_release": "release/2026-12-29-r1489",
+  "current_public_release": "release/2026-12-29-r1492",
   "policy": {
     "snapshot_scope": "successfully_deployed_production_only",
     "rollback_scope": "entries_in_this_registry_only",
@@ -869,7 +869,16 @@
       "workflow_run_id": 52425786126,
       "public_version": "1.96",
       "note": "利用者の2026-12-08の承認（見送り一覧は本番OK待ちなし）による本番v1.96（PR #205）。見送り一覧に、2026-12-29に定員到達で申込受付が終わって取り下げた1件（荒川区 怪盗グルーの月泥棒上映会）を追記のみ。data-production a966d9f65831ff437a3083e5b6f4101e575c96d8。"
+    },
+    {
+      "release_id": "release/2026-12-29-r1492",
+      "branch": "release/2026-12-29-r1492",
+      "commit_sha": "865c903c5c26debbf6e914236a2a3f8dd35b3cbd",
+      "deployed_at": "2026-12-29T12:04:01Z",
+      "workflow_run_id": 52515697992,
+      "public_version": "1.97",
+      "note": "利用者の2026-12-08の承認（チェックリストと見送り一覧は本番OK待ちなし）による本番v1.97（PR #208）。check_lists.json（競合・前年チェック）と omitted_records.json（見送り12件）の追記のみ。data-production a966d9f65831ff437a3083e5b6f4101e575c96d8。"
     }
   ],
-  "current_public_version": "1.96"
+  "current_public_version": "1.97"
 }

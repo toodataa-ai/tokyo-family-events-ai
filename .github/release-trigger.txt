@@ -1,14 +1,14 @@
-# Omitted-list release (user standing rule 2026-12-08, no 本番OK wait for site/curation/omitted_records.json).
+# Curation-list release (user standing rule 2026-12-08, no 本番OK wait for site/curation/check_lists.json and site/curation/omitted_records.json).
 operation=release
 production_ref=production
-production_sha=2a98e1b301321fc2cdba4e13df765cd8c9cc08c8
-previous_production_sha=1f26176eab918e7c104f99878d7475f09186b776
-candidate_sha=b538f336f5f11e878cc1716e41f8413433c65e7d
-pr=205
-target_public_version=1.96
-previous_public_release=release/2026-12-26-r1477
+production_sha=865c903c5c26debbf6e914236a2a3f8dd35b3cbd
+previous_production_sha=2a98e1b301321fc2cdba4e13df765cd8c9cc08c8
+candidate_sha=f1d3749aaebe9f2a503cdad7002b57a17d053c42
+pr=208
+target_public_version=1.97
+previous_public_release=release/2026-12-29-r1489
 release_date_jst=2026-12-29
 expected_data_production_sha=a966d9f65831ff437a3083e5b6f4101e575c96d8
-approved_scope=site/curation/omitted_records.json
+approved_scope=site/curation/check_lists.json,site/curation/omitted_records.json
 event_record_mutation=none
-note=Omitted list adds the 1 listing withdrawn on 2026-12-29 because registration closed (capacity reached); no app code or event data change in this release.
+note=Check lists (competitor/last-year) and omitted list for Issues 206/207 (2026-12-29); no app code or event data change in this release.

@@ -1,0 +1,2351 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui, user-scalable=no">
+	<script no-loader>/* Added by mu-plugin gmaps_keys_api_client.php */var fb__website_gmap_api_key = "AIzaSyApMjlTyZaPwB_YildodHswBbOSspFjPK4";</script>        <!-- DEdge Didomi plugin output ( Google Consent Mode default ) -->
+        <script no-loader type='text/javascript'>
+            window.dataLayer = window.dataLayer || [];
+            function gtag() { dataLayer.push(arguments); }
+            gtag('consent', 'default', {"ad_storage":"denied","ad_user_data":"denied","ad_personalization":"denied","analytics_storage":"denied","functionality_storage":"denied","personalization_storage":"denied","security_storage":"granted","wait_for_update":500});
+        </script>
+		        <!-- DEdge Didomi plugin output ( Didomi SDK loader ) -->
+        <script no-loader type='text/javascript'>
+            __didomiCookieNoticeId = "ifNAqhfn";
+            __didomiCookiesScriptUrl = "";
+                    </script>
+		            <script no-loader type="text/javascript">(function(){function i(e){if(!window.frames[e]){if(document.body&&document.body.firstChild){var t=document.body;var n=document.createElement("iframe");n.style.display="none";n.name=e;n.title=e;t.insertBefore(n,t.firstChild)}else{setTimeout(function(){i(e)},5)}}}function e(n,o,r,f,s){function e(e,t,n,i){if(typeof n!=="function"){return}if(!window[o]){window[o]=[]}var a=false;if(s){a=s(e,i,n)}if(!a){window[o].push({command:e,version:t,callback:n,parameter:i})}}e.stub=true;e.stubVersion=2;function t(i){if(!window[n]||window[n].stub!==true){return}if(!i.data){return}var a=typeof i.data==="string";var e;try{e=a?JSON.parse(i.data):i.data}catch(t){return}if(e[r]){var o=e[r];window[n](o.command,o.version,function(e,t){var n={};n[f]={returnValue:e,success:t,callId:o.callId};if(i.source){i.source.postMessage(a?JSON.stringify(n):n,"*")}},o.parameter)}}if(typeof window[n]!=="function"){window[n]=e;if(window.addEventListener){window.addEventListener("message",t,false)}else{window.attachEvent("onmessage",t)}}}e("__tcfapi","__tcfapiBuffer","__tcfapiCall","__tcfapiReturn");i("__tcfapiLocator")})();</script><script no-loader type="text/javascript">(function(){(function(e,r){var t=document.createElement("link");t.rel="preconnect";t.as="script";var n=document.createElement("link");n.rel="dns-prefetch";n.as="script";var i=document.createElement("script");i.id="spcloader";i.type="text/javascript";i["async"]=true;i.charset="utf-8";var o="https://sdk.privacy-center.org/"+e+"/loader.js?target_type=notice&target="+r;if(window.didomiConfig&&window.didomiConfig.user){var a=window.didomiConfig.user;var c=a.country;var d=a.region;if(c){o=o+"&country="+c;if(d){o=o+"&region="+d}}}t.href="https://sdk.privacy-center.org/";n.href="https://sdk.privacy-center.org/";i.src=o;var s=document.getElementsByTagName("script")[0];s.parentNode.insertBefore(t,s);s.parentNode.insertBefore(n,s);s.parentNode.insertBefore(i,s)})("0b6d860c-bc1b-46ee-9ebc-2e0f1627a53c",__didomiCookieNoticeId)})();</script>
+		        <!-- DEdge Didomi plugin output ( didomi-utils.min.js ) -->
+        <script no-loader type='text/javascript'>
+            var dedge_didomi_enabled = true;
+			(c=>{function e(){return void 0!==c.dedge_didomi_enabled&&c.dedge_didomi_enabled}function d(){var e;o||(e=c.Didomi)&&(e.isConsentRequired()?0===(e=(e=e.getUserConsentStatusForAll())&&e.purposes?e.purposes:{enabled:[],disabled:[]}).enabled.length&&0===e.disabled.length||(o=!0,0<e.enabled.length?c.dedge_didomi_load_consent_dependent_sections("GIVEN"):c.dedge_didomi_load_consent_dependent_sections("DENIED")):(o=!0,c.dedge_didomi_load_consent_dependent_sections("GIVEN")))}c.dedge_didomi_is_enabled=e;var n,o=!(c.dedge_didomi_load_consent_dependent_sections=function(t){var i,a,e,d;"GIVEN"!==(t=t||"GIVEN")&&"DENIED"!==t||(i="DENIED"===t?"data-didomi-consent-denied-cat":"data-didomi-consent-cat",a="[DidomiCDS("+t+")] ",e=function(){jQuery('script[type="application/json"][data-didomi-aware="true"]['+i+"]").each(function(e){var d=jQuery(this),n=d.attr(i),e=d.attr("id")||"unknown-"+t+"-"+e;try{var o=JSON.parse(d.text());d.after(o),d.remove(),c.console&&console.log(a+"LOAD #"+e+" (cat="+n+")")}catch(e){c.console&&console.log(a+"ERROR",e,d)}})},"undefined"==typeof jQuery?d=setInterval(function(){"undefined"!=typeof jQuery&&(clearInterval(d),e())},150):e())});e()?(c.didomiOnReady=c.didomiOnReady||[],c.didomiOnReady.push(function(e){d(),e.on("consent.changed",d),e.on("notice.clickagree",d),e.on("notice.clickdisagree",d),e.on("notice.clickclose",d)})):(n=function(){c.dedge_didomi_load_consent_dependent_sections("GIVEN")},/complete|loaded|interactive/.test(document.readyState)?n():document.addEventListener("DOMContentLoaded",function(){n()}))})(window);        </script>
+        <!-- D-EdgeFBTrackingSupportsGA4 -->            <script no-loader>
+                fb_tracking_var = {
+                    usetracking: '1',
+                };
+                                fb_tracking_var.urls = [''];
+                                fb_tracking_var.usegtm = '1';
+
+                fb_tracking_var.tracker = {};window.dataLayer = window.dataLayer || []; dataLayer.push({});                fb_tracking_var.gtmhotel = 'GTM-MNJ4BMR';
+                dataLayer=dataLayer||[];
+dataLayer.push({"digitalmediahotelId":{"hotelid":["DM000059"],"groupeid":["CA003669"],"hotelsaleforcedid":["D00066619"]},"facebooktracking":{"enabled":false},"googleadsconversionlinker":{"enabled":true},"sojerntracking":{"enabled":false},"adrolltracking":{"enabled":true,"adrollid":"GMZEC5BCJFBUPNB45RW2ZJ","adrollpixelid":"JONOBY3G7FHEHJF5O4NFRZ"},"dv360tracking":{"enabled":false},"digitalmediafingerprint":{"enabled":true,"url":"https://tracker.d-edgeconnect.media/generic/FPOnHotelWebsite.js"},"digitalmediachromeattributionapi":{"enabled":false},"hotelzone":"JP","domaineurl":"theokuratokyo.jp"});
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-MNJ4BMR');                fb_tracking_var.events = [];
+            </script>
+                            <script no-loader async src="https://staticaws.fbwebprogram.com/dedge_tracking_decorator/decorator.js"></script>
+                <script no-loader async src="https://dedge-cookies.web.app/macaron-format-utils.min.js"></script>
+                <script no-loader>
+                    var _DEdgeTrackingDecorator = _DEdgeTrackingDecorator || {};
+                    _DEdgeTrackingDecorator.config = {"requireConsent":false,"propagateConsent":true,"cmpType":"didomi","autoDecorate":true,"formsToDecorate":["#idForm","form[name=\"idForm\"]","#js__fbqs__form","#dynamic_calendar_form"],"overrideWindowOpen":true,"handleGoogleAnalytics":true,"debug":false,"dontLogSuccessMessages":false};
+
+                    // Macaron
+                    function TrackingDecoratorSetMacaronConsentOnEvent (event) {
+                        if (typeof event.detail.consent !== 'undefined' && Array.isArray(event.detail.consent) && event.detail.consent.indexOf('ads') !== -1) {
+                            var tmp = setInterval(function () {
+                                if (typeof _DEdgeTrackingDecorator.setStorageConsent === 'function') {
+                                    _DEdgeTrackingDecorator.setStorageConsent(true);
+                                    clearInterval(tmp);
+                                }
+                            }, 100);
+                        }
+                    }
+                    document.addEventListener('macaronConsentVanilla', TrackingDecoratorSetMacaronConsentOnEvent);
+                    document.addEventListener('_deCookiesConsentGivenVanilla', TrackingDecoratorSetMacaronConsentOnEvent);
+                                        /// Didomi
+                    // Utility function used to update the localStorage consent string every time a change or load occurs
+                    function dedgeDidomiMaybeAuthDecoratorStorage() {
+                        if (typeof window.Didomi !== 'undefined' && typeof window.Didomi.getCurrentUserStatus === 'function') {
+                            var curConsentStatus = window.Didomi.getCurrentUserStatus();
+                            // make sure this is not a fresh load with banner shown
+                            if (typeof curConsentStatus !== 'undefined' &&
+                                typeof curConsentStatus.purposes !== 'undefined' &&
+                                Array.isArray(Object.keys(curConsentStatus.purposes))
+                            ) {
+                                let hasAtLeastOneEnabledPurpose = false;
+                                let hasAllPurposesEnabled = true;
+                                Object.keys(curConsentStatus.purposes).forEach(function (key) {
+                                    hasAtLeastOneEnabledPurpose = hasAtLeastOneEnabledPurpose || (curConsentStatus.purposes[key].enabled || false);
+                                    hasAllPurposesEnabled = hasAllPurposesEnabled && (curConsentStatus.purposes[key].enabled || false);
+                                });
+                                if (hasAtLeastOneEnabledPurpose && typeof _DEdgeTrackingDecorator !== 'undefined' && typeof _DEdgeTrackingDecorator.setStorageConsent === 'function') {
+                                    _DEdgeTrackingDecorator.setStorageConsent(true);
+                                }
+                            }
+                        } else {
+                            console.log('DEdge Tracking Decorator WARNING - Didomi.getCurrentUserStatus not defined in global namespace');
+                        }
+                    }
+
+                    // Init the list of on ready listeners
+                    window.didomiOnReady = window.didomiOnReady || [];
+                    // When Didomi SDK is ready....
+                    window.didomiOnReady.push(function (Didomi) {
+                        // Update immediately, if no banner
+                        dedgeDidomiMaybeAuthDecoratorStorage();
+                        // then on consent change
+                        Didomi.on('consent.changed', dedgeDidomiMaybeAuthDecoratorStorage);
+                        // or on click of "agree"
+                        Didomi.on('notice.clickagree', dedgeDidomiMaybeAuthDecoratorStorage);
+                        // or on click of "disagree"
+                        Didomi.on('notice.clickdisagree', dedgeDidomiMaybeAuthDecoratorStorage);
+                        // or on click of "close"
+                        Didomi.on('notice.clickclose', dedgeDidomiMaybeAuthDecoratorStorage);
+                    });
+                    
+                    // Required for availpro.js
+                    if (typeof window.DEdgeBookingFormDecorators === 'undefined') {
+                        window.DEdgeBookingFormDecorators = [];
+                    }
+
+                    document.addEventListener('dedge_tracking_params_available', function () {
+                        try {
+                            if (typeof _DEdgeTrackingDecorator!== 'undefined' &&
+                                typeof _DEdgeTrackingDecorator.decorateObject !== 'undefined') {
+                                window.DEdgeBookingFormDecorators.push(_DEdgeTrackingDecorator.decorateObject);
+                            }
+                        } catch (e) {
+                            // do nothing
+                        }
+                    });
+                    //Last chance: decorate links on click
+                    function fbTrackingMaybeDecorateOnClick(evt) {
+                        try {
+                            var theLink = evt.target;
+                            if (
+                                theLink.tagName.toUpperCase() !== 'A'
+                                && Element.prototype.closest
+                                && theLink.closest('a') !== null
+                            ) {
+                                theLink = theLink.closest('a');
+                            }
+                            if (
+                                typeof theLink.href !== 'undefined'
+                                && typeof _DEdgeTrackingDecorator!== 'undefined'
+                                && typeof _DEdgeTrackingDecorator.decorator !== 'undefined'
+                                && typeof _DEdgeTrackingDecorator.decorator.shouldDecorateURL !== 'undefined'
+                                && typeof _DEdgeTrackingDecorator.decorateUrl !== 'undefined'
+                                && _DEdgeTrackingDecorator.decorator.shouldDecorateURL(theLink.href)
+                            ) {
+                                theLink.href = _DEdgeTrackingDecorator.decorateUrl(theLink.href);
+                            }
+                        } catch (err) {}
+                    }
+                    document.addEventListener('click', fbTrackingMaybeDecorateOnClick);
+                </script>
+                <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<link rel="alternate" hreflang="en" href="https://theokuratokyo.jp/en/news/newyear-2027/" />
+<link rel="alternate" hreflang="ja" href="https://theokuratokyo.jp/ja/news/newyear-2027/" />
+<link rel="alternate" hreflang="x-default" href="https://theokuratokyo.jp/en/news/newyear-2027/" />
+<script>window.LAZY_MOBILE_WIDTH = 700;</script>
+<link rel="preload" as="image" fetchpriority="high" href="https://theokuratokyo.jp/wp-content/uploads/2026/10/new-year-image-2027-1.jpg" media="(min-width: 700px)">
+<link rel="preload" as="image" fetchpriority="high" href="https://theokuratokyo.jp/wp-content/uploads/2026/10/new-year-image-2027-1-1100x600.jpg" media="(max-width: 699px)">
+<style>@media (min-width: 700px){.c-ss__photo-img.is_fetch-first{background-image:url('https://theokuratokyo.jp/wp-content/uploads/2026/10/new-year-image-2027-1.jpg')}}@media (max-width: 699px){.c-ss__photo-img.is_fetch-first{background-image:url('https://theokuratokyo.jp/wp-content/uploads/2026/10/new-year-image-2027-1-1100x600.jpg')}}</style>
+
+	<!-- This site is optimized with the Yoast SEO plugin v24.5 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>New Year’s Events at The Okura Tokyo – 2027 | The Okura Tokyo</title>
+	<link rel="canonical" href="https://theokuratokyo.jp/en/news/newyear-2027/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="New Year’s Events at The Okura Tokyo – 2027 | The Okura Tokyo" />
+	<meta property="og:url" content="https://theokuratokyo.jp/en/news/newyear-2027/" />
+	<meta property="og:site_name" content="The Okura Tokyo" />
+	<meta property="article:modified_time" content="2026-12-30T05:55:02+00:00" />
+	<meta property="og:image" content="https://theokuratokyo.jp/wp-content/uploads/2025/06/new-year-image2.jpg" />
+	<meta property="og:image:width" content="2230" />
+	<meta property="og:image:height" content="1488" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Est. reading time" />
+	<meta name="twitter:data1" content="1 minute" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://theokuratokyo.jp/en/news/newyear-2027/","url":"https://theokuratokyo.jp/en/news/newyear-2027/","name":"New Year’s Events at The Okura Tokyo – 2027 | The Okura Tokyo","isPartOf":{"@id":"https://theokuratokyo.jp/en/#website"},"primaryImageOfPage":{"@id":"https://theokuratokyo.jp/en/news/newyear-2027/#primaryimage"},"image":{"@id":"https://theokuratokyo.jp/en/news/newyear-2027/#primaryimage"},"thumbnailUrl":"https://theokuratokyo.jp/wp-content/uploads/2025/06/new-year-image2.jpg","datePublished":"2026-12-01T03:24:05+00:00","dateModified":"2026-12-30T05:55:02+00:00","breadcrumb":{"@id":"https://theokuratokyo.jp/en/news/newyear-2027/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://theokuratokyo.jp/en/news/newyear-2027/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https://theokuratokyo.jp/en/news/newyear-2027/#primaryimage","url":"https://theokuratokyo.jp/wp-content/uploads/2025/06/new-year-image2.jpg","contentUrl":"https://theokuratokyo.jp/wp-content/uploads/2025/06/new-year-image2.jpg","width":2230,"height":1488},{"@type":"BreadcrumbList","@id":"https://theokuratokyo.jp/en/news/newyear-2027/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://theokuratokyo.jp/en/"},{"@type":"ListItem","position":2,"name":"New Year’s Events at The Okura Tokyo – 2027"}]},{"@type":"WebSite","@id":"https://theokuratokyo.jp/en/#website","url":"https://theokuratokyo.jp/en/","name":"The Okura Tokyo","description":"","publisher":{"@id":"https://theokuratokyo.jp/en/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://theokuratokyo.jp/en/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https://theokuratokyo.jp/en/#organization","name":"The Okura Tokyo","url":"https://theokuratokyo.jp/en/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://theokuratokyo.jp/en/#/schema/logo/image/","url":"https://theokuratokyo.jp/wp-content/uploads/2025/02/logo1.svg","contentUrl":"https://theokuratokyo.jp/wp-content/uploads/2025/02/logo1.svg","width":1,"height":1,"caption":"The Okura Tokyo"},"image":{"@id":"https://theokuratokyo.jp/en/#/schema/logo/image/"}}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//cdn.jsdelivr.net' />
+<link rel="alternate" type="application/rss+xml" title="The Okura Tokyo &raquo; Feed" href="https://theokuratokyo.jp/en/feed/" />
+<link rel="alternate" type="application/rss+xml" title="The Okura Tokyo &raquo; Comments Feed" href="https://theokuratokyo.jp/en/comments/feed/" />
+<link rel='stylesheet' id='jquery-ui-css' href='//cdn.jsdelivr.net/npm/jquery-ui-dist@1.13.3/jquery-ui.min.css?ver=1.13.3' type='text/css' media='all' />
+<link rel='stylesheet' id='magnific-popup-css' href='//cdn.jsdelivr.net/npm/magnific-popup@1.2.0/dist/magnific-popup.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='sbi_styles-css' href='https://theokuratokyo.jp/wp-content/plugins/instagram-feed-pro/css/sbi-styles.min.css?ver=6.5.1' type='text/css' media='all' />
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<link rel='stylesheet' id='desm-css-main-css' href='https://theokuratokyo.jp/wp-content/themes/okrtokyo/dist/css/main.min.css?ver=2026-09-09-024245' type='text/css' media='all' />
+<script type="text/javascript" id="wpml-cookie-js-extra">
+/* <![CDATA[ */
+var wpml_cookies = {"wp-wpml_current_language":{"value":"en","expires":1,"path":"\/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"en","expires":1,"path":"\/"}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://theokuratokyo.jp/wp-content/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.js?ver=4.6.13" id="wpml-cookie-js" defer="defer" data-wp-strategy="defer"></script>
+<script type="text/javascript" src="https://theokuratokyo.jp/wp-content/themes/okrtokyo/dist/js/lazy.min.js?ver=2026-09-09-024245" id="desm-js-lazy-js" defer="defer" data-wp-strategy="defer"></script>
+<script type="text/javascript" src="//cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js?ver=3.7.1" id="jquery-js"></script>
+<script type="text/javascript" src="//cdn.jsdelivr.net/npm/jquery-ui@1.13.3/dist/jquery-ui.min.js?ver=1.13.3" id="oty-jquery-ui-datepicker-js"></script>
+<link rel="https://api.w.org/" href="https://theokuratokyo.jp/en/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://theokuratokyo.jp/xmlrpc.php?rsd" />
+<link rel='shortlink' href='https://theokuratokyo.jp/en/?p=9927' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://theokuratokyo.jp/en/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftheokuratokyo.jp%2Fen%2Fnews%2Fnewyear-2027%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://theokuratokyo.jp/en/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftheokuratokyo.jp%2Fen%2Fnews%2Fnewyear-2027%2F&#038;format=xml" />
+	<script>
+		var _DEdgeTrackingDecorator = _DEdgeTrackingDecorator || {};
+		
+		_DEdgeTrackingDecorator.config = {
+			handleGoogleAnalytics: true,
+			autoDecorate: true,
+			overrideWindowOpen: true,
+			domainsToDecorate: [/secure\.reservation\.jp$/, /be\.synxis\.com$/]
+		};
+	</script>
+	<script async src="//staticaws.fbwebprogram.com/dedge_tracking_decorator/decorator.js"></script>
+	<meta name="generator" content="Redux 4.5.7" />        <style>
+            #comments {
+                display: none;
+            }
+            .nocomments,
+            .no-comments,
+            .has-comments,
+            .post-comments,
+            .comments-link,
+            .comments-area,
+            .comment-respond,
+            .comments-closed,
+            .comments-wrapper,
+            .wp-block-comments,
+            .comments-area__wrapper,
+            .wp-block-post-comments,
+            .wp-block-comments-title,
+            .wp-block-comment-template,
+            .wp-block-comments-query-loop {
+                display: none;
+            }
+            /** Blocksy **/
+            li.meta-comments {
+                display: none;
+            }
+        </style>
+    <script src="https://cdn.jsdelivr.net/npm/webfontloader@1.6.28/webfontloader.min.js"></script>
+<script>WebFont.load({"google":{"families":["Roboto:400,700","EB+Garamond:ital,wght@0,400..700;1,400..700"]},"custom":{"urls":["\/\/cdn.icomoon.io\/110539\/OkuraTokyo\/style.css?qu8xb7"],"families":["icomoon"]}});</script>
+<style>
+:root {
+	--font-sans: Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif;
+	--font-serif: "EB Garamond", Georgia, Cambria, "Times New Roman", "Droid Serif", Times, serif;
+}</style><link rel='stylesheet' id='desm-tpl-single-news-tpl-single-news-css' href='https://theokuratokyo.jp/wp-content/themes/okrtokyo/dist/tpl-single-news/tpl-single-news.min.css?ver=2026-09-09-012049' type='text/css' media='all' />
+<link rel="icon" href="https://theokuratokyo.jp/wp-content/uploads/2025/01/favicon_64x64-50x50.png" sizes="32x32" />
+<link rel="icon" href="https://theokuratokyo.jp/wp-content/uploads/2025/01/favicon_64x64.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://theokuratokyo.jp/wp-content/uploads/2025/01/favicon_64x64.png" />
+<meta name="msapplication-TileImage" content="https://theokuratokyo.jp/wp-content/uploads/2025/01/favicon_64x64.png" />
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "snwsdv5yq8");
+</script>
+</head>
+<body class="wp-singular news-template-default single single-news postid-9927 wp-theme-okrtokyo has_carousel" >
+<a class="c-a11y__head-btn c-btn c-btn--solid" href="#main">Skip to content</a>
+<header class="c-head js_c-head">
+<div class="c-head__mob flex-row">
+	<button class="c-a11y__panel-btn js_c-a11y__panel-btn o-vcenter with-h" onclick="oty_a11y_toggle_panel()"><span class="icon-universal-access-regular"></span></button><!-- c-a11y__panel-btn -->
+<div class="c-head__mob-loyalty js_mob-act--loyalty serif">Loyalty Programs</div></div><!-- c-head__mob -->
+<div class="c-head__wrap">
+<div class="c-head__f flex-row">
+	<button class="c-head__burger js_c-head__burger c-head__mob-space c-head__burger--mob">
+<span class="c-head__burger-wrap js_c-head__burger-wrap"><span></span><span></span><span></span></span>
+</button><!-- c-head__burger -->
+<div class="c-head__logo"><a href="https://theokuratokyo.jp/en/" class="c-head__logo-a"><img src="https://theokuratokyo.jp/wp-content/themes/okrtokyo/img/logo.svg"  class="c-head__logo-img c-head__logo-img--onload"/>
+<img src="https://theokuratokyo.jp/wp-content/themes/okrtokyo/img/logo-h.svg" class="c-head__logo-img c-head__logo-img--small"/>
+<img src="https://theokuratokyo.jp/wp-content/themes/okrtokyo/img/logo-h-mob.svg" class="c-head__logo-img c-head__logo-img--mobile"/>
+</a>
+</div><!-- c-head__logo --><div class="c-head__mob-space c-head__mob-lang "><select class="c-lang-sel serif c-lang-sel--top js_lang-sel">
+<option value="en" data-url="https://theokuratokyo.jp/en/news/newyear-2027/" >En</option><option value="ja" data-url="https://theokuratokyo.jp/ja/news/newyear-2027/" >日本語</option></select>
+<span class="c-lang-sel__icon"><span class="c-lang-sel__icon icon icon-chevron-thin-down"></span></span></div><!-- c-head__mob-lang -->	<div class="c-head__nav">
+		<div class="c-head__row c-head__row--1 flex-row js_c-head__row--util">
+			<div class="c-head__row-left o-vcenter flex-row">
+				<button class="c-a11y__panel-btn js_c-a11y__panel-btn o-vcenter with-h" onclick="oty_a11y_toggle_panel()"><span class="icon-universal-access-regular"></span></button><!-- c-a11y__panel-btn -->
+<div class="c-head__menu-top"><nav class="c-menu--header-top__nav c-menu--header__nav c-menu__nav" role="navigation">
+<div class="c-menu-header-top-container"><ul id="menu-header-top" class="c-menu--header-top__ul c-menu__ul--en c-menu--header__ul c-menu__ul"><li id="menu-item-953" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-953"><a href="https://theokuratokyo.jp/en/hotel-location/">Location</a></li>
+<li id="menu-item-952" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-952"><a href="https://theokuratokyo.jp/en/the-okura-way-of-living/">The Okura Way of Living</a></li>
+</ul></div></nav>
+</div><!-- c-head__menu-top -->			</div><!-- c-head__row-left -->
+			<div class="c-head__row-right">
+				<div class="c-head__phone-lang flex-row has_lang"><a href="tel:+81(3)3582-0111" class="c-head__phone serif">
+<span class="icon icon-phone"></span><span class="phone-ph">Phone:</span><span class="phone-txt">+81(3)3582-0111</span></a><!-- c-head__phone serif- -->
+<div class="c-head__lang"><select class="c-lang-sel serif c-lang-sel--top js_lang-sel">
+<option value="en" data-url="https://theokuratokyo.jp/en/news/newyear-2027/" >English</option><option value="ja" data-url="https://theokuratokyo.jp/ja/news/newyear-2027/" >日本語</option></select>
+<span class="c-lang-sel__icon"><span class="c-lang-sel__icon icon icon-chevron-thin-down"></span></span></div><!-- c-head__lang --></div><!-- c-head__phone-lang -->			</div><!-- c-head__row-right-->
+		</div><!-- c-head__row--1 -->
+		<div class="c-head__row c-head__row--2 flex-row">
+			<div class="c-head__row-left flex-row">
+				<button class="c-head__burger js_c-head__burger not_mobile">
+<span class="c-head__burger-wrap js_c-head__burger-wrap"><span></span><span></span><span></span></span>
+</button><!-- c-head__burger -->
+<div class="c-head__menu-primary"><nav class="c-menu--primary__nav c-menu--header__nav c-menu__nav" role="navigation">
+<div class="c-menu-primary-container"><ul id="menu-primary" class="c-menu--primary__ul c-menu__ul--en c-menu--header__ul c-menu__ul"><li id="menu-item-212" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-212"><a href="https://theokuratokyo.jp/en/the-okura-prestige-tower/">The Prestige</a></li>
+<li id="menu-item-211" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-211"><a href="https://theokuratokyo.jp/en/the-okura-heritage-wing/">The Heritage</a></li>
+<li id="menu-item-213" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-213"><a href="https://theokuratokyo.jp/en/dining/">Dining</a></li>
+<li id="menu-item-6633" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6633"><a href="https://theokuratokyo.jp/en/special-offers/">Special Offers</a></li>
+</ul></div></nav>
+</div>			</div><!-- c-head__row-left -->
+			<div class="c-head__row-right c-head__btns flex-row"><button class="c-btn c-btn--border c-head__btn--loyalty js_c-head__btn--loyalty">Loyalty Programs</button><button class="c-btn c-btn--solid c-head__btn--book js_c-head__btn--book">Online booking</button></div><!-- c-head__row-right -->		</div><!-- c-head__row--2 -->
+	</div><!-- c-head__nav -->
+
+</div><!-- c-head__f -->
+</div><!-- c-head__wrap -->
+</header><!-- c-head -->
+<div class="c-hbox c-hbox--book js_c-hbox--book"><div class="c-hbox__w"><div class="c-hbox__b js_c-hbox__b"><div class="c-hbox__title serif en-upper">What do you want to book?</div><div class="c-hbox__list"><div class="c-hbox__entry"><div class="c-hbox__e-desc serif"><p>Book now an unforgettable stay in one of our suites</p></div><div class="c-hbox__e-cta"><button tabindex="-1" class="c-hbox__e-btn js_c-hbox__e-btn c-btn c-btn--solid" data-fn="stay"><span class="icon fb_room_bed"></span><span class="c-btn__txt">Stay</span></button></div><!-- c-hbox__e-cta --></div><!-- c-hbox__entry --><div class="c-hbox__entry"><div class="c-hbox__e-desc serif"><p>Enjoy the finest French, Japanese or Chinese cuisine. Book a table</p></div><div class="c-hbox__e-cta"><button tabindex="-1" class="c-hbox__e-btn js_c-hbox__e-btn c-btn c-btn--solid" data-fn="resto"><span class="icon fb_service_restaurant"></span><span class="c-btn__txt">Restaurant</span></button></div><!-- c-hbox__e-cta --></div><!-- c-hbox__entry --><div class="c-hbox__entry"><div class="c-hbox__e-desc serif"><p>Enjoy a sanctuary of health and serenity. Book your spa suite</p></div><div class="c-hbox__e-cta"><button tabindex="-1" class="c-hbox__e-btn js_c-hbox__e-btn c-btn c-btn--solid" data-fn="spa"><span class="icon fb_wellness_2_stone_massage"></span><span class="c-btn__txt">Spa</span></button></div><!-- c-hbox__e-cta --></div><!-- c-hbox__entry --></div><!-- c-hbox__list --></div><!-- c-hbox__b --></div><!-- c-hbox__w --></div><!-- c-hbox --><div id="mobbox--book" class="c-hbox__mob c-hbox__mob--book js_c-hbox__mob--book"></div><!-- c-hbox__mob--book --><div class="c-hbox c-hbox--loyalty js_c-hbox--loyalty"><div class="c-hbox__w"><div class="c-hbox__b js_c-hbox__b"><div class="c-hbox__list"><div class="c-hbox__entry"><span class="c-hbox__e-logo"><img data-lazy-bg="https://theokuratokyo.jp/wp-content/uploads/2025/01/lhw-logo-footer.png" class="c-hbox__e-logo-img js_lazy-bg" /></span><div class="c-hbox__e-desc serif"><p>Join the free Leading Hotel's membership program</p></div><div class="c-hbox__e-btns c-btns"><a class="c-btn c-btn--solid" href="https://lhw.com/leaders-club-hub?hotel=6913" target=_blank><span class="c-btn__txt">Join</span></a>
+</div><!-- c-hbox__e-btns --></div><!-- c-hbox__entry --><div class="c-hbox__entry"><div class="c-hbox__e-desc serif"><p><span class="icon icon-one-harmony"></span></p>
+<!--※Due to system maintenance, online services for One Harmony members are temporarily unavailable.--></div><div class="c-hbox__e-btns c-btns"><a class="c-btn c-btn--border" href="https://oneharmony.okura.com/partners/HOT" target=_blank><span class="c-btn__txt">Join</span></a>
+<a class="c-btn c-btn--border" href="https://oneharmony.okura.com/sign-in/" target=_blank><span class="c-btn__txt">Sign in</span></a>
+</div><!-- c-hbox__e-btns --></div><!-- c-hbox__entry --></div><!-- c-hbox__list --></div><!-- c-hbox__b --></div><!-- c-hbox__w --></div><!-- c-hbox --><div id="mobbox--loyalty" class="c-hbox__mob c-hbox__mob--loyalty js_c-hbox__mob--loyalty"></div><!-- c-hbox__mob--loyalty --><div id="qs" class="c-qs__mfp-content js_c-qs__mfp-content mfp-hide">
+<div class="c-qs__f">
+	<div class="c-qs__tabs">
+		<div class="c-qs__tabs-bg"><div><div></div></div></div>
+		<div class="c-qs__tabs-list js_c-qs__tabs-wrap"><button class="c-qs__tab js_c-qs__tab is_active" data-fn="stay"><div class="c-qs__tab-f"><span class="c-qs__tab-icon fb_room_bed"></span><span class="c-qs__tab-text">Stay</span></div></button>
+<button class="c-qs__tab js_c-qs__tab " data-fn="resto"><div class="c-qs__tab-f"><span class="c-qs__tab-icon fb_service_restaurant"></span><span class="c-qs__tab-text">Restaurant</span></div></button>
+<button class="c-qs__tab js_c-qs__tab " data-fn="spa"><div class="c-qs__tab-f"><span class="c-qs__tab-icon fb_wellness_lotus"></span><span class="c-qs__tab-text">Spa</span></div></button>
+</div>
+	</div>
+	<div class="c-qs__forms js_c-qs__forms-wrap"><div class="c-qs__form js_c-qs__form c-qs__form--stay js_c-qs__form--stay is_active" data-fn="stay"><div class="c-qs__title serif en-upper">Book your stay</div><form method="post"><div class="c-qs__dp">
+	<div class="c-qs__dp-box js_c-qs__dp-box"></div>
+</div>
+
+<div class="c-qs__fields">
+<div class="c-qs__fields-f">
+	<div class="c-qs__fbox c-qs__fbox--cico">
+		<div class="c-qs__fbox-f">
+			<div class="c-qs__field">
+				<label for="stay_arr" class="c-qs__field-labels">
+					<span class="c-qs__label en-upper">Check-in</span>
+					<span class="c-qs__sublabel is_datef js_sublabel-datef">dd-mm-yyyy</span>
+				</label><!-- c-qs__field-labels -->
+				<input min="2026-12-31"
+                       max="2028-12-31"
+                       id="stay_arr" type="date" class="c-qs__input js_c-qs__input--arr" />
+			</div><!-- c-qs__field -->
+			<div class="c-qs__field">
+				<label for="stay_dept" class="c-qs__field-labels">
+					<label class="c-qs__label en-upper">Check-out</label>
+					<span class="c-qs__sublabel is_datef js_sublabel-datef">dd-mm-yyyy</span>
+				</label><!-- c-qs__field-labels -->
+				<input min="2027-01-01"
+                       max="2028-12-31"
+                       id="stay_dept" type="date" class="c-qs__input js_c-qs__input--dep" />
+			</div><!-- c-qs__field -->
+		</div><!-- c-qs__fbox-f -->
+	</div><!-- c-qs__fbox -->
+	<div class="c-qs__field c-qs__field--fbox-person">
+		<label for="stay_people" class="c-qs__field-labels">
+			<span class="c-qs__label en-upper">Person</span>
+			<span class="c-qs__sublabel">Number of guests</span>
+		</label><!-- c-qs__field-labels -->
+		<div class="c-qs__seld">
+			<select id="stay_people" name="" class="c-qs__select js_c-qs__select js_c-qs__select--pers"
+				data-wrap-css="c-qs-form__field--room">
+				<option value="1">1 Person</option><option value="2" selected="selected">2 Persons</option><option value="3">3 Persons</option>			</select>
+		</div><!-- c-qs__seld -->
+	</div><!-- c-qs__field -->
+	<div class="c-qs__field c-qs__field--submit">
+		<div class="c-qs__field-labels">
+			<label class="c-qs__label">&nbsp;</label>
+			<span class="c-qs__sublabel">&nbsp;</span>
+		</div><!-- c-qs__field-labels -->
+		<input type="submit" class="c-qs__subm js_c-qs__subm" value="Book now" readonly />
+	</div><!-- c-qs__field -->
+</div><!-- c-qs__fields-f -->
+</div><!-- c-qs__fields -->
+</form><div class="c-qs__btns c-btns"><a class="c-btn c-btn--link" href="https://rsv.okura.com/signin?adult=2&arrive=&chain=9542&child=0&currency=JPY&depart=&hotel=7631&level=hotel&locale=en-US&night=1&rooms=1&start=availresults" target=_blank><span class="c-btn__txt">Modify or cancel a reservation</span></a>
+</div></div><!-- c-qs__form--stay --><div class="c-qs__form js_c-qs__form c-qs__form--resto js_c-qs__form--resto  c-qs__form--tc js_c-qs__form--tc" data-fn="resto"><div class="c-qs__title serif en-upper">Book a table</div><form method="post"><div class="c-qs__dp">
+	<div class="c-qs__dp-box js_c-qs__dp-box"></div>
+</div>
+
+<div class="c-qs__fields">
+<div class="c-qs__fields-f">
+
+			<div class="c-qs__field c-qs__field--amenity">
+			<label for="resto_restaurants" class="c-qs__field-labels">
+				<span class="c-qs__label en-upper">Restaurant</span>
+				<span class="c-qs__sublabel">Select the restaurant you want to book for</span>
+			</label><!-- c-qs__field-labels -->
+			<div class="c-qs__seld">
+<select id="resto_restaurants" class="c-qs__select js_c-qs__select js_c-qs__select--amenity">
+<option value="hotelokura-tokyo-finedining" >French Fine Dining Nouvelle Epoque</option>
+<option value="hotelokura-tokyo-orchid" >All Day Dining Orchid</option>
+<option value="hotelokura-tokyo-tohkalin" >Chinese Fine Dining Toh-Ka-Lin</option>
+<option value="hotelokura-tokyo-yamazato" >Japanese Fine Dining Yamazato</option>
+<option value="hotelokura-tokyo-sazanka" >Teppanyaki Sazanka</option>
+<option value="hotelokura-tokyo-starlight" >Bar &amp; Lounge Starlight</option>
+<option value="hotelokura-tokyo-orchidbar" >Orchid Bar </option>
+<option value="the-okura-tokyo-orchiddeli" >Orchid SWEETS＆DELI</option>
+</select>
+</div>
+		</div><!-- c-qs__field c-qs__field--amenity -->
+		
+	<div class="c-qs__fbox c-qs__fbox--cico">
+		<div class="c-qs__fbox-f">
+			<div class="c-qs__field">
+				<label for="resto_date" class="c-qs__field-labels">
+					<span class="c-qs__label en-upper">Date</span>
+					<span class="c-qs__sublabel is_datef js_sublabel-datef">dd-mm-yyyy</span>
+				</label><!-- c-qs__field-labels -->
+				<input id="resto_date" type="date" class="c-qs__input js_c-qs__input--arr" />
+			</div><!-- c-qs__field -->
+			<div class="c-qs__field">
+				<label for="resto_hour" class="c-qs__field-labels">
+					<span class="c-qs__label en-upper">Hour</span>
+					<span class="c-qs__sublabel">Select the time</span>
+				</label><!-- c-qs__field-labels -->
+				<div class="c-qs__seld">
+					<select id="resto_hour" name="" class="c-qs__select js_c-qs__select js_c-qs__select--time">
+						<option value="">Select</option>
+												<option value="11:00">11:00 AM</option>
+						<option value="11:15">11:15 AM</option>
+						<option value="11:30">11:30 AM</option>
+						<option value="11:45">11:45 AM</option>
+						<option value="12:00">12:00 PM</option>
+						<option value="12:15">12:15 PM</option>
+						<option value="12:30">12:30 PM</option>
+						<option value="12:45">12:45 PM</option>
+						<option value="13:00">1:00 PM</option>
+						<option value="13:15">1:15 PM</option>
+						<option value="13:30">1:30 PM</option>
+						<option value="13:45">1:45 PM</option>
+						<option value="14:00">2:00 PM</option>
+						<option value="14:15">2:15 PM</option>
+						<option value="14:30">2:30 PM</option>
+						<option value="14:45">2:45 PM</option>
+						<option value="15:00">3:00 PM</option>
+						<option value="15:15">3:15 PM</option>
+						<option value="15:30">3:30 PM</option>
+						<option value="15:45">3:45 PM</option>
+						<option value="16:00">4:00 PM</option>
+						<option value="16:15">4:15 PM</option>
+						<option value="16:30">4:30 PM</option>
+						<option value="16:45">4:45 PM</option>
+						<option value="17:00">5:00 PM</option>
+						<option value="17:15">5:15 PM</option>
+						<option value="17:30">5:30 PM</option>
+						<option value="17:45">5:45 PM</option>
+						<option value="18:00">6:00 PM</option>
+						<option value="18:15">6:15 PM</option>
+						<option value="18:30">6:30 PM</option>
+						<option value="18:45">6:45 PM</option>
+						<option value="19:00">7:00 PM</option>
+						<option value="19:15">7:15 PM</option>
+						<option value="19:30">7:30 PM</option>
+						<option value="19:45">7:45 PM</option>
+						<option value="20:00">8:00 PM</option>
+						<option value="20:15">8:15 PM</option>
+						<option value="20:30">8:30 PM</option>
+						<option value="20:45">8:45 PM</option>
+						<option value="21:00">9:00 PM</option>
+						<option value="21:15">9:15 PM</option>
+						<option value="21:30">9:30 PM</option>
+						<option value="21:45">9:45 PM</option>
+						<option value="22:00">10:00 PM</option>
+						<option value="22:15">10:15 PM</option>
+						<option value="22:30">10:30 PM</option>
+						<option value="22:45">10:45 PM</option>
+						<option value="23:00">11:00 PM</option>
+						<option value="23:15">11:15 PM</option>
+						<option value="23:30">11:30 PM</option>
+					</select>
+				</div><!-- c-qs__seld -->
+			</div><!-- c-qs__field -->
+		</div><!-- c-qs__fbox-f -->
+	</div><!-- c-qs__fbox -->
+
+	<div class="c-qs__field">
+		<label for="resto_people" class="c-qs__field-labels">
+			<label class="c-qs__label en-upper">People</label>
+			<span class="c-qs__sublabel">Select the number of people</span>
+		</label><!-- c-qs__field-labels -->
+		<div class="c-qs__seld">
+			<select for="resto_people" name="" class="c-qs__select js_c-qs__select js_c-qs__select--pers"
+				data-wrap-css="c-qs-form__field--room">
+				<option value="1" selected="selected">1 Person</option><option value="2">2 Persons</option><option value="3">3 Persons</option><option value="4">4 Persons</option><option value="5">5 Persons</option><option value="6">6 Persons</option>			</select>
+		</div><!-- c-qs__seld -->
+	</div><!-- c-qs__field -->
+	<div class="c-qs__field c-qs__field--submit">
+		<input type="submit" class="c-qs__subm js_c-qs__subm" value="Book a table" readonly />
+	</div><!-- c-qs__field -->
+</div><!-- c-qs__fields-f -->
+</div><!-- c-qs__fields -->
+</form></div><!-- c-qs__form--resto --><div class="c-qs__form js_c-qs__form c-qs__form--spa js_c-qs__form--spa  c-qs__form--tc js_c-qs__form--tc" data-fn="spa"><div class="c-qs__title serif en-upper">Set an appointment</div><form method="post"><div class="c-qs__dp">
+	<div class="c-qs__dp-box js_c-qs__dp-box"></div>
+</div>
+
+<div class="c-qs__fields">
+<div class="c-qs__fields-f">
+	<div class="c-qs__field is_hidden">
+		<label for="spa_amenities" class="c-qs__field-labels">
+			<span class="c-qs__label en-upper"></span>
+			<span class="c-qs__sublabel"></span>
+		</label><!-- c-qs__field-labels -->
+		<div class="c-qs__seld">
+			<select id="spa_amenities" class="c-qs__select js_c-qs__select js_c-qs__select--amenity" inert>
+				<option value="hotelokura-tokyo-annayake">Annayake</option>
+			</select>
+		</div><!-- c-qs__seld -->
+	</div><!-- c-qs__field -->
+
+	<div class="c-qs__fbox c-qs__fbox--cico">
+		<div class="c-qs__fbox-f">
+			<div class="c-qs__field">
+				<label for="spa_date" class="c-qs__field-labels">
+					<span class="c-qs__label en-upper">Date</span>
+					<span class="c-qs__sublabel is_datef js_sublabel-datef">dd-mm-yyyy</span>
+				</label><!-- c-qs__field-labels -->
+				<input id="spa_date" type="date" class="c-qs__input js_c-qs__input--arr" />
+			</div><!-- c-qs__field -->
+			<div class="c-qs__field">
+				<label for="spa_hour" class="c-qs__field-labels">
+					<label class="c-qs__label en-upper">Hour</label>
+					<span class="c-qs__sublabel">Select the time</span>
+				</label><!-- c-qs__field-labels -->
+				<div class="c-qs__seld">
+					<select id="spa_hour" name="" class="c-qs__select js_c-qs__select js_c-qs__select--time">
+						<option value="">Select</option>
+												<option value="10:00">10:00 AM</option>
+						<option value="10:15">10:15 AM</option>
+						<option value="10:30">10:30 AM</option>
+						<option value="10:45">10:45 AM</option>
+						<option value="11:00">11:00 AM</option>
+						<option value="11:15">11:15 AM</option>
+						<option value="11:30">11:30 AM</option>
+						<option value="11:45">11:45 AM</option>
+						<option value="12:00">12:00 PM</option>
+						<option value="12:15">12:15 PM</option>
+						<option value="12:30">12:30 PM</option>
+						<option value="12:45">12:45 PM</option>
+						<option value="13:00">1:00 PM</option>
+						<option value="13:15">1:15 PM</option>
+						<option value="13:30">1:30 PM</option>
+						<option value="13:45">1:45 PM</option>
+						<option value="14:00">2:00 PM</option>
+						<option value="14:15">2:15 PM</option>
+						<option value="14:30">2:30 PM</option>
+						<option value="14:45">2:45 PM</option>
+						<option value="15:00">3:00 PM</option>
+						<option value="15:15">3:15 PM</option>
+						<option value="15:30">3:30 PM</option>
+						<option value="15:45">3:45 PM</option>
+						<option value="16:00">4:00 PM</option>
+						<option value="16:15">4:15 PM</option>
+						<option value="16:30">4:30 PM</option>
+						<option value="16:45">4:45 PM</option>
+						<option value="17:00">5:00 PM</option>
+						<option value="17:15">5:15 PM</option>
+						<option value="17:30">5:30 PM</option>
+						<option value="17:45">5:45 PM</option>
+						<option value="18:00">6:00 PM</option>
+						<option value="18:15">6:15 PM</option>
+						<option value="18:30">6:30 PM</option>
+						<option value="18:45">6:45 PM</option>
+						<option value="19:00">7:00 PM</option>
+						<option value="19:15">7:15 PM</option>
+						<option value="19:30">7:30 PM</option>
+					</select>
+				</div><!-- c-qs__seld -->
+			</div><!-- c-qs__field -->
+
+		</div><!-- c-qs__fbox-f -->
+	</div><!-- c-qs__fbox -->
+
+	<div class="c-qs__field">
+		<label for="spa_people" class="c-qs__field-labels">
+			<span class="c-qs__label en-upper">People</span>
+			<span class="c-qs__sublabel">Select the number of people</span>
+		</label><!-- c-qs__field-labels -->
+		<div class="c-qs__seld">
+			<select id="spa_people" name="" class="c-qs__select js_c-qs__select js_c-qs__select--pers"
+				data-wrap-css="c-qs-form__field--room">
+				<option value="1" selected="selected">1 Person</option><option value="2">2 Persons</option>			</select>
+		</div><!-- c-qs__seld -->
+	</div><!-- c-qs__field -->
+	<div class="c-qs__field c-qs__field--submit">
+		<input type="submit" class="c-qs__subm js_c-qs__subm" value="Book" readonly />
+	</div><!-- c-qs__field -->
+</div><!-- c-qs__fields-f -->
+</div><!-- c-qs__fields -->
+</form></div><!-- c-qs__form--spa --></div><!-- c-qs__forms -->
+</div><!-- c-qs__f -->
+</div>
+<div class="c-mbar">
+<div class="c-mbar__f">
+	<a class="c-mbar__icon is_left" href="https://theokuratokyo.jp/hotel-location/" ><span class="icon icon-location-dot-regular"></span></a><div class="c-mbar__mid js_mob-act--book"><span class="c-mbar__book-text">Online Booking</span></div><a class="c-mbar__icon is_right" href="https://theokuratokyo.jp/contact-us/" ><span class="icon icon-envelope-regular"></span></a></div><!-- c-mbar__f -->
+</div><!-- c-mbar -->
+<div role="dialog" id="a11yPanel" class="c-a11yp">
+<div class="c-a11yp__f">
+<div class="c-a11yp__wrap js_c-a11yp__wrap">
+	<button class="c-a11yp__close c-bmenu__close" onclick="oty_a11y_toggle_panel()"><span class="icon-xmark-large-light"></span><span class="c-bmenu__close-txt">Close</span></button>
+
+	<div class="c-a11yp__title c-a11yp__pads">Site settings</div>
+	<fieldset>
+		<legend>Layout options</legend>
+		<label class="c-a11yp__switch">
+<span class="label">Enable high contrast</span>
+<input name="a11y--darkmode" id="a11y--darkmode" type="checkbox" />
+<span class="slider round"></span>
+</label>
+
+<label class="c-a11yp__switch">
+<span class="label">Enable black and white</span>
+<input name="a11y--blackwhite" id="a11y--blackwhite" type="checkbox" />
+<span class="slider round"></span>
+</label>
+
+<label class="c-a11yp__switch">
+<span class="label">Reduce transparencies</span>
+<input name="a11y--redtransp" id="a11y--redtransp" type="checkbox" />
+<span class="slider round"></span>
+</label>
+
+<label class="c-a11yp__switch">
+<span class="label">Reduce motion</span>
+<input name="a11y--redmotion" id="a11y--redmotion" type="checkbox" />
+<span class="slider round"></span>
+</label>
+
+	</fieldset>
+	<fieldset>
+		<legend>Text options</legend>
+		<label class="c-a11yp__font">
+			<span class="label">Font Family</span>
+			<select id="a11y_fontfam">
+				<option value="default">Default</option>
+<option value="system">System</option>
+<option value="cursive">Cursive</option>
+<option value="mono">Mono</option>
+<option value="serif">Serif</option>
+<option value="sans">Sans</option>
+<option value="b612">B612</option>
+<option value="eido">Eido</option>
+<option value="atkinson">Atkinson</option>
+<option value="luciole">Luciole</option>
+<option value="sylexiad">Sylexiad</option>
+<option value="andika">Andika</option>
+<option value="opendys">Opendys</option>
+			</select>
+		</label>
+		<label class="c-a11yp__range">
+			<span class="label">Font Size</span>
+			<input type="range" class="range_slider" aria-valuetext="100%" aria-valuenow="100" id="a11y_fontsize" min="70" max="130" step="10" value="100" />
+		</label>
+		<label class="c-a11yp__range">
+			<span class="label">Letter spacing</span>
+			<input type="range" class="range_slider" aria-valuetext="0%" aria-valuenow="0" id="letter_spacing" min="0" max=".25" step="0.025" value="0" />
+		</label>
+		<label class="c-a11yp__range">
+			<span class="label">Word spacing</span>
+			<input type="range" class="range_slider" aria-valuetext="0%" aria-valuenow="0" id="word_spacing" min="0" max=".35" step="0.035" value="0" />
+		</label>
+	</fieldset>
+	<div class="c-a11yp__pads">
+		<button id="reset_a11y" class="c-a11yp__resbtn c-btn c-btn--solid">Reset all</button>
+	</div>
+</div><!-- c-a11yp__wrap -->
+<div class="c-a11yp__inv-close" onclick="oty_a11y_toggle_panel()"></div>
+</div><!-- c-a11yp__f -->
+</div><!-- c-a11yp -->
+<div class="c-wrap__alt_bg"><div class="c-wrap__bg-inner"><div class="c-ss js_c-ss "><div class="c-ss__wrap js_c-ss__wrap c-ss-sarr c-ss-sarr--main ">	<div class="c-ss__photo">
+		
+<div class="o-cover js_lazy c-ss__photo-img js_c-ss__set-height is_priority is_fetch-first" 
+data-lazy-bg-mobile="https://theokuratokyo.jp/wp-content/uploads/2026/10/new-year-image-2027-1-1100x600.jpg" 
+data-lazy-bg-mobile-thumb="https://theokuratokyo.jp/wp-content/uploads/2026/10/new-year-image-2027-1-52x28.jpg" 
+data-lazy-bg-desktop="https://theokuratokyo.jp/wp-content/uploads/2026/10/new-year-image-2027-1.jpg" 
+data-lazy-bg-desktop-thumb="https://theokuratokyo.jp/wp-content/uploads/2026/10/new-year-image-2027-1-155x85.jpg" 
+data-image-id="110481"></div>
+	</div>
+	</div><!-- c-ss__wrap --></div><!-- c-ss --><script>
+(function(){
+	var isMobile = window.innerWidth < (window.LAZY_MOBILE_WIDTH || 700);
+	var els = document.querySelectorAll('.js_c-ss__wrap .js_lazy.is_priority');
+	for (var i = 0; i < els.length; i++) {
+		var el = els[i];
+		var url = el.dataset.lazyBg
+			|| (isMobile ? el.dataset.lazyBgMobile : el.dataset.lazyBgDesktop);
+		if (url) (new Image()).src = url;
+	}
+})();
+</script><div id="main" class="js_scrollToIntro__target u-anchor"></div><div class="o-wrap__1080 c-bcrumb__wrap"><ul class="c-bcrumb"><li class="c-bcrumb__item "><a class="c-bcrumb__item-link c-bcrumb__home" href="https://theokuratokyo.jp/en/">Home</a></li><li class="c-bcrumb__item "><a class="c-bcrumb__item-link " href="https://theokuratokyo.jp/en/news/">News &amp; Events</a></li><li class="c-bcrumb__item "><span class="c-bcrumb__item-link c-bcrumb__item-link--span en-upper ">New Year’s Events at The Okura Tokyo – 2027</span></li></ul></div><!-- c-bcrumb__wrap --><div class="c-intro js_c-intro o-secmb rsc-type--none o-wrap is_pos-right"><div class="c-intro__wrap"><div class="c-intro__main"><div class="c-intro__titles c-title__wrap"><h1 class="c-title__main en-upper c-intro__title " id="new-years-events-at-the-okura-tokyo-2027">New Year’s Events <br>at The Okura Tokyo – 2027</h1></div><!-- c-intro__titles --></div><!-- c-intro__main --></div><!-- c-intro__wrap --></div><!-- c-intro --><div class="c-repeater"><div class="c-repeater__content o-wrap__1080"><ul class="ancerLinks">
+<li><a href="#culture">Cultural Experiences</a></li>
+<li><a href="#concert">Concerts & Events</a></li>
+<li><a href="#dining">Food Court</a></li>
+<li><a href="#sightseeing">Nearby facilities</a></li>
+</ul>
+<div>
+<div class="c-title__sub c-intro__subtitle serif"><p style="font-style: normal; text-align: center; font-size: 1.25rem;"><a href="https://theokuratokyo.jp/wp-content/uploads/2026/10/newyear-event-schedule-2027.pdf" target="_blank" rel="noopener">≫ Concerts & Events Schedule <br class="SP"><span style="padding-left: 10px; font-size: 0.8125rem; color: var(--brand-primary);">( Pdf 1.6 MB )</span></a></p></div>
+<div class="c-title__sub c-intro__subtitle serif"><p style="font-style: normal; text-align: center; font-size: 1.25rem;"><a href="https://theokuratokyo.jp/wp-content/uploads/2026/10/newyear-schedule-2027-1.pdf" target="_blank" rel="noopener">≫ Operating Hours<br class="SP"><span style="padding-left: 10px; font-size: 0.8125rem; color: var(--brand-primary);">( Pdf 736 KB )</span></a></p></div>
+</div>
+<style>
+.ancerLinks {
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+.ancerLinks li {
+    border: 1px solid var(--brand-primary);
+    list-style-type: none;
+    line-height: 1;
+    margin-bottom: 24px;
+    margin-right: 30px;
+}
+.ancerLinks li a {
+    display: inline-flex;
+    min-height: 72px;
+    align-items: center;
+    justify-content: center;
+    height:72px;
+    width: 340px;
+    font-size: 17px;
+    text-decoration: none;
+    color: var(--brand-primary);
+    transition-duration: 240ms;
+    transition-timing-function: cubic-bezier(.165,.84,.44,1);
+}
+.ancerLinks li a:after{
+    content: "\e900";
+    font-family: 'icomoon' !important;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+}
+.ancerLinks li a:hover {
+    background-color: var(--brand-primary);
+    color: #ffffff;
+    opacity: 1 !important;
+}
+<p>.c-btn-pdf {<br />
+padding-left: 10px;<br />
+font-size: 0.8125rem;<br />
+color: var(--brand-primary);<br />
+}<br />
+@media screen and (min-width: 768px) {<br />
+.ankerLink-hide {<br />
+margin: 70px;<br />
+}<br />
+.ankerLink-hide-underCBOX {<br />
+margin: 20px;<br />
+}<br />
+}<br />
+@media screen and (max-width: 767px) {<br />
+.ancerLinks {<br />
+width: 100%;<br />
+justify-content: space-between;<br />
+}<br />
+.ancerLinks li {<br />
+width: 47%;<br />
+margin-bottom: 0px;<br />
+margin-right: 0;<br />
+}<br />
+.ancerLinks li a {<br />
+width: 100%;<br />
+height: 54px;<br />
+padding: 10px 5px;<br />
+position: relative;<br />
+align-content: center;<br />
+}<br />
+.ancerLinks li:nth-child(n+3) {<br />
+margin-top: 17px;<br />
+}<br />
+}</p>
+</style>
+<p><a href="#" id="page_top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 67.02 50.16"><path class="cls-1" d="M30.39,1.63L.69,44.17c-1.76,2.52.04,5.99,3.12,5.99h59.4c3.08,0,4.88-3.46,3.12-5.99L36.63,1.63c-1.52-2.17-4.73-2.17-6.24,0Z"/></svg></a></p>
+<style>
+    #page_top {
+        width: 90px;
+        height: 90px;
+        position: fixed;
+        right: 5%;
+        bottom: -120px;
+        background: var(--brand-primary);
+        text-decoration: none;
+        animation: progress linear;
+        animation-timeline: scroll();
+        transition: bottom 1s ease;
+        z-index: 2;
+    }
+    #page_top:hover {
+        opacity: 0.75!important;
+    }
+    #page_top::before {
+        font-family: 'Font Awesome 5 Free';
+        font-weight: 500;
+        content: 'PAGE TOP';
+        font-size: 10px;
+        color: #ffffff;
+        position: absolute;
+        top: 30%;
+        left: 51%;
+        translate: -50% -50%;
+        white-space: nowrap;
+    }
+    #page_top svg {
+        width: 35%;
+        margin: 0 auto;
+        display: flex;
+        fill: #fff;
+        position: absolute;
+        top: 45px;
+        left: 30px;
+    }
+    @keyframes progress {
+        0% {
+            bottom: -120px;
+            opacity: 0;
+            transform: translateY(15px);
+        }
+<pre><code>    5.999% {
+        bottom: -120px;
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    6% {
+        bottom: 0;
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    10% {
+        bottom: 30px;
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    100% {
+        bottom: 30px;
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media screen and (max-width: 767px) {
+    #page_top {
+        width: 80px;
+        height: 80px;
+        right: 5%;
+    }
+    #page_top::before {
+        top: 30%;
+        left: 41px;
+    }
+    #page_top svg {
+        top: 39px;
+        left: 25px;
+    }
+    @keyframes progress {
+        0% {
+            bottom: -120px;
+            opacity: 1;
+        }
+
+        5.999% {
+            bottom: -120px;
+            opacity: 1;
+        }
+
+        6% {
+            bottom: 65px;
+            opacity: 0;
+        }
+
+        7% {
+            bottom: 65px;
+            opacity: 1;
+        }
+
+        100% {
+            bottom: 65px;
+            opacity: 1;
+        }
+    }
+}</code></pre>
+</style></div><!-- c-repeater__content --><div class="c-repeater__content o-wrap__1080"><section>
+    <h2 id="culture">Cultural Experiences</h2> 
+    <div class="event-wrap">
+        <article class="event-contents">
+            <div class="event-image-width"><img src="https://theokuratokyo.jp/wp-content/uploads/2026/10/new-year-image-syateki-1.jpg" alt=""></div> 
+            <div class="event-title"><h3>New Year's Game Room</h3></div>
+            <div class="event-exp">Stop by our lively game area, where fun activities for all ages await from retro Japanese and arcade games to board games, indoor sports, and more.<br>
+                <small class="col">
+                    <ul class="note-list">
+                        <li><span class="note-list__mark">*</span>Payment is required for each game except board games.</li>
+                    </ul>
+                </small>
+            </div>
+            <div class="divingrid">
+                <div class="event-date">Date</div>
+                <div>January 1 - 2, 2027 </div>
+            </div>
+            <div class="divingrid">
+                <div class="time">Hours</div>
+                <div>10:00 - 18:00</div>
+            </div>
+            <div class="divingrid">
+                <div class="place">Location</div>
+                <div>Heian Room<br class="SP"> (1st Floor, Prestige Tower)</div>
+            </div>
+            <div class="divingrid">
+                <div class="place">Games & Activities</div>
+                <div>Shooting gallery / Badminton / Table tennis / Claw machines / Amezaiku candy sculpting & kamikiri traditional Japanese paper-cutting performances / Board games (free), and more.</div>
+            </div>
+        </article>
+        <article class="event-contents event-top">
+            <div class="event-image-width"><img src="https://theokuratokyo.jp/wp-content/uploads/2025/10/koto-4739cmyk.jpg" alt=""></div> 
+            <div class="event-title"><h3><em>Koto</em> Harp Performance</h3></div>
+            <div class="event-exp">An indispensable instrument of traditional Japanese ensembles, the koto offers a refined and peaceful way to greet the new year.</div>
+            <div class="divingrid">
+                <div class="event-date">Date</div>
+                <div>January 1, 2027</div>
+            </div>
+            <div class="divingrid">
+                <div class="time">Hours</div>
+                <div>15:30 - 16:00</div>
+            </div>
+            <div class="divingrid">
+                <div class="place">Location</div>
+                <div>Main Lobby<br class="SP"> (5th Floor, Prestige Tower)</div>
+            </div>
+            <div class="divingrid">
+                <div class="pay">Price</div>
+                <div>Free</div>
+            </div>
+        </article>
+        <article class="event-contents event-top-pc">
+            <div class="event-image-width"><img src="https://theokuratokyo.jp/wp-content/uploads/2025/10/shishimai-250007.jpg" alt=""></div> 
+            <div class="event-title"><h3><em>Shishimai</em> Lion Dance</h3></div>
+            <div class="event-exp">This favorite spectacle of the New Year promises to ward off evil spirits and bring good fortune. Festive drum and bamboo flute music accompanies the lion’s fast-tempo dance.</div>
+            <div class="divingrid">
+                <div class="event-date">Date</div>
+                <div>January 1,  2027</div>
+            </div>
+            <div class="divingrid">
+                <div class="time">Hours / Location</div>
+                <div>9:45 - / 12:30 -<br>Main Lobby<br class="SP"> (5th Floor, Prestige Tower) <br>10:15 - / 12:00 -<br>Heian Room (Foyer)<br class="SP"> (1st Floor, Prestige Tower) <br>
+                    <small class="col">
+                        <ul class="note-list">
+                            <li><span class="note-list__mark">*</span>Times are approximate.</li>
+                        </ul>
+                    </small>
+                </div>
+            </div>
+            <div class="divingrid">
+                <div class="pay">Price</div>
+                <div>Free</div>
+            </div>
+        </article>
+        <article class="event-contents event-top-pc">
+            <div class="event-image-width"><img src="https://theokuratokyo.jp/wp-content/uploads/2025/10/teduma-bigfan1.jpg" alt=""></div> 
+            <div class="event-title"><h3><em>Tezuma</em> Magic Show</h3></div>
+            <div class="event-exp">Taiju Fujiyama, a magician who performs both in Japan and internationally and the youngest recipient of the Agency of Cultural Affairs’ National Arts Festival Award in the history of Japanese magic, invites you into the fantastical world of traditional Japanese performing arts.</div>
+            <div class="divingrid">
+                <div class="event-date">Date</div>
+                <div>January 1,  2027</div>
+            </div>
+            <div class="divingrid">
+                <div class="time">Hours / Location</div>
+                <div>13:30 - 13:50<br>Main Lobby<br class="SP"> (5th Floor, Prestige Tower)<br>14:30 - 14:50<br>Heian Room (Foyer)<br class="SP"> (1st Floor, Prestige Tower)</div>
+            </div>
+            <div class="divingrid">
+                <div class="pay">Price</div>
+                <div>Free</div>
+            </div>
+        </article>
+        <article class="event-contents event-top-pc">
+            <div class="event-image-width"><img src="https://theokuratokyo.jp/wp-content/uploads/2026/11/sample-hotcake-2027-en.jpg" alt=""></div> 
+            <div class="event-title"><h3>Food Figurine Workshop</h3>
+                <div class="event-badge">
+                    <span class="second-badge">ADDITIONAL CHARGE / RESERVATION REQUIRED</span>
+                </div>
+            </div>
+            <div class="event-exp">This year’s menu features two very popular items: pancakes and soft-serve ice cream. Use your own creativity and sense of style to craft a treat that looks even more delicious than the real thing.</div>
+            <div class="divingrid">
+                <div class="event-date">Date</div>
+                <div>January  1, 2027<br>10:00 - / 11:30 - / 16:00 -<br class="SP"> (Each session is 60 min.)<br> January 2, 2027<br>10:00 - / 11:30 - (Each session is 60 min.)</div>
+            </div>
+            <div class="divingrid">
+                <div class="place">Location</div>
+                <div>La lumière<br class="SP"> (41st Floor, Prestige Tower)</div>
+            </div>
+            <div class="divingrid">
+                <div class="pay">Price</div>
+                <div>¥2,000 per person</div>
+                <small class="col">
+                    <ul class="note-list">
+                        <li><span class="note-list__mark">*</span>Payment by credit card is required at the time of reservation.</li>
+                    </ul>
+                </small>
+            </div>
+            <div class="divingrid">
+                <div class="offer">Advance</div>
+                <div>Reservations are required.</div>
+            </div>
+            <!--<div class="_button"><a href="https://www.tablecheck.com/en/hotelokura-tokyo-event/reserve?menu_lists=6b0ce2f1f808776cc1662f82" target="_blank">Book a Table</a></div>-->
+            <!--<ul class="note-list-event">
+                <li class="caution"><span class="note-list__mark">*</span>Reservations can be made online from 10:00 on December 1, 2026.</li>
+            </ul>-->
+            <div class="soldout">Online reservations are now closed.<br>Please inquire at the venue on the day of the event.</div>
+        </article>
+        <article class="event-contents event-top-pc">
+            <div class="event-image-width"><img src="https://theokuratokyo.jp/wp-content/uploads/2025/12/TableCheck_Kakizome2.jpg" alt=""></div> 
+            <div class="event-title"><h3><em>Kakizome</em> Calligraphy Class</h3>
+                <div class="event-badge">
+                    <span class="second-badge">- RESERVATION REQUIRED -</span>
+                </div>
+            </div>
+            <div class="event-exp">Clearing the mind to produce a fine piece of brushwork is another tradition of this holiday. Beginners trying calligraphy for the first time are warmly welcomed.</div>
+            <div class="divingrid">
+                <div class="event-date">Date</div>
+                <div>January  1, 2027<br>13:00 - 16:00 (Last Admission : 15:30)<br>January 2,  2027<br>10:00 - 15:00 (Last Admission : 14:30)<br>
+                    <small class="col">
+                    <ul class="note-list">
+                        <li><span class="note-list__mark">*</span>One 30 min. session per person</li>
+                    </ul>
+                </small>
+                </div>
+            </div>
+            <div class="divingrid">
+                <div class="place">Location</div>
+                <div>Foyer <br class="SP"> (41st Floor, Prestige Tower)</div>
+            </div>
+            <div class="divingrid">
+                <div class="pay">Price</div>
+                <div>Free</div>
+            </div>
+            <div class="divingrid">
+                <div class="offer">Advance</div>
+                <div>Reservations are required.</div>
+            </div>
+            <!--<div class="_button"><a href="https://www.tablecheck.com/en/hotelokura-tokyo-event/reserve?menu_lists=6b093a28acaac45585580d8c" target="_blank">Book a Table</a></div>-->
+            <!--<ul class="note-list-event">
+                <li class="caution"><span class="note-list__mark">*</span>Reservations can be made online from 10:00 on December 1, 2026.</li>
+            </ul>-->
+            <div class="soldout">Online reservations are now closed.<br>Please inquire at the venue on the day of the event.</div>
+        </article>
+        <article class="event-contents event-top-pc">
+            <div class="event-image"><img src="https://theokuratokyo.jp/wp-content/uploads/2026/10/kokeshi-doll-2027-3.jpg" alt=""></div> 
+            <div class="event-title"><h3><em>Kokeshidoll</em> Art Workshop</h3>
+                <div class="event-badge">
+                   <span class="second-badge">ADDITIONAL CHARGE / RESERVATION REQUIRED</span>
+                </div>
+            </div>
+            <div class="event-exp">Create a charming, stylish wooden figurine brimming with the gentle warmth of natural wood. Create your own original kokeshi doll using your choice of decorative parts and colors. A fun activity for both children and adults. </div>
+            <div class="divingrid">
+                <div class="event-date">Date</div>
+                <div>January  1 - 2 ,  2027</div>
+            </div>
+            <div class="divingrid">
+                <div class="place">Hours</div>
+                <div>13:30 - <br class="SP"> (Each session is 120 min.)</div>
+            </div>
+            <div class="divingrid">
+                <div class="place">Location</div>
+                <div>La lumière <br class="SP"> (41st Floor, Prestige Tower)</div>
+            </div>
+            <div class="divingrid">
+                <div class="pay">Price</div>
+                <div>¥2,000 per person</div>
+                <small class="col">
+                <ul class="note-list">
+                    <li><span class="note-list__mark">*</span>Payment by credit card is required at the time of reservation.</li>
+                </ul>
+                </small>
+            </div>
+            <div class="divingrid">
+                <div class="offer">Advance</div>
+                <div>Reservations are required.</div>
+            </div>
+            <!--<div class="_button"><a href="https://www.tablecheck.com/en/hotelokura-tokyo-event/reserve?menu_lists=6b0ce299b6800f5511e951a7" target="_blank">Book a Table</a></div>-->
+            <!--<ul class="note-list-event">
+                <li class="caution"><span class="note-list__mark">*</span>Reservations can be made online from 10:00 on December 1, 2026.</li>
+            </ul>-->
+            <div class="soldout">Online reservations are now closed.<br>Please inquire at the venue on the day of the event.</div>
+        </article>
+    </div>
+</section></div><!-- c-repeater__content --><div class="c-repeater__content o-wrap__1080"><section>
+    <h2 id="concert">Concerts & Events</h2> 
+    <div class="event-wrap">
+        <article class="event-contents">
+            <div class="event-image-width"><img src="https://theokuratokyo.jp/wp-content/uploads/2026/10/hatuwarai-2027.jpg" alt=""></div> 
+            <div class="event-title"><h3><em>Rakugo</em> Storytelling Performance</h3></div>
+            <div class="event-exp">Ring in the New Year with rakugo storytelling performed by popular rakugo storyteller Miyaji Katsura. Dekita-kun, famous for his polystyrene foam art, will also take the stage to liven up the New Year festivities.<br> (The performance is conducted in Japanese.)</div>
+            <div class="divingrid">
+                <div class="event-date">Date</div>
+                <div>January  1,  2027</div>
+            </div>
+            <div class="divingrid">
+                <div class="time">Hours</div>
+                <div>11:00 - 12:00</div>
+            </div>
+            <div class="divingrid">
+                <div class="time">Location</div>
+                <div>Heian Room<br class="SP"> (1st Floor, Prestige Tower)</div>
+            </div>
+            <div class="divingrid">
+                <div class="pay">Price</div>
+                <div>Free</div>
+            </div>
+            <small>
+                <ul class="note-list-event">
+                    <li><span class="note-list__mark">*</span>Non-staying guests are also welcome to attend  (¥1,000).</li>
+                </ul>
+            </small>
+        </article>
+        <article class="event-contents event-top">
+            <div class="event-image"><img src="https://theokuratokyo.jp/wp-content/uploads/2026/10/edo-kamikiri.jpg" alt=""></div> 
+            <div class="event-title"><h3><em>Kamikiri</em> Traditional Japanese Paper-cutting Performance</h3></div>
+            <div class="event-exp">Witness the delicate art of kamikiri traditional Japanese paper-cutting, where, from a single sheet of paper, intricate designs emerge right before your eyes. Enjoy the masterful skill of the artist cutting out silhouettes of side profiles, zodiac animals, anime characters, and more based on your requests. You may take your finished piece home as a memento.</div>
+            <div class="divingrid">
+                <div class="event-date">Date</div>
+                <div>January  1,  2027</div>
+            </div>
+            <div class="divingrid">
+                <div class="time">Hours</div>
+                <div>13:00 - 13:30</div>
+            </div>
+            <div class="divingrid">
+                <div class="place">Location</div>
+                <div>Heian Room (Foyer)<br class="SP"> (1st Floor, Prestige Tower)</div>
+            </div>
+            <div class="divingrid">
+                <div class="pay">Price</div>
+                <div>Free</div>
+            </div>
+            <small>
+                <ul class="note-list-event">
+                    <li><span class="note-list__mark">*</span>On January 1 and 2, a special corner will also be set up in the New Year’s Game Room where you can enjoy live demonstrations by a kamikiri artist.</li>
+                </ul>
+            </small>
+        </article>
+        <article class="event-contents event-top-pc">
+            <div class="event-image-width"><img src="https://theokuratokyo.jp/wp-content/uploads/2026/10/count-down-2026.jpg" alt=""></div> 
+            <div class="event-title"><h3>Countdown Concert</h3></div>
+            <div class="event-exp">Send off 2026 with composer and drummer Kay Hirai, an unusual combination in Japan. Joining him this year is vocalist Daisuke Ito, who effortlessly weaves between singing and scat, bringing the year to a close with music that resonates deeply in the heart.</div>
+            <div class="divingrid">
+                <div class="event-date">Date</div>
+                <div>December 31, 2026</div>
+            </div>
+            <div class="divingrid">
+                <div class="time">Hours</div>
+                <div>23:00 - 24:15</div>
+            </div>
+            <div class="divingrid">
+                <div class="time">Location</div>
+                <div>Main Lobby<br class="SP"> (5th Floor, Prestige Tower)</div>
+            </div>
+            <div class="divingrid">
+                <div class="pay">Price</div>
+                <div>Free</div>
+            </div>
+            <small>
+                <ul class="note-list-event">
+                    <li><span class="note-list__mark">*</span>No reservation is required. Please proceed directly to the venue at the scheduled time.</li>
+                    <li><span class="note-list__mark">*</span>Guests will be asked to stand once seating reaches capacity.</li>
+                </ul>
+            </small>
+        </article>
+    </div>
+    <div class="dinner-wrap">
+        <div class="SP table-title">New Year Buffet Dinner<br class="SP"><span class="second-badge">ADDITIONAL CHARGE / RESERVATION REQUIRED</span></div>
+        <figure class="dinner-image">
+            <img src="https://theokuratokyo.jp/wp-content/uploads/2025/08/event-newyear.jpg" alt="">
+            <!--<figcaption>©Naoya Ikegami / SUNTORY HALL</figcaption>-->
+        </figure> 
+        <table class="dinner-contents">
+            <tbody>
+                <tr class="PC">
+                    <td class="table-title" colspan="2">New Year Buffet Dinner<br class="SP"><span class="second-badge">ADDITIONAL CHARGE / RESERVATION REQUIRED</span></td>
+                </tr>
+                <tr>
+                    <td colspan="2">Spend a memorable New Year’s moment with your family over an array of vibrant, festive dishes. A New Year’s lucky draw will be held after the meal.<!--<div class="soldout">*Reservations are now closed.</div>--></td>
+                </tr>
+                <tr>
+                    <th>Date</th>
+                    <td>January 1, 2027　<br class="SP">18:00 - 21:00 <br> (Reception opens at 17:30　Dinner 18:00 - Lucky draw 19:30 -)</td>
+                </tr>
+                <tr>
+                    <th>Location</th>
+                    <td>Heian Room<br class="SP"> (1st Floor, Prestige Tower)</td>
+                </tr>
+                <tr>
+                    <th>Price</th>
+                    <td> Adults: ¥22,000 / <br class="SP">Children  (4-12): ¥11,000
+                        <div class="attention">* Includes food and beverages. Consumption tax and service charge included. </div>
+                        <div class="attention">* This event is only available to guests staying at the hotel. Dining charges will be billed directly to your room. </div>
+                </tr>
+            <!--<tr>
+                    <th>メニュー</th>
+                    <td> 真鯛と赤身鮪のタルタル仕立て　キャビア添え　/　パースニップピュレとサラダ 牛蒡のポタージュ　/　国産牛フィレのブロックグリル　季節の温野菜　/　照り焼きソースに西洋わさび　/　苺のティラミス　バラが香るラズベリーシャーベット添え　/　食後のコーヒー または 紅茶 </td>
+                </tr>-->
+            </tbody>
+        </table>
+        <div class="attention">* Cancellations or changes in party size made on or after November 15,2026 will incur a 100% cancellation fee.</div>
+    </div>
+    <div class="contactBox">
+        <h3>Inquiries</h3>
+        <p>Food and Beverage Office<br>Phone:<a href="tel:+81332246655">+81(3)3224-6655</a><br>10:00-18:00</p>
+        </div>
+        <div class="dinner-wrap" id="event">
+        <div class="SP table-title">
+        <a href="https://www.suntory.com/culture-sports/suntoryhall/schedule/detail/20270102_M_2.html" target="_blank">New Year Concert 2027 & Dinner</a>
+        </div>
+        <figure class="dinner-image">
+            <div style="display: flex;">
+            <img class="dinner-image-consert" src="https://theokuratokyo.jp/wp-content/uploads/2026/10/newyear-concert-suntoryhall-2027-1.jpg" alt="">
+            <img class="dinner-image-consert PC" src="https://theokuratokyo.jp/wp-content/uploads/2026/10/newyear-concert-epoque-2027.jpg" alt="">
+            </div>
+            <figcaption>©Naoya Ikegami / SUNTORY HALL</figcaption>
+        </figure> 
+        <table class="dinner-contents">
+            <tbody>
+                <tr class="PC">
+                    <td class="table-title" colspan="2"><a href="https://www.suntory.com/culture-sports/suntoryhall/schedule/detail/20270102_M_2.html" target="_blank">New Year Concert 2027 & Dinner</a><span class="second-badge">- RESERVATION REQUIRED -</span></td>
+                </tr>
+                <tr>
+                    <td colspan="2">Held annually since 1988, the Suntory Hall New Year’s Concert brings the elegance and splendor of a traditional Viennese New Year to Japan. After enjoying the concert, indulge in a special New Year’s dinner course crafted by Yoshiyuki Ikeda, our executive chef of French cuisine.<div class="soldout">*Reservations are now closed.</div></td>
+                </tr>
+                <tr>
+                    <th>Date</th>
+                    <td>January 2, 2027 </td>
+                </tr>
+                <tr>
+                    <th>Price</th>
+                    <td> ¥33,000<div class="attention">* Category S concert ticket, dinner and beverages. Tax and service charge included.</div> ¥20,000<div class="attention">* Meal-only plan (includes dinner and beverages; consumption tax and service charge included).</div></td>
+                </tr>
+                <tr>
+                    <th>Concert</th>
+                    <td>Start : 14:00  (Doors open at  13:00)</td>
+                </tr>
+                <tr>
+                    <th>Location</th>
+                    <td>Suntory Hall  Main Hall <br class="SP">(10-minute walk from the hotel)<br></td>
+                </tr>
+                <tr>
+                    <th>Dinner</th>
+                    <td>17:00 – 19:00  <br>(Reception opens at 16:30)</td>
+                </tr>
+                <tr>
+                    <th>Location</th>
+                    <td>Heian Room <br>(1st Floor, Prestige Tower)</td>
+                </tr>
+                <!-- <tr> <th>曲目</th> <td> ヘンデル：オラトリオ『メサイア』HWV 56 </td> </tr> -->
+            </tbody>
+        </table>
+        <div class="attention">* A 100% cancellation charge will apply to cancellations after a reservation has been made.</div>
+     <div class="attention">* We kindly ask you not bring children who have not yet entered elementary school to the concert.</div>
+        <!--<div>※今年はオーケストラメンバーによるトークショーは予定しておりません。</div>-->
+        <div class="soldout">*Reservations are now closed.</div>
+        <!--<div class="_button"><a href="https://www.tablecheck.com/en/hotelokura-tokyo-event/reserve/experiences?menu_lists=66a2225233dc13d00be93a1d" target="_blank">Book a Table</a></div>-->
+        </div>
+        <div class="contactBox">
+        <h3>Inquiries</h3>
+        <p>Event Reservation<br>Phone:<a href="tel:+81332247688">+81(3)3224-7688</a><br>10:00 - 17:00</p>
+    </div>
+</section>
+<style>
+    .table-title span {
+    font-family: var(--font-sans);
+    padding: 2px 10px 3px;
+    font-size: 14px;
+    margin-left: 10px;
+    border-radius: 3px;
+}
+.no-required {
+    color: #fff;
+    border: 1px solid #000;
+    background-color: #000;
+    border-radius: 0;
+}
+    .dinner-wrap{
+        width: 100%;
+        max-width: 950px;
+        justify-self: center;
+        margin-top: 100px;
+    }
+    .c-repeater__content h2 {
+        text-align: left;
+        border-left: 7px solid #dcb374;
+        padding-left: 10px !important;
+        margin: 0px 0px 50px;
+    }
+    .dinner-image {
+        margin: 0 0 20px 0;
+        width: 50%;
+    }
+    .dinner-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 5px;
+    }
+    .tt-img {
+        width: 40%;
+    }
+    .dinner-image figcaption { 
+        font-size: 14px;
+        width: 100%;
+        text-align: end;
+    }
+    .dinner-image-consert{
+        margin-right: 40px;
+    }
+    .dinner-contents {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 8px;
+    }
+    .dinner-contents-wrap+.dinner-contents-wrap {
+        margin-top: 20px;
+    }
+    .table-title {
+        font-size: 20px;
+        font-weight: bold;
+        padding-bottom: 10px;
+    }
+    .only-tr {
+        border-top: 1px solid #ccc;
+    }
+    .dinner-contents th,
+    .dinner-contents td {
+        text-align: left;
+        vertical-align: top;
+        padding: 8px;
+        border-bottom: 1px solid #ccc;
+    }
+    .dinner-contents th { 
+        width: 20%;
+    }
+    .dinner-contents td { 
+        width: 60%;
+    }
+    .soldout {
+        color: #b94047;
+        margin-top: 10px;
+        display: block;
+    }
+.reservations {
+        color: #b94047;
+        margin-top: 10px;
+    }
+    .attention {
+        font-size: 12.8px;
+        text-indent: -12.8px;
+        margin-left: 12.8px;
+        color: #333;
+    }
+    ._button {
+        margin-top: 50px;
+        text-align: center;
+    }
+    ._button a {
+        background: #dcb374;
+        color: #000;
+        padding: 15px 40px;
+        font-size: 18px;
+        text-decoration: none;
+    }
+    ._button a:hover {
+        opacity: .75;
+    }
+    .mt90 {
+        margin-top: 90px !important;
+    }
+    .mt70 {
+        margin-top: 70px;
+    }
+    .contactBox {
+        border: 1px solid #000;
+        padding: 0 20px !important;
+        width: 60%;
+        margin: 50px auto 0;
+    }
+    .contactBox h3 {
+        letter-spacing: .2em;
+        line-height: 1.7;
+        text-align: center;
+        margin: 30px auto 10px;
+    }
+    .contactBox p {
+        font-size: 16px;
+        letter-spacing: .1em;
+        line-height: 1.7;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    @media screen and (min-width: 768px) {
+        .SP { display: none; }
+    }
+    @media (max-width: 64em) {
+        .c-repeater__content>*:not(ul):not(ol) {
+            padding: 0;
+        }
+        ._button {
+            margin-bottom: 50px;
+        }
+    }
+    @media screen and (max-width: 767px) {
+        .PC { display: none; }
+        .c-wrap__alt_bg .c-wrap__bg-inner {
+            padding-block-start: 60px;
+        }
+        .c-bcrumb__wrap {
+            display: none;
+        }
+        .c-repeater__content h2 {
+            margin: 0px 0px 30px;
+        }
+        .sp-mt15 {
+            margin-top: 15px;
+        }
+        .dinner-contents th,
+        .dinner-contents td {
+            padding: 8px 0;
+        }
+        .dinner-image {
+            margin: 0 auto;
+            width: 100%;
+            border-radius: 5px;
+        }
+        .dinner-image img {
+            width: 100%;
+        }
+        .dinner-image figcaption {
+            text-align: right;
+        }
+        .dinner-contents {
+            width: 100%;
+        }
+        .dinner-contents th {
+            width: 25%;
+        }
+      .dinner-wrap-nest {
+        margin: 20px 0 10px;
+        padding: 15px 20px 10px;
+    }
+    .dinner-wrap-nest .dinner-wrap+.dinner-wrap {
+        margin-top: 35px;
+        padding-top: 25px;
+    }
+    .dinner-wrap-nest .dinner-contents-wrap {
+        margin-top: 20px;
+    }
+    .dinner-contents-wrap {
+        padding: 8px 18px 1px;
+    }
+    .table-title .br-icon {
+        margin-left: 0;
+    }
+    .table-title span{
+        padding:0;
+        margin-left:0;
+        font-size: 12px;
+    }
+    .contactBox {
+    width: 100%;
+    margin-top: 20px;
+    }
+    .contactBox h3 {
+    line-height: 1;
+    margin: 25px auto 10px;
+    }
+    .contactBox p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    letter-spacing: normal;
+    }
+  }
+</style></div><!-- c-repeater__content --><div class="c-repeater__content o-wrap__1080"><section>
+    <div><span class="u-anchor"  id="dining"></span><h2>Food Court</h2></div>
+    <div class="food-wrap">
+        <table class="food-contents">
+            <tbody>
+                <tr>
+                    <td class="table-title" colspan="2">Okura  Food Court</td>
+                </tr>
+                <tr>
+                    <td colspan="2">Offering a wide variety of casual dining options for the whole family: from European and Chinese cuisine to Japanese sushi by Sushi Kanesaka, classic festival foods, and desserts.</td>
+                </tr>
+                <tr>
+                    <th>Date</th>
+                    <td>January 1 - 2, 2027<br>11:30 - 17:00</td>
+                </tr>
+                <tr>         
+                <th>Location</th>
+                    <td>Akebono Room (1st Floor, Prestige Tower)</td>
+                </tr>       
+                <tr>         
+                <th>Sample Menu</th>
+                    <td>Sushi Kanesaka sushi set from ¥4,500 / <br class="SP-br">Peking duck ¥2,000 / <br>Soba noodles with tsuyu dipping sauce ¥1,000 / <br>Steamed pork buns ¥500 / <br class="SP-br">Sandwiches from ¥1,500 / <br class="SP-br">Beef curry ¥3,000 / <br>Takoyaki octopus balls ¥1,000 / <br class="SP-br">Mont Blanc with Japanese chestnut ¥2,000</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+<style>
+    .food-wrap{
+        width: 100%;
+        max-width: 950px;
+        margin: 0 auto;
+    }
+    .food-wrap+.food-wrap {
+        margin-top: 70px;
+    }
+    .c-repeater__content h2 {
+        text-align: left;
+        border-left: 7px solid #dcb374;
+        padding-left: 10px !important;
+        margin: 0px 0px 50px;
+    }
+    .food-image {
+        margin: 0 0 20px 0;
+        width: 50%;
+    }
+    .food-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 5px;
+    }
+    .tt-img {
+        width: 40%;
+    }
+    .food-image figcaption { 
+        font-size: 14px;
+        width: 100%;
+    }
+    .food-contents {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 8px;
+    }
+    .food-contents-wrap+.food-contents-wrap {
+        margin-top: 20px;
+    }
+    .table-title {
+        font-size: 20px;
+        font-weight: bold;
+        padding-bottom: 10px;
+    }
+    .only-tr {
+        border-top: 1px solid #ccc;
+    }
+    .food-contents th,
+    .food-contents td {
+        text-align: left;
+        vertical-align: top;
+        padding: 8px;
+        border-bottom: 1px solid #ccc;
+    }
+    .food-contents th { 
+        width: 20%;
+    }
+    .food-contents td { 
+        width: 60%;
+    }
+    .attention {
+        font-size: 12.8px;
+        text-indent: -12.8px;
+        margin-left: 12.8px;
+    }
+    .mt90 {
+        margin-top: 90px !important;
+    }
+    .mt70 {
+        margin-top: 70px;
+    }
+    @media screen and (min-width: 768px) {
+        .SP { display: none; }
+    }
+    @media screen and (max-width: 767px) {
+        .PC { display: none; }
+        .c-wrap__alt_bg .c-wrap__bg-inner {
+            padding-block-start: 60px;
+        }
+        .c-bcrumb__wrap {
+            display: none;
+        }
+        .c-repeater__content h2 {
+            margin: 0px 0px 30px;
+        }
+        .sp-mt15 {
+            margin-top: 15px;
+        }
+        .food-contents th,
+        .food-contents td {
+            padding: 8px 0;
+        }
+        .food-image {
+            margin: 0 auto;
+            width: 100%;
+            border-radius: 5px;
+        }
+        .food-image img {
+            width: 100%;
+        }
+        .food-image figcaption {
+            text-align: right;
+        }
+        .food-contents {
+            width: 100%;
+        }
+        .food-contents th {
+            width: 25%;
+        }
+    }
+</style></div><!-- c-repeater__content --><div class="c-repeater__content o-wrap__1080"><section>
+    <div><span class="u-anchor" id="sightseeing"></span><h2 id="sightseeing">Nearby facilities</h2></div>
+    <div class="sightseeing-wrap">
+        <div class="SP table-title" colspan="2"><a href="https://www.shukokan.org/language/" target="_blank">Okura Museum of Art</a></div>
+        <figure class="sightseeing-image">
+        <img src="https://theokuratokyo.jp/wp-content/uploads/2025/10/okura-syukokan-251009001.jpg" alt="">
+        </figure> 
+        <table class="sightseeing-contents">
+            <tbody>
+                <tr class="PC">
+                    <td class="table-title" colspan="2"><a href="https://www.shukokan.org/language/" target="_blank">Okura Museum of Art</a></td>
+                </tr>
+                <tr>
+                    <td colspan="2">The Okura Museum of Art, founded by Kihachiro Okura, is Japan’s oldest existing privately operated museum. Hotel guests can enjoy complimentary admission during the following period.</td>
+                </tr>
+                <tr>
+                    <th>Date</th>
+                    <td>January 1 - 3 10:00 - 17:00 <br>10:00 - 17:00 (Entry until 16:30)</td>
+                </tr>
+                <tr>
+                    <th>Exhibition</th>
+                    <td>Tradition of New Year Season</td>
+                </tr>
+                <tr>
+                    <th>Access</th>
+                    <td>located directly across from the hotel’s main entrance.</td>
+                </tr>
+                <tr>
+                    <th>Price</th>
+                    <td>Admission is free for registered guests; ask for a ticket at the front desk.</td>
+                </tr>
+                <tr>
+                    <th>Closed</th>
+                    <td>December 21 - 31,  2026</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+<style>
+    .sightseeing-wrap{
+        width: 100%;
+        max-width: 950px;
+        margin: 0 auto;
+    }
+    .sightseeing-wrap+.sightseeing-wrap {
+        margin-top: 70px;
+    }
+    .c-repeater__content h2 {
+        text-align: left;
+        border-left: 7px solid #dcb374;
+        padding-left: 10px !important;
+        margin: 0px 0px 50px;
+    }
+    .sightseeing-image {
+        margin: 0 0 20px 0;
+        width: 50%;
+    }
+    .sightseeing-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 5px;
+    }
+    .tt-img {
+        width: 40%;
+    }
+    .sightseeing-image figcaption { 
+        font-size: 14px;
+        width: 100%;
+    }
+    .sightseeing-contents {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 8px;
+    }
+    .sightseeing-contents-wrap+.sightseeing-contents-wrap {
+        margin-top: 20px;
+    }
+    .table-title {
+        font-size: 20px;
+        font-weight: bold;
+        padding-bottom: 10px;
+    }
+    .only-tr {
+        border-top: 1px solid #ccc;
+    }
+    .sightseeing-contents th,
+    .sightseeing-contents td {
+        text-align: left;
+        vertical-align: top;
+        padding: 8px;
+        border-bottom: 1px solid #ccc;
+    }
+    .sightseeing-contents th { 
+        width: 20%;
+    }
+    .sightseeing-contents td { 
+        width: 60%;
+    }
+    .attention {
+        font-size: 12.8px;
+        text-indent: -12.8px;
+        margin-left: 12.8px;
+    }
+    .mt90 {
+        margin-top: 90px !important;
+    }
+    .mt70 {
+        margin-top: 70px;
+    }
+    @media screen and (min-width: 768px) {
+        .SP { display: none; }
+    }
+    @media screen and (max-width: 767px) {
+        .PC { display: none; }
+        .c-wrap__alt_bg .c-wrap__bg-inner {
+            padding-block-start: 60px;
+        }
+        .c-bcrumb__wrap {
+            display: none;
+        }
+        .c-repeater__content h2 {
+            margin: 0px 0px 30px;
+        }
+        .sp-mt15 {
+            margin-top: 15px;
+        }
+        .sightseeing-contents th,
+        .sightseeing-contents td {
+            padding: 8px 0;
+        }
+        .sightseeing-image {
+            margin: 0 auto;
+            width: 100%;
+            border-radius: 5px;
+        }
+        .sightseeing-image img {
+            width: 100%;
+        }
+        .sightseeing-image figcaption {
+            text-align: right;
+        }
+        .sightseeing-contents {
+            width: 100%;
+        }
+        .sightseeing-contents th {
+            width: 25%;
+        }
+    }
+</style></div><!-- c-repeater__content --><div class="c-repeater__content o-wrap__1080"><section class="home-other">
+  <div class="home-heading">
+      <h2 style="border-left: none !important; margin-top: 1.5rem;">Inquiries</h2>
+  </div>
+  <div class="home-inquiry-wrap">
+    <section>
+      <div class="home-inquiry__heading">
+        <h3 class="home-inquiry__heading__title">Concert & Event <br class="SP">Reservations and Inquiries</h3>
+      </div>
+      <div class="home-inquiry__button">
+        <div class="home-inquiry__button__title">Event Reservation</div>
+        <div>Phone:<a href="tel:0332247688" class="home-inquiry__button__type"><span> +81(3)3224-7688</span></a></div>
+        <div class="home-list-wrap--center">
+          <ul class="home-note-list">
+            <li class="sp-bottom"><span>* </span>10:00 - 17:00<br class="SP"> (Excluding public holidays)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="home-inquiry sp-border">
+      <div class="home-inquiry__heading">
+        <h3 class="home-inquiry__heading__title sp-top">New Year’s Buffet Dinner <br class="SP">Reservations and Inquiries</h3>
+      </div>
+      <div class="home-inquiry__button">
+          <div class="home-inquiry__button__title">Food and Beverage Office</div>
+          <div>Phone: <a href="tel:+81332246655" class="home-inquiry__button__type"><span>+81(3)3224-6655</span></a></div>
+          <div class="home-list-wrap--center">
+          <ul class="home-note-list">
+            <li class="sp-bottom"><span>*</span> 10:00 - 18:00<br class="SP"> (Excluding public holidays)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
+<style>
+:root {
+    --color-border: #e2e2e2;
+}
+  .home-other{
+    padding-block: 6rem 8rem;
+  }
+  .home-heading{
+    display: flex;
+    justify-content: center;
+  }
+  .home-inquiry__heading__title{
+    margin: 0;
+    font-family: var(--font-sans);
+    line-height: 1.4;
+  }
+  .home-inquiry__button{
+    text-align: center;
+  }
+  .home-inquiry__button__title {
+      line-height: 1.4;
+      text-align: center;
+  }
+  .home-inquiry__heading{
+    display: flex;
+    justify-content: center;
+  }
+  .home-list-wrap--center{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+  }
+  .home-note-list{
+    margin: 1em 0 0;
+    padding: 0;
+    list-style: none;
+  }
+.home-inquiry-wrap > section:nth-child(2)::before {
+    position: absolute;
+    background: var(--color-border);
+    width: 1px;
+    content: "";
+}
+.home-inquiry-wrap>* {
+    position: relative;
+}
+.home-other{
+border: 1px solid #000;
+padding: 15px;
+width: 100%;
+margin: -40px auto 0;
+padding-bottom: 35px !important;
+}
+  @media print, screen and (min-width: 768px) {
+    .home-inquiry-wrap {
+        grid-column-gap: 6rem;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+      .home-inquiry__heading+* {
+          margin-top: 1.6rem !important;
+      }
+    .home-inquiry__heading__title {
+        text-align: center;
+    }
+    .home-inquiry__button__type {
+          padding: 1.3rem;
+      }
+    a[href^="tel:"] {
+        display: inline-block !important;
+        outline: none;
+        color: var(--color__font__TX1);
+        text-decoration: none;
+        cursor: default;
+        pointer-events: none;
+    }
+    .home-inquiry__button{
+        text-align: center;
+   }
+    .home-inquiry__button__title {
+        font-size: var(--font__font-size--M);
+        font-weight: 700;
+    }
+       .home-inquiry-wrap>:before {
+        top: 0;
+        left: -3rem;
+        width: 1px;
+        height: 100%;
+    }
+  }
+@media screen and (max-width: 767px){
+.sp-border{
+border-top: 1px solid #DDDDDD!important;
+}
+.sp-bottom{
+    margin-bottom: 15px!important;
+}
+.sp-top{
+margin-top: 15px!important;
+}
+  .home-inquiry__button{
+     margin-top: 0.8rem;
+  }
+ .home-inquiry__heading{
+        text-align: center;
+   }
+}
+</style>  </div><!-- c-repeater__content --></div><!-- c-repeater --></div><!-- c-wrap__bg-inner --></div><!-- c-wrap__alt_bg --><footer>
+	<div class="c-foot__hotel">
+<div class="c-foot__hotel-wrap o-wrap flex-row">
+	<div class="c-foot__hotel-i flex-row">
+		<div class="c-foot__hotel-logo">
+			<a href="https://theokuratokyo.jp/en/" class="c-foot__hotel-logo__a"><img data-lazy-bg="https://theokuratokyo.jp/wp-content/themes/okrtokyo/img/logo-c.svg" class="c-foot__hotel-logo__img js_lazy-bg"/>
+<img data-lazy-bg="https://theokuratokyo.jp/wp-content/themes/okrtokyo/img/logo.svg" class="c-foot__hotel-logo__img js_lazy-bg for_darkreader"/>
+</a>
+		</div>
+		<div class="c-foot__hotel-info">
+			<div class="c-foot__hotel-title en-upper serif">The Okura Tokyo</div>
+<div class="c-foot__hotel-addr serif"><p>2-10-4 Toranomon, Minato-ku, Tokyo 105-0001, Japan</p></div>
+<div class="c-foot__hotel-phone serif">Phone: +81(3)3582-0111</div>
+<div class="c-foot__socials"><a href="https://www.facebook.com/p/The-Okura-Tokyo-%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%A9%E6%9D%B1%E4%BA%AC-100069153323971/" class="c-foot__socials-facebook" target="_blank"><span class="icon icon-facebook"></span></a><a href="https://www.instagram.com/theokuratokyo/" class="c-foot__socials-instagram" target="_blank"><span class="icon icon-instagram"></span></a><a href="https://www.youtube.com/channel/UCRuCasrREpsCfNUwnfOAX6Q" class="c-foot__socials-youtube" target="_blank"><span class="icon icon-youtube-play"></span></a></div>		</div>
+	</div>
+	<div class="c-foot__hotel-gap"></div>
+	<div class="c-foot__hotel-nav"><nav class="c-menu--footer__nav " role="navigation">
+<div class="c-menu-footer-container"><ul id="menu-footer-hotel" class="c-menu--footer__ul c-menu__ul--en c-menu--plain__ul"><li id="menu-item-1463" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1463"><a href="https://theokuratokyo.jp/en/our-philosophy/">Our Philosophy</a></li>
+<li id="menu-item-1458" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1458"><a href="https://theokuratokyo.jp/en/privacy-policy/">Privacy Policy</a></li>
+<li id="menu-item-1622" class="didomi-cookies menu-item menu-item-type-custom menu-item-object-custom menu-item-1622"><a href="#dedge-didomi-show-cookie-preferences">Cookie Preferences</a></li>
+<li id="menu-item-1467" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1467"><a href="https://theokuratokyo.jp/en/site-policy/">Terms and Conditions</a></li>
+<li id="menu-item-1466" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1466"><a href="https://theokuratokyo.jp/en/accomodation-contracts/">Accommodation Contracts</a></li>
+<li id="menu-item-1474" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1474"><a href="https://theokuratokyo.jp/en/parking-terms-and-conditions-for-accomodation-contracts/">Parking Policy</a></li>
+<li id="menu-item-1464" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1464"><a href="https://theokuratokyo.jp/en/manner-and-rules-in-the-hotel/">Manner and Rules</a></li>
+<li id="menu-item-2403" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2403"><a href="https://theokuratokyo.jp/en/customer-harassment/">Harassment Policy Regarding Customer Conduct</a></li>
+<li id="menu-item-1403" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1403"><a href="https://theokuratokyo.jp/en/sustainability-initiatives/">Sustainability Initiatives</a></li>
+<li id="menu-item-1471" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1471"><a href="https://theokuratokyo.jp/en/press-room/">Press Room</a></li>
+<li id="menu-item-1472" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1472"><a href="https://theokuratokyo.jp/en/news/">News</a></li>
+<li id="menu-item-1473" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1473"><a href="https://theokuratokyo.jp/en/notices/">Notices</a></li>
+<li id="menu-item-1470" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1470"><a href="https://theokuratokyo.jp/en/sitemap/">Sitemap</a></li>
+</ul></div></nav>
+</div><!-- c-foot__hotel-nav --></div><!-- c-foot__hotel-wrap -->
+</div><!-- c-foot__hotel -->
+<script id="footer-weather" type="text/x-mustache-template">
+<div class="c-foot__we-2col o-vcenter flex-row">
+	<div class="c-foot__we-icon">
+		<canvas id="footer__weather-icon" width="70" height="70"></canvas>
+	</div>
+	<div class="c-foot__we-txt serif">
+		<div class="c-foot__we-line c-foot__we-line--18 c-foot__we-line--title en-upper">{{summary}}</div>
+		<div class="c-foot__we-line c-foot__we-line--18">
+			<span>Temperature: {{temperature}}°C</span><span class="sep">|</span><span>Feels like: {{apparentTemperature}}°C</span><span class="sep">|</span><span>Low {{temperatureMin}}°C</span><span class="sep">|</span><span>High {{temperatureMax}}°C</span>		</div>
+		<div class="c-foot__we-line">
+			<span>{{date}}</span><span class="sep">|</span><span>{{time}}</span>		</div>
+	</div>
+</div><!-- c-foot__we-2col -->
+</script>
+<div class="c-foot__wthr">
+<div class="c-foot__wthr-wrap o-wrap flex-row">
+	<div class="c-foot__wthr-i">
+		<div id="render_footer_weather_here" class="c-foot__we"></div>
+	</div>
+	<div class="c-foot__extb flex-row">
+		<a href="https://www.lhw.com/hotel/Okura-Tokyo-Tokyo-Japan" target=_blank class="c-foot__extb-e"><img data-lazy-bg="https://theokuratokyo.jp/wp-content/uploads/2025/01/lhw-logo-footer.png" class="c-foot__extb-img js_lazy-bg" alt="THE Leading Hotels of the World" /></a>
+<a href="https://www.virtuoso.com/hotels/16722056/the-okura-tokyo" target=_blank class="c-foot__extb-e"><img data-lazy-bg="https://theokuratokyo.jp/wp-content/uploads/2025/01/virtuoso-logo.png" class="c-foot__extb-img js_lazy-bg" alt="Virtuoso" /></a>
+<a href="https://travellermade.com/hotel-partners-asia-pacific/the-okura-tokyo-japan/" target=_blank class="c-foot__extb-e"><img data-lazy-bg="https://theokuratokyo.jp/wp-content/uploads/2025/03/Serandipians_Logo_Dare-the-Adventure_Black1200x1200.png" class="c-foot__extb-img js_lazy-bg" alt="Serandipians" /></a>
+<a href="https://hotelsandresorts.mytravelsite.com/hotel-detail/?hotel_id=13026&#038;hotel_name=The-Okura-Tokyo&#038;agency=1133&#038;advisor=" target=_blank class="c-foot__extb-e"><img data-lazy-bg="https://theokuratokyo.jp/wp-content/uploads/2025/03/small_Sig_Navy-Aqua_PP_100x100.png" class="c-foot__extb-img js_lazy-bg" alt="Signature Travel Network" /></a>
+<a href="https://www.forbestravelguide.com/hotels/tokyo-japan/the-okura-tokyo" target=_blank class="c-foot__extb-e"><img data-lazy-bg="https://theokuratokyo.jp/wp-content/uploads/2026/02/forbes2026-logo-white.png" class="c-foot__extb-img js_lazy-bg" alt="Forbes TRAVEL GUIDE 2026" /></a>
+	</div>
+</div><!-- c-foot__wthr-wrap -->
+</div><!-- c-foot__wthr -->
+<div class="c-foot__group">
+<div class="c-foot__group-wrap o-wrap">
+	<div class="c-foot__group-logos">
+		<div class="c-foot__group-logos-w o-vcenter flex-row">
+			<a class="c-foot__group-logo-a is_okura" href="//okura.com/okura/" target=_blank><span class="icon icon-group-okura"><span>Okura Hotels & Resorts</span></span></a><a class="c-foot__group-logo-a is_nikko" href="//okura.com/nikko/" target=_blank><span class="icon icon-group-nikko"><span>Nikko Hotels International</span></span></a><a class="c-foot__group-logo-a is_jal-city" href="//okura.com/jal-city/" target=_blank><span class="icon icon-group-jal"><span>Hotel JAL City</span></span></a>		</div>
+	</div>
+	<div class="c-foot__group-gap"></div>
+	<div class="c-foot__group-nav"><div class="c-foot__group-menu"><nav class="c-menu--footer-group__nav " role="navigation">
+<div class="c-menu-footer-group-container"><ul id="menu-footer-group" class="c-menu--footer-group__ul c-menu__ul--en c-menu--plain__ul"><li id="menu-item-217" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-217"><a target="_blank" href="https://okura.com/okura/">Okura Nikko Hotels</a></li>
+<li id="menu-item-218" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-218"><a target="_blank" href="https://okura.com/?hotels">Our Hotels</a></li>
+<li id="menu-item-219" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-219"><a target="_blank" href="https://oneharmony.okura.com/">Membership One Harmony</a></li>
+<li id="menu-item-220" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-220"><a target="_blank" href="https://okura-nikko-en.zendesk.com/hc/en-us/p/contact-by-phone">Okura Nikko Hotels Reservation Center</a></li>
+<li id="menu-item-221" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-221"><a target="_blank" href="https://okura-nikko-en.zendesk.com/hc/en-us/p/global-network-services">Global Network Services</a></li>
+<li id="menu-item-222" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-222"><a target="_blank" href="https://okura.com/airline-partners/">Airlines partner</a></li>
+</ul></div></nav>
+</div><!-- c-foot__group-menu --><div class="c-foot__legal">Copyright &copy; Hotel Okura Tokyo Co., Ltd. All rights reserved. 2026</div></div></div><!-- c-foot__group-wrap -->
+</div><!-- c-foot__group -->
+</footer>
+<div class="c-bmenu js_c-bmenu"><div class="c-bmenu__f"><div class="c-bmenu__nav js_c-bmenu__nav"><div class="c-bmenu__close js_c-bmenu__close"><span class="icon-xmark-large-light"></span></div><a href="https://theokuratokyo.jp/en/" class="c-bmenu__logo-a"><img src="https://theokuratokyo.jp/wp-content/themes/okrtokyo/img/logo-h-mob-dark.svg" class="c-bmenu__logo-img"/>
+<img src="https://theokuratokyo.jp/wp-content/themes/okrtokyo/img/logo-h-mob.svg" class="c-bmenu__logo-img for_darkreader"/>
+</a>
+<div class="c-bmenu__m js_c-bmenu__m"><nav class="c-menu--burger__nav " role="navigation">
+<div class="c-menu-burger-container"><ul id="menu-burger-panel" class="c-menu--burger__ul c-menu__ul--en c-menu--plain__ul"><li id="menu-item-263" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-263"><a href="https://theokuratokyo.jp/en/">Home</a></li>
+<li id="menu-item-1395" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1395"><a href="https://theokuratokyo.jp/en/the-okura-way-of-living/">The Okura Way of Living</a>
+<ul class="sub-menu">
+	<li id="menu-item-2635" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2635"><a href="https://theokuratokyo.jp/en/the-okura-way-of-living/history/">History</a></li>
+	<li id="menu-item-2288" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2288"><a href="https://theokuratokyo.jp/en/the-okura-way-of-living/japanese-aesthetics/">Japanese Aesthetics</a></li>
+</ul>
+</li>
+<li id="menu-item-276" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-276"><a href="https://theokuratokyo.jp/en/the-okura-prestige-tower/">The Prestige</a>
+<ul class="sub-menu">
+	<li id="menu-item-2284" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2284"><a href="https://theokuratokyo.jp/en/the-okura-prestige-tower/prestige-rooms/">Prestige Rooms</a></li>
+	<li id="menu-item-2282" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2282"><a href="https://theokuratokyo.jp/en/the-okura-prestige-tower/club-rooms/">Club Rooms</a></li>
+	<li id="menu-item-2281" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2281"><a href="https://theokuratokyo.jp/en/the-okura-prestige-tower/suites/">Suites in Prestige</a></li>
+	<li id="menu-item-2283" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2283"><a href="https://theokuratokyo.jp/en/the-okura-prestige-tower/imperial-suite/">Imperial Suite</a></li>
+</ul>
+</li>
+<li id="menu-item-274" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-274"><a href="https://theokuratokyo.jp/en/the-okura-heritage-wing/">The Heritage</a>
+<ul class="sub-menu">
+	<li id="menu-item-2276" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2276"><a href="https://theokuratokyo.jp/en/the-okura-heritage-wing/heritage-rooms/">Heritage Rooms</a></li>
+	<li id="menu-item-2277" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2277"><a href="https://theokuratokyo.jp/en/the-okura-heritage-wing/suites/">Suites in Heritage</a></li>
+	<li id="menu-item-2278" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2278"><a href="https://theokuratokyo.jp/en/the-okura-heritage-wing/presidential-suite/">Presidential Suite</a></li>
+</ul>
+</li>
+<li id="menu-item-264" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-264"><a href="https://theokuratokyo.jp/en/club-lounge/">Club Lounge</a></li>
+<li id="menu-item-267" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-267"><a href="https://theokuratokyo.jp/en/dining/">Dining</a>
+<ul class="sub-menu">
+	<li id="menu-item-2275" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2275"><a href="https://theokuratokyo.jp/en/dining/yamazato/">Yamazato</a></li>
+	<li id="menu-item-2266" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2266"><a href="https://theokuratokyo.jp/en/dining/sazanka/">Sazanka</a></li>
+	<li id="menu-item-2274" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2274"><a href="https://theokuratokyo.jp/en/dining/nouvelle-epoque/">Nouvelle Epoque</a></li>
+	<li id="menu-item-8832" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8832"><a href="https://theokuratokyo.jp/en/dining/toh-ka-lin/">Toh-Ka-Lin</a></li>
+	<li id="menu-item-2272" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2272"><a href="https://theokuratokyo.jp/en/dining/orchid/">Orchid</a></li>
+	<li id="menu-item-2270" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2270"><a href="https://theokuratokyo.jp/en/dining/starlight/">Starlight</a></li>
+	<li id="menu-item-2269" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2269"><a href="https://theokuratokyo.jp/en/dining/orchid-bar/">Orchid Bar</a></li>
+	<li id="menu-item-2906" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2906"><a href="https://theokuratokyo.jp/en/dining/sweets-deli/">Orchid SWEETS &#038; DELI</a></li>
+	<li id="menu-item-2267" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2267"><a href="https://theokuratokyo.jp/en/dining/room-service/">Room Service</a></li>
+	<li id="menu-item-2268" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2268"><a href="https://theokuratokyo.jp/en/dining/breakfast/">Breakfast</a></li>
+</ul>
+</li>
+<li id="menu-item-270" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-270"><a href="https://theokuratokyo.jp/en/meetings-and-events/">Meetings and Events</a>
+<ul class="sub-menu">
+	<li id="menu-item-2285" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2285"><a href="https://theokuratokyo.jp/en/meetings-and-events/heian-room/">Heian Room</a></li>
+	<li id="menu-item-2287" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2287"><a href="https://theokuratokyo.jp/en/meetings-and-events/orchard/">Orchard</a></li>
+	<li id="menu-item-2286" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2286"><a href="https://theokuratokyo.jp/en/meetings-and-events/maple/">Maple</a></li>
+</ul>
+</li>
+<li id="menu-item-278" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-278"><a href="https://theokuratokyo.jp/en/weddings/">Weddings</a></li>
+<li id="menu-item-1396" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1396"><a href="https://theokuratokyo.jp/en/okura-fitness-and-spa/">Okura Fitness &#038; Spa</a>
+<ul class="sub-menu">
+	<li id="menu-item-2279" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2279"><a href="https://theokuratokyo.jp/en/okura-fitness-and-spa/okura-spa/">Okura Spa</a></li>
+	<li id="menu-item-2280" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2280"><a href="https://theokuratokyo.jp/en/okura-fitness-and-spa/okura-fitness/">Okura Fitness</a></li>
+</ul>
+</li>
+<li id="menu-item-2409" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2409"><a href="https://theokuratokyo.jp/en/experiences-and-activities/the-okura-museum-of-art/">The Okura Museum Of Art</a></li>
+<li id="menu-item-1840" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1840"><a href="https://theokuratokyo.jp/en/experiences-and-activities/">Experiences and Activities</a></li>
+<li id="menu-item-1841" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1841"><a href="https://theokuratokyo.jp/en/special-offers/">Special Offers</a></li>
+<li id="menu-item-1397" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1397"><a href="https://theokuratokyo.jp/en/hotel-location/">Location</a></li>
+<li id="menu-item-273" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-273"><a href="https://theokuratokyo.jp/en/tokyo-sightseeing-information/">Sightseeing</a></li>
+<li id="menu-item-7788" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7788"><a href="https://theokuratokyo.jp/en/shopping/">Shopping Arcade</a></li>
+<li id="menu-item-1399" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1399"><a href="https://theokuratokyo.jp/en/news/">News</a></li>
+<li id="menu-item-1398" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1398"><a href="https://theokuratokyo.jp/en/notices/">Notices</a></li>
+<li id="menu-item-1400" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1400"><a href="https://theokuratokyo.jp/en/loyalty-program/">Loyalty Program</a>
+<ul class="sub-menu">
+	<li id="menu-item-2582" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2582"><a href="https://theokuratokyo.jp/en/loyalty-program/one-harmony/">One Harmony</a></li>
+</ul>
+</li>
+<li id="menu-item-1839" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1839"><a href="https://theokuratokyo.jp/en/contact-us/">Contact Us</a>
+<ul class="sub-menu">
+	<li id="menu-item-10397" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10397"><a href="https://theokuratokyo.jp/en/frequently-asked-questions/">Frequently Asked Questions</a></li>
+</ul>
+</li>
+<li id="menu-item-1402" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1402"><a href="https://theokuratokyo.jp/en/photo-gallery/">Photo Gallery</a></li>
+</ul></div></nav>
+</div><!-- c-bmenu__m --></div><div class="c-bmenu__r"><div class="c-bmenu__r-top"><a href="tel:+81(3)3582-0111" class="c-head__phone serif c-bmenu__phone">
+<span class="icon icon-phone"></span><span class="phone-ph">Phone:</span><span class="phone-txt">+81(3)3582-0111</span></a><!-- c-head__phone serif c-bmenu__phone- -->
+<div class="c-bmenu__r-tr"><div class="c-bmenu__lang"><select class="c-lang-sel serif js_lang-sel">
+<option value="en" data-url="https://theokuratokyo.jp/en/news/newyear-2027/" >English</option><option value="ja" data-url="https://theokuratokyo.jp/ja/news/newyear-2027/" >日本語</option></select>
+<span class="c-lang-sel__icon"><span class="c-lang-sel__icon icon icon-chevron-thin-down"></span></span></div><div class="c-bmenu__close js_c-bmenu__close"><span class="icon-xmark-large-light"></span></div></div><!-- c-bmenu__r-tr --></div><!-- c-bmenu__r-top --><div class="c-bmenu__r-body"><div class="c-bmenu__r-body-w"><div class="c-bmenu__b">
+<a href="https://theokuratokyo.jp/en/the-okura-prestige-tower/"  class="c-bmenu__b-img o-cover js_lazy-bg" 
+data-lazy-bg-mobile="https://theokuratokyo.jp/wp-content/uploads/2025/01/ClubLounge_fromwebsite-600x750.jpg" 
+data-lazy-bg-mobile-thumb="https://theokuratokyo.jp/wp-content/uploads/2025/01/ClubLounge_fromwebsite-40x50.jpg" 
+data-lazy-bg-desktop="https://theokuratokyo.jp/wp-content/uploads/2025/01/ClubLounge_fromwebsite-800x1000.jpg" 
+data-lazy-bg-desktop-thumb="https://theokuratokyo.jp/wp-content/uploads/2025/01/ClubLounge_fromwebsite-120x150.jpg"></a>
+<a href="https://theokuratokyo.jp/en/the-okura-prestige-tower/"  class="c-bmenu__title serif"><span class="c-bmenu__title-b">The Okura</span><span class="c-bmenu__title-m en-upper">Prestige</span></a><!-- c-bmenu__title -->
+<ul class="c-bmenu__links serif"><li class="c-bmenu__li"><a href="https://theokuratokyo.jp/the-okura-prestige-tower/prestige-rooms/"  class="c-bmenu__li-a ">Prestige Rooms</a><!-- c-bmenu__li-a --></li><li class="c-bmenu__li"><a href="https://theokuratokyo.jp/the-okura-prestige-tower/club-rooms/"  class="c-bmenu__li-a ">Club Rooms</a><!-- c-bmenu__li-a --></li><li class="c-bmenu__li"><a href="https://theokuratokyo.jp/the-okura-prestige-tower/suites/"  class="c-bmenu__li-a ">Suites in Prestige</a><!-- c-bmenu__li-a --></li><li class="c-bmenu__li"><a href="https://theokuratokyo.jp/the-okura-prestige-tower/imperial-suite/"  class="c-bmenu__li-a ">Imperial Suite</a><!-- c-bmenu__li-a --></li></ul><!-- c-bmenu__links -->
+</div><!-- c-bmenu__b -->
+<div class="c-bmenu__b">
+<a href="https://theokuratokyo.jp/en/the-okura-heritage-wing/"  class="c-bmenu__b-img o-cover js_lazy-bg" 
+data-lazy-bg-mobile="https://theokuratokyo.jp/wp-content/uploads/2025/01/HeritageLobby_2_1400x1800_02-600x750.jpg" 
+data-lazy-bg-mobile-thumb="https://theokuratokyo.jp/wp-content/uploads/2025/01/HeritageLobby_2_1400x1800_02-40x50.jpg" 
+data-lazy-bg-desktop="https://theokuratokyo.jp/wp-content/uploads/2025/01/HeritageLobby_2_1400x1800_02-800x1000.jpg" 
+data-lazy-bg-desktop-thumb="https://theokuratokyo.jp/wp-content/uploads/2025/01/HeritageLobby_2_1400x1800_02-120x150.jpg"></a>
+<a href="https://theokuratokyo.jp/en/the-okura-heritage-wing/"  class="c-bmenu__title serif"><span class="c-bmenu__title-b">The Okura</span><span class="c-bmenu__title-m en-upper">Heritage</span></a><!-- c-bmenu__title -->
+<ul class="c-bmenu__links serif"><li class="c-bmenu__li"><a href="https://theokuratokyo.jp/the-okura-heritage-wing/heritage-rooms/"  class="c-bmenu__li-a ">Heritage Rooms</a><!-- c-bmenu__li-a --></li><li class="c-bmenu__li"><a href="https://theokuratokyo.jp/the-okura-heritage-wing/suites/"  class="c-bmenu__li-a ">Suites in Heritage</a><!-- c-bmenu__li-a --></li><li class="c-bmenu__li"><a href="https://theokuratokyo.jp/the-okura-heritage-wing/presidential-suite/"  class="c-bmenu__li-a ">Presidential Suite</a><!-- c-bmenu__li-a --></li></ul><!-- c-bmenu__links -->
+</div><!-- c-bmenu__b -->
+<div class="c-bmenu__b">
+<a href="https://theokuratokyo.jp/en/dining/"  class="c-bmenu__b-img o-cover js_lazy-bg" 
+data-lazy-bg-mobile="https://theokuratokyo.jp/wp-content/uploads/2025/01/2024-06-08_Epoque_Canard_roti_France_Okura_052_1800x1200-600x750.jpg" 
+data-lazy-bg-mobile-thumb="https://theokuratokyo.jp/wp-content/uploads/2025/01/2024-06-08_Epoque_Canard_roti_France_Okura_052_1800x1200-40x50.jpg" 
+data-lazy-bg-desktop="https://theokuratokyo.jp/wp-content/uploads/2025/01/2024-06-08_Epoque_Canard_roti_France_Okura_052_1800x1200-800x1000.jpg" 
+data-lazy-bg-desktop-thumb="https://theokuratokyo.jp/wp-content/uploads/2025/01/2024-06-08_Epoque_Canard_roti_France_Okura_052_1800x1200-120x150.jpg"></a>
+<a href="https://theokuratokyo.jp/en/dining/"  class="c-bmenu__title serif"><span class="c-bmenu__title-b">Fine</span><span class="c-bmenu__title-m en-upper">Dining</span></a><!-- c-bmenu__title -->
+<ul class="c-bmenu__links serif"><li class="c-bmenu__li"><a href="https://theokuratokyo.jp/en/dining/yamazato/"  class="c-bmenu__li-a ">Yamazato</a><!-- c-bmenu__li-a --></li><li class="c-bmenu__li"><a href="https://theokuratokyo.jp/en/dining/sazanka/"  class="c-bmenu__li-a ">Sazanka</a><!-- c-bmenu__li-a --></li><li class="c-bmenu__li"><a href="https://theokuratokyo.jp/en/dining/nouvelle-epoque/"  class="c-bmenu__li-a ">Nouvelle Epoque</a><!-- c-bmenu__li-a --></li><li class="c-bmenu__li"><a href="https://theokuratokyo.jp/en/dining/"  class="c-bmenu__li-a is_underlined sans">View All</a><!-- c-bmenu__li-a --></li></ul><!-- c-bmenu__links -->
+</div><!-- c-bmenu__b -->
+</div><!-- c-bmenu__r-body-w --></div><!-- c-bmenu__r-body --><div class="c-bmenu__r-bot"><div class="c-bmenu__r-addr serif"><span class="icon icon-location-pin-sharp-regular"></span><span class="c-bmenu__r-addr-text">2-10-4 Toranomon, Minato-ku, Tokyo 105-0001, Japan</span></div>
+</div><!-- c-bmenu__r-bot --></div><!-- c-bmenu__r --><div class="c-bmenu__inv-close js_c-bmenu__close"></div></div><!-- c-bmenu__f -->
+</div><!-- c-bmenu -->
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/en\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/okrtokyo\/*","\/en\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<!-- Custom Feeds for Instagram JS -->
+<script type="text/javascript">
+var sbiajaxurl = "https://theokuratokyo.jp/wp-admin/admin-ajax.php";
+
+</script>
+<script>var icl_vars = {"current_language":"en","icl_home":"https:\/\/theokuratokyo.jp\/en\/","ajax_url":"https:\/\/theokuratokyo.jp\/wp-admin\/admin-ajax.php"};</script>
+<script>var oty_weather = {"url":"https:\/\/api.decms.eu\/weather\/?lat=35.689487&lng=139.691711&key=ed817670b1d109df4305271d191d39e8&lang=en-GB","lang":"en-GB"};</script>
+<script>var oty_qs_pages_list = {"current":"https:\/\/theokuratokyo.jp\/en\/news\/newyear-2027\/","stay":["https:\/\/theokuratokyo.jp\/en\/the-okura-heritage-wing\/","https:\/\/theokuratokyo.jp\/en\/the-okura-heritage-wing\/heritage-rooms\/","https:\/\/theokuratokyo.jp\/en\/the-okura-heritage-wing\/suites\/","https:\/\/theokuratokyo.jp\/en\/the-okura-prestige-tower\/","https:\/\/theokuratokyo.jp\/en\/the-okura-prestige-tower\/club-rooms\/","https:\/\/theokuratokyo.jp\/en\/the-okura-prestige-tower\/suites\/","https:\/\/theokuratokyo.jp\/en\/the-okura-prestige-tower\/imperial-suite\/","https:\/\/theokuratokyo.jp\/en\/the-okura-heritage-wing\/presidential-suite\/","https:\/\/theokuratokyo.jp\/en\/the-okura-prestige-tower\/prestige-rooms\/"],"resto":["https:\/\/theokuratokyo.jp\/en\/dining\/","https:\/\/theokuratokyo.jp\/en\/dining\/breakfast\/","https:\/\/theokuratokyo.jp\/en\/dining\/sweets-deli\/","https:\/\/theokuratokyo.jp\/en\/dining\/nouvelle-epoque\/","https:\/\/theokuratokyo.jp\/en\/dining\/orchid\/","https:\/\/theokuratokyo.jp\/en\/dining\/orchid-bar\/","https:\/\/theokuratokyo.jp\/en\/dining\/room-service\/","https:\/\/theokuratokyo.jp\/en\/dining\/sazanka\/","https:\/\/theokuratokyo.jp\/en\/dining\/starlight\/","https:\/\/theokuratokyo.jp\/en\/dining\/yamazato\/"],"spa":["https:\/\/theokuratokyo.jp\/en\/okura-fitness-and-spa\/","https:\/\/theokuratokyo.jp\/en\/okura-fitness-and-spa\/okura-spa\/","https:\/\/theokuratokyo.jp\/en\/okura-fitness-and-spa\/okura-fitness\/"]};</script>
+<script>var oty_be = {"url":"https:\/\/rsv.okura.com","chain":"9542","hotel":"7631","level":"hotel","locale":"en-US"};</script>
+<script id="js_oty_a11y_opt_layout" type="application/json">{"darkmode":"Enable high contrast","blackwhite":"Enable black and white","redtransp":"Reduce transparencies","redmotion":"Reduce motion"}</script>
+<style>html.a11y--font-system *{--font-sans:system;--font-serif:system}html.a11y--font-cursive *{--font-sans:cursive;--font-serif:cursive}html.a11y--font-mono *{--font-sans:monospace;--font-serif:monospace}html.a11y--font-serif *{--font-sans:var(--font-serif)}html.a11y--font-sans *{--font-serif:var(--font-sans)}html.a11y--font-b612 *{--font-sans:B612;--font-serif:B612}html.a11y--font-eido *{--font-sans:Eido;--font-serif:Eido}html.a11y--font-atkinson *{--font-sans:Atkinson Hyperlegible;--font-serif:Atkinson Hyperlegible}html.a11y--font-luciole *{--font-sans:Luciole;--font-serif:Luciole}html.a11y--font-sylexiad *{--font-sans:Sylexiad Sans;--font-serif:Sylexiad Sans}html.a11y--font-andika *{--font-sans:Andika;--font-serif:Andika}html.a11y--font-opendys *{--font-sans:OpenDyslexic;--font-serif:OpenDyslexic}html.a11y--font-system *,html.a11y--font-cursive *,html.a11y--font-mono *,html.a11y--font-b612 *,html.a11y--font-eido *,html.a11y--font-atkinson *,html.a11y--font-luciole *,html.a11y--font-sylexiad *,html.a11y--font-andika *,html.a11y--font-opendys *{letter-spacing:0}</style>
+<script id="js_oty_a11y_font_css" type="application/json">["default","system","cursive","mono","serif","sans","b612","eido","atkinson","luciole","sylexiad","andika","opendys"]</script>
+<!-- oty_custom_css -->
+<style>.event-wrap {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 35px;
+}
+.event-contents {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 9;
+}
+.event-image {
+  justify-self: center;
+}
+.event-title {
+  justify-self: center;
+  font-size: 20px;
+  font-weight: bold;
+  grid-template-rows: subgrid;
+  text-align: center;
+}
+.event-title h3 {
+  all: unset;
+  font-family: inherit !important;
+}
+.event-exp {
+  margin-top: 15px;
+}
+.event-date {
+  justify-self: start;
+}
+.event-image {
+  margin: 0 0 20px 0;
+  width: 50%;
+}
+.event-image-width {
+  margin: 0 0 20px 0;
+  justify-self: center;
+  width: 90%;
+}
+.event-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+.event-image-width img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+.event-badge {
+  text-align: center;
+}
+.divingrid {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr);
+  column-gap: 30px;
+  padding: 12px 0;
+  border-bottom: 1px solid #DDD;
+}
+.divingrid .event-date {
+  font-weight: bold;
+}
+.divingrid .time {
+  font-weight: bold;
+}
+.divingrid .place {
+  font-weight: bold;
+}
+.divingrid .performer {
+  font-weight: bold;
+}
+.divingrid .pay {
+  font-weight: bold;
+}
+.divingrid .offer {
+  font-weight: bold;
+}
+.first-badge {
+  color: #fff;
+  border: 1.5px solid #886d44;
+  background-color: #886d44;
+}
+.second-badge {
+  color: #886d44;
+}
+.event-title span {
+  padding: 2px 10px 3px;
+  font-size: 14px;
+  margin-left: 10px;
+  border-radius: 3px;
+}
+.event-title span:first-child {
+  margin-left: 0px;
+}
+.sub-contents {
+  margin-top: 50px;
+}
+.has_vline {
+  display: none;
+}
+.event-top-pc {
+  padding-top: 60px;
+}
+#culture {
+  scroll-margin-top: 80px;
+}
+#event {
+  scroll-margin-top: 80px;
+}
+#concert {
+  scroll-margin-top: 80px;
+}
+.col {
+  grid-column: 2;
+}
+.note-list {
+  margin: auto;
+  padding: 0;
+  list-style: none;
+}
+.note-list > li {
+  position: relative;
+  padding-left: calc(.5em + 10px);
+  color: #333;
+  list-style: none;
+}
+.note-list__mark {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.note-list-event {
+  margin: 1em 0 0;
+  padding: 0;
+  list-style: none;
+}
+.note-list-event > li {
+  position: relative;
+  padding-left: calc(.5em + 10px);
+  color: #333;
+  list-style: none;
+  margin-top: 5px;
+}
+.caution {
+  color: #b94047 !important;
+}
+.SP-br {
+  display: none;
+}
+@media screen and (max-width: 1120px) {
+  .ancerLinks {
+    flex-wrap: wrap;
+  }
+}
+@media screen and (min-width: 768px) {
+  .SP {
+    display: none;
+  }
+}
+@media screen and (max-width: 767px) {
+  .PC {
+    display: none;
+  }
+  .event-contents-wrap {
+    width: 100%;
+  }
+  .event-wrap {
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .event-top {
+    padding-top: 60px;
+  }
+  .event-top-pc {
+    padding-top: 60px;
+  }
+  .event-image {
+    width: 70%;
+  }
+  .event-image-width {
+    width: 100%;
+  }
+  .c-intro__title {
+    margin-top: 2rem;
+  }
+  .event-title span {
+    font-size: 12px;
+  }
+}
+@media (min-width: 85em) {
+  .c-ss__photo-img, .c-ss__wrap, .c-ss__wrap .slick-slide {
+    height: 500px !important;
+  }
+}
+@media (max-width: 64em) {
+  .c-repeater__content > *:not(ul):not(ol) {
+    padding: 0 10px;
+  }
+}
+@media (max-width: 440px) {
+  .SP-br {
+    display: block;
+  }
+}
+</style>
+<darkmodecss id="darkmodecss" style="display:none">html.a11y--darkmode body.has_ss-fulls .c-head:after{background-color:rgb(24 26 27 / .6)}html.a11y--darkmode.a11y--redtransp body.has_ss-fulls .c-head:after{background-color:rgb(0 0 0 / .8)}html.a11y--darkmode .c-head__btns .c-btn--solid{background-color:#fff;color:#000}html.a11y--darkmode body.is_scrolled .c-head__btns .c-btn--solid{background-color:var(--color-head-book)}html.a11y--darkmode .c-head__burger-wrap{border-color:#fff}html.a11y--darkmode .c-head__burger-wrap span{background-color:#fff}html.a11y--darkmode .c-head__burger-wrap:hover{background-color:#fff}html.a11y--darkmode .c-head__burger-wrap:hover span{background-color:#000}html.a11y--darkmode .c-twer__col--heritage,html.a11y--darkmode .c-twer__col--heritage a,html.a11y--darkmode .c-hhl__btitle a,html.a11y--darkmode .c-menu--burger__ul .menu-item a,html.a11y--darkmode .c-menu--burger__ul .menu-item .icon:before,html.a11y--darkmode .c-bmenu__title,html.a11y--darkmode a.c-bmenu__title,html.a11y--darkmode a.c-mbar__icon,html.a11y--darkmode a.c-bcrumb__item-link,html.a11y--darkmode .c-bcrumb__item:not(:last-child):after{color:#fff}html.a11y--darkmode .c-hbox__mob,html.a11y--darkmode .c-hbox__mob .c-hbox__b{background-color:var(--darkreader-bg--color-bg-alt)}@media (min-width:0) and (max-width:63.74em){html.a11y--darkmode .c-qs__form{background-color:var(--darkreader-bg--color-bg-alt);outline-color:var(--darkreader-border-dddddd)}}html.a11y--darkmode .c-head__row--1{border-bottom-color:rgb(255 255 255 / .2)}html.a11y--darkmode .c-btn--link,html.a11y--darkmode a.c-btn--link,html.a11y--darkmode .c-btn--pdf,html.a11y--darkmode a.c-btn--pdf,html.a11y--darkmode .c-btn--external,html.a11y--darkmode a.c-btn--external,html.a11y--darkmode .c-btn--close,html.a11y--darkmode a.c-btn--close{color:var(--color-gold)}html.a11y--darkmode .c-btn--link .c-btn__txt:before,html.a11y--darkmode a.c-btn--link .c-btn__txt:before,html.a11y--darkmode .c-btn--pdf .c-btn__txt:before,html.a11y--darkmode a.c-btn--pdf .c-btn__txt:before,html.a11y--darkmode .c-btn--external .c-btn__txt:before,html.a11y--darkmode a.c-btn--external .c-btn__txt:before,html.a11y--darkmode .c-btn--close .c-btn__txt:before,html.a11y--darkmode a.c-btn--close .c-btn__txt:before{background-color:var(--color-gold)}html.a11y--darkmode button.mfp-close.mfp-close--oty,html.a11y--darkmode .c-bmenu__close{border-color:#fff;color:#fff}html.a11y--darkmode .c-hbox__w:after{border-color:#fff0 #fff0 var(--darkreader-bg--color-bg) #fff0}@media (min-width:0) and (max-width:63.74em){html.a11y--darkmode .c-qs__tab:after{background-color:#fff}}@media (min-width:63.75em){html.a11y--darkmode .c-qs__tab{}html.a11y--darkmode .c-qs__tab:after{background-color:#fff}}html.a11y--darkmode .c-qs__tab.is_active{border-color:#fff;background-color:#fff;color:#000}html.a11y--darkmode .c-qs__dp-box .ui-widget{background:var(--darkreader-bg--color-bg-alt);color:#fff}html.a11y--darkmode .c-qs__dp-box .ui-datepicker .ui-datepicker-title{color:#fff}html.a11y--darkmode .c-qs__dp-box .ui-datepicker .ui-datepicker-next span,html.a11y--darkmode .c-qs__dp-box .ui-datepicker .ui-datepicker-prev span{background-image:url(//cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/images/ui-icons_ffffff_256x240.png)}@media (min-width:63.75em){html.a11y--darkmode .c-qs__tabs{background-color:var(--darkreader-background-ffffff)}}@media (min-width:0) and (max-width:47.99em){html.a11y--darkmode .c-bmenu{background-color:#fff0}}html.a11y--darkmode .c-rnav__li.is_active .c-rnav__txt::after{background-color:#fff}html.a11y--darkmode .c-ss-sarr--main .next,html.a11y--darkmode .c-ss-sarr--main .prev{background-color:#000;outline:none}html.a11y--darkmode .c-ss-sarr--main .next,html.a11y--darkmode .c-ss-sarr--main .next:before,html.a11y--darkmode .c-ss-sarr--main .prev,html.a11y--darkmode .c-ss-sarr--main .prev:before{color:#fff}html.a11y--darkmode .c-ss-sarr--main .next:hover:before,html.a11y--darkmode .c-ss-sarr--main .prev:hover:before{color:#000}html.a11y--darkmode .c-ss-sarr--main .next:hover,html.a11y--darkmode .c-ss-sarr--main .prev:hover{background-color:#fff;border-color:#fff}html.a11y--darkmode .c-ss-arr__next,html.a11y--darkmode .c-ss-arr__prev{color:var(--color-gold);outline-color:var(--color-gold)}html.a11y--darkmode .c-ss-arr__next:hover:before,html.a11y--darkmode .c-ss-arr__prev:hover:before{color:#000}html.a11y--darkmode .c-ss-arr__next:hover,html.a11y--darkmode .c-ss-arr__prev:hover{background-color:#fff;outline-color:#fff}html.a11y--darkmode .c-ss-nav__num:before{background-color:rgba(var(--color-gold-rgb),.15)}html.a11y--darkmode .c-ss-nav__num.is_active:before{background-color:var(--color-gold)}html.a11y--darkmode .c-ss-nav__arrow-left,html.a11y--darkmode .c-ss-nav__arrow-right{color:var(--color-gold);border-color:var(--color-gold)}html.a11y--darkmode .c-ss-nav__arrow-left:hover:before,html.a11y--darkmode .c-ss-nav__arrow-right:hover:before{color:#000}html.a11y--darkmode .c-ss-nav__arrow-left:hover,html.a11y--darkmode .c-ss-nav__arrow-right:hover{background-color:#fff;border-color:#fff}html.a11y--darkmode .c-a11yp__switch .slider:before{background-color:#fff}html.a11y--darkmode .c-a11yp__switch input:checked+.slider{background-color:var(--color-head-book)}html.a11y--darkmode .c-a11yp__range .range_slider{background:#d3d3d3}html.a11y--darkmode .c-a11yp__range .range_slider::-webkit-slider-thumb{background-color:var(--color-head-book)}html.a11y--darkmode .c-a11yp__range .range_slider::-moz-range-thumb{background-color:var(--color-head-book);border-color:var(--color-head-book)}html.a11y--darkmode .c-ss__cap.is_black{color:#fff}html.a11y--darkmode .c-ss.is_black .c-ss__wrap{filter:brightness(60%) contrast(1.4)}html.a11y--darkmode .c-menu--burger__ul .current_page_item a:before,html.a11y--darkmode .c-menu--burger__ul .current-menu-item a:before{background:#fff}html.a11y--darkmode .c-bmenu__logo-img.for_darkreader,html.a11y--darkmode .c-foot__hotel-logo__img.for_darkreader{display:block}html.a11y--darkmode .c-bmenu__logo-img:not(.for_darkreader),html.a11y--darkmode .c-foot__hotel-logo__img:not(.for_darkreader){display:none}html.a11y--darkmode .c-lang-sel option,html.a11y--darkmode .gfield_select option{background-color:var(--darkreader-neutral-background)}</darkmodecss>
+<script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js?ver=1.8.1" id="slick-js"></script>
+<script type="text/javascript" src="//cdn.jsdelivr.net/npm/magnific-popup@1.2.0/dist/jquery.magnific-popup.min.js?ver=1.2.0" id="magnific-popup-js"></script>
+<script type="text/javascript" src="//cdn.jsdelivr.net/npm/mustache@4.2.0/mustache.min.js?ver=4.2.0" id="mustache-js"></script>
+<script type="text/javascript" src="//cdn.jsdelivr.net/npm/darkreader@4.9.105/darkreader.min.js?ver=4.9.105" id="darkreader-js"></script>
+<script type="text/javascript" src="https://theokuratokyo.jp/wp-content/themes/okrtokyo/dist/js/main.min.js?ver=2026-12-28-014019" id="desm-js-main-js"></script>
+<script type="text/javascript" src="https://theokuratokyo.jp/wp-content/plugins/fb-tracking/js/fb_tracking.js#defer" id="fbtracking-js"></script>
+<script>window.addEventListener("load",(event)=>{setTimeout(function(){WebFont.load({"custom":{"urls":["\/\/staticaws.fbwebprogram.com\/FBServicesWebfonts\/css\/services_webfont.css"],"families":["fb_generic_set","fb_transport","fb_room_icons","fb_room_2","fb_sport","fb_service_icons","fb_places","fb_bathroom_icons","fb_socials","fb_wellness","fb_wellness_2","fb_currencies","fb_restaurant","fb_allergens_set","fb_additional_set_1","fb_additional_set_2","fb_additional_set_3","fb_meeting_icons","fb_meeting_2","fb_weather","fb_beach_set","fb_safe_clean","fb_energy","fb_events","fb_food","fb_media_player","fb_architecture","fb_flora","fb_fauna"]}})},1800)})</script>
+            <script>
+                                // Cookie preferences
+                (function () {
+                    var linksToListen = document.querySelectorAll('.menu-item.didomi-cookie a');
+                    if (linksToListen.length > 0) {
+                        for (var idx = 0; idx < linksToListen.length; idx++) {
+                            linksToListen[idx].addEventListener('click', function (evt) {
+                                evt.preventDefault();
+                                evt.stopPropagation();
+                                window.Didomi && Didomi.preferences.show();
+                            });
+                        }
+                    }
+
+                    document.addEventListener('click', function (e) {
+                        var parentLink = false;
+                        var parentContainer = false;
+                        try {
+                            parentLink = e.target.closest('a');
+                            parentContainer = e.target.closest('.didomi-consent-popup-body__explanation');
+                        } catch (e) { /*Old browser, no joy*/
+                        }
+                        if (
+                            (parentLink &&
+                                (   parentLink.classList.contains('dedge-didomi-show-cookie-preferences') ||
+                                    parentLink.getAttribute('href') === '#dedge-didomi-show-cookie-preferences' ||
+                                    parentLink.classList.contains('didomi-cookie') ||
+                                    parentLink.getAttribute('href') === '#cookie_preferences'
+                                )
+                            ) ||
+                            (e.target.classList.contains('dedge-didomi-show-cookie-preferences')
+                            || e.target.getAttribute('href') === '#dedge-didomi-show-cookie-preferences')
+                        ) {
+                            e.preventDefault();
+                            e.stopPropagation();
+                            window.Didomi && Didomi.preferences.show();
+                        }
+                                            });
+                })();
+            </script>
+        </body>
+</html>

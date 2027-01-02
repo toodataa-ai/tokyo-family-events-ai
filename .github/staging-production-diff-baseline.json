@@ -7,7 +7,7 @@
   "baseline_staging_commit_before_governance": "624fc0dc6528bdc8d746efe989528d24ff17064f",
   "baseline_data_production_commit": "1f1d9cc5d7716c3b6e5cbe8dd7c9c9d9ac47d35f",
   "baseline_existing_differences": 26,
-  "expected_total_differences_after_governance": 1784,
+  "expected_total_differences_after_governance": 1792,
   "allowed_differences": [
     {
       "path": "research/2026-11-20-thin-wards/pages/l70_artfestevents.html",
@@ -18682,6 +18682,70 @@
       "kind": "staging_only",
       "category": "verified_lead104_week_rollover_20270102",
       "reason": "2027-01-02 毎日更新 lead104：窓送り（1/2〜2/6）と2/6週の追加：追加ツール・検証・公式ページの保存・探索仕様・取得証跡・読み取り専用ワークフロー。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-daily-20261230.yml",
+      "kind": "staging_only",
+      "category": "daily_readonly_fetch_20261230",
+      "reason": "2026-12-30〜2027-01-01 毎日更新：読み取り専用の取得ワークフローと取得先リスト（データ・アプリは変更しない）。2027-01-02に台帳へ追記。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-daily-20261230b.yml",
+      "kind": "staging_only",
+      "category": "daily_readonly_fetch_20261230",
+      "reason": "2026-12-30〜2027-01-01 毎日更新：読み取り専用の取得ワークフローと取得先リスト（データ・アプリは変更しない）。2027-01-02に台帳へ追記。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-daily-20261231.yml",
+      "kind": "staging_only",
+      "category": "daily_readonly_fetch_20261230",
+      "reason": "2026-12-30〜2027-01-01 毎日更新：読み取り専用の取得ワークフローと取得先リスト（データ・アプリは変更しない）。2027-01-02に台帳へ追記。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": ".github/workflows/fetch-daily-20270101.yml",
+      "kind": "staging_only",
+      "category": "daily_readonly_fetch_20261230",
+      "reason": "2026-12-30〜2027-01-01 毎日更新：読み取り専用の取得ワークフローと取得先リスト（データ・アプリは変更しない）。2027-01-02に台帳へ追記。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-12-30-daily/urls.txt",
+      "kind": "staging_only",
+      "category": "daily_readonly_fetch_20261230",
+      "reason": "2026-12-30〜2027-01-01 毎日更新：読み取り専用の取得ワークフローと取得先リスト（データ・アプリは変更しない）。2027-01-02に台帳へ追記。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-12-30-daily/urls2.txt",
+      "kind": "staging_only",
+      "category": "daily_readonly_fetch_20261230",
+      "reason": "2026-12-30〜2027-01-01 毎日更新：読み取り専用の取得ワークフローと取得先リスト（データ・アプリは変更しない）。2027-01-02に台帳へ追記。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2026-12-31-daily/urls.txt",
+      "kind": "staging_only",
+      "category": "daily_readonly_fetch_20261230",
+      "reason": "2026-12-30〜2027-01-01 毎日更新：読み取り専用の取得ワークフローと取得先リスト（データ・アプリは変更しない）。2027-01-02に台帳へ追記。",
+      "disposition": "intentional_staging_only",
+      "requires_user_approval_to_release": true
+    },
+    {
+      "path": "research/2027-01-01-daily/urls.txt",
+      "kind": "staging_only",
+      "category": "daily_readonly_fetch_20261230",
+      "reason": "2026-12-30〜2027-01-01 毎日更新：読み取り専用の取得ワークフローと取得先リスト（データ・アプリは変更しない）。2027-01-02に台帳へ追記。",
       "disposition": "intentional_staging_only",
       "requires_user_approval_to_release": true
     }
